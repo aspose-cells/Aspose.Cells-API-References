@@ -2,6 +2,9 @@
 title: Aspose.Cells-Produktfamilie
 additionalTitle: Aspose-API-Referenzen
 type: docs
+layout: family
+family: cells
+family_translated: [net]
 weight: 10
 description: "Aspose.Cells ist eine benutzerfreundliche API zum Erstellen, Konvertieren und Verarbeiten von Excel-Dateien. Erstellen Sie Ihre Excel-basierte Anwendung in .NET, Java, C++ und weiteren Plattformen."
 url: /de/
