@@ -3,6 +3,8 @@ title: Aspose.Cells - The Powerful Excel Processing API
 linktitle: Aspose.Cells Product Family
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: cells
 weight: 10
 description: "Aspose.Cells API Reference - Excel processing and spreadsheet management made easy. Powerful features for data manipulation, formatting, formulas, and chart generation."
 url: /
