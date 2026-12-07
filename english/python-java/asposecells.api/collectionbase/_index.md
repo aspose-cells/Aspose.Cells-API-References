@@ -2,80 +2,99 @@
 title: "CollectionBase Class"
 linktitle: "CollectionBase"
 articleTitle: "CollectionBase"
-second_title: "Aspose.Cells for Python via Java"
-description: "Provides the abstract base class for a strongly typed collection."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CollectionBase class. Provides the abstract base class for a strongly typed collection."
 type: docs
-weight: 930
-url: /python-java/asposecells.api/collectionbase/
+weight: 990
+url: "/python-java/asposecells.api/collectionbase/"
+keywords: "CollectionBase, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CollectionBase class
 
 Provides the abstract base class for a strongly typed collection.
+
+```python
+class CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [CollectionBase](#constructor) | Initializes a new instance of the CollectionBase class with the default initial capacity. |
-| [CollectionBase](#constructor) | Initializes a new instance of the CollectionBase class with the specified capacity. |
+| [CollectionBase](#constructor)() | Initializes a new instance of the CollectionBase class. |
+| [CollectionBase](#constructor_1)(int) | Initializes a new instance of the CollectionBase class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [iterator](#iterator) | Returns an enumerator that iterates through the CollectionBase instance. |
-| [getCount](#getcount) | Gets the number of elements contained in the CollectionBase instance. |
-| [clear](#clear) | Removes all objects from the CollectionBase instance. |
-| [add](#add) | Adds an item to the CollectionBase instance. |
-| [get](#get) | Get an item at specified position. |
-| [contains](#contains) | Return whether instance contains this object |
-| [removeAt](#removeat) | Removes the item at the specified index. |
-| [indexOf](#indexof) | Determines the index of a specific item in the CollectionBase instance. |
+| [add](#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Get an item at specified position. |
+| [getCount](#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Removes the item at the specified index. |
 
-### CollectionBase() (1 of 2) {#constructor}
+### CollectionBase() {#constructor}
 
-Initializes a new instance of the CollectionBase class with the default initial capacity.
+Initializes a new instance of the CollectionBase class.
 
----
+### CollectionBase(int) {#constructor_1}
 
-### CollectionBase(capacity) (2 of 2) {#constructor-1}
-
-Initializes a new instance of the CollectionBase class with the specified capacity.
+Initializes a new instance of the CollectionBase class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| capacity | int | The number of elements that the new list can initially store. |
+| value | int |  |
 
-### iterator() {#iterator}
+### add(Any) {#add}
 
-Returns an enumerator that iterates through the CollectionBase instance.
+Adds an item to the CollectionBase instance.
 
-**Returns:** An iterator for the CollectionBase instance.
+```python
+def add(self, o : Any) -> int
+```
 
-### getCount() {#getcount}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| o | Any | The Object to add to the CollectionBase instance. |
 
-Gets the number of elements contained in the CollectionBase instance.
-
-**Returns:** The number of elements contained in the CollectionBase instance.
+**Returns:** The position into which the new element was inserted.
 
 ### clear() {#clear}
 
 Removes all objects from the CollectionBase instance.
 
-### add(o) {#add}
+```python
+def clear(self) -> None
+```
 
-Adds an item to the CollectionBase instance.
+**Returns:** None
+
+### contains(Any) {#contains}
+
+Return whether instance contains this object
+
+```python
+def contains(self, o : Any) -> bool
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| o | Object | The Object to add to the CollectionBase instance. |
+| o | Any | test object |
 
-**Returns:** The position into which the new element was inserted.
+**Returns:** Whether instance contains this object
 
-### get(index) {#get}
+### get(int) {#get}
 
 Get an item at specified position.
+
+```python
+def get(self, index : int) -> Any
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -83,30 +102,56 @@ Get an item at specified position.
 
 **Returns:** The item at specified position.
 
-### contains(o) {#contains}
+### getCount() {#getcount}
 
-Return whether instance contains this object
+Gets the number of elements contained in the CollectionBase instance.
+
+```python
+def getCount(self) -> int
+```
+
+**Returns:** int
+
+### indexOf(Any) {#indexof}
+
+Determines the index of a specific item in the CollectionBase instance.
+
+```python
+def indexOf(self, o : Any) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| o | Object | test object |
+| o | Any | Determines the index of a specific item in the CollectionBase instance. |
 
-**Returns:** Whether instance contains this object
+**Returns:** The index of value if found in the list; otherwise, -1.
 
-### removeAt(index) {#removeat}
+### iterator() {#iterator}
+
+Returns an enumerator that iterates through the CollectionBase instance.
+
+```python
+def iterator(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### removeAt(int) {#removeat}
 
 Removes the item at the specified index.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero-based index of the item to remove. |
 
-### indexOf(o) {#indexof}
+**Returns:** None
 
-Determines the index of a specific item in the CollectionBase instance.
+### See Also
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| o | Object | Determines the index of a specific item in the CollectionBase instance. |
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Returns:** The index of value if found in the list; otherwise, -1.

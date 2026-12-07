@@ -2,61 +2,169 @@
 title: "FormulaParseOptions Class"
 linktitle: "FormulaParseOptions"
 articleTitle: "FormulaParseOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents options when parsing formula."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FormulaParseOptions class. Represents options when parsing formula."
 type: docs
-weight: 2600
-url: /python-java/asposecells.api/formulaparseoptions/
+weight: 2830
+url: "/python-java/asposecells.api/formulaparseoptions/"
+keywords: "FormulaParseOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FormulaParseOptions class
 
 Represents options when parsing formula.
+
+```python
+class FormulaParseOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [FormulaParseOptions](#constructor) |  |
+| [FormulaParseOptions](#constructor)() | Initializes a new instance of the FormulaParseOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [LocaleDependent](#localedependent) | boolean | Whether the formula is locale formatted. Default is false. |
-| [R1C1Style](#r1c1style) | boolean | Whether the formula is R1C1 reference style. Default is false. |
-| [CheckAddIn](#checkaddin) | boolean | Whether check addins in existing external links of current workbook for user defined function without external link. Def |
-| [Parse](#parse) | boolean | Whether parse given formula. Default is true. If it is false, then given formula string will be kept as it is for the ce |
-| [CustomFunctionDefinition](#customfunctiondefinition) | CustomFunctionDefinition | Definition for parsing custom functions. For some special requirements, such as when calculating custom function in user |
+| Name | Description |
+| --- | --- |
+| [getCheckAddIn](#getcheckaddin)() | Whether check addins in existing external links of current workbook for user defined function without external link. Default is true(if user defined function matches one addin in existing external links, then take it as the addin). |
+| [getCustomFunctionDefinition](#getcustomfunctiondefinition)() | Definition for parsing custom functions. |
+| [getLocaleDependent](#getlocaledependent)() | Whether the formula is locale formatted. Default is false. |
+| [getParse](#getparse)() | Whether parse given formula. Default is true. If it is false, then given formula string will be kept as it is for the cell until user call other methods to parse them or parsed formula data is required by other operations such as calculating formulas. |
+| [getR1C1Style](#getr1c1style)() | Whether the formula is R1C1 reference style. Default is false. |
+| [setCheckAddIn](#setcheckaddin)(bool) | Whether check addins in existing external links of current workbook for user defined function without external link. Default is true(if user defined function matches one addin in existing external links, then take it as the addin). |
+| [setCustomFunctionDefinition](#setcustomfunctiondefinition)(CustomFunctionDefinition) | Definition for parsing custom functions. |
+| [setLocaleDependent](#setlocaledependent)(bool) | Whether the formula is locale formatted. Default is false. |
+| [setParse](#setparse)(bool) | Whether parse given formula. Default is true. If it is false, then given formula string will be kept as it is for the cell until user call other methods to parse them or parsed formula data is required by other operations such as calculating formulas. |
+| [setR1C1Style](#setr1c1style)(bool) | Whether the formula is R1C1 reference style. Default is false. |
 
 ### FormulaParseOptions() {#constructor}
 
-### FormulaParseOptions.LocaleDependent property {#localedependent}
+Initializes a new instance of the FormulaParseOptions class.
 
-Whether the formula is locale formatted. Default is false.
-
-**Type:** boolean
-
-### FormulaParseOptions.R1C1Style property {#r1c1style}
-
-Whether the formula is R1C1 reference style. Default is false.
-
-**Type:** boolean
-
-### FormulaParseOptions.CheckAddIn property {#checkaddin}
+### getCheckAddIn() {#getcheckaddin}
 
 Whether check addins in existing external links of current workbook for user defined function without external link. Default is true(if user defined function matches one addin in existing external links, then take it as the addin).
 
-**Type:** boolean
+```python
+def getCheckAddIn(self) -> bool
+```
 
-### FormulaParseOptions.Parse property {#parse}
+**Returns:** bool
+
+### getCustomFunctionDefinition() {#getcustomfunctiondefinition}
+
+Definition for parsing custom functions.
+
+```python
+def getCustomFunctionDefinition(self) -> CustomFunctionDefinition
+```
+
+**Returns:** [CustomFunctionDefinition](../../../asposecells.api/customfunctiondefinition/)
+
+### getLocaleDependent() {#getlocaledependent}
+
+Whether the formula is locale formatted. Default is false.
+
+```python
+def getLocaleDependent(self) -> bool
+```
+
+**Returns:** bool
+
+### getParse() {#getparse}
 
 Whether parse given formula. Default is true. If it is false, then given formula string will be kept as it is for the cell until user call other methods to parse them or parsed formula data is required by other operations such as calculating formulas.
 
-**Type:** boolean
+```python
+def getParse(self) -> bool
+```
 
-### FormulaParseOptions.CustomFunctionDefinition property {#customfunctiondefinition}
+**Returns:** bool
 
-Definition for parsing custom functions. For some special requirements, such as when calculating custom function in user's custom engine, some parameters of it need to be caculated in array mode, using this property can mark those parameters as array mode when parsing the formula. Otherwise user needs to update those custom functions later by Workbook.updateCustomFunctionDefinition(com.aspose.cells.CustomFunctionDefinition) to get the same result.
+### getR1C1Style() {#getr1c1style}
 
-**Type:** CustomFunctionDefinition
+Whether the formula is R1C1 reference style. Default is false.
+
+```python
+def getR1C1Style(self) -> bool
+```
+
+**Returns:** bool
+
+### setCheckAddIn(bool) {#setcheckaddin}
+
+Whether check addins in existing external links of current workbook for user defined function without external link. Default is true(if user defined function matches one addin in existing external links, then take it as the addin).
+
+```python
+def setCheckAddIn(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setCustomFunctionDefinition(CustomFunctionDefinition) {#setcustomfunctiondefinition}
+
+Definition for parsing custom functions.
+
+```python
+def setCustomFunctionDefinition(self, value : CustomFunctionDefinition) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CustomFunctionDefinition |  |
+
+**Returns:** None
+
+### setLocaleDependent(bool) {#setlocaledependent}
+
+Whether the formula is locale formatted. Default is false.
+
+```python
+def setLocaleDependent(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setParse(bool) {#setparse}
+
+Whether parse given formula. Default is true. If it is false, then given formula string will be kept as it is for the cell until user call other methods to parse them or parsed formula data is required by other operations such as calculating formulas.
+
+```python
+def setParse(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setR1C1Style(bool) {#setr1c1style}
+
+Whether the formula is R1C1 reference style. Default is false.
+
+```python
+def setR1C1Style(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,85 +2,393 @@
 title: "AutoFilter Class"
 linktitle: "AutoFilter"
 articleTitle: "AutoFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents autofiltering for the specified worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AutoFilter class. Represents autofiltering for the specified worksheet."
 type: docs
-weight: 170
-url: /python-java/asposecells.api/autofilter/
+weight: 230
+url: "/python-java/asposecells.api/autofilter/"
+keywords: "AutoFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AutoFilter class
 
 Represents autofiltering for the specified worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Sorter](#sorter) | DataSorter | Gets the data sorter. |
-| [Range](#range) | String | Represents the range to which the specified AutoFilter applies. |
-| [ShowFilterButton](#showfilterbutton) | boolean | Indicates whether the AutoFilter button for this column is visible. |
-| [FilterColumns](#filtercolumns) | FilterColumnCollection | Gets the collection of the filter columns. |
+```python
+class AutoFilter
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setRange](#setrange) | Sets the range to which the specified AutoFilter applies. |
-| [getCellArea](#getcellarea) | Gets the CellArea where the specified AutoFilter applies to. |
-| [addFilter](#addfilter) | Adds a filter for a filter column.
+| [addDateFilter](#adddatefilter)(int, int, int, int, int, int, int, int) | Adds a date filter. |
+| [addFillColorFilter](#addfillcolorfilter)(int, int, CellsColor, CellsColor) | Adds a fill color filter. |
+| [addFilter](#addfilter)(int, str) | Adds a filter for a filter column. |
+| [addFontColorFilter](#addfontcolorfilter)(int, CellsColor) | Adds a font color filter. |
+| [addIconFilter](#addiconfilter)(int, int, int) | Adds an icon filter. |
+| [custom](#custom)(int, int, Any) | Filters a list with a custom criterion. |
+| [custom](#custom_1)(int, int, Any, bool, int, Any) | Filters a list with custom criteria. |
+| [dynamicFilter](#dynamicfilter)(int, int) | Adds a dynamic filter. |
+| [filter](#filter)(int, str) | Filters a list with specified criteria. |
+| [filterTop10](#filtertop10)(int, bool, bool, int) | Filter the top 10 items in the list |
+| [getCellArea](#getcellarea)() | Gets the CellArea where the this AutoFilter applies to. |
+| [getCellArea](#getcellarea_1)(bool) | Gets the CellArea where the specified AutoFilter applies. |
+| [getFilterColumns](#getfiltercolumns)() | Gets the collection of the filter columns. |
+| [getRange](#getrange)() | Represents the range to which the specified AutoFilter applies. |
+| [getShowFilterButton](#getshowfilterbutton)() | Indicates whether the AutoFilter button for this column is visible. |
+| [getSorter](#getsorter)() | Gets the data sorter. |
+| [matchBlanks](#matchblanks)(int) | Match all blank cells in the list. |
+| [matchNonBlanks](#matchnonblanks)(int) | Match all not-blank cells in the list. |
+| [refresh](#refresh)() | Refresh auto filters to hide or unhide the rows. |
+| [refresh](#refresh_1)(bool) | Gets all hidden rows' indexes. |
+| [removeDateFilter](#removedatefilter)(int, int, int, int, int, int, int, int) | Removes a date filter. |
+| [removeFilter](#removefilter)(int, str) | Removes a filter for a filter column. |
+| [removeFilter](#removefilter_1)(int) | Remove the specific filter. |
+| [setRange](#setrange)(int, int, int) | Sets the range to which the specified AutoFilter applies. |
+| [setRange](#setrange_1)(str) | Represents the range to which the specified AutoFilter applies. |
+| [setShowFilterButton](#setshowfilterbutton)(bool) | Indicates whether the AutoFilter button for this column is visible. |
+| [showAll](#showall)() | Unhide all rows. |
 
-MS Excel 2007 supports multiple selection in a filter column. |
-| [addDateFilter](#adddatefilter) | Adds a date filter.
+### addDateFilter(int, int, int, int, int, int, int, int) {#adddatefilter}
 
-If DateTimeGroupingType is Year, only the param year effects. If DateTiemGroupingType is Month, onl |
-| [removeDateFilter](#removedatefilter) | Removes a date filter.
+Adds a date filter.
 
-If DateTimeGroupingType is Year, only the param year effects. If DateTiemGroupingType is Month,  |
-| [removeFilter](#removefilter) | Removes a filter for a filter column. |
-| [filter](#filter) | Filters a list with specified criteria.
+```python
+def addDateFilter(self, fieldIndex : int, dateTimeGroupingType : int, year : int, month : int, day : int, hour : int, minute : int, second : int) -> None
+```
 
-Aspose.Cells will remove all other filter setting on this field as Ms Excel 97- |
-| [filterTop10](#filtertop10) | Filter the top 10 item in the list |
-| [dynamicFilter](#dynamicfilter) | Adds a dynamic filter. |
-| [addFontColorFilter](#addfontcolorfilter) | Adds a font color filter. |
-| [addFillColorFilter](#addfillcolorfilter) | Adds a fill color filter. |
-| [addIconFilter](#addiconfilter) | Adds an icon filter.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| dateTimeGroupingType | int | DateTimeGroupingType. The grouping type |
+| year | int | The year. |
+| month | int | The month. |
+| day | int | The day. |
+| hour | int | The hour. |
+| minute | int | The minute. |
+| second | int | The second. |
 
-Only supports to add the icon filter. Not supports checking which row is visible if the filter is  |
-| [matchBlanks](#matchblanks) | Match all blank cell in the list. |
-| [matchNonBlanks](#matchnonblanks) | Match all not blank cell in the list. |
-| [custom](#custom) | Filters a list with a custom criteria. |
-| [showAll](#showall) | Unhide all rows. |
-| [refresh](#refresh) | Refresh auto filters to hide or unhide the rows. |
+**Returns:** None
 
-### AutoFilter.Sorter property {#sorter}
+### addFillColorFilter(int, int, CellsColor, CellsColor) {#addfillcolorfilter}
 
-Gets the data sorter.
+Adds a fill color filter.
 
-**Type:** DataSorter
+```python
+def addFillColorFilter(self, fieldIndex : int, pattern : int, foregroundColor : CellsColor, backgroundColor : CellsColor) -> None
+```
 
-### AutoFilter.Range property {#range}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| pattern | int | BackgroundType. The background pattern type. |
+| foregroundColor | CellsColor | The foreground color. |
+| backgroundColor | CellsColor | The background color. |
 
-Represents the range to which the specified AutoFilter applies.
+**Returns:** None
 
-**Type:** String
+### addFilter(int, str) {#addfilter}
 
-### AutoFilter.ShowFilterButton property {#showfilterbutton}
+Adds a filter for a filter column.
 
-Indicates whether the AutoFilter button for this column is visible.
+```python
+def addFilter(self, fieldIndex : int, criteria : str) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| criteria | str | The specified criteria (a string; for example, "101"). |
 
-### AutoFilter.FilterColumns property {#filtercolumns}
+**Returns:** None
+
+### addFontColorFilter(int, CellsColor) {#addfontcolorfilter}
+
+Adds a font color filter.
+
+```python
+def addFontColorFilter(self, fieldIndex : int, color : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| color | CellsColor | The CellsColor object. |
+
+**Returns:** None
+
+### addIconFilter(int, int, int) {#addiconfilter}
+
+Adds an icon filter.
+
+```python
+def addIconFilter(self, fieldIndex : int, iconSetType : int, iconId : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| iconSetType | int | IconSetType. The icon set type. |
+| iconId | int | The icon id. |
+
+**Returns:** None
+
+### custom(int, int, Any) {#custom}
+
+Filters a list with a custom criterion.
+
+```python
+def custom(self, fieldIndex : int, operatorType1 : int, criteria1 : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| operatorType1 | int | FilterOperatorType. The filter operator type |
+| criteria1 | Any | The custom criteria |
+
+**Returns:** None
+
+### custom(int, int, Any, bool, int, Any) {#custom_1}
+
+Filters a list with custom criteria.
+
+```python
+def custom(self, fieldIndex : int, operatorType1 : int, criteria1 : Any, isAnd : bool, operatorType2 : int, criteria2 : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| operatorType1 | int | FilterOperatorType. The filter operator type |
+| criteria1 | Any | The custom criteria |
+| isAnd | bool |  |
+| operatorType2 | int | FilterOperatorType. The filter operator type |
+| criteria2 | Any | The custom criteria |
+
+**Returns:** None
+
+### dynamicFilter(int, int) {#dynamicfilter}
+
+Adds a dynamic filter.
+
+```python
+def dynamicFilter(self, fieldIndex : int, dynamicFilterType : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| dynamicFilterType | int | DynamicFilterType. |
+
+**Returns:** None
+
+### filter(int, str) {#filter}
+
+Filters a list with specified criteria.
+
+```python
+def filter(self, fieldIndex : int, criteria : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| criteria | str | The specified criteria (a string; for example, "101"). |
+
+**Returns:** None
+
+### filterTop10(int, bool, bool, int) {#filtertop10}
+
+Filter the top 10 items in the list
+
+```python
+def filterTop10(self, fieldIndex : int, isTop : bool, isPercent : bool, itemCount : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| isTop | bool | Indicates whether filter from top or bottom |
+| isPercent | bool | Indicates whether the items is percent or count |
+| itemCount | int | The item count |
+
+**Returns:** None
+
+### getCellArea() {#getcellarea}
+
+Gets the CellArea where the this AutoFilter applies to.
+
+```python
+def getCellArea(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getCellArea(bool) {#getcellarea_1}
+
+Gets the CellArea where the specified AutoFilter applies.
+
+```python
+def getCellArea(self, refreshAppliedRange : bool) -> CellArea
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| refreshAppliedRange | bool | Whether refresh the applied range. |
+
+**Returns:** the area this filter applies to
+
+### getFilterColumns() {#getfiltercolumns}
 
 Gets the collection of the filter columns.
 
-**Type:** FilterColumnCollection
+```python
+def getFilterColumns(self) -> FilterColumnCollection
+```
 
-### setRange(row, startColumn, endColumn) {#setrange}
+**Returns:** [FilterColumnCollection](../../../asposecells.api/filtercolumncollection/)
+
+### getRange() {#getrange}
+
+Represents the range to which the specified AutoFilter applies.
+
+```python
+def getRange(self) -> str
+```
+
+**Returns:** str
+
+### getShowFilterButton() {#getshowfilterbutton}
+
+Indicates whether the AutoFilter button for this column is visible.
+
+```python
+def getShowFilterButton(self) -> bool
+```
+
+**Returns:** bool
+
+### getSorter() {#getsorter}
+
+Gets the data sorter.
+
+```python
+def getSorter(self) -> DataSorter
+```
+
+**Returns:** [DataSorter](../../../asposecells.api/datasorter/)
+
+### matchBlanks(int) {#matchblanks}
+
+Match all blank cells in the list.
+
+```python
+def matchBlanks(self, fieldIndex : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+
+**Returns:** None
+
+### matchNonBlanks(int) {#matchnonblanks}
+
+Match all not-blank cells in the list.
+
+```python
+def matchNonBlanks(self, fieldIndex : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+
+**Returns:** None
+
+### refresh() {#refresh}
+
+Refresh auto filters to hide or unhide the rows.
+
+```python
+def refresh(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### refresh(bool) {#refresh_1}
+
+Gets all hidden rows' indexes.
+
+```python
+def refresh(self, hideRows : bool) -> list[int]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| hideRows | bool |  |
+
+**Returns:** Returns all hidden rows indexes.
+
+### removeDateFilter(int, int, int, int, int, int, int, int) {#removedatefilter}
+
+Removes a date filter.
+
+```python
+def removeDateFilter(self, fieldIndex : int, dateTimeGroupingType : int, year : int, month : int, day : int, hour : int, minute : int, second : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| dateTimeGroupingType | int | DateTimeGroupingType. The grouping type |
+| year | int | The year. |
+| month | int | The month. |
+| day | int | The day. |
+| hour | int | The hour. |
+| minute | int | The minute. |
+| second | int | The second. |
+
+**Returns:** None
+
+### removeFilter(int, str) {#removefilter}
+
+Removes a filter for a filter column.
+
+```python
+def removeFilter(self, fieldIndex : int, criteria : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The integer offset of the field on which you want to base the filter |
+| criteria | str | The specified criteria (a string; for example, "101"). |
+
+**Returns:** None
+
+### removeFilter(int) {#removefilter_1}
+
+Remove the specific filter.
+
+```python
+def removeFilter(self, fieldIndex : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldIndex | int | The specific filter index |
+
+**Returns:** None
+
+### setRange(int, int, int) {#setrange}
 
 Sets the range to which the specified AutoFilter applies.
+
+```python
+def setRange(self, row : int, startColumn : int, endColumn : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -88,200 +396,48 @@ Sets the range to which the specified AutoFilter applies.
 | startColumn | int | Start column index. |
 | endColumn | int | End column Index. |
 
-### getCellArea() (1 of 2) {#getcellarea}
+**Returns:** None
 
-Gets the CellArea where the specified AutoFilter applies to.
+### setRange(str) {#setrange_1}
 
----
+Represents the range to which the specified AutoFilter applies.
 
-### getCellArea(refreshAppliedRange) (2 of 2) {#getcellarea-1}
-
-### addFilter(fieldIndex, criteria) {#addfilter}
-
-Adds a filter for a filter column.
-
-MS Excel 2007 supports multiple selection in a filter column.
+```python
+def setRange(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| criteria | String | The specified criteria (a string; for example, "101"). It only can be null or be one of the cells' value in this column. |
+| value | str |  |
 
-### addDateFilter(fieldIndex, dateTimeGroupingType, year, month, day, hour, minute, second) {#adddatefilter}
+**Returns:** None
 
-Adds a date filter.
+### setShowFilterButton(bool) {#setshowfilterbutton}
 
-If DateTimeGroupingType is Year, only the param year effects. If DateTiemGroupingType is Month, only the param year and month effect.
+Indicates whether the AutoFilter button for this column is visible.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| dateTimeGroupingType | int | A DateTimeGroupingType value. The grouping type |
-| year | int | The year. |
-| month | int | The month. |
-| day | int | The day. |
-| hour | int | The hour. |
-| minute | int | The minute. |
-| second | int | The second. |
-
-### removeDateFilter(fieldIndex, dateTimeGroupingType, year, month, day, hour, minute, second) {#removedatefilter}
-
-Removes a date filter.
-
-If DateTimeGroupingType is Year, only the param year effects. If DateTiemGroupingType is Month, only the param year and month effect.
+```python
+def setShowFilterButton(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| dateTimeGroupingType | int | A DateTimeGroupingType value. The grouping type |
-| year | int | The year. |
-| month | int | The month. |
-| day | int | The day. |
-| hour | int | The hour. |
-| minute | int | The minute. |
-| second | int | The second. |
+| value | bool |  |
 
-### removeFilter(fieldIndex, criteria) (1 of 2) {#removefilter}
-
-Removes a filter for a filter column.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| criteria | String | The specified criteria (a string; for example, "101"). It only can be null or be one of the cells' value in this column. |
-
----
-
-### removeFilter(fieldIndex) (2 of 2) {#removefilter-1}
-
-Remove the specific filter.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The specific filter index |
-
-### filter(fieldIndex, criteria) {#filter}
-
-Filters a list with specified criteria.
-
-Aspose.Cells will remove all other filter setting on this field as Ms Excel 97-2003.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| criteria | String | The specified criteria (a string; for example, "101"). |
-
-### filterTop10(fieldIndex, isTop, isPercent, itemCount) {#filtertop10}
-
-Filter the top 10 item in the list
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| isTop | boolean | Indicates whether filter from top or bottom |
-| isPercent | boolean | Indicates whether the items is percent or count |
-| itemCount | int | The item count |
-
-### dynamicFilter(fieldIndex, dynamicFilterType) {#dynamicfilter}
-
-Adds a dynamic filter.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| dynamicFilterType | int | A DynamicFilterType value. Dynamic filter type. |
-
-### addFontColorFilter(fieldIndex, color) {#addfontcolorfilter}
-
-Adds a font color filter.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| color | CellsColor | The CellsColor object. |
-
-### addFillColorFilter(fieldIndex, pattern, foregroundColor, backgroundColor) {#addfillcolorfilter}
-
-Adds a fill color filter.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| pattern | int | A BackgroundType value. The background pattern type. |
-| foregroundColor | CellsColor | The foreground color. |
-| backgroundColor | CellsColor | The background color. |
-
-### addIconFilter(fieldIndex, iconSetType, iconId) {#addiconfilter}
-
-Adds an icon filter.
-
-Only supports to add the icon filter. Not supports checking which row is visible if the filter is icon filter.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| iconSetType | int | A IconSetType value. The icon set type. |
-| iconId | int | The icon id. |
-
-### matchBlanks(fieldIndex) {#matchblanks}
-
-Match all blank cell in the list.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-
-### matchNonBlanks(fieldIndex) {#matchnonblanks}
-
-Match all not blank cell in the list.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-
-### custom(fieldIndex, operatorType1, criteria1) (1 of 2) {#custom}
-
-Filters a list with a custom criteria.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| operatorType1 | int | A FilterOperatorType value. The filter operator type |
-| criteria1 | Object | The custom criteria |
-
----
-
-### custom(fieldIndex, operatorType1, criteria1, isAnd, operatorType2, criteria2) (2 of 2) {#custom-1}
-
-Filters a list with custom criteria.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldIndex | int | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| operatorType1 | int | A FilterOperatorType value. The filter operator type |
-| criteria1 | Object | The custom criteria |
-| isAnd | boolean |  |
-| operatorType2 | int | A FilterOperatorType value. The filter operator type |
-| criteria2 | Object | The custom criteria |
+**Returns:** None
 
 ### showAll() {#showall}
 
 Unhide all rows.
 
-### refresh() (1 of 2) {#refresh}
+```python
+def showAll(self) -> None
+```
 
-Refresh auto filters to hide or unhide the rows.
+**Returns:** None
 
-**Returns:** Returns all hidden rows' indexes.
+### See Also
 
----
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### refresh(hideRows) (2 of 2) {#refresh-1}
-
-Gets all hidden rows' indexes.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| hideRows | boolean | If true, hide the filtered rows. |
-
-**Returns:** Returns all hidden rows indexes.

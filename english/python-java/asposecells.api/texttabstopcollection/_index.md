@@ -2,83 +2,78 @@
 title: "TextTabStopCollection Class"
 linktitle: "TextTabStopCollection"
 articleTitle: "TextTabStopCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of all tab stops."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextTabStopCollection class. Represents the list of all tab stops."
 type: docs
-weight: 6810
-url: /python-java/asposecells.api/texttabstopcollection/
+weight: 7460
+url: "/python-java/asposecells.api/texttabstopcollection/"
+keywords: "TextTabStopCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TextTabStopCollection class
 
 Represents the list of all tab stops.
+
+```python
+class TextTabStopCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TextTabStopCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | TextTabStop | Gets TextTabStop by the index. |
+| [TextTabStopCollection](#constructor)() | Initializes a new instance of the TextTabStopCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a tab stop. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, float) | Adds a tab stop. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets TextTabStop by the index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### TextTabStopCollection() {#constructor}
 
-### TextTabStopCollection.Count property {#count}
+Initializes a new instance of the TextTabStopCollection class.
 
-**Type:** int
-
-### TextTabStopCollection.Item (int) property {#itemint}
-
-Gets TextTabStop by the index.
-
-**Type:** TextTabStop
-
-### add(tabAlignment, tabPosition) (1 of 2) {#add}
+### add(int, float) {#add}
 
 Adds a tab stop.
 
+```python
+def add(self, tabAlignment : int, tabPosition : float) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| tabAlignment | int | A TextTabAlignmentType value. |
+| tabAlignment | int | TextTabAlignmentType. |
 | tabPosition | float |  |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets TextTabStop by the index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> TextTabStop
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### iterator() {#iterator}
+**Returns:** [TextTabStop](../../../asposecells.api/texttabstop/)
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -2,60 +2,76 @@
 title: "RevisionInsertDelete Class"
 linktitle: "RevisionInsertDelete"
 articleTitle: "RevisionInsertDelete"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of a row/column insert/delete action."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionInsertDelete class. Represents a revision record of a row/column insert/delete action."
 type: docs
-weight: 5530
-url: /python-java/asposecells.api/revisioninsertdelete/
+weight: 6080
+url: "/python-java/asposecells.api/revisioninsertdelete/"
+keywords: "RevisionInsertDelete, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionInsertDelete class
 
 Represents a revision record of a row/column insert/delete action.
 
-## Properties
+```python
+class RevisionInsertDelete : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of revision. The value of the property is RevisionType integer constant. |
-| [CellArea](#cellarea) | CellArea | Gets the inserting/deleting range. |
-| [ActionType](#actiontype) | int | Gets the action type of this revision. The value of the property is RevisionActionType integer constant. |
-| [Revisions](#revisions) | RevisionCollection | Gets revision list by this operation. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionInsertDelete.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getActionType](#getactiontype)() | Gets the action type of this revision. See RevisionActionType |
+| [getCellArea](#getcellarea)() | Gets the inserting/deleting range. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getRevisions](#getrevisions)() | Gets revision list by this operation. |
+| [getType](#gettype)() | Represents the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Represents the type of revision. The value of the property is RevisionType integer constant.
+### getActionType() {#getactiontype}
 
-**Type:** int
+Gets the action type of this revision. See RevisionActionType
 
-### RevisionInsertDelete.CellArea property {#cellarea}
+```python
+def getActionType(self) -> int
+```
+
+**Returns:** int
+
+### getCellArea() {#getcellarea}
 
 Gets the inserting/deleting range.
 
-**Type:** CellArea
+```python
+def getCellArea(self) -> CellArea
+```
 
-### RevisionInsertDelete.ActionType property {#actiontype}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-Gets the action type of this revision. The value of the property is RevisionActionType integer constant.
-
-**Type:** int
-
-### RevisionInsertDelete.Revisions property {#revisions}
+### getRevisions() {#getrevisions}
 
 Gets revision list by this operation.
 
-**Type:** RevisionCollection
+```python
+def getRevisions(self) -> RevisionCollection
+```
 
-### RevisionInsertDelete.Worksheet property {#worksheet}
+**Returns:** [RevisionCollection](../../../asposecells.api/revisioncollection/)
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Represents the type of revision. See RevisionType
 
-### RevisionInsertDelete.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,21 +2,31 @@
 title: "ViewType Enum"
 linktitle: "ViewType"
 articleTitle: "ViewType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ViewType enum. Represents the view type of the worksheet."
 type: docs
-weight: 7360
-url: /python-java/asposecells.api/viewtype/
+weight: 8010
+url: "/python-java/asposecells.api/viewtype/"
+product_version: "26.11"
 ---
-
 ## ViewType enumeration
 
-Utility class containing constants. Represents the view type of the worksheet.
+Represents the view type of the worksheet.
 
-## Values
+```python
+enum ViewType
+```
 
-| Name | Description |
-| --- | --- |
-| NORMAL_VIEW |  |
-| PAGE_BREAK_PREVIEW |  |
-| PAGE_LAYOUT_VIEW |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NORMAL_VIEW |  |  |
+| PAGE_BREAK_PREVIEW |  |  |
+| PAGE_LAYOUT_VIEW |  |  |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

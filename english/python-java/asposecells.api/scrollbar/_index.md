@@ -2,987 +2,409 @@
 title: "ScrollBar Class"
 linktitle: "ScrollBar"
 articleTitle: "ScrollBar"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a scroll bar object."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ScrollBar class. Represents a scroll bar object."
 type: docs
-weight: 5700
-url: /python-java/asposecells.api/scrollbar/
+weight: 6250
+url: "/python-java/asposecells.api/scrollbar/"
+keywords: "ScrollBar, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ScrollBar class
 
 Represents a scroll bar object.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [CurrentValue](#currentvalue) | int | Gets or sets the current value. |
-| [Min](#min) | int | Gets or sets the minimum value of a scroll bar or spinner range. |
-| [Max](#max) | int | Gets or sets the maximum value of a scroll bar or spinner range. |
-| [IncrementalChange](#incrementalchange) | int | Gets or sets the amount that the scroll bar or spinner is incremented a line scroll. |
-| [PageChange](#pagechange) | int | Gets or sets page change |
-| [Shadow](#shadow) | boolean | Indicates whether the shape has 3-D shading. |
-| [IsHorizontal](#ishorizontal) | boolean | Indicates whether this is a horizontal scroll bar. |
-| [MacroName](#macroname) | String | Gets and sets the name of macro. |
-| [IsEquation](#isequation) | boolean | Indicates whether the shape only contains an equation. |
-| [IsSmartArt](#issmartart) | boolean | Indicates whether the shape is a smart art. Only for ooxml file. |
-| [ZOrderPosition](#zorderposition) | int | Returns the position of a shape in the z-order. |
-| [Name](#name) | String | Gets and sets the name of the shape. |
-| [AlternativeText](#alternativetext) | String | Returns or sets the descriptive (alternative) text string of the Shape object. |
-| [Title](#title) | String | Specifies the title (caption) of the current shape object. |
-| [LineFormat](#lineformat) | MsoLineFormat | Returns a MsoLineFormat object that contains line formatting properties for the specified shape. NOTE: This member is no |
-| [FillFormat](#fillformat) | MsoFillFormat | Returns a MsoFillFormat object that contains fill formatting properties for the specified shape. NOTE: This member is no |
-| [Line](#line) | LineFormat | Gets line style |
-| [Fill](#fill) | FillFormat | Returns a FillFormat object that contains fill formatting properties for the specified shape. |
-| [ShadowEffect](#shadoweffect) | ShadowEffect | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
-| [Reflection](#reflection) | ReflectionEffect | Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape. |
-| [Glow](#glow) | GlowEffect | Represents a GlowEffect object that specifies glow effect for the chart element or shape. |
-| [SoftEdges](#softedges) | float | Gets and sets the radius of blur to apply to the edges, in unit of points. |
-| [ThreeDFormat](#threedformat) | ThreeDFormat | Gets and sets 3d format of the shape. |
-| [FormatPicture](#formatpicture) | MsoFormatPicture | Gets and sets the options of the picture format. |
-| [IsHidden](#ishidden) | boolean | Indicates whether the object is visible. |
-| [IsLockAspectRatio](#islockaspectratio) | boolean | True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. NOTE: This member is now obsolet |
-| [IsAspectRatioLocked](#isaspectratiolocked) | boolean | True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. |
-| [RotationAngle](#rotationangle) | float | Gets and sets the rotation of the shape. |
-| [Hyperlink](#hyperlink) | Hyperlink | Gets the hyperlink of the shape. |
-| [Id](#id) | int | Gets the identifier of this shape. |
-| [Spid](#spid) | String | Specifies an optional string identifier that an application can use to identify the particular shape. |
-| [Spt](#spt) | int | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
-| [Worksheet](#worksheet) | Worksheet | Gets the Worksheet object which contains this shape. |
-| [IsGroup](#isgroup) | boolean | Indicates whether this shape is a group shape. |
-| [IsInGroup](#isingroup) | boolean | Indicates whether the shape is grouped. |
-| [IsWordArt](#iswordart) | boolean | Indicates whether this shape is a word art. Only for the Legacy Shape of xls file. |
-| [TextEffect](#texteffect) | TextEffectFormat | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Sh |
-| [IsLocked](#islocked) | boolean | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the wo |
-| [IsPrintable](#isprintable) | boolean | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
-| [MsoDrawingType](#msodrawingtype) | int | Gets drawing type. The value of the property is MsoDrawingType integer constant. |
-| [AutoShapeType](#autoshapetype) | int | Gets and sets the auto shape type. The value of the property is AutoShapeType integer constant. |
-| [AnchorType](#anchortype) | int | Gets and set the type of the shape anchor placeholder. The value of the property is ShapeAnchorType integer constant. |
-| [Placement](#placement) | int | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an objec |
-| [UpperLeftRow](#upperleftrow) | int | Represents the top row index. If the shape is in the shape or in the group , UpperLeftRow will be ignored. |
-| [UpperDeltaY](#upperdeltay) | int | Gets or sets the shape's vertical offset from its upper left corner row. The range of value is 0 to 256. |
-| [UpperLeftColumn](#upperleftcolumn) | int | Represents upper left corner column index. |
-| [UpperDeltaX](#upperdeltax) | int | Gets or sets the shape's horizontal offset from its upper left corner column. The range of value is 0 to 1024. |
-| [LowerRightRow](#lowerrightrow) | int | Represents lower right corner row index. |
-| [LowerDeltaY](#lowerdeltay) | int | Gets or sets the shape's vertical offset from its lower right corner row. The range of value is 0 to 256. |
-| [LowerRightColumn](#lowerrightcolumn) | int | Represents lower right corner column index. |
-| [LowerDeltaX](#lowerdeltax) | int | Gets or sets the shape's horizontal offset from its lower right corner column. The range of value is 0 to 1024. |
-| [Right](#right) | int | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [Bottom](#bottom) | int | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
-| [Width](#width) | int | Represents the width of shape, in unit of pixels. |
-| [WidthInch](#widthinch) | float | Represents the width of the shape, in unit of inch. |
-| [WidthPt](#widthpt) | float | Represents the width of the shape, in unit of point. |
-| [WidthCM](#widthcm) | float | Represents the width of the shape, in unit of centimeters. |
-| [Height](#height) | int | Represents the height of shape, in unit of pixel. |
-| [HeightInch](#heightinch) | float | Represents the height of the shape, in unit of inches. |
-| [HeightPt](#heightpt) | float | Represents the height of the shape, in unit of points. |
-| [HeightCM](#heightcm) | float | Represents the height of the shape, in unit of centimeters. |
-| [Left](#left) | int | Represents the horizontal offset of shape from its left column, in unit of pixels. |
-| [LeftInch](#leftinch) | float | Represents the horizontal offset of shape from its left column, in unit of inches. |
-| [LeftCM](#leftcm) | float | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
-| [Top](#top) | int | Represents the vertical offset of shape from its top row, in unit of pixels. If the shape is in the chart, represents th |
-| [TopInch](#topinch) | float | Represents the vertical offset of shape from its top row, in unit of inches. |
-| [TopCM](#topcm) | float | Represents the vertical offset of shape from its top row, in unit of centimeters. |
-| [TopToCorner](#toptocorner) | int | Gets and sets the vertical offset of shape from worksheet top border, in unit of pixels. |
-| [LeftToCorner](#lefttocorner) | int | Gets and sets the horizonal offset of shape from worksheet left border. |
-| [X](#x) | int | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
-| [Y](#y) | int | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
-| [WidthScale](#widthscale) | int | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthS |
-| [HeightScale](#heightscale) | int | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the Heigh |
-| [TopInShape](#topinshape) | int | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the pare |
-| [LeftInShape](#leftinshape) | int | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the pa |
-| [WidthInShape](#widthinshape) | int | Represents the width of the shape, in unit of 1/4000 of the parent shape. Only Applies when this shape in the group or c |
-| [HeightInShape](#heightinshape) | int | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the pare |
-| [Group](#group) | GroupShape | Gets the group shape which contains this shape. |
-| [Type](#type) | int | Gets the auto shape type. The value of the property is AutoShapeType integer constant. |
-| [HasLine](#hasline) | boolean | Gets and sets the line border of the shape is visible. |
-| [IsFilled](#isfilled) | boolean | Indicates whether the fill format is visible. |
-| [IsFlippedHorizontally](#isflippedhorizontally) | boolean | Gets and sets whether shape is horizontally flipped . |
-| [IsFlippedVertically](#isflippedvertically) | boolean | Gets and sets whether shape is vertically flipped . |
-| [ActualLowerRightRow](#actuallowerrightrow) | int | Get the actual bottom row. |
-| [RelativeToOriginalPictureSize](#relativetooriginalpicturesize) | boolean | Indicates whether shape is relative to original picture size. |
-| [LinkedCell](#linkedcell) | String | Gets or sets the worksheet range linked to the control's value. |
-| [InputRange](#inputrange) | String | Gets or sets the worksheet range used to fill the specified combo box. |
-| [TextShapeType](#textshapetype) | int | Gets and sets the preset text shape type. The value of the property is AutoShapeType integer constant. |
-| [TextBody](#textbody) | FontSettingCollection | Gets and sets the setting of the shape's text. |
-| [Font](#font) | Font | Represents the font of shape. |
-| [TextOptions](#textoptions) | TextOptions | Represents the text options of the shape. |
-| [Text](#text) | String | Gets and sets the text of this shape. |
-| [IsRichText](#isrichtext) | boolean | Whether or not the text is rich text. |
-| [HtmlText](#htmltext) | String | Gets and sets the html string which contains data and some formats in this textbox. |
-| [TextVerticalOverflow](#textverticaloverflow) | int | Gets and sets the text vertical overflow type of the shape which contains text. The value of the property is TextOverflo |
-| [TextHorizontalOverflow](#texthorizontaloverflow) | int | Gets and sets the text horizontal overflow type of the shape which contains text. The value of the property is TextOverf |
-| [IsTextWrapped](#istextwrapped) | boolean | Gets and sets the text wrapped type of the shape which contains text. |
-| [TextOrientationType](#textorientationtype) | int | Gets and sets the text orientation type of the shape. The value of the property is TextOrientationType integer constant. |
-| [TextHorizontalAlignment](#texthorizontalalignment) | int | Gets and sets the text horizontal alignment type of the shape. The value of the property is TextAlignmentType integer co |
-| [TextVerticalAlignment](#textverticalalignment) | int | Gets and sets the text vertical alignment type of the shape. The value of the property is TextAlignmentType integer cons |
-| [TextDirection](#textdirection) | int | Gets/Sets the direction of the text flow for this object. The value of the property is TextDirectionType integer constan |
-| [TextBoxOptions](#textboxoptions) | TextBoxOptions |  |
-| [ControlData](#controldata) | byte[] | Gets the data of control. |
-| [Paths](#paths) | ShapePathCollection | Gets the paths of a custom geometric shape. |
-| [Geometry](#geometry) | Geometry | Gets the geometry |
-| [CreateId](#createid) | UUID | Gets and sets create id for this shape. |
-| [IsDecorative](#isdecorative) | boolean | Indicates whether the object is decorative. |
+```python
+class ScrollBar : Shape
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getLinkedCell](#getlinkedcell) | Gets the range linked to the control's value. |
-| [setLinkedCell](#setlinkedcell) | Sets the range linked to the control's value. |
-| [getInputRange](#getinputrange) | Gets the range used to fill the control. |
-| [setInputRange](#setinputrange) | Sets the range used to fill the control. |
-| [updateSelectedValue](#updateselectedvalue) | Update the selected value by the value of the linked cell. |
-| [calculateTextSize](#calculatetextsize) | Recalculate the text area |
-| [formatCharacters](#formatcharacters) | Formats some characters with the font setting. |
-| [characters](#characters) | Returns a Characters object that represents a range of characters within the text.
+| [addHyperlink](../../asposecells.api/shape/#addhyperlink)(str) | Adds a hyperlink to the shape. |
+| [alignTopRightCorner](../../asposecells.api/shape/#aligntoprightcorner)(int, int) | Moves the picture to the top-right corner. |
+| [calculateTextSize](../../asposecells.api/shape/#calculatetextsize)() | Recalculate the text area |
+| [characters](../../asposecells.api/shape/#characters)(int, int) | Returns a Characters object that represents a range of characters within the text. |
+| [fitToTextSize](../../asposecells.api/shape/#fittotextsize)() | Recalculate a text area suitable for displaying all text content. |
+| [formatCharacters](../../asposecells.api/shape/#formatcharacters)(int, int, Font, StyleFlag) | Formats some characters with the font setting. |
+| [getActiveXControl](../../asposecells.api/shape/#getactivexcontrol)() | Gets the ActiveX control. |
+| [getActualBox](../../asposecells.api/shape/#getactualbox)() | Get the actual position and size of the shape (after applying rotation, flip, etc.) |
+| [getActualLowerRightRow](../../asposecells.api/shape/#getactuallowerrightrow)() | Get the actual bottom row. |
+| [getAlternativeText](../../asposecells.api/shape/#getalternativetext)() | Returns or sets the descriptive (alternative) text string of the Shape object. |
+| [getAnchorType](../../asposecells.api/shape/#getanchortype)() | Gets the type of the shape anchor placeholder. See ShapeAnchorType |
+| [getAutoShapeType](../../asposecells.api/shape/#getautoshapetype)() | Gets the auto shape type. See AutoShapeType |
+| [getBottom](../../asposecells.api/shape/#getbottom)() | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
+| [getCharacters](../../asposecells.api/shape/#getcharacters)() | :deprecated: Use Shape.GetRichFormattings() instead. |
+| [getConnectionPoints](../../asposecells.api/shape/#getconnectionpoints)() | Get the connection points |
+| [getControlData](../../asposecells.api/shape/#getcontroldata)() | Gets the data of control. |
+| [getCreateId](../../asposecells.api/shape/#getcreateid)() | Gets create id for this shape. |
+| [getCurrentValue](#getcurrentvalue)() | Gets the current value. |
+| [getFill](../../asposecells.api/shape/#getfill)() | Returns a Shape.getFillFormat() object that contains fill formatting properties for the specified shape. |
+| [getFillFormat](../../asposecells.api/shape/#getfillformat)() | :deprecated: Use Shape.Fill property instead. |
+| [getFont](../../asposecells.api/shape/#getfont)() | Represents the font of shape. |
+| [getFormatPicture](../../asposecells.api/shape/#getformatpicture)() | Gets the options of the picture format. |
+| [getGeometry](../../asposecells.api/shape/#getgeometry)() | Gets the geometry |
+| [getGlow](../../asposecells.api/shape/#getglow)() | Represents a GlowEffect object that specifies glow effect for the chart element or shape. |
+| [getGroup](../../asposecells.api/shape/#getgroup)() | Gets the group shape which contains this shape. |
+| [getHeight](../../asposecells.api/shape/#getheight)() | Represents the height of shape, in unit of pixel. |
+| [getHeightCM](../../asposecells.api/shape/#getheightcm)() | Represents the height of the shape, in unit of centimeters. |
+| [getHeightInShape](../../asposecells.api/shape/#getheightinshape)() | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
+| [getHeightInch](../../asposecells.api/shape/#getheightinch)() | Represents the height of the shape, in unit of inches. |
+| [getHeightPt](../../asposecells.api/shape/#getheightpt)() | Represents the height of the shape, in unit of points. |
+| [getHeightScale](../../asposecells.api/shape/#getheightscale)() | Gets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
+| [getHtmlText](../../asposecells.api/shape/#gethtmltext)() | Gets the html string which contains data and some formats in this textbox. |
+| [getHyperlink](../../asposecells.api/shape/#gethyperlink)() | Gets the hyperlink of the shape. |
+| [getId](../../asposecells.api/shape/#getid)() | Gets the identifier of this shape. |
+| [getIncrementalChange](#getincrementalchange)() | Gets the amount that the scroll bar or spinner is incremented a line scroll. |
+| [getInputRange](../../asposecells.api/shape/#getinputrange)() | Gets the worksheet range used to fill the specified combo box. |
+| [getInputRange](../../asposecells.api/shape/#getinputrange)(bool, bool) | Gets the range used to fill the control. |
+| [getLeft](../../asposecells.api/shape/#getleft)() | Represents the horizontal offset of shape from its left column, in unit of pixels. |
+| [getLeftCM](../../asposecells.api/shape/#getleftcm)() | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
+| [getLeftInShape](../../asposecells.api/shape/#getleftinshape)() | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
+| [getLeftInch](../../asposecells.api/shape/#getleftinch)() | Represents the horizontal offset of shape from its left column, in unit of inches. |
+| [getLeftToCorner](../../asposecells.api/shape/#getlefttocorner)() | Gets the horizonal offset of shape from worksheet left border. |
+| [getLine](../../asposecells.api/shape/#getline)() | Gets line style |
+| [getLineFormat](../../asposecells.api/shape/#getlineformat)() | :deprecated: Use Shape.Line property instead. |
+| [getLinkedCell](../../asposecells.api/shape/#getlinkedcell)() | Gets the worksheet range linked to the control's value. |
+| [getLinkedCell](../../asposecells.api/shape/#getlinkedcell)(bool, bool) | Gets the range linked to the control's value. |
+| [getLockedProperty](../../asposecells.api/shape/#getlockedproperty)(int) | Gets the value of locked property. |
+| [getLowerDeltaX](../../asposecells.api/shape/#getlowerdeltax)() | Gets the shape's horizontal offset from its lower right corner column. |
+| [getLowerDeltaY](../../asposecells.api/shape/#getlowerdeltay)() | Gets the shape's vertical offset from its lower right corner row. |
+| [getLowerRightColumn](../../asposecells.api/shape/#getlowerrightcolumn)() | Represents lower right corner column index. |
+| [getLowerRightRow](../../asposecells.api/shape/#getlowerrightrow)() | Represents lower right corner row index. |
+| [getMacroName](../../asposecells.api/shape/#getmacroname)() | Gets the name of macro. |
+| [getMax](#getmax)() | Gets the maximum value of a scroll bar or spinner range. |
+| [getMin](#getmin)() | Gets the minimum value of a scroll bar or spinner range. |
+| [getMsoDrawingType](../../asposecells.api/shape/#getmsodrawingtype)() | Gets drawing type. See MsoDrawingType |
+| [getName](../../asposecells.api/shape/#getname)() | Gets the name of the shape. |
+| [getPageChange](#getpagechange)() | Gets page change |
+| [getPaths](../../asposecells.api/shape/#getpaths)() | Gets the paths of a custom geometric shape. |
+| [getPlacement](../../asposecells.api/shape/#getplacement)() | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. See PlacementType |
+| [getReflection](../../asposecells.api/shape/#getreflection)() | Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape. |
+| [getRelativeToOriginalPictureSize](../../asposecells.api/shape/#getrelativetooriginalpicturesize)() | Indicates whether shape is relative to original picture size. |
+| [getResultOfSmartArt](../../asposecells.api/shape/#getresultofsmartart)() | Converting smart art to grouped shapes. |
+| [getRichFormattings](../../asposecells.api/shape/#getrichformattings)() | Returns all Characters objects that represents a range of characters within the text . |
+| [getRight](../../asposecells.api/shape/#getright)() | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [getRotationAngle](../../asposecells.api/shape/#getrotationangle)() | Gets the rotation of the shape. |
+| [getShadow](#getshadow)() | Indicates whether the shape has 3-D shading. |
+| [getShadowEffect](../../asposecells.api/shape/#getshadoweffect)() | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
+| [getSoftEdges](../../asposecells.api/shape/#getsoftedges)() | Gets the radius of blur to apply to the edges, in unit of points. |
+| [getSpid](../../asposecells.api/shape/#getspid)() | Specifies an optional string identifier that an application can use to identify the particular shape. |
+| [getSpt](../../asposecells.api/shape/#getspt)() | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
+| [getText](../../asposecells.api/shape/#gettext)() | Gets the text of this shape. |
+| [getTextBody](../../asposecells.api/shape/#gettextbody)() | Gets the setting of the shape's text. |
+| [getTextBoxOptions](../../asposecells.api/shape/#gettextboxoptions)() | Gets the text information in the shape |
+| [getTextDirection](../../asposecells.api/shape/#gettextdirection)() | Gets the direction of the text flow for this object. See TextDirectionType |
+| [getTextEffect](../../asposecells.api/shape/#gettexteffect)() | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt. |
+| [getTextHorizontalAlignment](../../asposecells.api/shape/#gettexthorizontalalignment)() | Gets the text horizontal alignment type of the shape. See TextAlignmentType |
+| [getTextHorizontalOverflow](../../asposecells.api/shape/#gettexthorizontaloverflow)() | Gets the text horizontal overflow type of the shape which contains text. See TextOverflowType |
+| [getTextOptions](../../asposecells.api/shape/#gettextoptions)() | Represents the text options of the shape. |
+| [getTextOrientationType](../../asposecells.api/shape/#gettextorientationtype)() | Gets the text orientation type of the shape. See TextOrientationType |
+| [getTextShapeType](../../asposecells.api/shape/#gettextshapetype)() | Gets the preset text shape type. See AutoShapeType |
+| [getTextVerticalAlignment](../../asposecells.api/shape/#gettextverticalalignment)() | Gets the text vertical alignment type of the shape. See TextAlignmentType |
+| [getTextVerticalOverflow](../../asposecells.api/shape/#gettextverticaloverflow)() | Gets the text vertical overflow type of the shape which contains text. See TextOverflowType |
+| [getThreeDFormat](../../asposecells.api/shape/#getthreedformat)() | Gets 3d format of the shape. |
+| [getTitle](../../asposecells.api/shape/#gettitle)() | Specifies the title (caption) of the current shape object. |
+| [getTop](../../asposecells.api/shape/#gettop)() | Represents the vertical offset of shape from its top row, in unit of pixels. |
+| [getTopCM](../../asposecells.api/shape/#gettopcm)() | Represents the vertical offset of shape from its top row, in unit of centimeters. |
+| [getTopInShape](../../asposecells.api/shape/#gettopinshape)() | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
+| [getTopInch](../../asposecells.api/shape/#gettopinch)() | Represents the vertical offset of shape from its top row, in unit of inches. |
+| [getTopToCorner](../../asposecells.api/shape/#gettoptocorner)() | Gets the vertical offset of shape from worksheet top border, in unit of pixels. |
+| [getType](../../asposecells.api/shape/#gettype)() | Gets the auto shape type. See AutoShapeType |
+| [getUpperDeltaX](../../asposecells.api/shape/#getupperdeltax)() | Gets the shape's horizontal offset from its upper left corner column. |
+| [getUpperDeltaY](../../asposecells.api/shape/#getupperdeltay)() | Gets the shape's vertical offset from its upper left corner row. |
+| [getUpperLeftColumn](../../asposecells.api/shape/#getupperleftcolumn)() | Represents upper left corner column index. |
+| [getUpperLeftRow](../../asposecells.api/shape/#getupperleftrow)() | Represents the top row index. |
+| [getWidth](../../asposecells.api/shape/#getwidth)() | Represents the width of shape, in unit of pixels. |
+| [getWidthCM](../../asposecells.api/shape/#getwidthcm)() | Represents the width of the shape, in unit of centimeters. |
+| [getWidthInShape](../../asposecells.api/shape/#getwidthinshape)() | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
+| [getWidthInch](../../asposecells.api/shape/#getwidthinch)() | Represents the width of the shape, in unit of inch. |
+| [getWidthPt](../../asposecells.api/shape/#getwidthpt)() | Represents the width of the shape, in unit of point. |
+| [getWidthScale](../../asposecells.api/shape/#getwidthscale)() | Gets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [getWorksheet](../../asposecells.api/shape/#getworksheet)() | Gets the Worksheet object which contains this shape. |
+| [getX](../../asposecells.api/shape/#getx)() | Gets the horizontal offset of shape from worksheet left border,in unit of pixels. |
+| [getY](../../asposecells.api/shape/#gety)() | Gets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [getZOrderPosition](../../asposecells.api/shape/#getzorderposition)() | Returns the position of a shape in the z-order. |
+| [hasLine](../../asposecells.api/shape/#hasline)() | Gets the line border of the shape is visible. |
+| [isAspectRatioLocked](../../asposecells.api/shape/#isaspectratiolocked)() | True means that aspect ratio of the shape is locked. |
+| [isDecorative](../../asposecells.api/shape/#isdecorative)() | Indicates whether the object is decorative. |
+| [isEquation](../../asposecells.api/shape/#isequation)() | Indicates whether the shape only contains an equation. |
+| [isFilled](../../asposecells.api/shape/#isfilled)() | Indicates whether the fill format is visible. |
+| [isFlippedHorizontally](../../asposecells.api/shape/#isflippedhorizontally)() | Gets whether shape is horizontally flipped . |
+| [isFlippedVertically](../../asposecells.api/shape/#isflippedvertically)() | Gets whether shape is vertically flipped . |
+| [isGroup](../../asposecells.api/shape/#isgroup)() | Indicates whether this shape is a group shape. |
+| [isHidden](../../asposecells.api/shape/#ishidden)() | Indicates whether the object is visible. |
+| [isHorizontal](#ishorizontal)() | Indicates whether this is a horizontal scroll bar. |
+| [isInGroup](../../asposecells.api/shape/#isingroup)() | Indicates whether the shape is grouped. |
+| [isLockAspectRatio](../../asposecells.api/shape/#islockaspectratio)() | :deprecated: Use Shape.IsAspectRatioLocked property instead. |
+| [isLocked](../../asposecells.api/shape/#islocked)() | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [isPrintable](../../asposecells.api/shape/#isprintable)() | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
+| [isRichText](../../asposecells.api/shape/#isrichtext)() | Whether or not the text is rich text. |
+| [isSameSetting](../../asposecells.api/shape/#issamesetting)(Any) | Returns whether the shape is same. |
+| [isSmartArt](../../asposecells.api/shape/#issmartart)() | Indicates whether the shape is a smart art. |
+| [isTextWrapped](../../asposecells.api/shape/#istextwrapped)() | Gets the text wrapped type of the shape which contains text. |
+| [isWordArt](../../asposecells.api/shape/#iswordart)() | Indicates whether this shape is a word art. |
+| [moveToRange](../../asposecells.api/shape/#movetorange)(int, int, int, int) | Moves the shape to a specified range. |
+| [removeActiveXControl](../../asposecells.api/shape/#removeactivexcontrol)() | Remove activeX control. |
+| [removeHyperlink](../../asposecells.api/shape/#removehyperlink)() | Removes the hyperlink of the shape. |
+| [setAlternativeText](../../asposecells.api/shape/#setalternativetext)(str) | Returns or sets the descriptive (alternative) text string of the Shape object. |
+| [setAnchorType](../../asposecells.api/shape/#setanchortype)(int) | Sets the type of the shape anchor placeholder. See ShapeAnchorType |
+| [setAspectRatioLocked](../../asposecells.api/shape/#setaspectratiolocked)(bool) | True means that aspect ratio of the shape is locked. |
+| [setAutoShapeType](../../asposecells.api/shape/#setautoshapetype)(int) | Sets the auto shape type. See AutoShapeType |
+| [setBottom](../../asposecells.api/shape/#setbottom)(int) | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
+| [setCreateId](../../asposecells.api/shape/#setcreateid)(UUID) | Sets create id for this shape. |
+| [setCurrentValue](#setcurrentvalue)(int) | Sets the current value. |
+| [setDecorative](../../asposecells.api/shape/#setdecorative)(bool) | Indicates whether the object is decorative. |
+| [setFilled](../../asposecells.api/shape/#setfilled)(bool) | Indicates whether the fill format is visible. |
+| [setFlippedHorizontally](../../asposecells.api/shape/#setflippedhorizontally)(bool) | Sets whether shape is horizontally flipped . |
+| [setFlippedVertically](../../asposecells.api/shape/#setflippedvertically)(bool) | Sets whether shape is vertically flipped . |
+| [setFont](../../asposecells.api/shape/#setfont)(Font) | Represents the font of shape. |
+| [setHasLine](../../asposecells.api/shape/#sethasline)(bool) | Sets the line border of the shape is visible. |
+| [setHeight](../../asposecells.api/shape/#setheight)(int) | Represents the height of shape, in unit of pixel. |
+| [setHeightCM](../../asposecells.api/shape/#setheightcm)(float) | Represents the height of the shape, in unit of centimeters. |
+| [setHeightInShape](../../asposecells.api/shape/#setheightinshape)(int) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
+| [setHeightInch](../../asposecells.api/shape/#setheightinch)(float) | Represents the height of the shape, in unit of inches. |
+| [setHeightPt](../../asposecells.api/shape/#setheightpt)(float) | Represents the height of the shape, in unit of points. |
+| [setHeightScale](../../asposecells.api/shape/#setheightscale)(int) | Sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
+| [setHidden](../../asposecells.api/shape/#sethidden)(bool) | Indicates whether the object is visible. |
+| [setHorizontal](#sethorizontal)(bool) | Indicates whether this is a horizontal scroll bar. |
+| [setHtmlText](../../asposecells.api/shape/#sethtmltext)(str) | Sets the html string which contains data and some formats in this textbox. |
+| [setIncrementalChange](#setincrementalchange)(int) | Sets the amount that the scroll bar or spinner is incremented a line scroll. |
+| [setInputRange](../../asposecells.api/shape/#setinputrange)(str) | Sets the worksheet range used to fill the specified combo box. |
+| [setInputRange](../../asposecells.api/shape/#setinputrange)(str, bool, bool) | Sets the range used to fill the control. |
+| [setLeft](../../asposecells.api/shape/#setleft)(int) | Represents the horizontal offset of shape from its left column, in unit of pixels. |
+| [setLeftCM](../../asposecells.api/shape/#setleftcm)(float) | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
+| [setLeftInShape](../../asposecells.api/shape/#setleftinshape)(int) | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
+| [setLeftInch](../../asposecells.api/shape/#setleftinch)(float) | Represents the horizontal offset of shape from its left column, in unit of inches. |
+| [setLeftToCorner](../../asposecells.api/shape/#setlefttocorner)(int) | Sets the horizonal offset of shape from worksheet left border. |
+| [setLinkedCell](../../asposecells.api/shape/#setlinkedcell)(str) | Sets the worksheet range linked to the control's value. |
+| [setLinkedCell](../../asposecells.api/shape/#setlinkedcell)(str, bool, bool) | Sets the range linked to the control's value. |
+| [setLockAspectRatio](../../asposecells.api/shape/#setlockaspectratio)(bool) | :deprecated: Use Shape.IsAspectRatioLocked property instead. |
+| [setLocked](../../asposecells.api/shape/#setlocked)(bool) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [setLockedProperty](../../asposecells.api/shape/#setlockedproperty)(int, bool) | Set the locked property. |
+| [setLowerDeltaX](../../asposecells.api/shape/#setlowerdeltax)(int) | Sets the shape's horizontal offset from its lower right corner column. |
+| [setLowerDeltaY](../../asposecells.api/shape/#setlowerdeltay)(int) | Sets the shape's vertical offset from its lower right corner row. |
+| [setLowerRightColumn](../../asposecells.api/shape/#setlowerrightcolumn)(int) | Represents lower right corner column index. |
+| [setLowerRightRow](../../asposecells.api/shape/#setlowerrightrow)(int) | Represents lower right corner row index. |
+| [setMacroName](../../asposecells.api/shape/#setmacroname)(str) | Sets the name of macro. |
+| [setMax](#setmax)(int) | Sets the maximum value of a scroll bar or spinner range. |
+| [setMin](#setmin)(int) | Sets the minimum value of a scroll bar or spinner range. |
+| [setName](../../asposecells.api/shape/#setname)(str) | Sets the name of the shape. |
+| [setPageChange](#setpagechange)(int) | Sets page change |
+| [setPlacement](../../asposecells.api/shape/#setplacement)(int) | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. See PlacementType |
+| [setPrintable](../../asposecells.api/shape/#setprintable)(bool) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
+| [setRelativeToOriginalPictureSize](../../asposecells.api/shape/#setrelativetooriginalpicturesize)(bool) | Indicates whether shape is relative to original picture size. |
+| [setRight](../../asposecells.api/shape/#setright)(int) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [setRotationAngle](../../asposecells.api/shape/#setrotationangle)(float) | Sets the rotation of the shape. |
+| [setShadow](#setshadow)(bool) | Indicates whether the shape has 3-D shading. |
+| [setSoftEdges](../../asposecells.api/shape/#setsoftedges)(float) | Sets the radius of blur to apply to the edges, in unit of points. |
+| [setText](../../asposecells.api/shape/#settext)(str) | Sets the text of this shape. |
+| [setTextDirection](../../asposecells.api/shape/#settextdirection)(int) | Sets the direction of the text flow for this object. See TextDirectionType |
+| [setTextHorizontalAlignment](../../asposecells.api/shape/#settexthorizontalalignment)(int) | Sets the text horizontal alignment type of the shape. See TextAlignmentType |
+| [setTextHorizontalOverflow](../../asposecells.api/shape/#settexthorizontaloverflow)(int) | Sets the text horizontal overflow type of the shape which contains text. See TextOverflowType |
+| [setTextOptions](../../asposecells.api/shape/#settextoptions)(TextOptions) | Represents the text options of the shape. |
+| [setTextOrientationType](../../asposecells.api/shape/#settextorientationtype)(int) | Sets the text orientation type of the shape. See TextOrientationType |
+| [setTextShapeType](../../asposecells.api/shape/#settextshapetype)(int) | Sets the preset text shape type. See AutoShapeType |
+| [setTextVerticalAlignment](../../asposecells.api/shape/#settextverticalalignment)(int) | Sets the text vertical alignment type of the shape. See TextAlignmentType |
+| [setTextVerticalOverflow](../../asposecells.api/shape/#settextverticaloverflow)(int) | Sets the text vertical overflow type of the shape which contains text. See TextOverflowType |
+| [setTextWrapped](../../asposecells.api/shape/#settextwrapped)(bool) | Sets the text wrapped type of the shape which contains text. |
+| [setTitle](../../asposecells.api/shape/#settitle)(str) | Specifies the title (caption) of the current shape object. |
+| [setTop](../../asposecells.api/shape/#settop)(int) | Represents the vertical offset of shape from its top row, in unit of pixels. |
+| [setTopCM](../../asposecells.api/shape/#settopcm)(float) | Represents the vertical offset of shape from its top row, in unit of centimeters. |
+| [setTopInShape](../../asposecells.api/shape/#settopinshape)(int) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
+| [setTopInch](../../asposecells.api/shape/#settopinch)(float) | Represents the vertical offset of shape from its top row, in unit of inches. |
+| [setTopToCorner](../../asposecells.api/shape/#settoptocorner)(int) | Sets the vertical offset of shape from worksheet top border, in unit of pixels. |
+| [setUpperDeltaX](../../asposecells.api/shape/#setupperdeltax)(int) | Sets the shape's horizontal offset from its upper left corner column. |
+| [setUpperDeltaY](../../asposecells.api/shape/#setupperdeltay)(int) | Sets the shape's vertical offset from its upper left corner row. |
+| [setUpperLeftColumn](../../asposecells.api/shape/#setupperleftcolumn)(int) | Represents upper left corner column index. |
+| [setUpperLeftRow](../../asposecells.api/shape/#setupperleftrow)(int) | Represents the top row index. |
+| [setWidth](../../asposecells.api/shape/#setwidth)(int) | Represents the width of shape, in unit of pixels. |
+| [setWidthCM](../../asposecells.api/shape/#setwidthcm)(float) | Represents the width of the shape, in unit of centimeters. |
+| [setWidthInShape](../../asposecells.api/shape/#setwidthinshape)(int) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
+| [setWidthInch](../../asposecells.api/shape/#setwidthinch)(float) | Represents the width of the shape, in unit of inch. |
+| [setWidthPt](../../asposecells.api/shape/#setwidthpt)(float) | Represents the width of the shape, in unit of point. |
+| [setWidthScale](../../asposecells.api/shape/#setwidthscale)(int) | Sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [setX](../../asposecells.api/shape/#setx)(int) | Sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
+| [setY](../../asposecells.api/shape/#sety)(int) | Sets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [setZOrderPosition](../../asposecells.api/shape/#setzorderposition)(int) | Returns the position of a shape in the z-order. |
+| [toFrontOrBack](../../asposecells.api/shape/#tofrontorback)(int) | Brings the shape to the front or sends the shape to back. |
+| [toImage](../../asposecells.api/shape/#toimage)(OutputStream, ImageFormat) | Creates the shape image and saves it to a stream in the specified format. |
+| [toImage](../../asposecells.api/shape/#toimage)(str, ImageOrPrintOptions) | Saves the shape to a file. |
+| [toImage](../../asposecells.api/shape/#toimage)(OutputStream, ImageOrPrintOptions) | Saves the shape to a stream. |
+| [updateSelectedValue](../../asposecells.api/shape/#updateselectedvalue)() | Update the selected value by the value of the linked cell. |
 
-This method only works on shape with |
-| [getCharacters](#getcharacters) | Returns all Characters objects that represents a range of characters within the text .
+### getCurrentValue() {#getcurrentvalue}
 
-NOTE: This method is now obsolet |
-| [getRichFormattings](#getrichformattings) | Returns all Characters objects that represents a range of characters within the text . |
-| [removeActiveXControl](#removeactivexcontrol) | Remove activeX control. |
-| [isSameSetting](#issamesetting) | Returns whether the shape is same. |
-| [getActualBox](#getactualbox) | Get the actual position and size of the shape (after applying rotation, flip, etc.)
+Gets the current value.
 
-Note:The interface is not fully fun |
-| [fitToTextSize](#fittotextsize) |  |
-| [getConnectionPoints](#getconnectionpoints) | Get the connection points |
-| [toImage](#toimage) | Saves the shape to a file. |
-| [getResultOfSmartArt](#getresultofsmartart) | Converting smart art to grouped shapes. |
-| [toFrontOrBack](#tofrontorback) | Brings the shape to the front or sends the shape to back. |
-| [getLockedProperty](#getlockedproperty) | Gets the value of locked property. |
-| [setLockedProperty](#setlockedproperty) | Set the locked property. |
-| [addHyperlink](#addhyperlink) | Adds a hyperlink to the shape. |
-| [removeHyperlink](#removehyperlink) | Removes the hyperlink of the shape. |
-| [moveToRange](#movetorange) | Moves the shape to a specified range. |
-| [alignTopRightCorner](#aligntoprightcorner) | Moves the picture to the top-right corner. |
+```python
+def getCurrentValue(self) -> int
+```
 
-### ScrollBar.CurrentValue property {#currentvalue}
+**Returns:** int
 
-Gets or sets the current value.
+### getIncrementalChange() {#getincrementalchange}
 
-**Type:** int
+Gets the amount that the scroll bar or spinner is incremented a line scroll.
 
-### ScrollBar.Min property {#min}
+```python
+def getIncrementalChange(self) -> int
+```
 
-Gets or sets the minimum value of a scroll bar or spinner range.
+**Returns:** int
 
-**Type:** int
+### getMax() {#getmax}
 
-### ScrollBar.Max property {#max}
+Gets the maximum value of a scroll bar or spinner range.
 
-Gets or sets the maximum value of a scroll bar or spinner range.
+```python
+def getMax(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### ScrollBar.IncrementalChange property {#incrementalchange}
+### getMin() {#getmin}
 
-Gets or sets the amount that the scroll bar or spinner is incremented a line scroll.
+Gets the minimum value of a scroll bar or spinner range.
 
-**Type:** int
+```python
+def getMin(self) -> int
+```
 
-### ScrollBar.PageChange property {#pagechange}
+**Returns:** int
 
-Gets or sets page change
+### getPageChange() {#getpagechange}
 
-**Type:** int
+Gets page change
 
-### ScrollBar.Shadow property {#shadow}
+```python
+def getPageChange(self) -> int
+```
+
+**Returns:** int
+
+### getShadow() {#getshadow}
 
 Indicates whether the shape has 3-D shading.
 
-**Type:** boolean
+```python
+def getShadow(self) -> bool
+```
 
-### ScrollBar.IsHorizontal property {#ishorizontal}
+**Returns:** bool
+
+### isHorizontal() {#ishorizontal}
 
 Indicates whether this is a horizontal scroll bar.
 
-**Type:** boolean
+```python
+def isHorizontal(self) -> bool
+```
 
-### ScrollBar.MacroName property {#macroname}
+**Returns:** bool
 
-Gets and sets the name of macro.
+### setCurrentValue(int) {#setcurrentvalue}
 
-**Type:** String
+Sets the current value.
 
-### ScrollBar.IsEquation property {#isequation}
-
-Indicates whether the shape only contains an equation.
-
-**Type:** boolean
-
-### ScrollBar.IsSmartArt property {#issmartart}
-
-Indicates whether the shape is a smart art. Only for ooxml file.
-
-**Type:** boolean
-
-### ScrollBar.ZOrderPosition property {#zorderposition}
-
-Returns the position of a shape in the z-order.
-
-**Type:** int
-
-### ScrollBar.Name property {#name}
-
-Gets and sets the name of the shape.
-
-**Type:** String
-
-### ScrollBar.AlternativeText property {#alternativetext}
-
-Returns or sets the descriptive (alternative) text string of the Shape object.
-
-**Type:** String
-
-### ScrollBar.Title property {#title}
-
-Specifies the title (caption) of the current shape object.
-
-**Type:** String
-
-### ScrollBar.LineFormat property {#lineformat}
-
-Returns a MsoLineFormat object that contains line formatting properties for the specified shape. NOTE: This member is now obsolete. Instead, please use Shape.Line property. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** MsoLineFormat
-
-### ScrollBar.FillFormat property {#fillformat}
-
-Returns a MsoFillFormat object that contains fill formatting properties for the specified shape. NOTE: This member is now obsolete. Instead, please use Shape.Fill property. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** MsoFillFormat
-
-### ScrollBar.Line property {#line}
-
-Gets line style
-
-**Type:** LineFormat
-
-### ScrollBar.Fill property {#fill}
-
-Returns a FillFormat object that contains fill formatting properties for the specified shape.
-
-**Type:** FillFormat
-
-### ScrollBar.ShadowEffect property {#shadoweffect}
-
-Represents a ShadowEffect object that specifies shadow effect for the chart element or shape.
-
-**Type:** ShadowEffect
-
-### ScrollBar.Reflection property {#reflection}
-
-Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape.
-
-**Type:** ReflectionEffect
-
-### ScrollBar.Glow property {#glow}
-
-Represents a GlowEffect object that specifies glow effect for the chart element or shape.
-
-**Type:** GlowEffect
-
-### ScrollBar.SoftEdges property {#softedges}
-
-Gets and sets the radius of blur to apply to the edges, in unit of points.
-
-**Type:** float
-
-### ScrollBar.ThreeDFormat property {#threedformat}
-
-Gets and sets 3d format of the shape.
-
-**Type:** ThreeDFormat
-
-### ScrollBar.FormatPicture property {#formatpicture}
-
-Gets and sets the options of the picture format.
-
-**Type:** MsoFormatPicture
-
-### ScrollBar.IsHidden property {#ishidden}
-
-Indicates whether the object is visible.
-
-**Type:** boolean
-
-### ScrollBar.IsLockAspectRatio property {#islockaspectratio}
-
-True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. NOTE: This member is now obsolete. Instead, please use Shape.IsAspectRatioLocked property. This property will be removed 12 months later since July 2024. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### ScrollBar.IsAspectRatioLocked property {#isaspectratiolocked}
-
-True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects.
-
-**Type:** boolean
-
-### ScrollBar.RotationAngle property {#rotationangle}
-
-Gets and sets the rotation of the shape.
-
-**Type:** float
-
-### ScrollBar.Hyperlink property {#hyperlink}
-
-Gets the hyperlink of the shape.
-
-**Type:** Hyperlink
-
-### ScrollBar.Id property {#id}
-
-Gets the identifier of this shape.
-
-**Type:** int
-
-### ScrollBar.Spid property {#spid}
-
-Specifies an optional string identifier that an application can use to identify the particular shape.
-
-**Type:** String
-
-### ScrollBar.Spt property {#spt}
-
-Specifies an optional number that an application can use to associate the particular shape with a defined shape type.
-
-**Type:** int
-
-### ScrollBar.Worksheet property {#worksheet}
-
-Gets the Worksheet object which contains this shape.
-
-**Type:** Worksheet
-
-### ScrollBar.IsGroup property {#isgroup}
-
-Indicates whether this shape is a group shape.
-
-**Type:** boolean
-
-### ScrollBar.IsInGroup property {#isingroup}
-
-Indicates whether the shape is grouped.
-
-**Type:** boolean
-
-### ScrollBar.IsWordArt property {#iswordart}
-
-Indicates whether this shape is a word art. Only for the Legacy Shape of xls file.
-
-**Type:** boolean
-
-### ScrollBar.TextEffect property {#texteffect}
-
-Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt.
-
-**Type:** TextEffectFormat
-
-### ScrollBar.IsLocked property {#islocked}
-
-True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
-
-**Type:** boolean
-
-### ScrollBar.IsPrintable property {#isprintable}
-
-Indicates whether the object is printable. If False, this shape will not be printed when printing.
-
-**Type:** boolean
-
-### ScrollBar.MsoDrawingType property {#msodrawingtype}
-
-Gets drawing type. The value of the property is MsoDrawingType integer constant.
-
-**Type:** int
-
-### ScrollBar.AutoShapeType property {#autoshapetype}
-
-Gets and sets the auto shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### ScrollBar.AnchorType property {#anchortype}
-
-Gets and set the type of the shape anchor placeholder. The value of the property is ShapeAnchorType integer constant.
-
-**Type:** int
-
-### ScrollBar.Placement property {#placement}
-
-Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. The value of the property is PlacementType integer constant.
-
-**Type:** int
-
-### ScrollBar.UpperLeftRow property {#upperleftrow}
-
-Represents the top row index. If the shape is in the shape or in the group , UpperLeftRow will be ignored.
-
-**Type:** int
-
-### ScrollBar.UpperDeltaY property {#upperdeltay}
-
-Gets or sets the shape's vertical offset from its upper left corner row. The range of value is 0 to 256.
-
-**Type:** int
-
-### ScrollBar.UpperLeftColumn property {#upperleftcolumn}
-
-Represents upper left corner column index.
-
-**Type:** int
-
-### ScrollBar.UpperDeltaX property {#upperdeltax}
-
-Gets or sets the shape's horizontal offset from its upper left corner column. The range of value is 0 to 1024.
-
-**Type:** int
-
-### ScrollBar.LowerRightRow property {#lowerrightrow}
-
-Represents lower right corner row index.
-
-**Type:** int
-
-### ScrollBar.LowerDeltaY property {#lowerdeltay}
-
-Gets or sets the shape's vertical offset from its lower right corner row. The range of value is 0 to 256.
-
-**Type:** int
-
-### ScrollBar.LowerRightColumn property {#lowerrightcolumn}
-
-Represents lower right corner column index.
-
-**Type:** int
-
-### ScrollBar.LowerDeltaX property {#lowerdeltax}
-
-Gets or sets the shape's horizontal offset from its lower right corner column. The range of value is 0 to 1024.
-
-**Type:** int
-
-### ScrollBar.Right property {#right}
-
-Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.Bottom property {#bottom}
-
-Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.Width property {#width}
-
-Represents the width of shape, in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.WidthInch property {#widthinch}
-
-Represents the width of the shape, in unit of inch.
-
-**Type:** float
-
-### ScrollBar.WidthPt property {#widthpt}
-
-Represents the width of the shape, in unit of point.
-
-**Type:** float
-
-### ScrollBar.WidthCM property {#widthcm}
-
-Represents the width of the shape, in unit of centimeters.
-
-**Type:** float
-
-### ScrollBar.Height property {#height}
-
-Represents the height of shape, in unit of pixel.
-
-**Type:** int
-
-### ScrollBar.HeightInch property {#heightinch}
-
-Represents the height of the shape, in unit of inches.
-
-**Type:** float
-
-### ScrollBar.HeightPt property {#heightpt}
-
-Represents the height of the shape, in unit of points.
-
-**Type:** float
-
-### ScrollBar.HeightCM property {#heightcm}
-
-Represents the height of the shape, in unit of centimeters.
-
-**Type:** float
-
-### ScrollBar.Left property {#left}
-
-Represents the horizontal offset of shape from its left column, in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.LeftInch property {#leftinch}
-
-Represents the horizontal offset of shape from its left column, in unit of inches.
-
-**Type:** float
-
-### ScrollBar.LeftCM property {#leftcm}
-
-Represents the horizontal offset of shape from its left column, in unit of centimeters.
-
-**Type:** float
-
-### ScrollBar.Top property {#top}
-
-Represents the vertical offset of shape from its top row, in unit of pixels. If the shape is in the chart, represents the vertical offset of shape from its top border.
-
-**Type:** int
-
-### ScrollBar.TopInch property {#topinch}
-
-Represents the vertical offset of shape from its top row, in unit of inches.
-
-**Type:** float
-
-### ScrollBar.TopCM property {#topcm}
-
-Represents the vertical offset of shape from its top row, in unit of centimeters.
-
-**Type:** float
-
-### ScrollBar.TopToCorner property {#toptocorner}
-
-Gets and sets the vertical offset of shape from worksheet top border, in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.LeftToCorner property {#lefttocorner}
-
-Gets and sets the horizonal offset of shape from worksheet left border.
-
-**Type:** int
-
-### ScrollBar.X property {#x}
-
-Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.Y property {#y}
-
-Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels.
-
-**Type:** int
-
-### ScrollBar.WidthScale property {#widthscale}
-
-Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
-
-**Type:** int
-
-### ScrollBar.HeightScale property {#heightscale}
-
-Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
-
-**Type:** int
-
-### ScrollBar.TopInShape property {#topinshape}
-
-Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### ScrollBar.LeftInShape property {#leftinshape}
-
-Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### ScrollBar.WidthInShape property {#widthinshape}
-
-Represents the width of the shape, in unit of 1/4000 of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### ScrollBar.HeightInShape property {#heightinshape}
-
-Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### ScrollBar.Group property {#group}
-
-Gets the group shape which contains this shape.
-
-**Type:** GroupShape
-
-### ScrollBar.Type property {#type}
-
-Gets the auto shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### ScrollBar.HasLine property {#hasline}
-
-Gets and sets the line border of the shape is visible.
-
-**Type:** boolean
-
-### ScrollBar.IsFilled property {#isfilled}
-
-Indicates whether the fill format is visible.
-
-**Type:** boolean
-
-### ScrollBar.IsFlippedHorizontally property {#isflippedhorizontally}
-
-Gets and sets whether shape is horizontally flipped .
-
-**Type:** boolean
-
-### ScrollBar.IsFlippedVertically property {#isflippedvertically}
-
-Gets and sets whether shape is vertically flipped .
-
-**Type:** boolean
-
-### ScrollBar.ActualLowerRightRow property {#actuallowerrightrow}
-
-Get the actual bottom row.
-
-**Type:** int
-
-### ScrollBar.RelativeToOriginalPictureSize property {#relativetooriginalpicturesize}
-
-Indicates whether shape is relative to original picture size.
-
-**Type:** boolean
-
-### ScrollBar.LinkedCell property {#linkedcell}
-
-Gets or sets the worksheet range linked to the control's value.
-
-**Type:** String
-
-### ScrollBar.InputRange property {#inputrange}
-
-Gets or sets the worksheet range used to fill the specified combo box.
-
-**Type:** String
-
-### ScrollBar.TextShapeType property {#textshapetype}
-
-Gets and sets the preset text shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextBody property {#textbody}
-
-Gets and sets the setting of the shape's text.
-
-**Type:** FontSettingCollection
-
-### ScrollBar.Font property {#font}
-
-Represents the font of shape.
-
-**Type:** Font
-
-### ScrollBar.TextOptions property {#textoptions}
-
-Represents the text options of the shape.
-
-**Type:** TextOptions
-
-### ScrollBar.Text property {#text}
-
-Gets and sets the text of this shape.
-
-**Type:** String
-
-### ScrollBar.IsRichText property {#isrichtext}
-
-Whether or not the text is rich text.
-
-**Type:** boolean
-
-### ScrollBar.HtmlText property {#htmltext}
-
-Gets and sets the html string which contains data and some formats in this textbox.
-
-**Type:** String
-
-### ScrollBar.TextVerticalOverflow property {#textverticaloverflow}
-
-Gets and sets the text vertical overflow type of the shape which contains text. The value of the property is TextOverflowType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextHorizontalOverflow property {#texthorizontaloverflow}
-
-Gets and sets the text horizontal overflow type of the shape which contains text. The value of the property is TextOverflowType integer constant.
-
-**Type:** int
-
-### ScrollBar.IsTextWrapped property {#istextwrapped}
-
-Gets and sets the text wrapped type of the shape which contains text.
-
-**Type:** boolean
-
-### ScrollBar.TextOrientationType property {#textorientationtype}
-
-Gets and sets the text orientation type of the shape. The value of the property is TextOrientationType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextHorizontalAlignment property {#texthorizontalalignment}
-
-Gets and sets the text horizontal alignment type of the shape. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextVerticalAlignment property {#textverticalalignment}
-
-Gets and sets the text vertical alignment type of the shape. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextDirection property {#textdirection}
-
-Gets/Sets the direction of the text flow for this object. The value of the property is TextDirectionType integer constant.
-
-**Type:** int
-
-### ScrollBar.TextBoxOptions property {#textboxoptions}
-
-**Type:** TextBoxOptions
-
-### ScrollBar.ControlData property {#controldata}
-
-Gets the data of control.
-
-**Type:** byte[]
-
-### ScrollBar.Paths property {#paths}
-
-Gets the paths of a custom geometric shape.
-
-**Type:** ShapePathCollection
-
-### ScrollBar.Geometry property {#geometry}
-
-Gets the geometry
-
-**Type:** Geometry
-
-### ScrollBar.CreateId property {#createid}
-
-Gets and sets create id for this shape.
-
-**Type:** UUID
-
-### ScrollBar.IsDecorative property {#isdecorative}
-
-Indicates whether the object is decorative.
-
-**Type:** boolean
-
-### getLinkedCell(isR1C1, isLocal) {#getlinkedcell}
-
-Gets the range linked to the control's value.
+```python
+def setCurrentValue(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| value | int |  |
 
-**Returns:** The range linked to the control's value.
+**Returns:** None
 
-### setLinkedCell(formula, isR1C1, isLocal) {#setlinkedcell}
+### setHorizontal(bool) {#sethorizontal}
 
-Sets the range linked to the control's value.
+Indicates whether this is a horizontal scroll bar.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The range linked to the control's value. |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
-
-### getInputRange(isR1C1, isLocal) {#getinputrange}
-
-Gets the range used to fill the control.
+```python
+def setHorizontal(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| value | bool |  |
 
-**Returns:** The range used to fill the control.
+**Returns:** None
 
-### setInputRange(formula, isR1C1, isLocal) {#setinputrange}
+### setIncrementalChange(int) {#setincrementalchange}
 
-Sets the range used to fill the control.
+Sets the amount that the scroll bar or spinner is incremented a line scroll.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The range used to fill the control. |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
-
-### updateSelectedValue() {#updateselectedvalue}
-
-Update the selected value by the value of the linked cell.
-
-### calculateTextSize() {#calculatetextsize}
-
-Recalculate the text area
-
-**Returns:** Text's Size in an array(width and height).
-
-### formatCharacters(startIndex, length, font, flag) {#formatcharacters}
-
-Formats some characters with the font setting.
+```python
+def setIncrementalChange(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| startIndex | int | The start index. |
-| length | int | The length. |
-| font | Font | The font setting. |
-| flag | StyleFlag | The flag of the font setting. |
+| value | int |  |
 
-### characters(startIndex, length) {#characters}
+**Returns:** None
 
-Returns a Characters object that represents a range of characters within the text.
+### setMax(int) {#setmax}
 
-This method only works on shape with title.
+Sets the maximum value of a scroll bar or spinner range.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| startIndex | int | The index of the start of the character. |
-| length | int | The number of characters. |
-
-**Returns:** Characters object.
-
-### getCharacters() {#getcharacters}
-
-Returns all Characters objects that represents a range of characters within the text .
-
-NOTE: This method is now obsolete. Instead, please use Shape.GetRichFormattings() method. This method will be removed 12 months later since November 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** All Characters objects
-
-### getRichFormattings() {#getrichformattings}
-
-Returns all Characters objects that represents a range of characters within the text .
-
-**Returns:** All Characters objects
-
-### removeActiveXControl() {#removeactivexcontrol}
-
-Remove activeX control.
-
-### isSameSetting(obj) {#issamesetting}
-
-Returns whether the shape is same.
+```python
+def setMax(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object |  |
+| value | int |  |
 
-### getActualBox() {#getactualbox}
+**Returns:** None
 
-Get the actual position and size of the shape (after applying rotation, flip, etc.)
+### setMin(int) {#setmin}
 
-Note:The interface is not fully functional, especially the location information is not correct.It is recommended not to use this interface until the function is complete.
+Sets the minimum value of a scroll bar or spinner range.
 
-**Returns:** Return the position and size in the order of x, y, w, h
-
-### fitToTextSize() {#fittotextsize}
-
-### getConnectionPoints() {#getconnectionpoints}
-
-Get the connection points
-
-**Returns:** [X,Y] pairs of the connection point. Every item is a float[2] array, [0] represents x and [1] represents y.
-
-### toImage(imageFile, options) {#toimage}
-
-Saves the shape to a file.
-
-### getResultOfSmartArt() {#getresultofsmartart}
-
-Converting smart art to grouped shapes.
-
-### toFrontOrBack(orders) {#tofrontorback}
-
-Brings the shape to the front or sends the shape to back.
+```python
+def setMin(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| orders | int | If it's less than zero, sets the shape to back. If it's greater than zero, brings the shape to front. |
+| value | int |  |
 
-### getLockedProperty(type) {#getlockedproperty}
+**Returns:** None
 
-Gets the value of locked property.
+### setPageChange(int) {#setpagechange}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ShapeLockType value. The type of the shape locked property. |
+Sets page change
 
-**Returns:** Returns the value of locked property.
-
-### setLockedProperty(type, value) {#setlockedproperty}
-
-Set the locked property.
+```python
+def setPageChange(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A ShapeLockType value. The locked type. |
-| value | boolean | The value of the property. |
+| value | int |  |
 
-### addHyperlink(address) {#addhyperlink}
+**Returns:** None
 
-Adds a hyperlink to the shape.
+### setShadow(bool) {#setshadow}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| address | String | Address of the hyperlink. |
+Indicates whether the shape has 3-D shading.
 
-**Returns:** Return the new hyperlink object.
-
-### removeHyperlink() {#removehyperlink}
-
-Removes the hyperlink of the shape.
-
-### moveToRange(topRow, leftColumn, bottomRow, rightColumn) {#movetorange}
-
-Moves the shape to a specified range.
+```python
+def setShadow(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| lowerRightRow |  | Lower right row index |
-| lowerRightColumn |  | Lower right column index |
+| value | bool |  |
 
-### alignTopRightCorner(topRow, rightColumn) {#aligntoprightcorner}
+**Returns:** None
 
-Moves the picture to the top-right corner.
+### See Also
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| topRow | int | the row index. |
-| rightColumn | int | the column index. |
+* class [Shape](../shape/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

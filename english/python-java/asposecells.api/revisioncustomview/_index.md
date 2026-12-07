@@ -2,53 +2,65 @@
 title: "RevisionCustomView Class"
 linktitle: "RevisionCustomView"
 articleTitle: "RevisionCustomView"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of adding or removing a custom view to the workbook"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionCustomView class. Represents a revision record of adding or removing a custom view to the workbook"
 type: docs
-weight: 5490
-url: /python-java/asposecells.api/revisioncustomview/
+weight: 6040
+url: "/python-java/asposecells.api/revisioncustomview/"
+keywords: "RevisionCustomView, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionCustomView class
 
 Represents a revision record of adding or removing a custom view to the workbook
 
-## Properties
+```python
+class RevisionCustomView : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of revision. The value of the property is RevisionType integer constant. |
-| [ActionType](#actiontype) | int | Gets the type of action. The value of the property is RevisionActionType integer constant. |
-| [Guid](#guid) | UUID | Gets the globally unique identifier of the custom view. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionCustomView.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getActionType](#getactiontype)() | Gets the type of action. See RevisionActionType |
+| [getGuid](#getguid)() | Gets the globally unique identifier of the custom view. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getType](#gettype)() | Gets the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Gets the type of revision. The value of the property is RevisionType integer constant.
+### getActionType() {#getactiontype}
 
-**Type:** int
+Gets the type of action. See RevisionActionType
 
-### RevisionCustomView.ActionType property {#actiontype}
+```python
+def getActionType(self) -> int
+```
 
-Gets the type of action. The value of the property is RevisionActionType integer constant.
+**Returns:** int
 
-**Type:** int
-
-### RevisionCustomView.Guid property {#guid}
+### getGuid() {#getguid}
 
 Gets the globally unique identifier of the custom view.
 
-**Type:** UUID
+```python
+def getGuid(self) -> java.util.UUID
+```
 
-### RevisionCustomView.Worksheet property {#worksheet}
+**Returns:** UUID
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Gets the type of revision. See RevisionType
 
-### RevisionCustomView.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

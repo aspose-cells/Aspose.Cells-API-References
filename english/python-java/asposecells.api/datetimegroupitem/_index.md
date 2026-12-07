@@ -2,92 +2,242 @@
 title: "DateTimeGroupItem Class"
 linktitle: "DateTimeGroupItem"
 articleTitle: "DateTimeGroupItem"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the datetime's group setting."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DateTimeGroupItem class. Represents the datetime group setting."
 type: docs
-weight: 1650
-url: /python-java/asposecells.api/datetimegroupitem/
+weight: 1810
+url: "/python-java/asposecells.api/datetimegroupitem/"
+keywords: "DateTimeGroupItem, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DateTimeGroupItem class
 
-Represents the datetime's group setting.
+Represents the datetime group setting.
+
+```python
+class DateTimeGroupItem
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [DateTimeGroupItem](#constructor) |  |
+| [DateTimeGroupItem](#constructor)(int, int, int, int, int, int, int) | Initializes a new instance of the DateTimeGroupItem class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [MinValue](#minvalue) | DateTime | Gets the min value. |
-| [DateTimeGroupingType](#datetimegroupingtype) | int | Gets and sets the group type. The value of the property is DateTimeGroupingType integer constant. |
-| [Year](#year) | int | Gets and sets the year of the grouped date time. |
-| [Month](#month) | int | Gets and sets the month of the grouped date time. |
-| [Day](#day) | int | Gets and sets the day of the grouped date time. |
-| [Hour](#hour) | int | Gets and sets the hour of the grouped date time. |
-| [Minute](#minute) | int | Gets and sets the minute of the grouped date time. |
-| [Second](#second) | int | Gets and sets the second of the grouped date time. |
+| Name | Description |
+| --- | --- |
+| [getDateTimeGroupingType](#getdatetimegroupingtype)() | Gets the group type. See DateTimeGroupingType |
+| [getDay](#getday)() | Gets the day of the grouped date time. |
+| [getHour](#gethour)() | Gets the hour of the grouped date time. |
+| [getMinValue](#getminvalue)() | Gets the min value. |
+| [getMinute](#getminute)() | Gets the minute of the grouped date time. |
+| [getMonth](#getmonth)() | Gets the month of the grouped date time. |
+| [getSecond](#getsecond)() | Gets the second of the grouped date time. |
+| [getYear](#getyear)() | Gets the year of the grouped date time. |
+| [setDateTimeGroupingType](#setdatetimegroupingtype)(int) | Sets the group type. See DateTimeGroupingType |
+| [setDay](#setday)(int) | Sets the day of the grouped date time. |
+| [setHour](#sethour)(int) | Sets the hour of the grouped date time. |
+| [setMinute](#setminute)(int) | Sets the minute of the grouped date time. |
+| [setMonth](#setmonth)(int) | Sets the month of the grouped date time. |
+| [setSecond](#setsecond)(int) | Sets the second of the grouped date time. |
+| [setYear](#setyear)(int) | Sets the year of the grouped date time. |
 
-### DateTimeGroupItem(type, year, month, day, hour, minute, second) {#constructor}
+### DateTimeGroupItem(int, int, int, int, int, int, int) {#constructor}
+
+Initializes a new instance of the DateTimeGroupItem class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A DateTimeGroupingType value. |
-| year | int |  |
-| month | int |  |
-| day | int |  |
-| hour | int |  |
-| minute | int |  |
-| second | int |  |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| value5 | int |  |
+| value6 | int |  |
+| value7 | int |  |
 
-### DateTimeGroupItem.MinValue property {#minvalue}
+### getDateTimeGroupingType() {#getdatetimegroupingtype}
+
+Gets the group type. See DateTimeGroupingType
+
+```python
+def getDateTimeGroupingType(self) -> int
+```
+
+**Returns:** int
+
+### getDay() {#getday}
+
+Gets the day of the grouped date time.
+
+```python
+def getDay(self) -> int
+```
+
+**Returns:** int
+
+### getHour() {#gethour}
+
+Gets the hour of the grouped date time.
+
+```python
+def getHour(self) -> int
+```
+
+**Returns:** int
+
+### getMinValue() {#getminvalue}
 
 Gets the min value.
 
-**Type:** DateTime
+```python
+def getMinValue(self) -> DateTime
+```
 
-### DateTimeGroupItem.DateTimeGroupingType property {#datetimegroupingtype}
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
-Gets and sets the group type. The value of the property is DateTimeGroupingType integer constant.
+### getMinute() {#getminute}
 
-**Type:** int
+Gets the minute of the grouped date time.
 
-### DateTimeGroupItem.Year property {#year}
+```python
+def getMinute(self) -> int
+```
 
-Gets and sets the year of the grouped date time.
+**Returns:** int
 
-**Type:** int
+### getMonth() {#getmonth}
 
-### DateTimeGroupItem.Month property {#month}
+Gets the month of the grouped date time.
 
-Gets and sets the month of the grouped date time.
+```python
+def getMonth(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### DateTimeGroupItem.Day property {#day}
+### getSecond() {#getsecond}
 
-Gets and sets the day of the grouped date time.
+Gets the second of the grouped date time.
 
-**Type:** int
+```python
+def getSecond(self) -> int
+```
 
-### DateTimeGroupItem.Hour property {#hour}
+**Returns:** int
 
-Gets and sets the hour of the grouped date time.
+### getYear() {#getyear}
 
-**Type:** int
+Gets the year of the grouped date time.
 
-### DateTimeGroupItem.Minute property {#minute}
+```python
+def getYear(self) -> int
+```
 
-Gets and sets the minute of the grouped date time.
+**Returns:** int
 
-**Type:** int
+### setDateTimeGroupingType(int) {#setdatetimegroupingtype}
 
-### DateTimeGroupItem.Second property {#second}
+Sets the group type. See DateTimeGroupingType
 
-Gets and sets the second of the grouped date time.
+```python
+def setDateTimeGroupingType(self, value : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDay(int) {#setday}
+
+Sets the day of the grouped date time.
+
+```python
+def setDay(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setHour(int) {#sethour}
+
+Sets the hour of the grouped date time.
+
+```python
+def setHour(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMinute(int) {#setminute}
+
+Sets the minute of the grouped date time.
+
+```python
+def setMinute(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMonth(int) {#setmonth}
+
+Sets the month of the grouped date time.
+
+```python
+def setMonth(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSecond(int) {#setsecond}
+
+Sets the second of the grouped date time.
+
+```python
+def setSecond(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setYear(int) {#setyear}
+
+Sets the year of the grouped date time.
+
+```python
+def setYear(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

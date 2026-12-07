@@ -2,63 +2,90 @@
 title: "SheetRender Class"
 linktitle: "SheetRender"
 articleTitle: "SheetRender"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a worksheet render which can render worksheet to various images such as (BMP, PNG, JPEG, TIFF..) The constructor of this class , must be used after m"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SheetRender class. Represents a worksheet render which can render worksheet to various images such as (BMP, PNG, JPEG, TIFF..) The constructo..."
 type: docs
-weight: 5990
-url: /python-java/asposecells.api/sheetrender/
+weight: 6580
+url: "/python-java/asposecells.api/sheetrender/"
+keywords: "SheetRender, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SheetRender class
 
 Represents a worksheet render which can render worksheet to various images such as (BMP, PNG, JPEG, TIFF..) The constructor of this class , must be used after modification of pagesetup, cell style.
+
+```python
+class SheetRender
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SheetRender](#constructor) | the construct of SheetRender, need worksheet and ImageOrPrintOptions as params |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [PageCount](#pagecount) | int | Gets the total page count of current worksheet. |
-| [PageScale](#pagescale) | float | Gets calculated page scale of the sheet. Returns the set scale if PageSetup.Zoom is set. Otherwise, returns the calculat |
+| [SheetRender](#constructor)(Worksheet, ImageOrPrintOptions) | Initializes a new instance of the SheetRender class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getPageSizeInch](#getpagesizeinch) | Get page size in inch of output image. |
-| [toImage](#toimage) | Render certain page to a file. |
-| [toPrinter](#toprinter) | Render worksheet to Printer |
-| [toImageBytes](#toimagebytes) | Render certain page to a byte array. |
+| [dispose](#dispose)() | Releases resources created and used for rendering. |
+| [getPageCount](#getpagecount)() | Gets the total page count of current worksheet. |
+| [getPageScale](#getpagescale)() | Gets calculated page scale of the sheet. Returns the set scale if PageSetup.getZoom() is set. Otherwise, returns the calculated scale according to PageSetup.getFitToPagesWide() and PageSetup.getFitToPagesTall(). |
+| [getPageSizeInch](#getpagesizeinch)(int) | Get page size in inch of output image. |
+| [toImage](#toimage)(int, str) | Render certain page to a file. The following code outputs the first page of the first sheet to png image. |
+| [toImage](#toimage_1)(int, InputStream) | Render certain page to a stream. |
+| [toImage](#toimage_2)(int, OutputStream) | Render certain page to a stream. |
+| [toPrinter](#toprinter)(str) | Render worksheet to Printer |
+| [toPrinter](#toprinter_1)(str, str) | Render worksheet to Printer |
+| [toPrinter](#toprinter_2)(str, int, int) | :deprecated: Use ToPrinter(string PrinterName) and ImageOrPrintOptions.PageIndex, PageCount instead. |
+| [toTiff](#totiff)(InputStream) | Render whole worksheet as Tiff Image to stream. |
 
-### SheetRender(worksheet, options) {#constructor}
+### SheetRender(Worksheet, ImageOrPrintOptions) {#constructor}
 
-the construct of SheetRender, need worksheet and ImageOrPrintOptions as params
+Initializes a new instance of the SheetRender class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| worksheet | Worksheet | Indicate which spreadsheet to be rendered. |
-| options | ImageOrPrintOptions | ImageOrPrintOptions contains some property of output image |
+| worksheet | Worksheet |  |
+| imageOrPrintOptions | ImageOrPrintOptions |  |
 
-### SheetRender.PageCount property {#pagecount}
+### dispose() {#dispose}
+
+Releases resources created and used for rendering.
+
+```python
+def dispose(self) -> None
+```
+
+**Returns:** None
+
+### getPageCount() {#getpagecount}
 
 Gets the total page count of current worksheet.
 
-**Type:** int
+```python
+def getPageCount(self) -> int
+```
 
-### SheetRender.PageScale property {#pagescale}
+**Returns:** int
 
-Gets calculated page scale of the sheet. Returns the set scale if PageSetup.Zoom is set. Otherwise, returns the calculated scale according to PageSetup.FitToPagesWide and PageSetup.FitToPagesTall .
+### getPageScale() {#getpagescale}
 
-**Type:** float
+Gets calculated page scale of the sheet. Returns the set scale if PageSetup.getZoom() is set. Otherwise, returns the calculated scale according to PageSetup.getFitToPagesWide() and PageSetup.getFitToPagesTall().
 
-### getPageSizeInch(pageIndex) {#getpagesizeinch}
+```python
+def getPageScale(self) -> float
+```
+
+**Returns:** float
+
+### getPageSizeInch(int) {#getpagesizeinch}
 
 Get page size in inch of output image.
+
+```python
+def getPageSizeInch(self, pageIndex : int) -> list[float]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -66,62 +93,112 @@ Get page size in inch of output image.
 
 **Returns:** Page size of image, [0] for width and [1] for height
 
-### toImage(pageIndex, fileName) {#toimage}
+### toImage(int, str) {#toimage}
 
-Render certain page to a file.
+Render certain page to a file. The following code outputs the first page of the first sheet to png image.
+
+```python
+def toImage(self, pageIndex : int, fileName : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | pageIndex | int | indicate which page is to be converted |
-| fileName | String | filename of the output image |
+| fileName | str | filename of the output image |
 
-### toPrinter(printerName) (1 of 2) {#toprinter}
+**Returns:** None
 
-Render worksheet to Printer
+### toImage(int, InputStream) {#toimage_1}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| printerName | String | the name of the printer , for example: "Microsoft Office Document Image Writer" |
-
----
-
-### toPrinter(printerName, jobName) (2 of 2) {#toprinter-1}
-
-Render worksheet to Printer
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| printerName | String | the name of the printer , for example: "Microsoft Office Document Image Writer" |
-| jobName | String | set the print job name |
-
-### toImageBytes(pageIndex) {#toimagebytes}
-
-Render certain page to a byte array.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| pageIndex | int | Indicate which page is to be converted |
-
-**Returns:** A byte array.
-
-**Example:**
+Render certain page to a stream.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-wb = Workbook("Book2.xlsx")
-imgOptions = ImageOrPrintOptions()
-imgOptions.setHorizontalResolution(200)
-imgOptions.setVerticalResolution(300)
-imgOptions.setImageFormat(ImageFormat.getJpeg())
-worksheet = wb.getWorksheets().get(0)
-sheetRender = SheetRender(worksheet, imgOptions)
-with open("sheet1.jpeg", "wb") as w:
-    content = sheetRender.toImageBytes(0)
-    w.write(content)
-
-jpype.shutdownJVM()
+def toImage(self, pageIndex : int, stream : java.io.InputStream) -> None
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pageIndex | int | indicate which page is to be converted |
+| stream | InputStream | the stream of the output image |
+
+**Returns:** None
+
+### toImage(int, OutputStream) {#toimage_2}
+
+Render certain page to a stream.
+
+```python
+def toImage(self, pageIndex : int, stream : OutputStream) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pageIndex | int | indicate which page is to be converted |
+| stream | OutputStream | the stream of the output image |
+
+**Returns:** None
+
+### toPrinter(str) {#toprinter}
+
+Render worksheet to Printer
+
+```python
+def toPrinter(self, printerName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| printerName | str | the name of the printer , for example: "Microsoft Office Document Image Writer" |
+
+**Returns:** None
+
+### toPrinter(str, str) {#toprinter_1}
+
+Render worksheet to Printer
+
+```python
+def toPrinter(self, printerName : str, jobName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| printerName | str | the name of the printer , for example: "Microsoft Office Document Image Writer" |
+| jobName | str | set the print job name |
+
+**Returns:** None
+
+### toPrinter(str, int, int) {#toprinter_2}
+
+:deprecated: Use ToPrinter(string PrinterName) and ImageOrPrintOptions.PageIndex, PageCount instead.
+
+```python
+def toPrinter(self, printerName : str, printPageIndex : int, printPageCount : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| printerName | str |  |
+| printPageIndex | int |  |
+| printPageCount | int |  |
+
+**Returns:** None
+
+### toTiff(InputStream) {#totiff}
+
+Render whole worksheet as Tiff Image to stream.
+
+```python
+def toTiff(self, stream : InputStream) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | the stream of the output image |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

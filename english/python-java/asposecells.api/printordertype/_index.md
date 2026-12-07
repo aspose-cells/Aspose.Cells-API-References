@@ -2,20 +2,30 @@
 title: "PrintOrderType Enum"
 linktitle: "PrintOrderType"
 articleTitle: "PrintOrderType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PrintOrderType enum. Represent print order constants."
 type: docs
-weight: 5130
-url: /python-java/asposecells.api/printordertype/
+weight: 5690
+url: "/python-java/asposecells.api/printordertype/"
+product_version: "26.11"
 ---
-
 ## PrintOrderType enumeration
 
-Utility class containing constants. Represent print order constants.
+Represent print order constants.
 
-## Values
+```python
+enum PrintOrderType
+```
 
-| Name | Description |
-| --- | --- |
-| DOWN_THEN_OVER | Down, then over |
-| OVER_THEN_DOWN | Over, then down |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DOWN_THEN_OVER |  | Down, then over |
+| OVER_THEN_DOWN |  | Over, then down |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

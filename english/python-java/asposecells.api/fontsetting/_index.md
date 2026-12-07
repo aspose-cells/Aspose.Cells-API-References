@@ -2,85 +2,115 @@
 title: "FontSetting Class"
 linktitle: "FontSetting"
 articleTitle: "FontSetting"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a range of characters within the cell text."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FontSetting class. Represents a range of characters within the cell text."
 type: docs
-weight: 2480
-url: /python-java/asposecells.api/fontsetting/
+weight: 2710
+url: "/python-java/asposecells.api/fontsetting/"
+keywords: "FontSetting, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FontSetting class
 
 Represents a range of characters within the cell text.
+
+```python
+class FontSetting
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [FontSetting](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of text node. The value of the property is TextNodeType integer constant. |
-| [StartIndex](#startindex) | int | Gets the start index of the characters. |
-| [Length](#length) | int | Gets the length of the characters. |
-| [Font](#font) | Font | Returns the font of this object. |
-| [TextOptions](#textoptions) | TextOptions | Returns the text options. |
+| [FontSetting](#constructor)(int, int, WorksheetCollection) | Initializes a new instance of the FontSetting class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setWordArtStyle](#setwordartstyle) | Sets the preset WordArt style.
+| [getFont](#getfont)() | Returns the font of this object. |
+| [getLength](#getlength)() | Gets the length of the characters. |
+| [getStartIndex](#getstartindex)() | Gets the start index of the characters. |
+| [getTextOptions](#gettextoptions)() | Returns the text options. |
+| [getType](#gettype)() | Gets the type of text node. See TextNodeType |
+| [setWordArtStyle](#setwordartstyle)(int) | Sets the preset WordArt style. |
 
-Only for the text of shape/chart. |
+### FontSetting(int, int, WorksheetCollection) {#constructor}
 
-### FontSetting(startIndex, length, sheets) {#constructor}
+Initializes a new instance of the FontSetting class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| startIndex | int |  |
-| length | int |  |
-| sheets | WorksheetCollection |  |
+| value | int |  |
+| value2 | int |  |
+| worksheetCollection | WorksheetCollection |  |
 
-### FontSetting.Type property {#type}
-
-Gets the type of text node. The value of the property is TextNodeType integer constant.
-
-**Type:** int
-
-### FontSetting.StartIndex property {#startindex}
-
-Gets the start index of the characters.
-
-**Type:** int
-
-### FontSetting.Length property {#length}
-
-Gets the length of the characters.
-
-**Type:** int
-
-### FontSetting.Font property {#font}
+### getFont() {#getfont}
 
 Returns the font of this object.
 
-**Type:** Font
+```python
+def getFont(self) -> Font
+```
 
-### FontSetting.TextOptions property {#textoptions}
+**Returns:** [Font](../../../asposecells.api/font/)
+
+### getLength() {#getlength}
+
+Gets the length of the characters.
+
+```python
+def getLength(self) -> int
+```
+
+**Returns:** int
+
+### getStartIndex() {#getstartindex}
+
+Gets the start index of the characters.
+
+```python
+def getStartIndex(self) -> int
+```
+
+**Returns:** int
+
+### getTextOptions() {#gettextoptions}
 
 Returns the text options.
 
-**Type:** TextOptions
+```python
+def getTextOptions(self) -> TextOptions
+```
 
-### setWordArtStyle(style) {#setwordartstyle}
+**Returns:** [TextOptions](../../../asposecells.api/textoptions/)
+
+### getType() {#gettype}
+
+Gets the type of text node. See TextNodeType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setWordArtStyle(int) {#setwordartstyle}
 
 Sets the preset WordArt style.
 
-Only for the text of shape/chart.
+```python
+def setWordArtStyle(self, style : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| style | int | A PresetWordArtStyle value. The preset WordArt style. |
+| style | int | PresetWordArtStyle. The preset WordArt style. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

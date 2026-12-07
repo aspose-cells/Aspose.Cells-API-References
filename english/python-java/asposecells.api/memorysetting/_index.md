@@ -2,21 +2,31 @@
 title: "MemorySetting Enum"
 linktitle: "MemorySetting"
 articleTitle: "MemorySetting"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MemorySetting enum. Memory usage modes for cells data model."
 type: docs
-weight: 3620
-url: /python-java/asposecells.api/memorysetting/
+weight: 4100
+url: "/python-java/asposecells.api/memorysetting/"
+product_version: "26.11"
 ---
-
 ## MemorySetting enumeration
 
-Utility class containing constants. Memory usage options.
+Memory usage modes for cells data model.
 
-## Values
+```python
+enum MemorySetting
+```
 
-| Name | Description |
-| --- | --- |
-| NORMAL | Default option for cells model. This option is applied for all versions. |
-| MEMORY_PREFERENCE | Memory performance preferrable. With this option the data will be held in compact format so for common scenarios it may give lower memory cost. However, this option also may degrade R/W performance a bit in some special cases. This option is available since v 8.0.0. |
-| FILE_CACHE |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NORMAL |  | Default mode for cells model. |
+| MEMORY_PREFERENCE |  | Memory performance preferable. |
+| FILE_CACHE |  | Memory performance preferable and using file instead of memory to maintain the cells data. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

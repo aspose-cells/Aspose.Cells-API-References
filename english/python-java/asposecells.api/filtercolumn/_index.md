@@ -2,89 +2,251 @@
 title: "FilterColumn Class"
 linktitle: "FilterColumn"
 articleTitle: "FilterColumn"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a filter for a single column."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FilterColumn class. Represents a filter for a single column or a column in the table."
 type: docs
-weight: 2330
-url: /python-java/asposecells.api/filtercolumn/
+weight: 2560
+url: "/python-java/asposecells.api/filtercolumn/"
+keywords: "FilterColumn, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FilterColumn class
 
-Represents a filter for a single column. The Filter object is a member of the Filters collection
+Represents a filter for a single column or a column in the table.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsDropdownVisible](#isdropdownvisible) | boolean | Indicates whether the AutoFilter button for this column is visible. |
-| [Filter](#filter) | Object | Gets and sets the condition of filtering data. |
-| [FilterType](#filtertype) | int | Gets and sets the type fo filtering data. The value of the property is FilterType integer constant. |
-| [FilterValues](#filtervalues) | FilterValueCollection |  |
-| [MultipleFilters](#multiplefilters) | MultipleFilterCollection |  |
-| [CustomFilters](#customfilters) | CustomFilterCollection |  |
-| [ColorFilter](#colorfilter) | ColorFilter |  |
-| [DynamicFilter](#dynamicfilter) | DynamicFilter |  |
-| [IconFilter](#iconfilter) | IconFilter |  |
-| [Top10Filter](#top10filter) | Top10Filter |  |
-| [FieldIndex](#fieldindex) | int | Gets and sets the column offset in the range. |
+```python
+class FilterColumn
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [selectAll](#selectall) |  |
+| [getColorFilter](#getcolorfilter)() | Gets ColorFilter for filtering data by color. |
+| [getCustomFilters](#getcustomfilters)() | Gets CustomFilterCollection for filtering data by custom criteria. |
+| [getDynamicFilter](#getdynamicfilter)() | Gets FilterColumn.getDynamicFilter() for filtering with dynamic criteria. |
+| [getFieldIndex](#getfieldindex)() | Gets the column offset in the range. |
+| [getFilter](#getfilter)() | :deprecated: Use corresponding property according to the filter type instead. |
+| [getFilterType](#getfiltertype)() | Gets the type fo filtering data. See FilterType |
+| [getFilterValues](#getfiltervalues)() | Gets FilterValueCollection for filtering data by labels or date time. |
+| [getIconFilter](#geticonfilter)() | Gets FilterColumn.getIconFilter() for filtering data by icon. |
+| [getMultipleFilters](#getmultiplefilters)() | :deprecated: Use FilterColumn.FilterValues instead. |
+| [getTop10Filter](#gettop10filter)() | Gets FilterColumn.getTop10Filter() for filtering data by rank of data. |
+| [isDropdownVisible](#isdropdownvisible)() | Indicates whether the AutoFilter button for this column is visible. |
+| [selectAll](#selectall)() | Selects all. |
+| [setCustomFilters](#setcustomfilters)(CustomFilterCollection) | Gets CustomFilterCollection for filtering data by custom criteria. |
+| [setDropdownVisible](#setdropdownvisible)(bool) | Indicates whether the AutoFilter button for this column is visible. |
+| [setFieldIndex](#setfieldindex)(int) | Sets the column offset in the range. |
+| [setFilter](#setfilter)(Any) | :deprecated: Use corresponding property according to the filter type instead. |
+| [setFilterType](#setfiltertype)(int) | Sets the type fo filtering data. See FilterType |
+| [setMultipleFilters](#setmultiplefilters)(MultipleFilterCollection) | :deprecated: Use FilterColumn.FilterValues instead. |
 
-### FilterColumn.IsDropdownVisible property {#isdropdownvisible}
+### getColorFilter() {#getcolorfilter}
+
+Gets ColorFilter for filtering data by color.
+
+```python
+def getColorFilter(self) -> ColorFilter
+```
+
+**Returns:** [ColorFilter](../../../asposecells.api/colorfilter/)
+
+### getCustomFilters() {#getcustomfilters}
+
+Gets CustomFilterCollection for filtering data by custom criteria.
+
+```python
+def getCustomFilters(self) -> CustomFilterCollection
+```
+
+**Returns:** [CustomFilterCollection](../../../asposecells.api/customfiltercollection/)
+
+### getDynamicFilter() {#getdynamicfilter}
+
+Gets FilterColumn.getDynamicFilter() for filtering with dynamic criteria.
+
+```python
+def getDynamicFilter(self) -> DynamicFilter
+```
+
+**Returns:** [DynamicFilter](../../../asposecells.api/dynamicfilter/)
+
+### getFieldIndex() {#getfieldindex}
+
+Gets the column offset in the range.
+
+```python
+def getFieldIndex(self) -> int
+```
+
+**Returns:** int
+
+### getFilter() {#getfilter}
+
+:deprecated: Use corresponding property according to the filter type instead.
+
+```python
+def getFilter(self) -> Any
+```
+
+**Returns:** Any
+
+### getFilterType() {#getfiltertype}
+
+Gets the type fo filtering data. See FilterType
+
+```python
+def getFilterType(self) -> int
+```
+
+**Returns:** int
+
+### getFilterValues() {#getfiltervalues}
+
+Gets FilterValueCollection for filtering data by labels or date time.
+
+```python
+def getFilterValues(self) -> FilterValueCollection
+```
+
+**Returns:** [FilterValueCollection](../../../asposecells.api/filtervaluecollection/)
+
+### getIconFilter() {#geticonfilter}
+
+Gets FilterColumn.getIconFilter() for filtering data by icon.
+
+```python
+def getIconFilter(self) -> IconFilter
+```
+
+**Returns:** [IconFilter](../../../asposecells.api/iconfilter/)
+
+### getMultipleFilters() {#getmultiplefilters}
+
+:deprecated: Use FilterColumn.FilterValues instead.
+
+```python
+def getMultipleFilters(self) -> MultipleFilterCollection
+```
+
+**Returns:** [MultipleFilterCollection](../../../asposecells.api/multiplefiltercollection/)
+
+### getTop10Filter() {#gettop10filter}
+
+Gets FilterColumn.getTop10Filter() for filtering data by rank of data.
+
+```python
+def getTop10Filter(self) -> Top10Filter
+```
+
+**Returns:** [Top10Filter](../../../asposecells.api/top10filter/)
+
+### isDropdownVisible() {#isdropdownvisible}
 
 Indicates whether the AutoFilter button for this column is visible.
 
-**Type:** boolean
+```python
+def isDropdownVisible(self) -> bool
+```
 
-### FilterColumn.Filter property {#filter}
-
-Gets and sets the condition of filtering data.
-
-**Type:** Object
-
-### FilterColumn.FilterType property {#filtertype}
-
-Gets and sets the type fo filtering data. The value of the property is FilterType integer constant.
-
-**Type:** int
-
-### FilterColumn.FilterValues property {#filtervalues}
-
-**Type:** FilterValueCollection
-
-### FilterColumn.MultipleFilters property {#multiplefilters}
-
-**Type:** MultipleFilterCollection
-
-### FilterColumn.CustomFilters property {#customfilters}
-
-**Type:** CustomFilterCollection
-
-### FilterColumn.ColorFilter property {#colorfilter}
-
-**Type:** ColorFilter
-
-### FilterColumn.DynamicFilter property {#dynamicfilter}
-
-**Type:** DynamicFilter
-
-### FilterColumn.IconFilter property {#iconfilter}
-
-**Type:** IconFilter
-
-### FilterColumn.Top10Filter property {#top10filter}
-
-**Type:** Top10Filter
-
-### FilterColumn.FieldIndex property {#fieldindex}
-
-Gets and sets the column offset in the range.
-
-**Type:** int
+**Returns:** bool
 
 ### selectAll() {#selectall}
+
+Selects all.
+
+```python
+def selectAll(self) -> None
+```
+
+**Returns:** None
+
+### setCustomFilters(CustomFilterCollection) {#setcustomfilters}
+
+Gets CustomFilterCollection for filtering data by custom criteria.
+
+```python
+def setCustomFilters(self, value : CustomFilterCollection) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CustomFilterCollection |  |
+
+**Returns:** None
+
+### setDropdownVisible(bool) {#setdropdownvisible}
+
+Indicates whether the AutoFilter button for this column is visible.
+
+```python
+def setDropdownVisible(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setFieldIndex(int) {#setfieldindex}
+
+Sets the column offset in the range.
+
+```python
+def setFieldIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setFilter(Any) {#setfilter}
+
+:deprecated: Use corresponding property according to the filter type instead.
+
+```python
+def setFilter(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### setFilterType(int) {#setfiltertype}
+
+Sets the type fo filtering data. See FilterType
+
+```python
+def setFilterType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMultipleFilters(MultipleFilterCollection) {#setmultiplefilters}
+
+:deprecated: Use FilterColumn.FilterValues instead.
+
+```python
+def setMultipleFilters(self, value : MultipleFilterCollection) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | MultipleFilterCollection |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

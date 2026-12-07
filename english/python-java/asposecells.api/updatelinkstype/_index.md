@@ -2,21 +2,31 @@
 title: "UpdateLinksType Enum"
 linktitle: "UpdateLinksType"
 articleTitle: "UpdateLinksType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.UpdateLinksType enum. Represents how to update links to other workbooks when the workbook is opened."
 type: docs
-weight: 7220
-url: /python-java/asposecells.api/updatelinkstype/
+weight: 7870
+url: "/python-java/asposecells.api/updatelinkstype/"
+product_version: "26.11"
 ---
-
 ## UpdateLinksType enumeration
 
-Utility class containing constants. Represents how to update links to other workbooks when the workbook is opened.
+Represents how to update links to other workbooks when the workbook is opened.
 
-## Values
+```python
+enum UpdateLinksType
+```
 
-| Name | Description |
-| --- | --- |
-| USER_SET | Prompt user to update. |
-| NEVER | Do not update, and do not prompt user. |
-| ALWAYS | Always update. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| USER_SET |  | Prompt user to update. |
+| NEVER |  | Do not update, and do not prompt user. |
+| ALWAYS |  | Always update. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,341 +2,113 @@
 title: "ChartTextFrame Class"
 linktitle: "ChartTextFrame"
 articleTitle: "ChartTextFrame"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents the frame object which contains text."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ChartTextFrame class. Encapsulates the object that represents the frame object which contains text."
 type: docs
-weight: 870
-url: /python-java/asposecells.api/charttextframe/
+weight: 930
+url: "/python-java/asposecells.api/charttextframe/"
+keywords: "ChartTextFrame, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ChartTextFrame class
 
 Encapsulates the object that represents the frame object which contains text.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsAutoText](#isautotext) | boolean | Indicates the text is auto generated. |
-| [IsDeleted](#isdeleted) | boolean | Indicates whether this data labels is deleted. |
-| [TextHorizontalAlignment](#texthorizontalalignment) | int | Gets and sets the text horizontal alignment. The value of the property is TextAlignmentType integer constant. |
-| [TextVerticalAlignment](#textverticalalignment) | int | Gets or sets the text vertical alignment of text. The value of the property is TextAlignmentType integer constant. |
-| [RotationAngle](#rotationangle) | int | Represents text rotation angle. 0: Not rotated. 255: Top to Bottom. -90: Downward. 90: Upward. |
-| [IsAutomaticRotation](#isautomaticrotation) | boolean | Indicates whether the text of the chart is automatically rotated. |
-| [Text](#text) | String | Gets or sets the text of a frame's title. |
-| [LinkedSource](#linkedsource) | String | Gets and sets a reference to the worksheet. |
-| [TextDirection](#textdirection) | int | Represents text reading order. The value of the property is TextDirectionType integer constant. NOTE: This member is now |
-| [ReadingOrder](#readingorder) | int | Represents text reading order. The value of the property is TextDirectionType integer constant. |
-| [DirectionType](#directiontype) | int | Gets and sets the direction of text. The value of the property is ChartTextDirectionType integer constant. |
-| [IsTextWrapped](#istextwrapped) | boolean | Gets or sets a value indicating whether the text is wrapped. |
-| [IsResizeShapeToFitText](#isresizeshapetofittext) | boolean | Gets or sets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text |
-| [IsInnerMode](#isinnermode) | boolean | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the  |
-| [Chart](#chart) | Chart | Gets the chart to which this object belongs. |
-| [Border](#border) | Line | Gets the Line . |
-| [Area](#area) | Area | Gets the area . |
-| [TextFont](#textfont) | Font | Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame |
-| [TextOptions](#textoptions) | TextOptions | Gets and sets the options of the text. |
-| [Font](#font) | Font | Gets a Font object of the specified ChartFrame object. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
-| [Background](#background) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: Thi |
-| [IsAutomaticSize](#isautomaticsize) | boolean | Indicates whether the chart frame is automatic sized. |
-| [X](#x) | int | Gets or sets the x coordinate of the upper left corner in units of 1/4000 of the chart area. How to convert units of 1/4 |
-| [Y](#y) | int | Gets or sets the y coordinate of the upper left corner in units of 1/4000 of the chart area. How to convert units of 1/4 |
-| [Height](#height) | int | Gets or sets the height of frame in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? Height  |
-| [Width](#width) | int | Gets or sets the width of frame in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? Width In |
-| [Shadow](#shadow) | boolean | True if the frame has a shadow. |
-| [ShapeProperties](#shapeproperties) | ShapePropertyCollection | Gets the ShapeProperties object. |
-| [IsDefaultPosBeSet](#isdefaultposbeset) | boolean | Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set. |
-| [DefaultX](#defaultx) | int | Represents x of default position |
-| [DefaultY](#defaulty) | int | Represents y of default position |
-| [DefaultWidth](#defaultwidth) | int | Represents width of default position |
-| [DefaultHeight](#defaultheight) | int | Represents height of default position |
-| [DefaultXRatioToChart](#defaultxratiotochart) | float |  |
-| [DefaultYRatioToChart](#defaultyratiotochart) | float |  |
-| [DefaultWidthRatioToChart](#defaultwidthratiotochart) | float |  |
-| [DefaultHeightRatioToChart](#defaultheightratiotochart) | float |  |
-| [XRatioToChart](#xratiotochart) | float |  |
-| [YRatioToChart](#yratiotochart) | float |  |
-| [WidthRatioToChart](#widthratiotochart) | float |  |
-| [HeightRatioToChart](#heightratiotochart) | float |  |
-| [XPixel](#xpixel) | int |  |
-| [YPixel](#ypixel) | int |  |
-| [WidthPixel](#widthpixel) | int | Represents width |
-| [HeightPixel](#heightpixel) | int | Represents height |
+```python
+class ChartTextFrame : ChartFrame
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [characters](#characters) | Returns a Characters object that represents a range of characters within the text. |
-| [setPositionAuto](#setpositionauto) | Set position of the frame to automatic |
-
-### ChartTextFrame.IsAutoText property {#isautotext}
-
-Indicates the text is auto generated.
-
-**Type:** boolean
-
-### ChartTextFrame.IsDeleted property {#isdeleted}
-
-Indicates whether this data labels is deleted.
-
-**Type:** boolean
-
-### ChartTextFrame.TextHorizontalAlignment property {#texthorizontalalignment}
-
-Gets and sets the text horizontal alignment. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### ChartTextFrame.TextVerticalAlignment property {#textverticalalignment}
-
-Gets or sets the text vertical alignment of text. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### ChartTextFrame.RotationAngle property {#rotationangle}
-
-Represents text rotation angle. 0: Not rotated. 255: Top to Bottom. -90: Downward. 90: Upward.
-
-**Type:** int
-
-### ChartTextFrame.IsAutomaticRotation property {#isautomaticrotation}
-
-Indicates whether the text of the chart is automatically rotated.
-
-**Type:** boolean
-
-### ChartTextFrame.Text property {#text}
-
-Gets or sets the text of a frame's title.
-
-**Type:** String
-
-### ChartTextFrame.LinkedSource property {#linkedsource}
-
-Gets and sets a reference to the worksheet.
-
-**Type:** String
-
-### ChartTextFrame.TextDirection property {#textdirection}
-
-Represents text reading order. The value of the property is TextDirectionType integer constant. NOTE: This member is now obsolete. Instead, please use ChartTextFrame.ReadingOrder property. This property will be removed 12 months later since March 2020. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** int
-
-### ChartTextFrame.ReadingOrder property {#readingorder}
-
-Represents text reading order. The value of the property is TextDirectionType integer constant.
-
-**Type:** int
-
-### ChartTextFrame.DirectionType property {#directiontype}
-
-Gets and sets the direction of text. The value of the property is ChartTextDirectionType integer constant.
-
-**Type:** int
-
-### ChartTextFrame.IsTextWrapped property {#istextwrapped}
-
-Gets or sets a value indicating whether the text is wrapped.
-
-**Type:** boolean
-
-### ChartTextFrame.IsResizeShapeToFitText property {#isresizeshapetofittext}
-
-Gets or sets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text within a shape is scaled in order to contain all the text inside.
-
-**Type:** boolean
-
-### ChartTextFrame.IsInnerMode property {#isinnermode}
-
-Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. Only for Xlsx file.
-
-**Type:** boolean
-
-### ChartTextFrame.Chart property {#chart}
-
-Gets the chart to which this object belongs.
-
-**Type:** Chart
-
-### ChartTextFrame.Border property {#border}
-
-Gets the Line .
-
-**Type:** Line
-
-### ChartTextFrame.Area property {#area}
-
-Gets the area .
-
-**Type:** Area
-
-### ChartTextFrame.TextFont property {#textfont}
-
-Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame.Font property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** Font
-
-### ChartTextFrame.TextOptions property {#textoptions}
-
-Gets and sets the options of the text.
-
-**Type:** TextOptions
-
-### ChartTextFrame.Font property {#font}
-
-Gets a Font object of the specified ChartFrame object.
-
-**Type:** Font
-
-### ChartTextFrame.AutoScaleFont property {#autoscalefont}
-
-True if the text in the object changes font size when the object size changes. The default value is True.
-
-**Type:** boolean
-
-### ChartTextFrame.BackgroundMode property {#backgroundmode}
-
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
-
-**Type:** int
-
-### ChartTextFrame.Background property {#background}
-
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: This member is now obsolete. Instead, please use ChartFrame.BackgroundMode property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** int
-
-### ChartTextFrame.IsAutomaticSize property {#isautomaticsize}
-
-Indicates whether the chart frame is automatic sized.
-
-**Type:** boolean
-
-### ChartTextFrame.X property {#x}
-
-Gets or sets the x coordinate of the upper left corner in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? X In Pixels = X * Chart.ChartObject.Width / 4000;
-
-**Type:** int
-
-### ChartTextFrame.Y property {#y}
-
-Gets or sets the y coordinate of the upper left corner in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? Y In Pixels = Y * Chart.ChartObject.Height / 4000;
-
-**Type:** int
-
-### ChartTextFrame.Height property {#height}
-
-Gets or sets the height of frame in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? Height In Pixels = Y * Chart.ChartObject.Height / 4000;
-
-**Type:** int
-
-### ChartTextFrame.Width property {#width}
-
-Gets or sets the width of frame in units of 1/4000 of the chart area. How to convert units of 1/4000 to pixels? Width In Pixels = Width * Chart.ChartObject.Height / 4000;
-
-**Type:** int
-
-### ChartTextFrame.Shadow property {#shadow}
-
-True if the frame has a shadow.
-
-**Type:** boolean
-
-### ChartTextFrame.ShapeProperties property {#shapeproperties}
-
-Gets the ShapeProperties object.
-
-**Type:** ShapePropertyCollection
-
-### ChartTextFrame.IsDefaultPosBeSet property {#isdefaultposbeset}
-
-Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set.
-
-**Type:** boolean
-
-### ChartTextFrame.DefaultX property {#defaultx}
-
-Represents x of default position
-
-**Type:** int
-
-### ChartTextFrame.DefaultY property {#defaulty}
-
-Represents y of default position
-
-**Type:** int
-
-### ChartTextFrame.DefaultWidth property {#defaultwidth}
-
-Represents width of default position
-
-**Type:** int
-
-### ChartTextFrame.DefaultHeight property {#defaultheight}
-
-Represents height of default position
-
-**Type:** int
-
-### ChartTextFrame.DefaultXRatioToChart property {#defaultxratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.DefaultYRatioToChart property {#defaultyratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.DefaultWidthRatioToChart property {#defaultwidthratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.DefaultHeightRatioToChart property {#defaultheightratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.XRatioToChart property {#xratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.YRatioToChart property {#yratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.WidthRatioToChart property {#widthratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.HeightRatioToChart property {#heightratiotochart}
-
-**Type:** float
-
-### ChartTextFrame.XPixel property {#xpixel}
-
-**Type:** int
-
-### ChartTextFrame.YPixel property {#ypixel}
-
-**Type:** int
-
-### ChartTextFrame.WidthPixel property {#widthpixel}
-
-Represents width
-
-**Type:** int
-
-### ChartTextFrame.HeightPixel property {#heightpixel}
-
-Represents height
-
-**Type:** int
-
-### characters(startIndex, length) {#characters}
+| [characters](#characters)(int, int) | Returns a Characters object that represents a range of characters within the text. |
+| [getArea](../../asposecells.api/chartframe/#getarea)() | Gets the ChartFrame.getArea(). |
+| [getAutoScaleFont](../../asposecells.api/chartframe/#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackground](../../asposecells.api/chartframe/#getbackground)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBackgroundMode](../../asposecells.api/chartframe/#getbackgroundmode)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBorder](../../asposecells.api/chartframe/#getborder)() | Gets the Line. |
+| [getChart](../../asposecells.api/chartframe/#getchart)() | Gets the chart to which this object belongs. |
+| [getDefaultHeight](../../asposecells.api/chartframe/#getdefaultheight)() | :deprecated: Use ChartFrame.DefaultHeightRatioToChart property, instead. |
+| [getDefaultHeightRatioToChart](../../asposecells.api/chartframe/#getdefaultheightratiotochart)() | Represents the height of the default position in units of the fraction of the chart area. |
+| [getDefaultWidth](../../asposecells.api/chartframe/#getdefaultwidth)() | :deprecated: Use ChartFrame.DefaultWidthRatioToChart property, instead. |
+| [getDefaultWidthRatioToChart](../../asposecells.api/chartframe/#getdefaultwidthratiotochart)() | Represents width of default position in units of Fraction of the chart area. |
+| [getDefaultX](../../asposecells.api/chartframe/#getdefaultx)() | :deprecated: Use ChartFrame.DefaultXRatioToChart property, instead. |
+| [getDefaultXRatioToChart](../../asposecells.api/chartframe/#getdefaultxratiotochart)() | Represents x of default position in units of Fraction of the chart area. |
+| [getDefaultY](../../asposecells.api/chartframe/#getdefaulty)() | :deprecated: Use ChartFrame.DefaultYRatioToChart property, instead. |
+| [getDefaultYRatioToChart](../../asposecells.api/chartframe/#getdefaultyratiotochart)() | Represents y of the default position in units of the fraction of the chart area. |
+| [getDirectionType](#getdirectiontype)() | Gets the direction of text. See ChartTextDirectionType |
+| [getFont](../../asposecells.api/chartframe/#getfont)() | Gets a ChartFrame.getFont() object of the specified ChartFrame object. |
+| [getHeight](../../asposecells.api/chartframe/#getheight)() | :deprecated: Use ChartFrame.HeightRatioToChart property, instead. |
+| [getHeightPixel](../../asposecells.api/chartframe/#getheightpixel)() | Gets the height of the frame in units of pixels. |
+| [getHeightRatioToChart](../../asposecells.api/chartframe/#getheightratiotochart)() | Gets the height of the frame in units of the ratio of the chart area. |
+| [getLinkedSource](#getlinkedsource)() | Gets a reference to the worksheet. |
+| [getReadingOrder](#getreadingorder)() | Represents text reading order. See TextDirectionType |
+| [getRotationAngle](#getrotationangle)() | Represents the text rotation angle. |
+| [getShadow](../../asposecells.api/chartframe/#getshadow)() | True if the frame has a shadow. |
+| [getShapeProperties](../../asposecells.api/chartframe/#getshapeproperties)() | Gets the ChartFrame.getShapeProperties() object. |
+| [getText](#gettext)() | Gets the text of a frame's title. |
+| [getTextDirection](#gettextdirection)() | :deprecated: Use ChartTextFrame.ReadingOrder property instead. |
+| [getTextFont](../../asposecells.api/chartframe/#gettextfont)() | :deprecated: Use ChartFrame.Font property instead. |
+| [getTextHorizontalAlignment](#gettexthorizontalalignment)() | Gets the text horizontal alignment. See TextAlignmentType |
+| [getTextOptions](../../asposecells.api/chartframe/#gettextoptions)() | Gets the options of the text. |
+| [getTextVerticalAlignment](#gettextverticalalignment)() | Gets the text vertical alignment of text. See TextAlignmentType |
+| [getWidth](../../asposecells.api/chartframe/#getwidth)() | :deprecated: Use ChartFrame.WidthRatioToChart property, instead. |
+| [getWidthPixel](../../asposecells.api/chartframe/#getwidthpixel)() | Gets the width of frame in units of Pixel. |
+| [getWidthRatioToChart](../../asposecells.api/chartframe/#getwidthratiotochart)() | Gets the width of frame in units of ratio of the chart area. |
+| [getX](../../asposecells.api/chartframe/#getx)() | :deprecated: Use ChartFrame.XRatioToChart property, instead. |
+| [getXPixel](../../asposecells.api/chartframe/#getxpixel)() | Gets the x coordinate of the upper left corner in units of Pixel. |
+| [getXRatioToChart](../../asposecells.api/chartframe/#getxratiotochart)() | Gets the x coordinate of the upper left corner in units of ratio of the chart area. |
+| [getY](../../asposecells.api/chartframe/#gety)() | :deprecated: Use ChartFrame.YRatioToChart property, instead. |
+| [getYPixel](../../asposecells.api/chartframe/#getypixel)() | Gets the y coordinate of the upper left corner in units of pixels. |
+| [getYRatioToChart](../../asposecells.api/chartframe/#getyratiotochart)() | Gets the y coordinate of the upper left corner in units of the ratio of the chart area. |
+| [isAutoText](#isautotext)() | Indicates the text is auto generated. |
+| [isAutomaticRotation](#isautomaticrotation)() | Indicates whether the text of the chart is automatically rotated. |
+| [isAutomaticSize](../../asposecells.api/chartframe/#isautomaticsize)() | Indicates whether the chart frame is automatic sized. |
+| [isDefaultPosBeSet](../../asposecells.api/chartframe/#isdefaultposbeset)() | Indicates whether the default position (DefaultX, DefaultY, DefaultWidth and DefaultHeight) is set. |
+| [isDeleted](#isdeleted)() | Indicates whether this data label is deleted. |
+| [isInnerMode](../../asposecells.api/chartframe/#isinnermode)() | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [isResizeShapeToFitText](#isresizeshapetofittext)() | Gets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text within a shape is scaled in order to contain all the text inside. |
+| [isTextWrapped](#istextwrapped)() | Gets a value indicating whether the text is wrapped. |
+| [setAutoScaleFont](../../asposecells.api/chartframe/#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setAutoText](#setautotext)(bool) | Indicates the text is auto generated. |
+| [setAutomaticSize](../../asposecells.api/chartframe/#setautomaticsize)(bool) | Indicates whether the chart frame is automatic sized. |
+| [setBackground](../../asposecells.api/chartframe/#setbackground)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setBackgroundMode](../../asposecells.api/chartframe/#setbackgroundmode)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setDeleted](#setdeleted)(bool) | Indicates whether this data label is deleted. |
+| [setDirectionType](#setdirectiontype)(int) | Sets the direction of text. See ChartTextDirectionType |
+| [setHeight](../../asposecells.api/chartframe/#setheight)(int) | :deprecated: Use ChartFrame.HeightRatioToChart property, instead. |
+| [setHeightPixel](../../asposecells.api/chartframe/#setheightpixel)(int) | Sets the height of the frame in units of pixels. |
+| [setHeightRatioToChart](../../asposecells.api/chartframe/#setheightratiotochart)(float) | Sets the height of the frame in units of the ratio of the chart area. |
+| [setInnerMode](../../asposecells.api/chartframe/#setinnermode)(bool) | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [setLinkedSource](#setlinkedsource)(str) | Sets a reference to the worksheet. |
+| [setPositionAuto](../../asposecells.api/chartframe/#setpositionauto)() | Set position of the frame to automatic |
+| [setReadingOrder](#setreadingorder)(int) | Represents text reading order. See TextDirectionType |
+| [setResizeShapeToFitText](#setresizeshapetofittext)(bool) | Sets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text within a shape is scaled in order to contain all the text inside. |
+| [setRotationAngle](#setrotationangle)(int) | Represents the text rotation angle. |
+| [setShadow](../../asposecells.api/chartframe/#setshadow)(bool) | True if the frame has a shadow. |
+| [setText](#settext)(str) | Sets the text of a frame's title. |
+| [setTextDirection](#settextdirection)(int) | :deprecated: Use ChartTextFrame.ReadingOrder property instead. |
+| [setTextHorizontalAlignment](#settexthorizontalalignment)(int) | Sets the text horizontal alignment. See TextAlignmentType |
+| [setTextVerticalAlignment](#settextverticalalignment)(int) | Sets the text vertical alignment of text. See TextAlignmentType |
+| [setTextWrapped](#settextwrapped)(bool) | Sets a value indicating whether the text is wrapped. |
+| [setWidth](../../asposecells.api/chartframe/#setwidth)(int) | :deprecated: Use ChartFrame.WidthRatioToChart property, instead. |
+| [setWidthPixel](../../asposecells.api/chartframe/#setwidthpixel)(int) | Sets the width of frame in units of Pixel. |
+| [setWidthRatioToChart](../../asposecells.api/chartframe/#setwidthratiotochart)(float) | Sets the width of frame in units of ratio of the chart area. |
+| [setX](../../asposecells.api/chartframe/#setx)(int) | :deprecated: Use ChartFrame.XRatioToChart property, instead. |
+| [setXPixel](../../asposecells.api/chartframe/#setxpixel)(int) | Sets the x coordinate of the upper left corner in units of Pixel. |
+| [setXRatioToChart](../../asposecells.api/chartframe/#setxratiotochart)(float) | Sets the x coordinate of the upper left corner in units of ratio of the chart area. |
+| [setY](../../asposecells.api/chartframe/#sety)(int) | :deprecated: Use ChartFrame.YRatioToChart property, instead. |
+| [setYPixel](../../asposecells.api/chartframe/#setypixel)(int) | Sets the y coordinate of the upper left corner in units of pixels. |
+| [setYRatioToChart](../../asposecells.api/chartframe/#setyratiotochart)(float) | Sets the y coordinate of the upper left corner in units of the ratio of the chart area. |
+
+### characters(int, int) {#characters}
 
 Returns a Characters object that represents a range of characters within the text.
+
+```python
+def characters(self, startIndex : int, length : int) -> FontSetting
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -345,6 +117,307 @@ Returns a Characters object that represents a range of characters within the tex
 
 **Returns:** Characters object.
 
-### setPositionAuto() {#setpositionauto}
+### getDirectionType() {#getdirectiontype}
 
-Set position of the frame to automatic
+Gets the direction of text. See ChartTextDirectionType
+
+```python
+def getDirectionType(self) -> int
+```
+
+**Returns:** int
+
+### getLinkedSource() {#getlinkedsource}
+
+Gets a reference to the worksheet.
+
+```python
+def getLinkedSource(self) -> str
+```
+
+**Returns:** str
+
+### getReadingOrder() {#getreadingorder}
+
+Represents text reading order. See TextDirectionType
+
+```python
+def getReadingOrder(self) -> int
+```
+
+**Returns:** int
+
+### getRotationAngle() {#getrotationangle}
+
+Represents the text rotation angle.
+
+```python
+def getRotationAngle(self) -> int
+```
+
+**Returns:** int
+
+### getText() {#gettext}
+
+Gets the text of a frame's title.
+
+```python
+def getText(self) -> str
+```
+
+**Returns:** str
+
+### getTextDirection() {#gettextdirection}
+
+:deprecated: Use ChartTextFrame.ReadingOrder property instead.
+
+```python
+def getTextDirection(self) -> int
+```
+
+**Returns:** int
+
+### getTextHorizontalAlignment() {#gettexthorizontalalignment}
+
+Gets the text horizontal alignment. See TextAlignmentType
+
+```python
+def getTextHorizontalAlignment(self) -> int
+```
+
+**Returns:** int
+
+### getTextVerticalAlignment() {#gettextverticalalignment}
+
+Gets the text vertical alignment of text. See TextAlignmentType
+
+```python
+def getTextVerticalAlignment(self) -> int
+```
+
+**Returns:** int
+
+### isAutoText() {#isautotext}
+
+Indicates the text is auto generated.
+
+```python
+def isAutoText(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutomaticRotation() {#isautomaticrotation}
+
+Indicates whether the text of the chart is automatically rotated.
+
+```python
+def isAutomaticRotation(self) -> bool
+```
+
+**Returns:** bool
+
+### isDeleted() {#isdeleted}
+
+Indicates whether this data label is deleted.
+
+```python
+def isDeleted(self) -> bool
+```
+
+**Returns:** bool
+
+### isResizeShapeToFitText() {#isresizeshapetofittext}
+
+Gets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text within a shape is scaled in order to contain all the text inside.
+
+```python
+def isResizeShapeToFitText(self) -> bool
+```
+
+**Returns:** bool
+
+### isTextWrapped() {#istextwrapped}
+
+Gets a value indicating whether the text is wrapped.
+
+```python
+def isTextWrapped(self) -> bool
+```
+
+**Returns:** bool
+
+### setAutoText(bool) {#setautotext}
+
+Indicates the text is auto generated.
+
+```python
+def setAutoText(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDeleted(bool) {#setdeleted}
+
+Indicates whether this data label is deleted.
+
+```python
+def setDeleted(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDirectionType(int) {#setdirectiontype}
+
+Sets the direction of text. See ChartTextDirectionType
+
+```python
+def setDirectionType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setLinkedSource(str) {#setlinkedsource}
+
+Sets a reference to the worksheet.
+
+```python
+def setLinkedSource(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setReadingOrder(int) {#setreadingorder}
+
+Represents text reading order. See TextDirectionType
+
+```python
+def setReadingOrder(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setResizeShapeToFitText(bool) {#setresizeshapetofittext}
+
+Sets whether a shape should be auto-fit to fully contain the text described within it. Auto-fitting is when text within a shape is scaled in order to contain all the text inside.
+
+```python
+def setResizeShapeToFitText(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRotationAngle(int) {#setrotationangle}
+
+Represents the text rotation angle.
+
+```python
+def setRotationAngle(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setText(str) {#settext}
+
+Sets the text of a frame's title.
+
+```python
+def setText(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTextDirection(int) {#settextdirection}
+
+:deprecated: Use ChartTextFrame.ReadingOrder property instead.
+
+```python
+def setTextDirection(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTextHorizontalAlignment(int) {#settexthorizontalalignment}
+
+Sets the text horizontal alignment. See TextAlignmentType
+
+```python
+def setTextHorizontalAlignment(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTextVerticalAlignment(int) {#settextverticalalignment}
+
+Sets the text vertical alignment of text. See TextAlignmentType
+
+```python
+def setTextVerticalAlignment(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTextWrapped(bool) {#settextwrapped}
+
+Sets a value indicating whether the text is wrapped.
+
+```python
+def setTextWrapped(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [ChartFrame](../chartframe/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

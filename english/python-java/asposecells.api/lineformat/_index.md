@@ -2,306 +2,375 @@
 title: "LineFormat Class"
 linktitle: "LineFormat"
 articleTitle: "LineFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all setting of the line."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LineFormat class. Represents all setting of the line."
 type: docs
-weight: 3350
-url: /python-java/asposecells.api/lineformat/
+weight: 3730
+url: "/python-java/asposecells.api/lineformat/"
+keywords: "LineFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## LineFormat class
 
 Represents all setting of the line.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [CompoundType](#compoundtype) | int | Specifies the line compound type. The value of the property is MsoLineStyle integer constant. |
-| [DashStyle](#dashstyle) | int | Specifies the line dash type. The value of the property is MsoLineDashStyle integer constant. |
-| [CapType](#captype) | int | Specifies the ending caps. The value of the property is LineCapType integer constant. |
-| [JoinType](#jointype) | int | Specifies the line join type. The value of the property is LineJoinType integer constant. |
-| [BeginArrowheadStyle](#beginarrowheadstyle) | int | Gets and sets the begin arrow type of the line. The value of the property is MsoArrowheadStyle integer constant. |
-| [BeginArrowheadWidth](#beginarrowheadwidth) | int | Gets and sets the begin arrow width type of the line. The value of the property is MsoArrowheadWidth integer constant. |
-| [BeginArrowheadLength](#beginarrowheadlength) | int | Gets and sets the begin arrow length type of the line. The value of the property is MsoArrowheadLength integer constant. |
-| [EndArrowheadStyle](#endarrowheadstyle) | int | Gets and sets the end arrow type of the line. The value of the property is MsoArrowheadStyle integer constant. |
-| [EndArrowheadWidth](#endarrowheadwidth) | int | Gets and sets the end arrow width type of the line. The value of the property is MsoArrowheadWidth integer constant. |
-| [EndArrowheadLength](#endarrowheadlength) | int | Gets and sets the end arrow length type of the line. The value of the property is MsoArrowheadLength integer constant. |
-| [Weight](#weight) | float | Gets or sets the weight of the line in unit of points. |
-| [Type](#type) | int | Gets and sets the fill type. The value of the property is FillType integer constant. NOTE: This member is now obsolete.  |
-| [FillType](#filltype) | int | Gets and sets fill type The value of the property is FillType integer constant. |
-| [Transparency](#transparency) | float | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
-| [SetType](#settype) | int | Gets the fill format set type. The value of the property is FormatSetType integer constant. NOTE: This member is now obs |
-| [GradientFill](#gradientfill) | GradientFill | Gets GradientFill object. |
-| [TextureFill](#texturefill) | TextureFill | Gets TextureFill object. |
-| [SolidFill](#solidfill) | SolidFill | Gets SolidFill object. |
-| [PatternFill](#patternfill) | PatternFill | Gets PatternFill object. |
-| [GradientColorType](#gradientcolortype) | int | Returns the gradient color type for the specified fill. The value of the property is GradientColorType integer constant. |
-| [GradientStyle](#gradientstyle) | int | Returns the gradient style for the specified fill. The value of the property is GradientStyleType integer constant. |
-| [GradientColor1](#gradientcolor1) | Color | Returns the gradient color 1 for the specified fill. |
-| [GradientColor2](#gradientcolor2) | Color | Returns the gradient color 2 for the specified fill. Only when the gradient color type is GradientColorType.TwoColors, t |
-| [GradientDegree](#gradientdegree) | float | Returns the gradient degree for the specified fill. Only applies for Excel 2007. Can only be a value from 0.0 (dark) thr |
-| [GradientVariant](#gradientvariant) | int | Returns the gradient variant for the specified fill. Only applies for Excel 2007. Can only be a value from 1 through 4,  |
-| [PresetColor](#presetcolor) | int | Returns the gradient preset color for the specified fill. The value of the property is GradientPresetType integer consta |
-| [Texture](#texture) | int | Represents the texture type for the specified fill. The value of the property is TextureType integer constant. |
-| [Pattern](#pattern) | int | Represents an area's display pattern. The value of the property is FillPattern integer constant. |
-| [PictureFormatType](#pictureformattype) | int | Gets and sets the picture format type. The value of the property is FillPictureType integer constant. |
-| [Scale](#scale) | float | Gets and sets the picture format scale. |
-| [ImageData](#imagedata) | byte[] | Gets and sets the picture image data. If the fill format is not custom texture format, returns null. |
+```python
+class LineFormat : FillFormat
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [hashCode](#hashcode) | Gets the hash code. |
-| [equals](#equals) | Determines whether this instance has the same value as another specified LineFormat object. |
-| [setOneColorGradient](#setonecolorgradient) | Sets the specified fill to a one-color gradient. Only applies for Excel 2007. |
-| [setTwoColorGradient](#settwocolorgradient) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
-| [setPresetColorGradient](#setpresetcolorgradient) | Sets the specified fill to a preset-color gradient. Only applies for Excel 2007. |
+| [equals](#equals)(Any) | Determines whether this instance has the same value as another specified LineFormat object. |
+| [getBeginArrowheadLength](#getbeginarrowheadlength)() | Gets the begin arrow length type of the line. See MsoArrowheadLength |
+| [getBeginArrowheadStyle](#getbeginarrowheadstyle)() | Gets the begin arrow type of the line. See MsoArrowheadStyle |
+| [getBeginArrowheadWidth](#getbeginarrowheadwidth)() | Gets the begin arrow width type of the line. See MsoArrowheadWidth |
+| [getCapType](#getcaptype)() | Specifies the ending caps. See LineCapType |
+| [getCompoundType](#getcompoundtype)() | Specifies the line compound type. See MsoLineStyle |
+| [getDashStyle](#getdashstyle)() | Specifies the line dash type. See MsoLineDashStyle |
+| [getEndArrowheadLength](#getendarrowheadlength)() | Gets the end arrow length type of the line. See MsoArrowheadLength |
+| [getEndArrowheadStyle](#getendarrowheadstyle)() | Gets the end arrow type of the line. See MsoArrowheadStyle |
+| [getEndArrowheadWidth](#getendarrowheadwidth)() | Gets the end arrow width type of the line. See MsoArrowheadWidth |
+| [getFillType](../../asposecells.api/fillformat/#getfilltype)() | Gets fill type See FillType |
+| [getGradientColor1](../../asposecells.api/fillformat/#getgradientcolor1)() | Returns the gradient color 1 for the specified fill. |
+| [getGradientColor2](../../asposecells.api/fillformat/#getgradientcolor2)() | Returns the gradient color 2 for the specified fill. |
+| [getGradientColorType](../../asposecells.api/fillformat/#getgradientcolortype)() | Returns the gradient color type for the specified fill. See GradientColorType |
+| [getGradientDegree](../../asposecells.api/fillformat/#getgradientdegree)() | Returns the gradient degree for the specified fill. Only applies for Excel 2007. |
+| [getGradientFill](../../asposecells.api/fillformat/#getgradientfill)() | Gets FillFormat.getGradientFill() object. |
+| [getGradientStyle](../../asposecells.api/fillformat/#getgradientstyle)() | Returns the gradient style for the specified fill. See GradientStyleType |
+| [getGradientVariant](../../asposecells.api/fillformat/#getgradientvariant)() | Returns the gradient variant for the specified fill. Only applies for Excel 2007. |
+| [getImageData](../../asposecells.api/fillformat/#getimagedata)() | Gets the picture image data. |
+| [getJoinType](#getjointype)() | Specifies the line join type. See LineJoinType |
+| [getPattern](../../asposecells.api/fillformat/#getpattern)() | Represents an area's display pattern. See FillPattern |
+| [getPatternFill](../../asposecells.api/fillformat/#getpatternfill)() | Gets FillFormat.getPatternFill() object. |
+| [getPictureFormatType](../../asposecells.api/fillformat/#getpictureformattype)() | Gets the picture format type. See FillPictureType |
+| [getPresetColor](../../asposecells.api/fillformat/#getpresetcolor)() | Returns the gradient preset color for the specified fill. See GradientPresetType |
+| [getScale](../../asposecells.api/fillformat/#getscale)() | Gets the picture format scale. |
+| [getSetType](../../asposecells.api/fillformat/#getsettype)() | :deprecated: Use FillFormat.FillType instead. |
+| [getSolidFill](../../asposecells.api/fillformat/#getsolidfill)() | Gets FillFormat.getSolidFill() object. |
+| [getTexture](../../asposecells.api/fillformat/#gettexture)() | Represents the texture type for the specified fill. See TextureType |
+| [getTextureFill](../../asposecells.api/fillformat/#gettexturefill)() | Gets FillFormat.getTextureFill() object. |
+| [getTransparency](../../asposecells.api/fillformat/#gettransparency)() | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getType](../../asposecells.api/fillformat/#gettype)() | :deprecated: Use FillFormat.FillType instead. |
+| [getWeight](#getweight)() | Gets the weight of the line in unit of points. |
+| [hashCode](#hashcode)() | Gets the hash code. |
+| [setBeginArrowheadLength](#setbeginarrowheadlength)(int) | Sets the begin arrow length type of the line. See MsoArrowheadLength |
+| [setBeginArrowheadStyle](#setbeginarrowheadstyle)(int) | Sets the begin arrow type of the line. See MsoArrowheadStyle |
+| [setBeginArrowheadWidth](#setbeginarrowheadwidth)(int) | Sets the begin arrow width type of the line. See MsoArrowheadWidth |
+| [setCapType](#setcaptype)(int) | Specifies the ending caps. See LineCapType |
+| [setCompoundType](#setcompoundtype)(int) | Specifies the line compound type. See MsoLineStyle |
+| [setDashStyle](#setdashstyle)(int) | Specifies the line dash type. See MsoLineDashStyle |
+| [setEndArrowheadLength](#setendarrowheadlength)(int) | Sets the end arrow length type of the line. See MsoArrowheadLength |
+| [setEndArrowheadStyle](#setendarrowheadstyle)(int) | Sets the end arrow type of the line. See MsoArrowheadStyle |
+| [setEndArrowheadWidth](#setendarrowheadwidth)(int) | Sets the end arrow width type of the line. See MsoArrowheadWidth |
+| [setFillType](../../asposecells.api/fillformat/#setfilltype)(int) | Sets fill type See FillType |
+| [setImageData](../../asposecells.api/fillformat/#setimagedata)(list[int]) | Sets the picture image data. |
+| [setJoinType](#setjointype)(int) | Specifies the line join type. See LineJoinType |
+| [setOneColorGradient](../../asposecells.api/fillformat/#setonecolorgradient)(Color, float, int, int) | Sets the specified fill to a one-color gradient. Only applies for Excel 2007. |
+| [setPattern](../../asposecells.api/fillformat/#setpattern)(int) | Represents an area's display pattern. See FillPattern |
+| [setPictureFormatType](../../asposecells.api/fillformat/#setpictureformattype)(int) | Sets the picture format type. See FillPictureType |
+| [setPresetColorGradient](../../asposecells.api/fillformat/#setpresetcolorgradient)(int, int, int) | Sets the specified fill to a preset-color gradient. Only applies for Excel 2007. |
+| [setScale](../../asposecells.api/fillformat/#setscale)(float) | Sets the picture format scale. |
+| [setSetType](../../asposecells.api/fillformat/#setsettype)(int) | :deprecated: Use FillFormat.FillType instead. |
+| [setTexture](../../asposecells.api/fillformat/#settexture)(int) | Represents the texture type for the specified fill. See TextureType |
+| [setTransparency](../../asposecells.api/fillformat/#settransparency)(float) | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [setTwoColorGradient](../../asposecells.api/fillformat/#settwocolorgradient)(Color, Color, int, int) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
+| [setTwoColorGradient](../../asposecells.api/fillformat/#settwocolorgradient)(Color, float, Color, float, int, int) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
+| [setType](../../asposecells.api/fillformat/#settype)(int) | :deprecated: Use FillFormat.FillType instead. |
+| [setWeight](#setweight)(float) | Sets the weight of the line in unit of points. |
 
-### LineFormat.CompoundType property {#compoundtype}
+### equals(Any) {#equals}
 
-Specifies the line compound type. The value of the property is MsoLineStyle integer constant.
+Determines whether this instance has the same value as another specified LineFormat object.
 
-**Type:** int
+```python
+def equals(self, obj : Any) -> bool
+```
 
-### LineFormat.DashStyle property {#dashstyle}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Any | The LineFormat object to compare with this instance. |
 
-Specifies the line dash type. The value of the property is MsoLineDashStyle integer constant.
+**Returns:** true if the value of the obj parameter is the same as the value of this instance; otherwise, false. If obj is null, this method returns false.
 
-**Type:** int
+### getBeginArrowheadLength() {#getbeginarrowheadlength}
 
-### LineFormat.CapType property {#captype}
+Gets the begin arrow length type of the line. See MsoArrowheadLength
 
-Specifies the ending caps. The value of the property is LineCapType integer constant.
+```python
+def getBeginArrowheadLength(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### LineFormat.JoinType property {#jointype}
+### getBeginArrowheadStyle() {#getbeginarrowheadstyle}
 
-Specifies the line join type. The value of the property is LineJoinType integer constant.
+Gets the begin arrow type of the line. See MsoArrowheadStyle
 
-**Type:** int
+```python
+def getBeginArrowheadStyle(self) -> int
+```
 
-### LineFormat.BeginArrowheadStyle property {#beginarrowheadstyle}
+**Returns:** int
 
-Gets and sets the begin arrow type of the line. The value of the property is MsoArrowheadStyle integer constant.
+### getBeginArrowheadWidth() {#getbeginarrowheadwidth}
 
-**Type:** int
+Gets the begin arrow width type of the line. See MsoArrowheadWidth
 
-### LineFormat.BeginArrowheadWidth property {#beginarrowheadwidth}
+```python
+def getBeginArrowheadWidth(self) -> int
+```
 
-Gets and sets the begin arrow width type of the line. The value of the property is MsoArrowheadWidth integer constant.
+**Returns:** int
 
-**Type:** int
+### getCapType() {#getcaptype}
 
-### LineFormat.BeginArrowheadLength property {#beginarrowheadlength}
+Specifies the ending caps. See LineCapType
 
-Gets and sets the begin arrow length type of the line. The value of the property is MsoArrowheadLength integer constant.
+```python
+def getCapType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### LineFormat.EndArrowheadStyle property {#endarrowheadstyle}
+### getCompoundType() {#getcompoundtype}
 
-Gets and sets the end arrow type of the line. The value of the property is MsoArrowheadStyle integer constant.
+Specifies the line compound type. See MsoLineStyle
 
-**Type:** int
+```python
+def getCompoundType(self) -> int
+```
 
-### LineFormat.EndArrowheadWidth property {#endarrowheadwidth}
+**Returns:** int
 
-Gets and sets the end arrow width type of the line. The value of the property is MsoArrowheadWidth integer constant.
+### getDashStyle() {#getdashstyle}
 
-**Type:** int
+Specifies the line dash type. See MsoLineDashStyle
 
-### LineFormat.EndArrowheadLength property {#endarrowheadlength}
+```python
+def getDashStyle(self) -> int
+```
 
-Gets and sets the end arrow length type of the line. The value of the property is MsoArrowheadLength integer constant.
+**Returns:** int
 
-**Type:** int
+### getEndArrowheadLength() {#getendarrowheadlength}
 
-### LineFormat.Weight property {#weight}
+Gets the end arrow length type of the line. See MsoArrowheadLength
 
-Gets or sets the weight of the line in unit of points.
+```python
+def getEndArrowheadLength(self) -> int
+```
 
-**Type:** float
+**Returns:** int
 
-### LineFormat.Type property {#type}
+### getEndArrowheadStyle() {#getendarrowheadstyle}
 
-Gets and sets the fill type. The value of the property is FillType integer constant. NOTE: This member is now obsolete. Instead, please use FillFormat.FillType property instead. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
+Gets the end arrow type of the line. See MsoArrowheadStyle
 
-**Type:** int
+```python
+def getEndArrowheadStyle(self) -> int
+```
 
-### LineFormat.FillType property {#filltype}
+**Returns:** int
 
-Gets and sets fill type The value of the property is FillType integer constant.
+### getEndArrowheadWidth() {#getendarrowheadwidth}
 
-**Type:** int
+Gets the end arrow width type of the line. See MsoArrowheadWidth
 
-### LineFormat.Transparency property {#transparency}
+```python
+def getEndArrowheadWidth(self) -> int
+```
 
-Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+**Returns:** int
 
-**Type:** float
+### getJoinType() {#getjointype}
 
-### LineFormat.SetType property {#settype}
+Specifies the line join type. See LineJoinType
 
-Gets the fill format set type. The value of the property is FormatSetType integer constant. NOTE: This member is now obsolete. Instead, please use FillFormat.FillType property instead. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getJoinType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### LineFormat.GradientFill property {#gradientfill}
+### getWeight() {#getweight}
 
-Gets GradientFill object.
+Gets the weight of the line in unit of points.
 
-**Type:** GradientFill
+```python
+def getWeight(self) -> float
+```
 
-### LineFormat.TextureFill property {#texturefill}
-
-Gets TextureFill object.
-
-**Type:** TextureFill
-
-### LineFormat.SolidFill property {#solidfill}
-
-Gets SolidFill object.
-
-**Type:** SolidFill
-
-### LineFormat.PatternFill property {#patternfill}
-
-Gets PatternFill object.
-
-**Type:** PatternFill
-
-### LineFormat.GradientColorType property {#gradientcolortype}
-
-Returns the gradient color type for the specified fill. The value of the property is GradientColorType integer constant.
-
-**Type:** int
-
-### LineFormat.GradientStyle property {#gradientstyle}
-
-Returns the gradient style for the specified fill. The value of the property is GradientStyleType integer constant.
-
-**Type:** int
-
-### LineFormat.GradientColor1 property {#gradientcolor1}
-
-Returns the gradient color 1 for the specified fill.
-
-**Type:** Color
-
-### LineFormat.GradientColor2 property {#gradientcolor2}
-
-Returns the gradient color 2 for the specified fill. Only when the gradient color type is GradientColorType.TwoColors, this property is meaningful.
-
-**Type:** Color
-
-### LineFormat.GradientDegree property {#gradientdegree}
-
-Returns the gradient degree for the specified fill. Only applies for Excel 2007. Can only be a value from 0.0 (dark) through 1.0 (light).
-
-**Type:** float
-
-### LineFormat.GradientVariant property {#gradientvariant}
-
-Returns the gradient variant for the specified fill. Only applies for Excel 2007. Can only be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2.
-
-**Type:** int
-
-### LineFormat.PresetColor property {#presetcolor}
-
-Returns the gradient preset color for the specified fill. The value of the property is GradientPresetType integer constant.
-
-**Type:** int
-
-### LineFormat.Texture property {#texture}
-
-Represents the texture type for the specified fill. The value of the property is TextureType integer constant.
-
-**Type:** int
-
-### LineFormat.Pattern property {#pattern}
-
-Represents an area's display pattern. The value of the property is FillPattern integer constant.
-
-**Type:** int
-
-### LineFormat.PictureFormatType property {#pictureformattype}
-
-Gets and sets the picture format type. The value of the property is FillPictureType integer constant.
-
-**Type:** int
-
-### LineFormat.Scale property {#scale}
-
-Gets and sets the picture format scale.
-
-**Type:** float
-
-### LineFormat.ImageData property {#imagedata}
-
-Gets and sets the picture image data. If the fill format is not custom texture format, returns null.
-
-**Type:** byte[]
+**Returns:** float
 
 ### hashCode() {#hashcode}
 
 Gets the hash code.
 
-### equals(obj) {#equals}
+```python
+def hashCode(self) -> int
+```
 
-Determines whether this instance has the same value as another specified LineFormat object.
+**Returns:** int
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | The LineFormat object to compare with this instance. |
+### setBeginArrowheadLength(int) {#setbeginarrowheadlength}
 
-**Returns:** true if the value of the obj parameter is the same as the value of this instance; otherwise, false. If obj is null, this method returns false.
+Sets the begin arrow length type of the line. See MsoArrowheadLength
 
-### setOneColorGradient(color, degree, style, variant) {#setonecolorgradient}
-
-Sets the specified fill to a one-color gradient. Only applies for Excel 2007.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| color | Color | One gradient color. |
-| degree | float | The gradient degree. Can be a value from 0.0 (dark) through 1.0 (light). |
-| style | int | A GradientStyleType value. Gradient shading style. |
-| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
-
-### setTwoColorGradient(color1, color2, style, variant) (1 of 2) {#settwocolorgradient}
-
-Sets the specified fill to a two-color gradient. Only applies for Excel 2007.
+```python
+def setBeginArrowheadLength(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| color1 | Color | One gradient color. |
-| color2 | Color | Two gradient color. |
-| style | int | A GradientStyleType value. Gradient shading style. |
-| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
+| value | int |  |
 
----
+**Returns:** None
 
-### setTwoColorGradient(color1, transparency1, color2, transparency2, style, variant) (2 of 2) {#settwocolorgradient-1}
+### setBeginArrowheadStyle(int) {#setbeginarrowheadstyle}
 
-Sets the specified fill to a two-color gradient. Only applies for Excel 2007.
+Sets the begin arrow type of the line. See MsoArrowheadStyle
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| color1 | Color | One gradient color. |
-| transparency1 | float | The degree of transparency of the color1 as a value from 0.0 (opaque) through 1.0 (clear). |
-| color2 | Color | Two gradient color. |
-| transparency2 | float | The degree of transparency of the color2 as a value from 0.0 (opaque) through 1.0 (clear). |
-| style | int | A GradientStyleType value. Gradient shading style. |
-| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
-
-### setPresetColorGradient(presetColor, style, variant) {#setpresetcolorgradient}
-
-Sets the specified fill to a preset-color gradient. Only applies for Excel 2007.
+```python
+def setBeginArrowheadStyle(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| presetColor | int | A GradientPresetType value. Preset color type |
-| style | int | A GradientStyleType value. Gradient shading style. |
-| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
+| value | int |  |
+
+**Returns:** None
+
+### setBeginArrowheadWidth(int) {#setbeginarrowheadwidth}
+
+Sets the begin arrow width type of the line. See MsoArrowheadWidth
+
+```python
+def setBeginArrowheadWidth(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCapType(int) {#setcaptype}
+
+Specifies the ending caps. See LineCapType
+
+```python
+def setCapType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCompoundType(int) {#setcompoundtype}
+
+Specifies the line compound type. See MsoLineStyle
+
+```python
+def setCompoundType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDashStyle(int) {#setdashstyle}
+
+Specifies the line dash type. See MsoLineDashStyle
+
+```python
+def setDashStyle(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setEndArrowheadLength(int) {#setendarrowheadlength}
+
+Sets the end arrow length type of the line. See MsoArrowheadLength
+
+```python
+def setEndArrowheadLength(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setEndArrowheadStyle(int) {#setendarrowheadstyle}
+
+Sets the end arrow type of the line. See MsoArrowheadStyle
+
+```python
+def setEndArrowheadStyle(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setEndArrowheadWidth(int) {#setendarrowheadwidth}
+
+Sets the end arrow width type of the line. See MsoArrowheadWidth
+
+```python
+def setEndArrowheadWidth(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setJoinType(int) {#setjointype}
+
+Specifies the line join type. See LineJoinType
+
+```python
+def setJoinType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setWeight(float) {#setweight}
+
+Sets the weight of the line in unit of points.
+
+```python
+def setWeight(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* class [FillFormat](../fillformat/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

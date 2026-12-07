@@ -2,54 +2,78 @@
 title: "FolderFontSource Class"
 linktitle: "FolderFontSource"
 articleTitle: "FolderFontSource"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the folder that contains TrueType font files."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FolderFontSource class. Represents the folder that contains TrueType font files."
 type: docs
-weight: 2420
-url: /python-java/asposecells.api/folderfontsource/
+weight: 2650
+url: "/python-java/asposecells.api/folderfontsource/"
+keywords: "FolderFontSource, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FolderFontSource class
 
 Represents the folder that contains TrueType font files.
+
+```python
+class FolderFontSource : FontSourceBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [FolderFontSource](#constructor) | Ctor. |
+| [FolderFontSource](#constructor)(str, bool) | Initializes a new instance of the FolderFontSource class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [FolderPath](#folderpath) | String | Path to fonts folder. |
-| [ScanSubFolders](#scansubfolders) | boolean | Determines whether or not to scan the subfolders. |
-| [Type](#type) | int | Returns the type of the font source. The value of the property is FontSourceType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getFolderPath](#getfolderpath)() | Path to fonts folder. |
+| [getScanSubFolders](#getscansubfolders)() | Determines whether or not to scan the subfolders. |
+| [getType](#gettype)() | Returns the type of the font source. See FontSourceType |
 
-### FolderFontSource(folderPath, scanSubfolders) {#constructor}
+### FolderFontSource(str, bool) {#constructor}
 
-Ctor.
+Initializes a new instance of the FolderFontSource class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| folderPath | String | path to fonts folder |
-| scanSubfolders | boolean | Determines whether or not to scan subfolders. |
+| value | str |  |
+| value2 | bool |  |
 
-### FolderFontSource.FolderPath property {#folderpath}
+### getFolderPath() {#getfolderpath}
 
 Path to fonts folder.
 
-**Type:** String
+```python
+def getFolderPath(self) -> str
+```
 
-### FolderFontSource.ScanSubFolders property {#scansubfolders}
+**Returns:** str
+
+### getScanSubFolders() {#getscansubfolders}
 
 Determines whether or not to scan the subfolders.
 
-**Type:** boolean
+```python
+def getScanSubFolders(self) -> bool
+```
 
-### FolderFontSource.Type property {#type}
+**Returns:** bool
 
-Returns the type of the font source. The value of the property is FontSourceType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Returns the type of the font source. See FontSourceType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [FontSourceBase](../fontsourcebase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

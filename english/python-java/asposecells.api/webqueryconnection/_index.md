@@ -2,316 +2,468 @@
 title: "WebQueryConnection Class"
 linktitle: "WebQueryConnection"
 articleTitle: "WebQueryConnection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Specifies the properties for a web query source."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebQueryConnection class. Specifies the properties for a web query source. A web query will retrieve data from HTML tables, and can also supp..."
 type: docs
-weight: 7520
-url: /python-java/asposecells.api/webqueryconnection/
+weight: 8190
+url: "/python-java/asposecells.api/webqueryconnection/"
+keywords: "WebQueryConnection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebQueryConnection class
 
 Specifies the properties for a web query source. A web query will retrieve data from HTML tables, and can also supply HTTP "Get" parameters to be processed by the web server in generating the HTML by including the parameters and parameter elements.
 
-## Properties
+```python
+class WebQueryConnection : ExternalConnection
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ClassType](#classtype) | int | The value of the property is ExternalConnectionClassType integer constant. |
-| [IsXml](#isxml) | boolean | true if the web query source is XML (versus HTML), otherwise false. |
-| [IsXl97](#isxl97) | boolean | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query  |
-| [IsXl2000](#isxl2000) | boolean | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query  |
-| [Url](#url) | String | URL to use to refresh external data. |
-| [ConnectionFile](#connectionfile) | String |  |
-| [IsTextDates](#istextdates) | boolean | Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates. |
-| [IsXmlSourceData](#isxmlsourcedata) | boolean | Flag indicating that XML source data should be imported instead of the HTML table itself. |
-| [Post](#post) | String | Returns or sets the string used with the post method of inputting data into a web server to return data from a web query |
-| [IsParsePre](#isparsepre) | boolean | Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the p |
-| [IsHtmlTables](#ishtmltables) | boolean | Flag indicating whether web queries should only work on HTML tables. |
-| [HtmlFormat](#htmlformat) | int | How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData  |
-| [IsSameSettings](#issamesettings) | boolean | Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row. |
-| [EditWebPage](#editwebpage) | String | The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" |
-| [EditPage](#editpage) | String | The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" |
-| [IsConsecutive](#isconsecutive) | boolean | Flag indicating whether consecutive delimiters should be treated as just one delimiter. |
-| [Id](#id) | int | Gets the id of the connection. |
-| [ConnectionId](#connectionid) | int | Specifies The unique identifier of this connection. |
-| [PowerQueryFormula](#powerqueryformula) | PowerQueryFormula | Gets the definition of power query formula. |
-| [Type](#type) | ConnectionDataSourceType | Gets or Sets the external connection DataSource type. |
-| [SourceType](#sourcetype) | ConnectionDataSourceType |  |
-| [SSOId](#ssoid) | String | Identifier for Single Sign On (SSO) used for authentication between an intermediate spreadsheetML server and the externa |
-| [SavePassword](#savepassword) | boolean | True if the password is to be saved as part of the connection string; otherwise, False. |
-| [SaveData](#savedata) | boolean | True if the external data fetched over the connection to populate a table is to be saved with the workbook; otherwise, f |
-| [RefreshOnLoad](#refreshonload) | boolean | True if this connection should be refreshed when opening the file; otherwise, false. |
-| [ReconnectionMethodType](#reconnectionmethodtype) | int | Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodTyp |
-| [ReconnectionMethod](#reconnectionmethod) | int | Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodTyp |
-| [OnlyUseConnectionFile](#onlyuseconnectionfile) | boolean | Indicates whether the spreadsheet application should always and only use the connection information in the external conn |
-| [OdcFile](#odcfile) | String | Specifies the full path to external connection file from which this connection was created. If a connection fails during |
-| [SourceFile](#sourcefile) | String | Used when the external data source is file-based. When a connection to such a data source fails, the spreadsheet applica |
-| [IsNew](#isnew) | boolean | True if the connection has not been refreshed for the first time; otherwise, false. This state can happen when the user  |
-| [Name](#name) | String | Specifies the name of the connection. Each connection must have a unique name. |
-| [KeepAlive](#keepalive) | boolean | True when the spreadsheet application should make efforts to keep the connection open. When false, the application shoul |
-| [RefreshInternal](#refreshinternal) | int | Specifies the number of minutes between automatic refreshes of the connection. |
-| [ConnectionDescription](#connectiondescription) | String | Specifies the user description for this connection |
-| [IsDeleted](#isdeleted) | boolean | Indicates whether the associated workbook connection has been deleted. true if the connection has been deleted; otherwis |
-| [CredentialsMethodType](#credentialsmethodtype) | int | Specifies the authentication method to be used when establishing (or re-establishing) the connection. The value of the p |
-| [Credentials](#credentials) | int | Specifies the authentication method to be used when establishing (or re-establishing) the connection. The value of the p |
-| [BackgroundRefresh](#backgroundrefresh) | boolean | Indicates whether the connection can be refreshed in the background (asynchronously). true if preferred usage of the con |
-| [Parameters](#parameters) | ConnectionParameterCollection | Gets ConnectionParameterCollection for an ODBC or web query. |
-| [Command](#command) | String |  |
-| [CommandType](#commandtype) | int | The value of the property is OLEDBCommandType integer constant. |
-| [ConnectionString](#connectionstring) | String |  |
-| [SecondCommand](#secondcommand) | String |  |
+## Methods
 
-### WebQueryConnection.ClassType property {#classtype}
+| Name | Description |
+| --- | --- |
+| [getBackgroundRefresh](../../asposecells.api/externalconnection/#getbackgroundrefresh)() | Indicates whether the connection can be refreshed in the background (asynchronously). true if preferred usage of the connection is to refresh asynchronously in the background; false if preferred usage of the connection is to refresh synchronously in the foreground. |
+| [getClassType](#getclasstype)() | Gets the type of this ExternalConnection object. See ExternalConnectionClassType |
+| [getCommand](../../asposecells.api/externalconnection/#getcommand)() | The string containing the database command to pass to the data provider API that will interact with the external source in order to retrieve data |
+| [getCommandType](../../asposecells.api/externalconnection/#getcommandtype)() | Specifies the OLE DB command type. 1. Query specifies a cube name 2. Query specifies a SQL statement 3. Query specifies a table name 4. Query specifies that default information has been given, and it is up to the provider how to interpret. 5. Query is against a web based List Data Provider. See OLEDBCommandType |
+| [getConnectionDescription](../../asposecells.api/externalconnection/#getconnectiondescription)() | Specifies the user description for this connection |
+| [getConnectionFile](#getconnectionfile)() | Gets the connection file. |
+| [getConnectionId](../../asposecells.api/externalconnection/#getconnectionid)() | :deprecated: Use ExternalConnection.Id property instead. |
+| [getConnectionString](../../asposecells.api/externalconnection/#getconnectionstring)() | The connection information string is used to make contact with an OLE DB or ODBC data source. |
+| [getCredentials](../../asposecells.api/externalconnection/#getcredentials)() | :deprecated: Use ExternalConnection.CredentialsMethodType property instead. |
+| [getCredentialsMethodType](../../asposecells.api/externalconnection/#getcredentialsmethodtype)() | Specifies the authentication method to be used when establishing (or re-establishing) the connection. See CredentialsMethodType |
+| [getEditPage](#geteditpage)() | :deprecated: Use WebQueryConnection.EditWebPage property instead. |
+| [getEditWebPage](#geteditwebpage)() | The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" and url has been redirected to reference an XML file. Then the user-facing page can be shown in the UI, and the XML data can be retrieved behind the scenes. |
+| [getHtmlFormat](#gethtmlformat)() | How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData is True. See HtmlFormatHandlingType |
+| [getId](../../asposecells.api/externalconnection/#getid)() | Gets the id of the connection. |
+| [getKeepAlive](../../asposecells.api/externalconnection/#getkeepalive)() | True when the spreadsheet application should make efforts to keep the connection open. When false, the application should close the connection after retrieving the information. |
+| [getName](../../asposecells.api/externalconnection/#getname)() | Specifies the name of the connection. Each connection must have a unique name. |
+| [getOdcFile](../../asposecells.api/externalconnection/#getodcfile)() | Specifies the full path to external connection file from which this connection was created. If a connection fails during an attempt to refresh data, and reconnectionMethod=1, then the spreadsheet application will try again using information from the external connection file instead of the connection object embedded within the workbook. |
+| [getOnlyUseConnectionFile](../../asposecells.api/externalconnection/#getonlyuseconnectionfile)() | Indicates whether the spreadsheet application should always and only use the connection information in the external connection file indicated by the odcFile attribute when the connection is refreshed. If false, then the spreadsheet application should follow the procedure indicated by the reconnectionMethod attribute |
+| [getParameters](../../asposecells.api/externalconnection/#getparameters)() | Gets ConnectionParameterCollection for an ODBC or web query. |
+| [getPost](#getpost)() | Returns or sets the string used with the post method of inputting data into a web server to return data from a web query. |
+| [getPowerQueryFormula](../../asposecells.api/externalconnection/#getpowerqueryformula)() | Gets the definition of power query formula. |
+| [getReconnectionMethod](../../asposecells.api/externalconnection/#getreconnectionmethod)() | :deprecated: Use ExternalConnection.ReconnectionMethodType property instead. |
+| [getReconnectionMethodType](../../asposecells.api/externalconnection/#getreconnectionmethodtype)() | Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodType.Required. See ReConnectionMethodType |
+| [getRefreshInternal](../../asposecells.api/externalconnection/#getrefreshinternal)() | Specifies the number of minutes between automatic refreshes of the connection. |
+| [getRefreshOnLoad](../../asposecells.api/externalconnection/#getrefreshonload)() | True if this connection should be refreshed when opening the file; otherwise, false. |
+| [getSSOId](../../asposecells.api/externalconnection/#getssoid)() | Identifier for Single Sign On (SSO) used for authentication between an intermediate spreadsheetML server and the external data source. |
+| [getSaveData](../../asposecells.api/externalconnection/#getsavedata)() | True if the external data fetched over the connection to populate a table is to be saved with the workbook; otherwise, false. |
+| [getSavePassword](../../asposecells.api/externalconnection/#getsavepassword)() | True if the password is to be saved as part of the connection string; otherwise, False. |
+| [getSecondCommand](../../asposecells.api/externalconnection/#getsecondcommand)() | Specifies a second command text string that is persisted when PivotTable server-based page fields are in use. For ODBC connections, serverCommand is usually a broader query than command (no WHERE clause is present in the former). Based on these 2 commands(Command and ServerCommand), parameter UI can be populated and parameterized queries can be constructed |
+| [getSourceFile](../../asposecells.api/externalconnection/#getsourcefile)() | Used when the external data source is file-based. When a connection to such a data source fails, the spreadsheet application attempts to connect directly to this file. May be expressed in URI or system-specific file path notation. |
+| [getSourceType](../../asposecells.api/externalconnection/#getsourcetype)() | Gets the external connection DataSource type. See ConnectionDataSourceType |
+| [getType](../../asposecells.api/externalconnection/#gettype)() | :deprecated: Use ExternalConnection.SourceType property instead. |
+| [getUrl](#geturl)() | URL to use to refresh external data. |
+| [isConsecutive](#isconsecutive)() | Flag indicating whether consecutive delimiters should be treated as just one delimiter. |
+| [isDeleted](../../asposecells.api/externalconnection/#isdeleted)() | Indicates whether the associated workbook connection has been deleted. true if the connection has been deleted; otherwise, false. |
+| [isHtmlTables](#ishtmltables)() | Flag indicating whether web queries should only work on HTML tables. |
+| [isNew](../../asposecells.api/externalconnection/#isnew)() | True if the connection has not been refreshed for the first time; otherwise, false. This state can happen when the user saves the file before a query has finished returning. |
+| [isParsePre](#isparsepre)() | Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the page into a query table. |
+| [isSameSettings](#issamesettings)() | Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row. |
+| [isTextDates](#istextdates)() | Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates. |
+| [isXl2000](#isxl2000)() | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was refreshed in a spreadsheet application newer than or equal to Microsoft Excel 2000. This is an optional attribute that can be ignored. |
+| [isXl97](#isxl97)() | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was created in Microsoft Excel 97. This is an optional attribute that can be ignored. |
+| [isXml](#isxml)() | true if the web query source is XML (versus HTML), otherwise false. |
+| [isXmlSourceData](#isxmlsourcedata)() | Flag indicating that XML source data should be imported instead of the HTML table itself. |
+| [setBackgroundRefresh](../../asposecells.api/externalconnection/#setbackgroundrefresh)(bool) | Indicates whether the connection can be refreshed in the background (asynchronously). true if preferred usage of the connection is to refresh asynchronously in the background; false if preferred usage of the connection is to refresh synchronously in the foreground. |
+| [setCommand](../../asposecells.api/externalconnection/#setcommand)(str) | The string containing the database command to pass to the data provider API that will interact with the external source in order to retrieve data |
+| [setCommandType](../../asposecells.api/externalconnection/#setcommandtype)(int) | Specifies the OLE DB command type. 1. Query specifies a cube name 2. Query specifies a SQL statement 3. Query specifies a table name 4. Query specifies that default information has been given, and it is up to the provider how to interpret. 5. Query is against a web based List Data Provider. See OLEDBCommandType |
+| [setConnectionDescription](../../asposecells.api/externalconnection/#setconnectiondescription)(str) | Specifies the user description for this connection |
+| [setConnectionString](../../asposecells.api/externalconnection/#setconnectionstring)(str) | The connection information string is used to make contact with an OLE DB or ODBC data source. |
+| [setConsecutive](#setconsecutive)(bool) | Flag indicating whether consecutive delimiters should be treated as just one delimiter. |
+| [setCredentials](../../asposecells.api/externalconnection/#setcredentials)(int) | :deprecated: Use ExternalConnection.CredentialsMethodType property instead. |
+| [setCredentialsMethodType](../../asposecells.api/externalconnection/#setcredentialsmethodtype)(int) | Specifies the authentication method to be used when establishing (or re-establishing) the connection. See CredentialsMethodType |
+| [setDeleted](../../asposecells.api/externalconnection/#setdeleted)(bool) | Indicates whether the associated workbook connection has been deleted. true if the connection has been deleted; otherwise, false. |
+| [setEditPage](#seteditpage)(str) | :deprecated: Use WebQueryConnection.EditWebPage property instead. |
+| [setEditWebPage](#seteditwebpage)(str) | The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" and url has been redirected to reference an XML file. Then the user-facing page can be shown in the UI, and the XML data can be retrieved behind the scenes. |
+| [setHtmlFormat](#sethtmlformat)(int) | How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData is True. See HtmlFormatHandlingType |
+| [setHtmlTables](#sethtmltables)(bool) | Flag indicating whether web queries should only work on HTML tables. |
+| [setKeepAlive](../../asposecells.api/externalconnection/#setkeepalive)(bool) | True when the spreadsheet application should make efforts to keep the connection open. When false, the application should close the connection after retrieving the information. |
+| [setName](../../asposecells.api/externalconnection/#setname)(str) | Specifies the name of the connection. Each connection must have a unique name. |
+| [setNew](../../asposecells.api/externalconnection/#setnew)(bool) | True if the connection has not been refreshed for the first time; otherwise, false. This state can happen when the user saves the file before a query has finished returning. |
+| [setOdcFile](../../asposecells.api/externalconnection/#setodcfile)(str) | Specifies the full path to external connection file from which this connection was created. If a connection fails during an attempt to refresh data, and reconnectionMethod=1, then the spreadsheet application will try again using information from the external connection file instead of the connection object embedded within the workbook. |
+| [setOnlyUseConnectionFile](../../asposecells.api/externalconnection/#setonlyuseconnectionfile)(bool) | Indicates whether the spreadsheet application should always and only use the connection information in the external connection file indicated by the odcFile attribute when the connection is refreshed. If false, then the spreadsheet application should follow the procedure indicated by the reconnectionMethod attribute |
+| [setParsePre](#setparsepre)(bool) | Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the page into a query table. |
+| [setPost](#setpost)(str) | Returns or sets the string used with the post method of inputting data into a web server to return data from a web query. |
+| [setReconnectionMethod](../../asposecells.api/externalconnection/#setreconnectionmethod)(int) | :deprecated: Use ExternalConnection.ReconnectionMethodType property instead. |
+| [setReconnectionMethodType](../../asposecells.api/externalconnection/#setreconnectionmethodtype)(int) | Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodType.Required. See ReConnectionMethodType |
+| [setRefreshInternal](../../asposecells.api/externalconnection/#setrefreshinternal)(int) | Specifies the number of minutes between automatic refreshes of the connection. |
+| [setRefreshOnLoad](../../asposecells.api/externalconnection/#setrefreshonload)(bool) | True if this connection should be refreshed when opening the file; otherwise, false. |
+| [setSSOId](../../asposecells.api/externalconnection/#setssoid)(str) | Identifier for Single Sign On (SSO) used for authentication between an intermediate spreadsheetML server and the external data source. |
+| [setSameSettings](#setsamesettings)(bool) | Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row. |
+| [setSaveData](../../asposecells.api/externalconnection/#setsavedata)(bool) | True if the external data fetched over the connection to populate a table is to be saved with the workbook; otherwise, false. |
+| [setSavePassword](../../asposecells.api/externalconnection/#setsavepassword)(bool) | True if the password is to be saved as part of the connection string; otherwise, False. |
+| [setSecondCommand](../../asposecells.api/externalconnection/#setsecondcommand)(str) | Specifies a second command text string that is persisted when PivotTable server-based page fields are in use. For ODBC connections, serverCommand is usually a broader query than command (no WHERE clause is present in the former). Based on these 2 commands(Command and ServerCommand), parameter UI can be populated and parameterized queries can be constructed |
+| [setSourceFile](../../asposecells.api/externalconnection/#setsourcefile)(str) | Used when the external data source is file-based. When a connection to such a data source fails, the spreadsheet application attempts to connect directly to this file. May be expressed in URI or system-specific file path notation. |
+| [setSourceType](../../asposecells.api/externalconnection/#setsourcetype)(int) | Sets the external connection DataSource type. See ConnectionDataSourceType |
+| [setTextDates](#settextdates)(bool) | Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates. |
+| [setType](../../asposecells.api/externalconnection/#settype)(int) | :deprecated: Use ExternalConnection.SourceType property instead. |
+| [setUrl](#seturl)(str) | URL to use to refresh external data. |
+| [setXl2000](#setxl2000)(bool) | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was refreshed in a spreadsheet application newer than or equal to Microsoft Excel 2000. This is an optional attribute that can be ignored. |
+| [setXl97](#setxl97)(bool) | This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was created in Microsoft Excel 97. This is an optional attribute that can be ignored. |
+| [setXml](#setxml)(bool) | true if the web query source is XML (versus HTML), otherwise false. |
+| [setXmlSourceData](#setxmlsourcedata)(bool) | Flag indicating that XML source data should be imported instead of the HTML table itself. |
 
-The value of the property is ExternalConnectionClassType integer constant.
+### getClassType() {#getclasstype}
 
-**Type:** int
+Gets the type of this ExternalConnection object. See ExternalConnectionClassType
 
-### WebQueryConnection.IsXml property {#isxml}
+```python
+def getClassType(self) -> int
+```
 
-true if the web query source is XML (versus HTML), otherwise false.
+**Returns:** int
 
-**Type:** boolean
+### getConnectionFile() {#getconnectionfile}
 
-### WebQueryConnection.IsXl97 property {#isxl97}
+Gets the connection file.
 
-This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was created in Microsoft Excel 97. This is an optional attribute that can be ignored.
+```python
+def getConnectionFile(self) -> str
+```
 
-**Type:** boolean
+**Returns:** str
 
-### WebQueryConnection.IsXl2000 property {#isxl2000}
+### getEditPage() {#geteditpage}
 
-This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was refreshed in a spreadsheet application newer than or equal to Microsoft Excel 2000. This is an optional attribute that can be ignored.
+:deprecated: Use WebQueryConnection.EditWebPage property instead.
 
-**Type:** boolean
+```python
+def getEditPage(self) -> str
+```
 
-### WebQueryConnection.Url property {#url}
+**Returns:** str
 
-URL to use to refresh external data.
-
-**Type:** String
-
-### WebQueryConnection.ConnectionFile property {#connectionfile}
-
-**Type:** String
-
-### WebQueryConnection.IsTextDates property {#istextdates}
-
-Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates.
-
-**Type:** boolean
-
-### WebQueryConnection.IsXmlSourceData property {#isxmlsourcedata}
-
-Flag indicating that XML source data should be imported instead of the HTML table itself.
-
-**Type:** boolean
-
-### WebQueryConnection.Post property {#post}
-
-Returns or sets the string used with the post method of inputting data into a web server to return data from a web query.
-
-**Type:** String
-
-### WebQueryConnection.IsParsePre property {#isparsepre}
-
-Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the page into a query table.
-
-**Type:** boolean
-
-### WebQueryConnection.IsHtmlTables property {#ishtmltables}
-
-Flag indicating whether web queries should only work on HTML tables.
-
-**Type:** boolean
-
-### WebQueryConnection.HtmlFormat property {#htmlformat}
-
-How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData is True. The value of the property is HtmlFormatHandlingType integer constant.
-
-**Type:** int
-
-### WebQueryConnection.IsSameSettings property {#issamesettings}
-
-Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row.
-
-**Type:** boolean
-
-### WebQueryConnection.EditWebPage property {#editwebpage}
+### getEditWebPage() {#geteditwebpage}
 
 The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" and url has been redirected to reference an XML file. Then the user-facing page can be shown in the UI, and the XML data can be retrieved behind the scenes.
 
-**Type:** String
+```python
+def getEditWebPage(self) -> str
+```
 
-### WebQueryConnection.EditPage property {#editpage}
+**Returns:** str
 
-The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" and url has been redirected to reference an XML file. Then the user-facing page can be shown in the UI, and the XML data can be retrieved behind the scenes. NOTE: This property is now obsolete. Instead, please use WebQueryConnection.EditWebPage property. This property will be removed 12 months later since October 2017. Aspose apologizes for any inconvenience you may have experienced.
+### getHtmlFormat() {#gethtmlformat}
 
-**Type:** String
+How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData is True. See HtmlFormatHandlingType
 
-### WebQueryConnection.IsConsecutive property {#isconsecutive}
+```python
+def getHtmlFormat(self) -> int
+```
+
+**Returns:** int
+
+### getPost() {#getpost}
+
+Returns or sets the string used with the post method of inputting data into a web server to return data from a web query.
+
+```python
+def getPost(self) -> str
+```
+
+**Returns:** str
+
+### getUrl() {#geturl}
+
+URL to use to refresh external data.
+
+```python
+def getUrl(self) -> str
+```
+
+**Returns:** str
+
+### isConsecutive() {#isconsecutive}
 
 Flag indicating whether consecutive delimiters should be treated as just one delimiter.
 
-**Type:** boolean
+```python
+def isConsecutive(self) -> bool
+```
 
-### WebQueryConnection.Id property {#id}
+**Returns:** bool
 
-Gets the id of the connection.
+### isHtmlTables() {#ishtmltables}
 
-**Type:** int
+Flag indicating whether web queries should only work on HTML tables.
 
-### WebQueryConnection.ConnectionId property {#connectionid}
+```python
+def isHtmlTables(self) -> bool
+```
 
-Specifies The unique identifier of this connection.
+**Returns:** bool
 
-**Type:** int
+### isParsePre() {#isparsepre}
 
-### WebQueryConnection.PowerQueryFormula property {#powerqueryformula}
+Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the page into a query table.
 
-Gets the definition of power query formula.
+```python
+def isParsePre(self) -> bool
+```
 
-**Type:** PowerQueryFormula
+**Returns:** bool
 
-### WebQueryConnection.Type property {#type}
+### isSameSettings() {#issamesettings}
 
-Gets or Sets the external connection DataSource type.
+Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row.
 
-**Type:** ConnectionDataSourceType
+```python
+def isSameSettings(self) -> bool
+```
 
-### WebQueryConnection.SourceType property {#sourcetype}
+**Returns:** bool
 
-**Type:** ConnectionDataSourceType
+### isTextDates() {#istextdates}
 
-### WebQueryConnection.SSOId property {#ssoid}
+Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates.
 
-Identifier for Single Sign On (SSO) used for authentication between an intermediate spreadsheetML server and the external data source.
+```python
+def isTextDates(self) -> bool
+```
 
-**Type:** String
+**Returns:** bool
 
-### WebQueryConnection.SavePassword property {#savepassword}
+### isXl2000() {#isxl2000}
 
-True if the password is to be saved as part of the connection string; otherwise, False.
+This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was refreshed in a spreadsheet application newer than or equal to Microsoft Excel 2000. This is an optional attribute that can be ignored.
 
-**Type:** boolean
+```python
+def isXl2000(self) -> bool
+```
 
-### WebQueryConnection.SaveData property {#savedata}
+**Returns:** bool
 
-True if the external data fetched over the connection to populate a table is to be saved with the workbook; otherwise, false.
+### isXl97() {#isxl97}
 
-**Type:** boolean
+This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was created in Microsoft Excel 97. This is an optional attribute that can be ignored.
 
-### WebQueryConnection.RefreshOnLoad property {#refreshonload}
+```python
+def isXl97(self) -> bool
+```
 
-True if this connection should be refreshed when opening the file; otherwise, false.
+**Returns:** bool
 
-**Type:** boolean
+### isXml() {#isxml}
 
-### WebQueryConnection.ReconnectionMethodType property {#reconnectionmethodtype}
+true if the web query source is XML (versus HTML), otherwise false.
 
-Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodType.Required. The value of the property is ReConnectionMethodType integer constant.
+```python
+def isXml(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
 
-### WebQueryConnection.ReconnectionMethod property {#reconnectionmethod}
+### isXmlSourceData() {#isxmlsourcedata}
 
-Specifies what the spreadsheet application should do when a connection fails. The default value is ReConnectionMethodType.Required. The value of the property is ReConnectionMethodType integer constant. NOTE: This property is now obsolete. Instead, please use ExternalConnection.ReconnectionMethodType property. This property will be removed 12 months later since October 2017. Aspose apologizes for any inconvenience you may have experienced.
+Flag indicating that XML source data should be imported instead of the HTML table itself.
 
-**Type:** int
+```python
+def isXmlSourceData(self) -> bool
+```
 
-### WebQueryConnection.OnlyUseConnectionFile property {#onlyuseconnectionfile}
+**Returns:** bool
 
-Indicates whether the spreadsheet application should always and only use the connection information in the external connection file indicated by the odcFile attribute when the connection is refreshed. If false, then the spreadsheet application should follow the procedure indicated by the reconnectionMethod attribute
+### setConsecutive(bool) {#setconsecutive}
 
-**Type:** boolean
+Flag indicating whether consecutive delimiters should be treated as just one delimiter.
 
-### WebQueryConnection.OdcFile property {#odcfile}
+```python
+def setConsecutive(self, value : bool) -> None
+```
 
-Specifies the full path to external connection file from which this connection was created. If a connection fails during an attempt to refresh data, and reconnectionMethod=1, then the spreadsheet application will try again using information from the external connection file instead of the connection object embedded within the workbook.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** String
+**Returns:** None
 
-### WebQueryConnection.SourceFile property {#sourcefile}
+### setEditPage(str) {#seteditpage}
 
-Used when the external data source is file-based. When a connection to such a data source fails, the spreadsheet application attempts to connect directly to this file. May be expressed in URI or system-specific file path notation.
+:deprecated: Use WebQueryConnection.EditWebPage property instead.
 
-**Type:** String
+```python
+def setEditPage(self, value : str) -> None
+```
 
-### WebQueryConnection.IsNew property {#isnew}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-True if the connection has not been refreshed for the first time; otherwise, false. This state can happen when the user saves the file before a query has finished returning.
+**Returns:** None
 
-**Type:** boolean
+### setEditWebPage(str) {#seteditwebpage}
 
-### WebQueryConnection.Name property {#name}
+The URL of the user-facing web page showing the web query data. This URL is persisted in the case that sourceData="true" and url has been redirected to reference an XML file. Then the user-facing page can be shown in the UI, and the XML data can be retrieved behind the scenes.
 
-Specifies the name of the connection. Each connection must have a unique name.
+```python
+def setEditWebPage(self, value : str) -> None
+```
 
-**Type:** String
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-### WebQueryConnection.KeepAlive property {#keepalive}
+**Returns:** None
 
-True when the spreadsheet application should make efforts to keep the connection open. When false, the application should close the connection after retrieving the information.
+### setHtmlFormat(int) {#sethtmlformat}
 
-**Type:** boolean
+How to handle formatting from the HTML source when bringing web query data into the worksheet. Relevant when sourceData is True. See HtmlFormatHandlingType
 
-### WebQueryConnection.RefreshInternal property {#refreshinternal}
+```python
+def setHtmlFormat(self, value : int) -> None
+```
 
-Specifies the number of minutes between automatic refreshes of the connection.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### WebQueryConnection.ConnectionDescription property {#connectiondescription}
+### setHtmlTables(bool) {#sethtmltables}
 
-Specifies the user description for this connection
+Flag indicating whether web queries should only work on HTML tables.
 
-**Type:** String
+```python
+def setHtmlTables(self, value : bool) -> None
+```
 
-### WebQueryConnection.IsDeleted property {#isdeleted}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether the associated workbook connection has been deleted. true if the connection has been deleted; otherwise, false.
+**Returns:** None
 
-**Type:** boolean
+### setParsePre(bool) {#setparsepre}
 
-### WebQueryConnection.CredentialsMethodType property {#credentialsmethodtype}
+Flag indicating whether data contained within HTML PRE tags in the web page is parsed into columns when you import the page into a query table.
 
-Specifies the authentication method to be used when establishing (or re-establishing) the connection. The value of the property is CredentialsMethodType integer constant.
+```python
+def setParsePre(self, value : bool) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### WebQueryConnection.Credentials property {#credentials}
+**Returns:** None
 
-Specifies the authentication method to be used when establishing (or re-establishing) the connection. The value of the property is CredentialsMethodType integer constant. NOTE: This property is now obsolete. Instead, please use ExternalConnection.CredentialsMethodType property. This property will be removed 12 months later since October 2017. Aspose apologizes for any inconvenience you may have experienced.
+### setPost(str) {#setpost}
 
-**Type:** int
+Returns or sets the string used with the post method of inputting data into a web server to return data from a web query.
 
-### WebQueryConnection.BackgroundRefresh property {#backgroundrefresh}
+```python
+def setPost(self, value : str) -> None
+```
 
-Indicates whether the connection can be refreshed in the background (asynchronously). true if preferred usage of the connection is to refresh asynchronously in the background; false if preferred usage of the connection is to refresh synchronously in the foreground.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** boolean
+**Returns:** None
 
-### WebQueryConnection.Parameters property {#parameters}
+### setSameSettings(bool) {#setsamesettings}
 
-Gets ConnectionParameterCollection for an ODBC or web query.
+Flag indicating whether to parse all tables inside a PRE block with the same width settings as the first row.
 
-**Type:** ConnectionParameterCollection
+```python
+def setSameSettings(self, value : bool) -> None
+```
 
-### WebQueryConnection.Command property {#command}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** String
+**Returns:** None
 
-### WebQueryConnection.CommandType property {#commandtype}
+### setTextDates(bool) {#settextdates}
 
-The value of the property is OLEDBCommandType integer constant.
+Flag indicating whether dates should be imported into cells in the worksheet as text rather than dates.
 
-**Type:** int
+```python
+def setTextDates(self, value : bool) -> None
+```
 
-### WebQueryConnection.ConnectionString property {#connectionstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** String
+**Returns:** None
 
-### WebQueryConnection.SecondCommand property {#secondcommand}
+### setUrl(str) {#seturl}
 
-**Type:** String
+URL to use to refresh external data.
+
+```python
+def setUrl(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setXl2000(bool) {#setxl2000}
+
+This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was refreshed in a spreadsheet application newer than or equal to Microsoft Excel 2000. This is an optional attribute that can be ignored.
+
+```python
+def setXl2000(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setXl97(bool) {#setxl97}
+
+This flag exists for backward compatibility with older existing spreadsheet files, and is set to true if this web query was created in Microsoft Excel 97. This is an optional attribute that can be ignored.
+
+```python
+def setXl97(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setXml(bool) {#setxml}
+
+true if the web query source is XML (versus HTML), otherwise false.
+
+```python
+def setXml(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setXmlSourceData(bool) {#setxmlsourcedata}
+
+Flag indicating that XML source data should be imported instead of the HTML table itself.
+
+```python
+def setXmlSourceData(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [ExternalConnection](../externalconnection/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

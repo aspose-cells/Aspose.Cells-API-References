@@ -2,46 +2,133 @@
 title: "GlowEffect Class"
 linktitle: "GlowEffect"
 articleTitle: "GlowEffect"
-second_title: "Aspose.Cells for Python via Java"
-description: "This class specifies a glow effect, in which a color blurred outline is added outside the edges of the object."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.GlowEffect class. This class specifies a glow effect, in which a color blurred outline is added outside the edges of the object."
 type: docs
-weight: 2660
-url: /python-java/asposecells.api/gloweffect/
+weight: 2890
+url: "/python-java/asposecells.api/gloweffect/"
+keywords: "GlowEffect, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## GlowEffect class
 
 This class specifies a glow effect, in which a color blurred outline is added outside the edges of the object.
 
-## Properties
+```python
+class GlowEffect
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Color](#color) | CellsColor | Gets the color of the glow effect. |
-| [Radius](#radius) | float | Gets and sets the radius of the glow, in unit of points. NOTE: This member is now obsolete. Instead, please use GlowEffe |
-| [Size](#size) | float | Gets and sets the radius of the glow, in unit of points. |
-| [Transparency](#transparency) | float | Gets and sets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear). |
+## Methods
 
-### GlowEffect.Color property {#color}
+| Name | Description |
+| --- | --- |
+| [getColor](#getcolor)() | Gets the color of the glow effect. |
+| [getRadius](#getradius)() | :deprecated: Use GlowEffect.Size property instead. |
+| [getSize](#getsize)() | Gets the radius of the glow, in unit of points. |
+| [getTransparency](#gettransparency)() | Gets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear). |
+| [setColor](#setcolor)(CellsColor) | Gets the color of the glow effect. |
+| [setRadius](#setradius)(float) | :deprecated: Use GlowEffect.Size property instead. |
+| [setSize](#setsize)(float) | Sets the radius of the glow, in unit of points. |
+| [setTransparency](#settransparency)(float) | Sets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear). |
+
+### getColor() {#getcolor}
 
 Gets the color of the glow effect.
 
-**Type:** CellsColor
+```python
+def getColor(self) -> CellsColor
+```
 
-### GlowEffect.Radius property {#radius}
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
-Gets and sets the radius of the glow, in unit of points. NOTE: This member is now obsolete. Instead, please use GlowEffect.Size property. This property will be removed 6 months later since September 2016. Aspose apologizes for any inconvenience you may have experienced.
+### getRadius() {#getradius}
 
-**Type:** float
+:deprecated: Use GlowEffect.Size property instead.
 
-### GlowEffect.Size property {#size}
+```python
+def getRadius(self) -> float
+```
 
-Gets and sets the radius of the glow, in unit of points.
+**Returns:** float
 
-**Type:** float
+### getSize() {#getsize}
 
-### GlowEffect.Transparency property {#transparency}
+Gets the radius of the glow, in unit of points.
 
-Gets and sets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear).
+```python
+def getSize(self) -> float
+```
 
-**Type:** float
+**Returns:** float
+
+### getTransparency() {#gettransparency}
+
+Gets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear).
+
+```python
+def getTransparency(self) -> float
+```
+
+**Returns:** float
+
+### setColor(CellsColor) {#setcolor}
+
+Gets the color of the glow effect.
+
+```python
+def setColor(self, value : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellsColor |  |
+
+**Returns:** None
+
+### setRadius(float) {#setradius}
+
+:deprecated: Use GlowEffect.Size property instead.
+
+```python
+def setRadius(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSize(float) {#setsize}
+
+Sets the radius of the glow, in unit of points.
+
+```python
+def setSize(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTransparency(float) {#settransparency}
+
+Sets the degree of transparency of the glow effect. Range from 0.0 (opaque) to 1.0 (clear).
+
+```python
+def setTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

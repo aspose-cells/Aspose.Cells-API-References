@@ -2,51 +2,83 @@
 title: "ConditionalFormattingCollection Class"
 linktitle: "ConditionalFormattingCollection"
 articleTitle: "ConditionalFormattingCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of FormatCondition objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ConditionalFormattingCollection class. Encapsulates a collection of FormatCondition objects."
 type: docs
-weight: 1090
-url: /python-java/asposecells.api/conditionalformattingcollection/
+weight: 1150
+url: "/python-java/asposecells.api/conditionalformattingcollection/"
+keywords: "ConditionalFormattingCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ConditionalFormattingCollection class
 
-Encapsulates a collection of FormatCondition objects.
+Encapsulates a collection of [FormatCondition](../formatcondition/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | FormatConditionCollection | Gets the FormatConditions element at the specified index. |
+```python
+class ConditionalFormattingCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [removeArea](#removearea) | Remove all conditional formatting in the range. |
-| [copy](#copy) | Copies conditional formatting. |
-| [add](#add) | Adds a FormatConditions to the collection. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)() | Adds a FormatConditions to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [copy](#copy)(ConditionalFormattingCollection) | Copies conditional formatting. |
+| [get](#get)(int) | Gets the FormatConditions element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeArea](#removearea)(int, int, int, int) | Remove all conditional formatting in the range. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ConditionalFormattingCollection.Count property {#count}
+### add() {#add}
 
-**Type:** int
+Adds a FormatConditions to the collection.
 
-### ConditionalFormattingCollection.Item (int) property {#itemint}
+```python
+def add(self) -> int
+```
+
+**Returns:** int
+
+### copy(ConditionalFormattingCollection) {#copy}
+
+Copies conditional formatting.
+
+```python
+def copy(self, cfs : ConditionalFormattingCollection) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cfs | ConditionalFormattingCollection | The conditional formatting |
+
+**Returns:** None
+
+### get(int) {#get}
 
 Gets the FormatConditions element at the specified index.
 
-**Type:** FormatConditionCollection
+```python
+def get(self, index : int) -> FormatConditionCollection
+```
 
-### removeArea(startRow, startColumn, totalRows, totalColumns) {#removearea}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** [FormatConditionCollection](../../../asposecells.api/formatconditioncollection/)
+
+### removeArea(int, int, int, int) {#removearea}
 
 Remove all conditional formatting in the range.
+
+```python
+def removeArea(self, startRow : int, startColumn : int, totalRows : int, totalColumns : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -55,40 +87,11 @@ Remove all conditional formatting in the range.
 | totalRows | int | The number of rows of the range. |
 | totalColumns | int | The number of columns of the range. |
 
-### copy(cfs) {#copy}
+**Returns:** None
 
-Copies conditional formatting.
+### See Also
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cfs | ConditionalFormattingCollection | The conditional formatting |
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### add() (1 of 2) {#add}
-
-Adds a FormatConditions to the collection.
-
-**Returns:** FormatConditions object index.
-
----
-
-### add(value) (2 of 2) {#add-1}
-
-Reserved for internal use.
-
-### clear() {#clear}
-
-### removeAt(index) {#removeat}
-
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

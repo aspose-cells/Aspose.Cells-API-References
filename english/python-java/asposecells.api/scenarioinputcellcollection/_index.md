@@ -2,76 +2,69 @@
 title: "ScenarioInputCellCollection Class"
 linktitle: "ScenarioInputCellCollection"
 articleTitle: "ScenarioInputCellCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of the scenario's input cells."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ScenarioInputCellCollection class. Represents the list of the scenario's input cells."
 type: docs
-weight: 5690
-url: /python-java/asposecells.api/scenarioinputcellcollection/
+weight: 6240
+url: "/python-java/asposecells.api/scenarioinputcellcollection/"
+keywords: "ScenarioInputCellCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ScenarioInputCellCollection class
 
 Represents the list of the scenario's input cells.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ScenarioInputCell | Gets ScenarioInputCell by index in the list. |
+```python
+class ScenarioInputCellCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds an input cell. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, str) | Adds an input cell. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets ScenarioInputCell by index in the list. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ScenarioInputCellCollection.Count property {#count}
-
-**Type:** int
-
-### ScenarioInputCellCollection.Item (int) property {#itemint}
-
-Gets ScenarioInputCell by index in the list.
-
-**Type:** ScenarioInputCell
-
-### add(row, column, value) (1 of 2) {#add}
+### add(int, int, str) {#add}
 
 Adds an input cell.
+
+```python
+def add(self, row : int, column : int, value : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The row index of input cell. |
 | column | int | The column index of input cell. |
-| value | String | The value of input cell. |
+| value | str | The value of input cell. |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets ScenarioInputCell by index in the list.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> ScenarioInputCell
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The specific index in the list |
 
-### iterator() {#iterator}
+**Returns:** The ScenarioInputCell object
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

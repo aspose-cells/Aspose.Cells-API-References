@@ -2,24 +2,34 @@
 title: "ColorDepth Enum"
 linktitle: "ColorDepth"
 articleTitle: "ColorDepth"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ColorDepth enum. Enumerates Bit Depth Type for tiff image."
 type: docs
-weight: 950
-url: /python-java/asposecells.api/colordepth/
+weight: 1010
+url: "/python-java/asposecells.api/colordepth/"
+product_version: "26.11"
 ---
-
 ## ColorDepth enumeration
 
-Utility class containing constants. Enumerates Bit Depth Type for tiff image.
+Enumerates Bit Depth Type for tiff image.
 
-## Values
+```python
+enum ColorDepth
+```
 
-| Name | Description |
-| --- | --- |
-| DEFAULT | Default value, not set value. |
-| FORMAT_1_BPP | 1 bit per pixel |
-| FORMAT_4_BPP | 4 bits per pixel |
-| FORMAT_8_BPP | 8 bits per pixel |
-| FORMAT_24_BPP | 24 bits per pixel |
-| FORMAT_32_BPP | 32 bits per pixel |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DEFAULT |  | Default value, not set value. |
+| FORMAT_1_BPP |  | 1 bit per pixel |
+| FORMAT_4_BPP |  | 4 bits per pixel |
+| FORMAT_8_BPP |  | 8 bits per pixel |
+| FORMAT_24_BPP |  | 24 bits per pixel |
+| FORMAT_32_BPP |  | 32 bits per pixel |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

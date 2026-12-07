@@ -2,113 +2,156 @@
 title: "ExternalLinkCollection Class"
 linktitle: "ExternalLinkCollection"
 articleTitle: "ExternalLinkCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents external links collection in a workbook."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ExternalLinkCollection class. Represents external links collection in a workbook."
 type: docs
-weight: 2210
-url: /python-java/asposecells.api/externallinkcollection/
+weight: 2440
+url: "/python-java/asposecells.api/externallinkcollection/"
+keywords: "ExternalLinkCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ExternalLinkCollection class
 
 Represents external links collection in a workbook.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int | Gets the number of elements actually contained in the collection. |
-| [Item (int)](#itemint) | ExternalLink | Gets the ExternalLink element at the specified index. |
+```python
+class ExternalLinkCollection
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds an external link. |
-| [clear](#clear) | Removes all external links.
+| [add](#add)(str, list[str]) | Adds an external link. |
+| [add](#add_1)(int, str, list[str]) | Add an external link . |
+| [clear](#clear)() | Removes all external links. |
+| [clear](#clear_1)(bool) | Removes all external links. |
+| [get](#get)(int) | Gets the ExternalLink element at the specified index. |
+| [getCount](#getcount)() | Gets the number of elements actually contained in the collection. |
+| [iterator](#iterator)() | Get an enumerator that iterates through this collection. |
+| [removeAt](#removeat)(int) | Removes the specified external link from the workbook. |
+| [removeAt](#removeat_1)(int, bool) | Removes the specified external link from the workbook. |
 
-When removing external links, all formulas that reference to them will be removed too becau |
-| [removeAt](#removeat) | Removes the specified external link from the workbook.
-
-When removing the external link, all formulas that reference to  |
-| [iterator](#iterator) | Get an enumerator that iterates through this collection. |
-
-### ExternalLinkCollection.Count property {#count}
-
-Gets the number of elements actually contained in the collection.
-
-**Type:** int
-
-### ExternalLinkCollection.Item (int) property {#itemint}
-
-Gets the ExternalLink element at the specified index.
-
-**Type:** ExternalLink
-
-### add(fileName, sheetNames) (1 of 2) {#add}
+### add(str, list[str]) {#add}
 
 Adds an external link.
 
+```python
+def add(self, fileName : str, sheetNames : list[str]) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | String | The external file name. |
-| sheetNames | String[] | All sheet names of the external file. |
+| fileName | str | The external file name. |
+| sheetNames | list[str] | All sheet names of the external file. |
 
 **Returns:** The position of the external name in this list.
 
----
-
-### add(directoryType, fileName, sheetNames) (2 of 2) {#add-1}
+### add(int, str, list[str]) {#add_1}
 
 Add an external link .
 
+```python
+def add(self, directoryType : int, fileName : str, sheetNames : list[str]) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| directoryType | int | A DirectoryType value. The directory type of the file name. |
-| fileName | String | the file name. |
-| sheetNames | String[] | All sheet names of the external file. |
+| directoryType | int | DirectoryType. The directory type of the file name. |
+| fileName | str | the file name. |
+| sheetNames | list[str] | All sheet names of the external file. |
 
 **Returns:** The position of the external name in this list.
 
-### clear() (1 of 2) {#clear}
+### clear() {#clear}
 
 Removes all external links.
 
-When removing external links, all formulas that reference to them will be removed too because the references become invalid.
+```python
+def clear(self) -> None
+```
 
----
+**Returns:** None
 
-### clear(updateReferencesAsLocal) (2 of 2) {#clear-1}
+### clear(bool) {#clear_1}
 
 Removes all external links.
 
-If references are required to be updated, those references of external links in formulas will be changed to current workbook when it is possible. For example, one cell's original formula is "='externalsource.xlam'!customfunction()", after removing external links, the formula will become "=customfunction()"; When the original formula is "='[externalsource.xlam]Sheet1'!$A$1", according to whether there is one sheet with name "Sheet1" in current workbook: if true, the formula will become "=Sheet1!$A$1"; if false, the formula will become "=#REF!$A$1". If references are not required to be updated, all formulas with references to external links will be removed too because those references become invalid.
+```python
+def clear(self, updateReferencesAsLocal : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| updateReferencesAsLocal | boolean | Whether update all references of external links in formulas to references of current workbook itself. |
+| updateReferencesAsLocal | bool |  |
 
-### removeAt(index) (1 of 2) {#removeat}
+**Returns:** None
 
-Removes the specified external link from the workbook.
+### get(int) {#get}
 
-When removing the external link, all formulas that reference to it will be removed too because the references become invalid.
+Gets the ExternalLink element at the specified index.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | the index of the external link to be removed. |
-
----
-
-### removeAt(index, updateReferencesAsLocal) (2 of 2) {#removeat-1}
-
-Removes the specified external link from the workbook.
+```python
+def get(self, index : int) -> ExternalLink
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | the index of the external link to be removed. |
-| updateReferencesAsLocal | boolean | Whether update all references of given external link to reference of current workbook itself. Check clear(boolean) to get more details about this parameter. |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### getCount() {#getcount}
+
+Gets the number of elements actually contained in the collection.
+
+```python
+def getCount(self) -> int
+```
+
+**Returns:** int
 
 ### iterator() {#iterator}
 
 Get an enumerator that iterates through this collection.
+
+```python
+def iterator(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### removeAt(int) {#removeat}
+
+Removes the specified external link from the workbook.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | the index of the external link to be removed. |
+
+**Returns:** None
+
+### removeAt(int, bool) {#removeat_1}
+
+Removes the specified external link from the workbook.
+
+```python
+def removeAt(self, index : int, updateReferencesAsLocal : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | the index of the external link to be removed. |
+| updateReferencesAsLocal | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

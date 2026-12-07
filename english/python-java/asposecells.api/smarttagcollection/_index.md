@@ -2,91 +2,90 @@
 title: "SmartTagCollection Class"
 linktitle: "SmartTagCollection"
 articleTitle: "SmartTagCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all smart tags in the cell."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SmartTagCollection class. Represents all smart tags in the cell."
 type: docs
-weight: 6180
-url: /python-java/asposecells.api/smarttagcollection/
+weight: 6770
+url: "/python-java/asposecells.api/smarttagcollection/"
+keywords: "SmartTagCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SmartTagCollection class
 
 Represents all smart tags in the cell.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Row](#row) | int | Gets the row of the cell smart tags. |
-| [Column](#column) | int | Gets the column of the cell smart tags. |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | SmartTag | Gets a SmartTag object at the specific index |
+```python
+class SmartTagCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a smart tag. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, str) | Adds a smart tag. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets a SmartTag object at the specific index |
+| [getColumn](#getcolumn)() | Gets the column of the cell smart tags. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getRow](#getrow)() | Gets the row of the cell smart tags. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### SmartTagCollection.Row property {#row}
-
-Gets the row of the cell smart tags.
-
-**Type:** int
-
-### SmartTagCollection.Column property {#column}
-
-Gets the column of the cell smart tags.
-
-**Type:** int
-
-### SmartTagCollection.Count property {#count}
-
-**Type:** int
-
-### SmartTagCollection.Item (int) property {#itemint}
-
-Gets a SmartTag object at the specific index
-
-**Type:** SmartTag
-
-### add(uri, name) (1 of 2) {#add}
+### add(str, str) {#add}
 
 Adds a smart tag.
 
+```python
+def add(self, uri : str, name : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uri | String | Specifies the namespace URI of the smart tag |
-| name | String | Specifies the name of the smart tag. |
+| uri | str | Specifies the namespace URI of the smart tag |
+| name | str | Specifies the name of the smart tag. |
 
 **Returns:** The index of smart tag in the list.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets a SmartTag object at the specific index
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> SmartTag
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### removeAt(index) {#removeat}
+**Returns:** returns a SmartTag object.
 
-### iterator() {#iterator}
+### getColumn() {#getcolumn}
 
-### get(index) {#get}
+Gets the column of the cell smart tags.
 
-Reserved for internal use.
+```python
+def getColumn(self) -> int
+```
 
-### contains(value) {#contains}
+**Returns:** int
 
-Reserved for internal use.
+### getRow() {#getrow}
 
-### indexOf(value) {#indexof}
+Gets the row of the cell smart tags.
 
-Reserved for internal use.
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

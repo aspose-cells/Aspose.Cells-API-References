@@ -2,22 +2,32 @@
 title: "TextOrientationType Enum"
 linktitle: "TextOrientationType"
 articleTitle: "TextOrientationType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextOrientationType enum. Enumerates text orientation types."
 type: docs
-weight: 6730
-url: /python-java/asposecells.api/textorientationtype/
+weight: 7380
+url: "/python-java/asposecells.api/textorientationtype/"
+product_version: "26.11"
 ---
-
 ## TextOrientationType enumeration
 
-Utility class containing constants. Enumerates text orientation types.
+Enumerates text orientation types.
 
-## Values
+```python
+enum TextOrientationType
+```
 
-| Name | Description |
-| --- | --- |
-| CLOCK_WISE | Rotates text with 90 degrees clockwise. |
-| COUNTER_CLOCK_WISE | Rotates text with 90 degrees counterclockwise. |
-| NO_ROTATION | Represents the default value. |
-| TOP_TO_BOTTOM | Displays text from top to bottom of the cell. Stacked text. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| CLOCK_WISE |  | Rotates text with 90 degrees clockwise. |
+| COUNTER_CLOCK_WISE |  | Rotates text with 90 degrees counterclockwise. |
+| NO_ROTATION |  | Represents the default value. |
+| TOP_TO_BOTTOM |  | Displays text from top to bottom of the cell. Stacked text. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,62 +2,107 @@
 title: "PivotAreaFilter Class"
 linktitle: "PivotAreaFilter"
 articleTitle: "PivotAreaFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the filter of PivotArea for PivotTable ."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotAreaFilter class. Represents the filter of PivotArea for PivotTable."
 type: docs
-weight: 4450
-url: /python-java/asposecells.api/pivotareafilter/
+weight: 4940
+url: "/python-java/asposecells.api/pivotareafilter/"
+keywords: "PivotAreaFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotAreaFilter class
 
-Represents the filter of PivotArea for PivotTable .
+Represents the filter of [PivotArea](../pivotarea/) for [PivotTable](../pivottable/).
+
+```python
+class PivotAreaFilter
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PivotAreaFilter](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [FieldIndex](#fieldindex) | int |  |
-| [Selected](#selected) | boolean | Indicates whether this field has selection. Only works when the PivotTable is in Outline view. |
+| [PivotAreaFilter](#constructor)() | Initializes a new instance of the PivotAreaFilter class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [isSubtotalSet](#issubtotalset) | Gets which subtotal is set for this filter. |
-| [setSubtotals](#setsubtotals) | Subtotal for the filter. |
+| [getFieldIndex](#getfieldindex)() | Gets the index of the field in the source fields which this filter refers to. A value of -2 indicates the values field. |
+| [getSelected](#getselected)() | Indicates whether this field has selection. Only works when the PivotTable is in Outline view. |
+| [isSubtotalSet](#issubtotalset)(int) | Gets which subtotal is set for this filter. |
+| [setSelected](#setselected)(bool) | Indicates whether this field has selection. Only works when the PivotTable is in Outline view. |
+| [setSubtotals](#setsubtotals)(int, bool) | Subtotal for the filter. |
 
 ### PivotAreaFilter() {#constructor}
 
-### PivotAreaFilter.FieldIndex property {#fieldindex}
+Initializes a new instance of the PivotAreaFilter class.
 
-**Type:** int
+### getFieldIndex() {#getfieldindex}
 
-### PivotAreaFilter.Selected property {#selected}
+Gets the index of the field in the source fields which this filter refers to. A value of -2 indicates the values field.
+
+```python
+def getFieldIndex(self) -> int
+```
+
+**Returns:** int
+
+### getSelected() {#getselected}
 
 Indicates whether this field has selection. Only works when the PivotTable is in Outline view.
 
-**Type:** boolean
+```python
+def getSelected(self) -> bool
+```
 
-### isSubtotalSet(subtotalType) {#issubtotalset}
+**Returns:** bool
+
+### isSubtotalSet(int) {#issubtotalset}
 
 Gets which subtotal is set for this filter.
 
+```python
+def isSubtotalSet(self, subtotalType : int) -> bool
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| subtotalType | int | A PivotFieldSubtotalType value. The subtotal function type. |
+| subtotalType | int | PivotFieldSubtotalType. The subtotal function type. |
 
-### setSubtotals(subtotalType, shown) {#setsubtotals}
+**Returns:** bool
+
+### setSelected(bool) {#setselected}
+
+Indicates whether this field has selection. Only works when the PivotTable is in Outline view.
+
+```python
+def setSelected(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSubtotals(int, bool) {#setsubtotals}
 
 Subtotal for the filter.
 
+```python
+def setSubtotals(self, subtotalType : int, shown : bool) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| subtotalType | int | A PivotFieldSubtotalType value. The subtotal function. |
-| shown | boolean | Indicates if showing this subtotal data. |
+| subtotalType | int | PivotFieldSubtotalType. The subtotal function. |
+| shown | bool | Indicates if showing this subtotal data. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

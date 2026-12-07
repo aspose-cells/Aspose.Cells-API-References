@@ -2,20 +2,30 @@
 title: "HtmlHiddenRowDisplayType Enum"
 linktitle: "HtmlHiddenRowDisplayType"
 articleTitle: "HtmlHiddenRowDisplayType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlHiddenRowDisplayType enum. Represents two types of showing the hidden rows in html."
 type: docs
-weight: 2900
-url: /python-java/asposecells.api/htmlhiddenrowdisplaytype/
+weight: 3140
+url: "/python-java/asposecells.api/htmlhiddenrowdisplaytype/"
+product_version: "26.11"
 ---
-
 ## HtmlHiddenRowDisplayType enumeration
 
-Utility class containing constants. Represents two types of showing the hidden rows in html.
+Represents two types of showing the hidden rows in html.
 
-## Values
+```python
+enum HtmlHiddenRowDisplayType
+```
 
-| Name | Description |
-| --- | --- |
-| HIDDEN | Hidden the hidden rows in html page. |
-| REMOVE | Remove the hidden rows in html page. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| HIDDEN |  | Hidden the hidden rows in html page. |
+| REMOVE |  | Remove the hidden rows in html page. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

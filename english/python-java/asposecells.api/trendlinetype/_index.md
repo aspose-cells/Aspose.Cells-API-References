@@ -2,24 +2,34 @@
 title: "TrendlineType Enum"
 linktitle: "TrendlineType"
 articleTitle: "TrendlineType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TrendlineType enum. Represents the trendline type."
 type: docs
-weight: 7130
-url: /python-java/asposecells.api/trendlinetype/
+weight: 7780
+url: "/python-java/asposecells.api/trendlinetype/"
+product_version: "26.11"
 ---
-
 ## TrendlineType enumeration
 
-Utility class containing constants. Represents the trendline type.
+Represents the trendline type.
 
-## Values
+```python
+enum TrendlineType
+```
 
-| Name | Description |
-| --- | --- |
-| EXPONENTIAL | Exponential |
-| LINEAR | Linear |
-| LOGARITHMIC | Logarithmic |
-| MOVING_AVERAGE | MovingAverage |
-| POLYNOMIAL | Polynomial |
-| POWER | Power |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| EXPONENTIAL |  | Exponential |
+| LINEAR |  | Linear |
+| LOGARITHMIC |  | Logarithmic |
+| MOVING_AVERAGE |  | MovingAverage |
+| POLYNOMIAL |  | Polynomial |
+| POWER |  | Power |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

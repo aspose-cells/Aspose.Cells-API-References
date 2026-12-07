@@ -2,228 +2,336 @@
 title: "CheckBoxActiveXControl Class"
 linktitle: "CheckBoxActiveXControl"
 articleTitle: "CheckBoxActiveXControl"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a CheckBox ActiveX control."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CheckBoxActiveXControl class. Represents a CheckBox ActiveX control."
 type: docs
-weight: 900
-url: /python-java/asposecells.api/checkboxactivexcontrol/
+weight: 960
+url: "/python-java/asposecells.api/checkboxactivexcontrol/"
+keywords: "CheckBoxActiveXControl, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CheckBoxActiveXControl class
 
-Represents a CheckBox ActiveX control.
+Represents a [CheckBox](../checkbox/) ActiveX control.
 
-## Properties
+```python
+class CheckBoxActiveXControl : ActiveXControl
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the ActiveX control. The value of the property is ControlType integer constant. |
-| [GroupName](#groupname) | String | Gets and sets the group's name. |
-| [Alignment](#alignment) | int | Gets and set the position of the Caption relative to the control. The value of the property is ControlCaptionAlignmentTy |
-| [IsWordWrapped](#iswordwrapped) | boolean | Indicates whether the contents of the control automatically wrap at the end of a line. |
-| [Caption](#caption) | String | Gets and set the descriptive text that appears on a control. |
-| [PicturePosition](#pictureposition) | int | Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPictureP |
-| [SpecialEffect](#specialeffect) | int | Gets and sets the special effect of the control. The value of the property is ControlSpecialEffectType integer constant. |
-| [Picture](#picture) | byte[] | Gets and sets the data of the picture. |
-| [Accelerator](#accelerator) | char | Gets and sets the accelerator key for the control. |
-| [Value](#value) | int | Indicates if the control is checked or not. The value of the property is CheckValueType integer constant. |
-| [IsTripleState](#istriplestate) | boolean | Indicates how the specified control will display Null values. Setting Description True The control will cycle through st |
-| [IsEnabled](#isenabled) | boolean | Indicates whether the control can receive the focus and respond to user-generated events. |
-| [IsLocked](#islocked) | boolean | Indicates whether data in the control is locked for editing. |
-| [IsTransparent](#istransparent) | boolean | Indicates whether the control is transparent. |
-| [IsAutoSize](#isautosize) | boolean | Indicates whether the control will automatically resize to display its entire contents. |
-| [IMEMode](#imemode) | int | Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of th |
-| [Font](#font) | Font | Represents the font of the control. |
-| [TextAlign](#textalign) | int | Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant. |
-| [Data](#data) | byte[] | Gets and sets the binary data of the control. |
-| [Workbook](#workbook) | Workbook | Gets the Workbook object. |
-| [Width](#width) | float | Gets and sets the width of the control in unit of points. |
-| [Height](#height) | float | Gets and sets the height of the control in unit of points. |
-| [MouseIcon](#mouseicon) | byte[] | Gets and sets a custom icon to display as the mouse pointer for the control. |
-| [MousePointer](#mousepointer) | int | Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMouse |
-| [ForeOleColor](#foreolecolor) | int | Gets and sets the ole color of the foreground. Not applies to Image control. |
-| [BackOleColor](#backolecolor) | int | Gets and sets the ole color of the background. |
-| [IsVisible](#isvisible) | boolean | Indicates whether this control is visible. |
-| [Shadow](#shadow) | boolean | Indicates whether to show a shadow. |
-| [LinkedCell](#linkedcell) | String | Gets and sets the linked cell. |
-| [ListFillRange](#listfillrange) | String | Gets and sets the list fill range. |
+## Methods
 
-### CheckBoxActiveXControl.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getAccelerator](#getaccelerator)() | Gets the accelerator key for the control. |
+| [getAlignment](#getalignment)() | Gets the position of the Caption relative to the control. See ControlCaptionAlignmentType |
+| [getBackOleColor](../../asposecells.api/activexcontrolbase/#getbackolecolor)() | Gets the ole color of the background. |
+| [getCaption](#getcaption)() | Gets the descriptive text that appears on a control. |
+| [getData](../../asposecells.api/activexcontrol/#getdata)() | Gets the binary data of the control. |
+| [getFont](../../asposecells.api/activexcontrol/#getfont)() | Represents the font of the control. |
+| [getForeOleColor](../../asposecells.api/activexcontrolbase/#getforeolecolor)() | Gets the ole color of the foreground. |
+| [getGroupName](#getgroupname)() | Gets the group's name. |
+| [getHeight](../../asposecells.api/activexcontrolbase/#getheight)() | Gets the height of the control in unit of points. |
+| [getIMEMode](../../asposecells.api/activexcontrol/#getimemode)() | Gets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [getLinkedCell](../../asposecells.api/activexcontrolbase/#getlinkedcell)() | Gets the linked cell. |
+| [getListFillRange](../../asposecells.api/activexcontrolbase/#getlistfillrange)() | Gets the list fill range. |
+| [getMouseIcon](../../asposecells.api/activexcontrolbase/#getmouseicon)() | Gets a custom icon to display as the mouse pointer for the control. |
+| [getMousePointer](../../asposecells.api/activexcontrolbase/#getmousepointer)() | Gets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [getPicture](#getpicture)() | Gets the data of the picture. |
+| [getPicturePosition](#getpictureposition)() | Gets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [getShadow](../../asposecells.api/activexcontrolbase/#getshadow)() | Indicates whether to show a shadow. |
+| [getSpecialEffect](#getspecialeffect)() | Gets the special effect of the control. See ControlSpecialEffectType |
+| [getTextAlign](../../asposecells.api/activexcontrol/#gettextalign)() | Represents how to align the text used by the control. See TextAlignmentType |
+| [getType](#gettype)() | Gets the type of the ActiveX control. See ControlType |
+| [getValue](#getvalue)() | Indicates if the control is checked or not. See CheckValueType |
+| [getWidth](../../asposecells.api/activexcontrolbase/#getwidth)() | Gets the width of the control in unit of points. |
+| [getWorkbook](../../asposecells.api/activexcontrolbase/#getworkbook)() | Gets the ActiveXControlBase.getWorkbook() object. |
+| [isAutoSize](../../asposecells.api/activexcontrol/#isautosize)() | Indicates whether the control will automatically resize to display its entire contents. |
+| [isEnabled](../../asposecells.api/activexcontrol/#isenabled)() | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [isLocked](../../asposecells.api/activexcontrol/#islocked)() | Indicates whether data in the control is locked for editing. |
+| [isTransparent](../../asposecells.api/activexcontrol/#istransparent)() | Indicates whether the control is transparent. |
+| [isTripleState](#istriplestate)() | Indicates how the specified control will display Null values. |
+| [isVisible](../../asposecells.api/activexcontrolbase/#isvisible)() | Indicates whether this control is visible. |
+| [isWordWrapped](#iswordwrapped)() | Indicates whether the contents of the control automatically wrap at the end of a line. |
+| [setAccelerator](#setaccelerator)(str) | Sets the accelerator key for the control. |
+| [setAlignment](#setalignment)(int) | Sets the position of the Caption relative to the control. See ControlCaptionAlignmentType |
+| [setAutoSize](../../asposecells.api/activexcontrol/#setautosize)(bool) | Indicates whether the control will automatically resize to display its entire contents. |
+| [setBackOleColor](../../asposecells.api/activexcontrolbase/#setbackolecolor)(int) | Sets the ole color of the background. |
+| [setCaption](#setcaption)(str) | Sets the descriptive text that appears on a control. |
+| [setEnabled](../../asposecells.api/activexcontrol/#setenabled)(bool) | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [setForeOleColor](../../asposecells.api/activexcontrolbase/#setforeolecolor)(int) | Sets the ole color of the foreground. |
+| [setGroupName](#setgroupname)(str) | Sets the group's name. |
+| [setHeight](../../asposecells.api/activexcontrolbase/#setheight)(float) | Sets the height of the control in unit of points. |
+| [setIMEMode](../../asposecells.api/activexcontrol/#setimemode)(int) | Sets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [setLinkedCell](../../asposecells.api/activexcontrolbase/#setlinkedcell)(str) | Sets the linked cell. |
+| [setListFillRange](../../asposecells.api/activexcontrolbase/#setlistfillrange)(str) | Sets the list fill range. |
+| [setLocked](../../asposecells.api/activexcontrol/#setlocked)(bool) | Indicates whether data in the control is locked for editing. |
+| [setMouseIcon](../../asposecells.api/activexcontrolbase/#setmouseicon)(list[int]) | Sets a custom icon to display as the mouse pointer for the control. |
+| [setMousePointer](../../asposecells.api/activexcontrolbase/#setmousepointer)(int) | Sets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [setPicture](#setpicture)(list[int]) | Sets the data of the picture. |
+| [setPicturePosition](#setpictureposition)(int) | Sets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [setShadow](../../asposecells.api/activexcontrolbase/#setshadow)(bool) | Indicates whether to show a shadow. |
+| [setSpecialEffect](#setspecialeffect)(int) | Sets the special effect of the control. See ControlSpecialEffectType |
+| [setTextAlign](../../asposecells.api/activexcontrol/#settextalign)(int) | Represents how to align the text used by the control. See TextAlignmentType |
+| [setTransparent](../../asposecells.api/activexcontrol/#settransparent)(bool) | Indicates whether the control is transparent. |
+| [setTripleState](#settriplestate)(bool) | Indicates how the specified control will display Null values. |
+| [setValue](#setvalue)(int) | Indicates if the control is checked or not. See CheckValueType |
+| [setVisible](../../asposecells.api/activexcontrolbase/#setvisible)(bool) | Indicates whether this control is visible. |
+| [setWidth](../../asposecells.api/activexcontrolbase/#setwidth)(float) | Sets the width of the control in unit of points. |
+| [setWordWrapped](#setwordwrapped)(bool) | Indicates whether the contents of the control automatically wrap at the end of a line. |
 
-Gets the type of the ActiveX control. The value of the property is ControlType integer constant.
+### getAccelerator() {#getaccelerator}
 
-**Type:** int
+Gets the accelerator key for the control.
 
-### CheckBoxActiveXControl.GroupName property {#groupname}
+```python
+def getAccelerator(self) -> str
+```
 
-Gets and sets the group's name.
+**Returns:** str
 
-**Type:** String
+### getAlignment() {#getalignment}
 
-### CheckBoxActiveXControl.Alignment property {#alignment}
+Gets the position of the Caption relative to the control. See ControlCaptionAlignmentType
 
-Gets and set the position of the Caption relative to the control. The value of the property is ControlCaptionAlignmentType integer constant.
+```python
+def getAlignment(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### CheckBoxActiveXControl.IsWordWrapped property {#iswordwrapped}
+### getCaption() {#getcaption}
+
+Gets the descriptive text that appears on a control.
+
+```python
+def getCaption(self) -> str
+```
+
+**Returns:** str
+
+### getGroupName() {#getgroupname}
+
+Gets the group's name.
+
+```python
+def getGroupName(self) -> str
+```
+
+**Returns:** str
+
+### getPicture() {#getpicture}
+
+Gets the data of the picture.
+
+```python
+def getPicture(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getPicturePosition() {#getpictureposition}
+
+Gets the location of the control's picture relative to its caption. See ControlPicturePositionType
+
+```python
+def getPicturePosition(self) -> int
+```
+
+**Returns:** int
+
+### getSpecialEffect() {#getspecialeffect}
+
+Gets the special effect of the control. See ControlSpecialEffectType
+
+```python
+def getSpecialEffect(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Gets the type of the ActiveX control. See ControlType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getValue() {#getvalue}
+
+Indicates if the control is checked or not. See CheckValueType
+
+```python
+def getValue(self) -> int
+```
+
+**Returns:** int
+
+### isTripleState() {#istriplestate}
+
+Indicates how the specified control will display Null values.
+
+```python
+def isTripleState(self) -> bool
+```
+
+**Returns:** bool
+
+### isWordWrapped() {#iswordwrapped}
 
 Indicates whether the contents of the control automatically wrap at the end of a line.
 
-**Type:** boolean
+```python
+def isWordWrapped(self) -> bool
+```
 
-### CheckBoxActiveXControl.Caption property {#caption}
+**Returns:** bool
 
-Gets and set the descriptive text that appears on a control.
+### setAccelerator(str) {#setaccelerator}
 
-**Type:** String
+Sets the accelerator key for the control.
 
-### CheckBoxActiveXControl.PicturePosition property {#pictureposition}
+```python
+def setAccelerator(self, value : str) -> None
+```
 
-Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPicturePositionType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** int
+**Returns:** None
 
-### CheckBoxActiveXControl.SpecialEffect property {#specialeffect}
+### setAlignment(int) {#setalignment}
 
-Gets and sets the special effect of the control. The value of the property is ControlSpecialEffectType integer constant.
+Sets the position of the Caption relative to the control. See ControlCaptionAlignmentType
 
-**Type:** int
+```python
+def setAlignment(self, value : int) -> None
+```
 
-### CheckBoxActiveXControl.Picture property {#picture}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Gets and sets the data of the picture.
+**Returns:** None
 
-**Type:** byte[]
+### setCaption(str) {#setcaption}
 
-### CheckBoxActiveXControl.Accelerator property {#accelerator}
+Sets the descriptive text that appears on a control.
 
-Gets and sets the accelerator key for the control.
+```python
+def setCaption(self, value : str) -> None
+```
 
-**Type:** char
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-### CheckBoxActiveXControl.Value property {#value}
+**Returns:** None
 
-Indicates if the control is checked or not. The value of the property is CheckValueType integer constant.
+### setGroupName(str) {#setgroupname}
 
-**Type:** int
+Sets the group's name.
 
-### CheckBoxActiveXControl.IsTripleState property {#istriplestate}
+```python
+def setGroupName(self, value : str) -> None
+```
 
-Indicates how the specified control will display Null values. Setting Description True The control will cycle through states for Yes, No, and Null values. The control appears dimmed (grayed) when its Value property is set to Null. False (Default) The control will cycle through states for Yes and No values. Null values display as if they were No values.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** boolean
+**Returns:** None
 
-### CheckBoxActiveXControl.IsEnabled property {#isenabled}
+### setPicture(list[int]) {#setpicture}
 
-Indicates whether the control can receive the focus and respond to user-generated events.
+Sets the data of the picture.
 
-**Type:** boolean
+```python
+def setPicture(self, value : list[int]) -> None
+```
 
-### CheckBoxActiveXControl.IsLocked property {#islocked}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
 
-Indicates whether data in the control is locked for editing.
+**Returns:** None
 
-**Type:** boolean
+### setPicturePosition(int) {#setpictureposition}
 
-### CheckBoxActiveXControl.IsTransparent property {#istransparent}
+Sets the location of the control's picture relative to its caption. See ControlPicturePositionType
 
-Indicates whether the control is transparent.
+```python
+def setPicturePosition(self, value : int) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### CheckBoxActiveXControl.IsAutoSize property {#isautosize}
+**Returns:** None
 
-Indicates whether the control will automatically resize to display its entire contents.
+### setSpecialEffect(int) {#setspecialeffect}
 
-**Type:** boolean
+Sets the special effect of the control. See ControlSpecialEffectType
 
-### CheckBoxActiveXControl.IMEMode property {#imemode}
+```python
+def setSpecialEffect(self, value : int) -> None
+```
 
-Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of the property is InputMethodEditorMode integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### CheckBoxActiveXControl.Font property {#font}
+### setTripleState(bool) {#settriplestate}
 
-Represents the font of the control.
+Indicates how the specified control will display Null values.
 
-**Type:** Font
+```python
+def setTripleState(self, value : bool) -> None
+```
 
-### CheckBoxActiveXControl.TextAlign property {#textalign}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant.
+**Returns:** None
 
-**Type:** int
+### setValue(int) {#setvalue}
 
-### CheckBoxActiveXControl.Data property {#data}
+Indicates if the control is checked or not. See CheckValueType
 
-Gets and sets the binary data of the control.
+```python
+def setValue(self, value : int) -> None
+```
 
-**Type:** byte[]
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### CheckBoxActiveXControl.Workbook property {#workbook}
+**Returns:** None
 
-Gets the Workbook object.
+### setWordWrapped(bool) {#setwordwrapped}
 
-**Type:** Workbook
+Indicates whether the contents of the control automatically wrap at the end of a line.
 
-### CheckBoxActiveXControl.Width property {#width}
+```python
+def setWordWrapped(self, value : bool) -> None
+```
 
-Gets and sets the width of the control in unit of points.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** float
+**Returns:** None
 
-### CheckBoxActiveXControl.Height property {#height}
+### See Also
 
-Gets and sets the height of the control in unit of points.
+* class [ActiveXControl](../activexcontrol/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Type:** float
-
-### CheckBoxActiveXControl.MouseIcon property {#mouseicon}
-
-Gets and sets a custom icon to display as the mouse pointer for the control.
-
-**Type:** byte[]
-
-### CheckBoxActiveXControl.MousePointer property {#mousepointer}
-
-Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMousePointerType integer constant.
-
-**Type:** int
-
-### CheckBoxActiveXControl.ForeOleColor property {#foreolecolor}
-
-Gets and sets the ole color of the foreground. Not applies to Image control.
-
-**Type:** int
-
-### CheckBoxActiveXControl.BackOleColor property {#backolecolor}
-
-Gets and sets the ole color of the background.
-
-**Type:** int
-
-### CheckBoxActiveXControl.IsVisible property {#isvisible}
-
-Indicates whether this control is visible.
-
-**Type:** boolean
-
-### CheckBoxActiveXControl.Shadow property {#shadow}
-
-Indicates whether to show a shadow.
-
-**Type:** boolean
-
-### CheckBoxActiveXControl.LinkedCell property {#linkedcell}
-
-Gets and sets the linked cell.
-
-**Type:** String
-
-### CheckBoxActiveXControl.ListFillRange property {#listfillrange}
-
-Gets and sets the list fill range.
-
-**Type:** String

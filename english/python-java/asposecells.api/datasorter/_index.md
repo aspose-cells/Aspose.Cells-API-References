@@ -2,165 +2,405 @@
 title: "DataSorter Class"
 linktitle: "DataSorter"
 articleTitle: "DataSorter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Summary description for DataSorter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DataSorter class. Summary description for DataSorter."
 type: docs
-weight: 1610
-url: /python-java/asposecells.api/datasorter/
+weight: 1760
+url: "/python-java/asposecells.api/datasorter/"
+keywords: "DataSorter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DataSorter class
 
 Summary description for DataSorter.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Keys](#keys) | DataSorterKeyCollection | Gets the key list of data sorter. |
-| [HasHeaders](#hasheaders) | boolean | Represents whether the range has headers. |
-| [Key1](#key1) | int | Represents first sorted column index(absolute position, column A is 0, B is 1, ...). |
-| [Order1](#order1) | int | Represents sort order of the first key. The value of the property is SortOrder integer constant. |
-| [Key2](#key2) | int | Represents second sorted column index(absolute position, column A is 0, B is 1, ...). |
-| [Order2](#order2) | int | Represents sort order of the second key. The value of the property is SortOrder integer constant. |
-| [Key3](#key3) | int | Represents third sorted column index(absolute position, column A is 0, B is 1, ...). |
-| [Order3](#order3) | int | Represents sort order of the third key. The value of the property is SortOrder integer constant. |
-| [SortLeftToRight](#sortlefttoright) | boolean | True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. T |
-| [CaseSensitive](#casesensitive) | boolean | Gets and sets whether case sensitive when comparing string. |
-| [SortAsNumber](#sortasnumber) | boolean | Indicates whether sorting anything that looks like a number. |
+```python
+class DataSorter
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) | Clear all settings. |
-| [addKey](#addkey) | Adds sorted column index and sort order. |
-| [addColorKey](#addcolorkey) |  |
-| [sort](#sort) | Sorts the data of the area. |
+| [addColorKey](#addcolorkey)(int, int, int, Color) | Adds color sort key. |
+| [addKey](#addkey)(int, int) | Adds sorted column index and sort order. |
+| [addKey](#addkey_1)(int, int, str) | Adds sorted column index and sort order with custom sort list. |
+| [addKey](#addkey_2)(int, int, int, Any) | Adds sorted column index and sort order with custom sort list. |
+| [addKey](#addkey_3)(int, int, list[str]) | Adds sorted column index and sort order with custom sort list. |
+| [clear](#clear)() | Clear all settings. |
+| [getCaseSensitive](#getcasesensitive)() | Gets whether case sensitive when comparing string. |
+| [getKey1](#getkey1)() | Represents first sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [getKey2](#getkey2)() | Represents second sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [getKey3](#getkey3)() | Represents third sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [getKeys](#getkeys)() | Gets the key list of data sorter. |
+| [getOrder1](#getorder1)() | Represents sort order of the first key. See SortOrder |
+| [getOrder2](#getorder2)() | Represents sort order of the second key. See SortOrder |
+| [getOrder3](#getorder3)() | Represents sort order of the third key. See SortOrder |
+| [getSortAsNumber](#getsortasnumber)() | Indicates whether sorting anything that looks like a number. |
+| [getSortLeftToRight](#getsortlefttoright)() | True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. The default value is false. |
+| [hasHeaders](#hasheaders)() | Represents whether the range has headers. |
+| [setCaseSensitive](#setcasesensitive)(bool) | Sets whether case sensitive when comparing string. |
+| [setHasHeaders](#sethasheaders)(bool) | Represents whether the range has headers. |
+| [setKey1](#setkey1)(int) | Represents first sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [setKey2](#setkey2)(int) | Represents second sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [setKey3](#setkey3)(int) | Represents third sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [setOrder1](#setorder1)(int) | Represents sort order of the first key. See SortOrder |
+| [setOrder2](#setorder2)(int) | Represents sort order of the second key. See SortOrder |
+| [setOrder3](#setorder3)(int) | Represents sort order of the third key. See SortOrder |
+| [setSortAsNumber](#setsortasnumber)(bool) | Indicates whether sorting anything that looks like a number. |
+| [setSortLeftToRight](#setsortlefttoright)(bool) | True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. The default value is false. |
+| [sort](#sort)(Cells, int, int, int, int) | Sorts the data of the area. |
+| [sort](#sort_1)(Cells, CellArea) | Sort the data of the area. |
+| [sort](#sort_2)() | Sort the data in the range. |
 
-### DataSorter.Keys property {#keys}
+### addColorKey(int, int, int, Color) {#addcolorkey}
 
-Gets the key list of data sorter.
+Adds color sort key.
 
-**Type:** DataSorterKeyCollection
+```python
+def addColorKey(self, key : int, type : int, order : int, color : Color) -> None
+```
 
-### DataSorter.HasHeaders property {#hasheaders}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
+| type | int | SortOnType. The sorted color value type. |
+| order | int | SortOrder. The sort order. |
+| color | Color | The custom sort color. |
 
-Represents whether the range has headers.
+**Returns:** None
 
-**Type:** boolean
+### addKey(int, int) {#addkey}
 
-### DataSorter.Key1 property {#key1}
+Adds sorted column index and sort order.
 
-Represents first sorted column index(absolute position, column A is 0, B is 1, ...).
+```python
+def addKey(self, key : int, order : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
+| order | int | SortOrder. The sort order |
 
-### DataSorter.Order1 property {#order1}
+**Returns:** None
 
-Represents sort order of the first key. The value of the property is SortOrder integer constant.
+### addKey(int, int, str) {#addkey_1}
 
-**Type:** int
+Adds sorted column index and sort order with custom sort list.
 
-### DataSorter.Key2 property {#key2}
+```python
+def addKey(self, key : int, order : int, customList : str) -> None
+```
 
-Represents second sorted column index(absolute position, column A is 0, B is 1, ...).
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
+| order | int | SortOrder. The sort order. |
+| customList | str | The custom sort list. |
 
-**Type:** int
+**Returns:** None
 
-### DataSorter.Order2 property {#order2}
+### addKey(int, int, int, Any) {#addkey_2}
 
-Represents sort order of the second key. The value of the property is SortOrder integer constant.
+Adds sorted column index and sort order with custom sort list.
 
-**Type:** int
+```python
+def addKey(self, key : int, type : int, order : int, customList : Any) -> None
+```
 
-### DataSorter.Key3 property {#key3}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
+| type | int | SortOnType. The sorted value type. |
+| order | int | SortOrder. The sort order. |
+| customList | Any | The custom sort list. |
 
-Represents third sorted column index(absolute position, column A is 0, B is 1, ...).
+**Returns:** None
 
-**Type:** int
+### addKey(int, int, list[str]) {#addkey_3}
 
-### DataSorter.Order3 property {#order3}
+Adds sorted column index and sort order with custom sort list.
 
-Represents sort order of the third key. The value of the property is SortOrder integer constant.
+```python
+def addKey(self, key : int, order : int, customList : list[str]) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
+| order | int | SortOrder. The sort order. |
+| customList | list[str] | The custom sort list. |
 
-### DataSorter.SortLeftToRight property {#sortlefttoright}
-
-True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. The default value is false.
-
-**Type:** boolean
-
-### DataSorter.CaseSensitive property {#casesensitive}
-
-Gets and sets whether case sensitive when comparing string.
-
-**Type:** boolean
-
-### DataSorter.SortAsNumber property {#sortasnumber}
-
-Indicates whether sorting anything that looks like a number.
-
-**Type:** boolean
+**Returns:** None
 
 ### clear() {#clear}
 
 Clear all settings.
 
-### addKey(key, order) (1 of 4) {#addkey}
+```python
+def clear(self) -> None
+```
 
-Adds sorted column index and sort order.
+**Returns:** None
+
+### getCaseSensitive() {#getcasesensitive}
+
+Gets whether case sensitive when comparing string.
+
+```python
+def getCaseSensitive(self) -> bool
+```
+
+**Returns:** bool
+
+### getKey1() {#getkey1}
+
+Represents first sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def getKey1(self) -> int
+```
+
+**Returns:** int
+
+### getKey2() {#getkey2}
+
+Represents second sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def getKey2(self) -> int
+```
+
+**Returns:** int
+
+### getKey3() {#getkey3}
+
+Represents third sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def getKey3(self) -> int
+```
+
+**Returns:** int
+
+### getKeys() {#getkeys}
+
+Gets the key list of data sorter.
+
+```python
+def getKeys(self) -> DataSorterKeyCollection
+```
+
+**Returns:** [DataSorterKeyCollection](../../../asposecells.api/datasorterkeycollection/)
+
+### getOrder1() {#getorder1}
+
+Represents sort order of the first key. See SortOrder
+
+```python
+def getOrder1(self) -> int
+```
+
+**Returns:** int
+
+### getOrder2() {#getorder2}
+
+Represents sort order of the second key. See SortOrder
+
+```python
+def getOrder2(self) -> int
+```
+
+**Returns:** int
+
+### getOrder3() {#getorder3}
+
+Represents sort order of the third key. See SortOrder
+
+```python
+def getOrder3(self) -> int
+```
+
+**Returns:** int
+
+### getSortAsNumber() {#getsortasnumber}
+
+Indicates whether sorting anything that looks like a number.
+
+```python
+def getSortAsNumber(self) -> bool
+```
+
+**Returns:** bool
+
+### getSortLeftToRight() {#getsortlefttoright}
+
+True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. The default value is false.
+
+```python
+def getSortLeftToRight(self) -> bool
+```
+
+**Returns:** bool
+
+### hasHeaders() {#hasheaders}
+
+Represents whether the range has headers.
+
+```python
+def hasHeaders(self) -> bool
+```
+
+**Returns:** bool
+
+### setCaseSensitive(bool) {#setcasesensitive}
+
+Sets whether case sensitive when comparing string.
+
+```python
+def setCaseSensitive(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
-| order | int | A SortOrder value. The sort order |
+| value | bool |  |
 
----
+**Returns:** None
 
-### addKey(key, order, customList) (2 of 4) {#addkey-1}
+### setHasHeaders(bool) {#sethasheaders}
 
-Adds sorted column index and sort order with custom sort list.
+Represents whether the range has headers.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
-| order | int | A SortOrder value. The sort order. |
-| customList | String | The custom sort list. |
-
----
-
-### addKey(key, type, order, customList) (3 of 4) {#addkey-2}
-
-Adds sorted column index and sort order with custom sort list.
-
-If type is SortOnType.CellColor or SortOnType.FontColor, the customList is Color.
+```python
+def setHasHeaders(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
-| type | int | A SortOnType value. The sorted value type. |
-| order | int | A SortOrder value. The sort order. |
-| customList | Object | The custom sort list. |
+| value | bool |  |
 
----
+**Returns:** None
 
-### addKey(key, order, customList) (4 of 4) {#addkey-3}
+### setKey1(int) {#setkey1}
 
-Adds sorted column index and sort order with custom sort list.
+Represents first sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def setKey1(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| key | int | The sorted column index(absolute position, column A is 0, B is 1, ...) |
-| order | int | A SortOrder value. The sort order. |
-| customList | String[] | The custom sort list. |
+| value | int |  |
 
-### addColorKey(key, type, order, color) {#addcolorkey}
+**Returns:** None
 
-### sort(cells, startRow, startColumn, endRow, endColumn) (1 of 3) {#sort}
+### setKey2(int) {#setkey2}
+
+Represents second sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def setKey2(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setKey3(int) {#setkey3}
+
+Represents third sorted column index(absolute position, column A is 0, B is 1, ...).
+
+```python
+def setKey3(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOrder1(int) {#setorder1}
+
+Represents sort order of the first key. See SortOrder
+
+```python
+def setOrder1(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOrder2(int) {#setorder2}
+
+Represents sort order of the second key. See SortOrder
+
+```python
+def setOrder2(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOrder3(int) {#setorder3}
+
+Represents sort order of the third key. See SortOrder
+
+```python
+def setOrder3(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSortAsNumber(bool) {#setsortasnumber}
+
+Indicates whether sorting anything that looks like a number.
+
+```python
+def setSortAsNumber(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSortLeftToRight(bool) {#setsortlefttoright}
+
+True means that sorting orientation is from left to right. False means that sorting orientation is from top to bottom. The default value is false.
+
+```python
+def setSortLeftToRight(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### sort(Cells, int, int, int, int) {#sort}
 
 Sorts the data of the area.
+
+```python
+def sort(self, cells : Cells, startRow : int, startColumn : int, endRow : int, endColumn : int) -> list[int]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -172,11 +412,13 @@ Sorts the data of the area.
 
 **Returns:** the original indices(absolute position, for example, column A is 0, B is 1, ...) of the sorted rows/columns. If no rows/columns needs to be moved by this sorting operation, null will be returned.
 
----
-
-### sort(cells, area) (2 of 3) {#sort-1}
+### sort(Cells, CellArea) {#sort_1}
 
 Sort the data of the area.
+
+```python
+def sort(self, cells : Cells, area : CellArea) -> list[int]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -185,10 +427,18 @@ Sort the data of the area.
 
 **Returns:** the original indices(absolute position, for example, column A is 0, B is 1, ...) of the sorted rows/columns. If no rows/columns needs to be moved by this sorting operation, null will be returned.
 
----
-
-### sort() (3 of 3) {#sort-2}
+### sort() {#sort_2}
 
 Sort the data in the range.
 
-**Returns:** the original indices(absolute position, for example, column A is 0, B is 1, ...) of the sorted rows/columns. If no rows/columns needs to be moved by this sorting operation, null will be returned.
+```python
+def sort(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

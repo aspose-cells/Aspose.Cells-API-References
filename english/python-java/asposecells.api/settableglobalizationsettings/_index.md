@@ -2,525 +2,563 @@
 title: "SettableGlobalizationSettings Class"
 linktitle: "SettableGlobalizationSettings"
 articleTitle: "SettableGlobalizationSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Implementation of GlobalizationSettings that supports user to set/change pre-defined texts."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SettableGlobalizationSettings class. Implementation of GlobalizationSettings that supports user to set/change pre-defined texts."
 type: docs
-weight: 5770
-url: /python-java/asposecells.api/settableglobalizationsettings/
+weight: 6360
+url: "/python-java/asposecells.api/settableglobalizationsettings/"
+keywords: "SettableGlobalizationSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SettableGlobalizationSettings class
 
-Implementation of GlobalizationSettings that supports user to set/change pre-defined texts.
+Implementation of [GlobalizationSettings](../globalizationsettings/) that supports user to set/change pre-defined texts.
+
+```python
+class SettableGlobalizationSettings : GlobalizationSettings
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SettableGlobalizationSettings](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [ListSeparator](#listseparator) | char | Gets the separator for list, parameters of function, ...etc. |
-| [RowSeparatorOfFormulaArray](#rowseparatorofformulaarray) | char | Gets the separator for rows in array data in formula. |
-| [ColumnSeparatorOfFormulaArray](#columnseparatorofformulaarray) | char | Gets the separator for the items in array's row data in formula. |
-| [ChartSettings](#chartsettings) | ChartGlobalizationSettings | Gets or sets the globalization settings for Chart. |
-| [PivotSettings](#pivotsettings) | PivotGlobalizationSettings | Gets or sets the globalization settings for pivot table. |
+| [SettableGlobalizationSettings](#constructor)() | Initializes a new instance of the SettableGlobalizationSettings class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getTotalName](#gettotalname) | Gets the total name of specific function. |
-| [setTotalName](#settotalname) | Sets the total name of specific function. |
-| [getGrandTotalName](#getgrandtotalname) | Gets the grand total name of the function. |
-| [setGrandTotalName](#setgrandtotalname) | Sets the grand total name of specific function. |
-| [getTableRowTypeOfHeaders](#gettablerowtypeofheaders) | Gets the type name of table rows that consists of the table header. Default is "Headers", so in formula "#Headers" repre |
-| [setTableRowTypeOfHeaders](#settablerowtypeofheaders) | Sets the type name of table rows that consists of the table header. |
-| [getTableRowTypeOfData](#gettablerowtypeofdata) | Gets the type name of table rows that consists of data region of referenced table. Default is "Data", so in formula "#Da |
-| [setTableRowTypeOfData](#settablerowtypeofdata) | Sets the type name of table rows that consists of data region of referenced table. |
-| [getTableRowTypeOfAll](#gettablerowtypeofall) | Gets the type name of table rows that consists of all rows in referenced table. |
-| [setTableRowTypeOfAll](#settablerowtypeofall) | Sets the type name of table rows that consists of all rows in referenced table. |
-| [getTableRowTypeOfTotals](#gettablerowtypeoftotals) | Gets the type name of table rows that consists of the total row of referenced table. |
-| [setTableRowTypeOfTotals](#settablerowtypeoftotals) | Sets the type name of table rows that consists of the total row of referenced table. |
-| [getTableRowTypeOfCurrent](#gettablerowtypeofcurrent) | Gets the type name of table rows that consists of the current row in referenced table. |
-| [setTableRowTypeOfCurrent](#settablerowtypeofcurrent) | Sets the type name of table rows that consists of the current row in referenced table. |
-| [getErrorValueString](#geterrorvaluestring) | Gets the display string value for cell's error value |
-| [getBooleanValueString](#getbooleanvaluestring) | Gets the display string value for cell's boolean value |
-| [setBooleanValueString](#setbooleanvaluestring) | Sets the display string value for cell's boolean value |
-| [getLocalFunctionName](#getlocalfunctionname) | Gets the locale dependent function name according to given standard function name. |
-| [setLocalFunctionName](#setlocalfunctionname) | Sets the locale dependent function name corresponding to given standard function name. |
-| [getStandardFunctionName](#getstandardfunctionname) | Gets the standard function name according to given locale dependent function name. |
-| [setStandardFunctionName](#setstandardfunctionname) | Sets the locale dependent function name according to given standard function name. |
-| [getLocalBuiltInName](#getlocalbuiltinname) | Gets the locale dependent text for built-in Name according to given standard text. |
-| [setLocalBuiltInName](#setlocalbuiltinname) | Sets the locale dependent text for the built-in name with given standard name text. |
-| [getStandardBuiltInName](#getstandardbuiltinname) | Gets the standard text of built-in Name according to given locale dependent text. |
-| [setStandardBuiltInName](#setstandardbuiltinname) | Sets the locale dependent function name according to given standard function name. |
-| [setListSeparator](#setlistseparator) | Sets the separator for list, parameters of function, ...etc. |
-| [setRowSeparatorOfFormulaArray](#setrowseparatorofformulaarray) | Sets the separator for rows in array data in formula. |
-| [setColumnSeparatorOfFormulaArray](#setcolumnseparatorofformulaarray) | Sets the separator for the items in array's row data in formula. |
-| [getStandardHeaderFooterFontStyleName](#getstandardheaderfooterfontstylename) | Gets standard English font style name(Regular, Bold, Italic) for Header/Footer according to given locale font style name |
-| [setStandardHeaderFooterFontStyleName](#setstandardheaderfooterfontstylename) | Sets the locale dependent function name according to given standard function name. |
-| [getCommentTitleName](#getcommenttitlename) | Gets the locale dependent comment title name according to comment title type. |
-| [setCommentTitleName](#setcommenttitlename) | Gets the locale dependent comment title name according to comment title type. |
-| [getPivotTotalName](#getpivottotalname) | Gets the name of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or m |
-| [getPivotGrandTotalName](#getpivotgrandtotalname) | Gets the name of "Grand Total" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlo |
-| [getMultipleItemsName](#getmultipleitemsname) | Gets the name of "(Multiple Items)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use Piv |
-| [getAllName](#getallname) | Gets the name of "(All)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use GlobalizationS |
-| [getProtectionNameOfPivotTable](#getprotectionnameofpivottable) | Gets the protection name in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSe |
-| [getColumnLabelsOfPivotTable](#getcolumnlabelsofpivottable) | Gets the name of "Column Labels" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotG |
-| [getRowLabelsNameOfPivotTable](#getrowlabelsnameofpivottable) | Gets the name of "Row Labels" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlob |
-| [getEmptyDataName](#getemptydataname) | Gets the name of "(blank)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobali |
-| [getDataFieldHeaderNameOfPivotTable](#getdatafieldheadernameofpivottable) | Gets the the name of the value area field header in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please  |
-| [getSubTotalName](#getsubtotalname) | Gets the name of PivotFieldSubtotalType type in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use  |
-| [getDefaultSheetName](#getdefaultsheetname) | Gets the default sheet name for adding worksheet automatically. Default is "Sheet".
-
-The automatically added(such as by  |
-| [compare](#compare) | Compares two string values according to certain collation rules. |
-| [getCollationKey](#getcollationkey) | Transforms the string into a comparable object according to certain collation rules. |
+| [compare](../../asposecells.api/globalizationsettings/#compare)(str, str, bool) | Compares two string values according to certain collation rules. |
+| [getAllName](../../asposecells.api/globalizationsettings/#getallname)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfAll() method instead. |
+| [getBooleanValueString](#getbooleanvaluestring)(bool) | Gets the display string value for cell's boolean value |
+| [getChartSettings](../../asposecells.api/globalizationsettings/#getchartsettings)() | Gets the globalization settings for Chart. |
+| [getCollationKey](../../asposecells.api/globalizationsettings/#getcollationkey)(str, bool) | Transforms the string into a comparable object according to certain collation rules. |
+| [getColumnLabelsOfPivotTable](../../asposecells.api/globalizationsettings/#getcolumnlabelsofpivottable)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfColumnLabels() method instead. |
+| [getColumnSeparatorOfFormulaArray](#getcolumnseparatorofformulaarray)() | Gets the separator for the items in array's row data in formula. |
+| [getCommentTitleName](#getcommenttitlename)(int) | Gets the locale dependent comment title name according to comment title type. |
+| [getDataFieldHeaderNameOfPivotTable](../../asposecells.api/globalizationsettings/#getdatafieldheadernameofpivottable)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfDataFieldHeader() method instead. |
+| [getDefaultSheetName](../../asposecells.api/globalizationsettings/#getdefaultsheetname)() | Gets the default sheet name for adding worksheet automatically. Default is "Sheet". |
+| [getEmptyDataName](../../asposecells.api/globalizationsettings/#getemptydataname)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfEmptyData() method instead. |
+| [getErrorValueString](#geterrorvaluestring)(str) | Gets the display string value for cell's error value |
+| [getGrandTotalName](#getgrandtotalname)(int) | Gets the grand total name of the function. |
+| [getListSeparator](#getlistseparator)() | Gets the separator for list, parameters of function, ...etc. |
+| [getLocalBuiltInName](#getlocalbuiltinname)(str) | Gets the locale dependent text for built-in Name according to given standard text. |
+| [getLocalFunctionName](#getlocalfunctionname)(str) | Gets the locale dependent function name according to given standard function name. |
+| [getMultipleItemsName](../../asposecells.api/globalizationsettings/#getmultipleitemsname)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfMultipleItems() method instead. |
+| [getPivotGrandTotalName](../../asposecells.api/globalizationsettings/#getpivotgrandtotalname)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfGrandTotal() method instead. |
+| [getPivotSettings](../../asposecells.api/globalizationsettings/#getpivotsettings)() | Gets the globalization settings for the pivot table. |
+| [getPivotTotalName](../../asposecells.api/globalizationsettings/#getpivottotalname)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfTotal() method instead. |
+| [getProtectionNameOfPivotTable](../../asposecells.api/globalizationsettings/#getprotectionnameofpivottable)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfProtectedName(string) method instead. |
+| [getRowLabelsNameOfPivotTable](../../asposecells.api/globalizationsettings/#getrowlabelsnameofpivottable)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfRowLabels() method instead. |
+| [getRowSeparatorOfFormulaArray](#getrowseparatorofformulaarray)() | Gets the separator for rows in array data in formula. |
+| [getStandardBuiltInName](#getstandardbuiltinname)(str) | Gets the standard text of built-in Name according to given locale dependent text. |
+| [getStandardFunctionName](#getstandardfunctionname)(str) | Gets the standard function name according to given locale dependent function name. |
+| [getStandardHeaderFooterFontStyleName](#getstandardheaderfooterfontstylename)(str) | Gets standard English font style name(Regular, Bold, Italic) for Header/Footer according to given locale font style name. |
+| [getSubTotalName](../../asposecells.api/globalizationsettings/#getsubtotalname)(int) | :deprecated: Use PivotGlobalizationSettings.GetTextOfSubTotal() method instead. |
+| [getTableRowTypeOfAll](#gettablerowtypeofall)() | Gets the type name of table rows that consists of all rows in referenced table. |
+| [getTableRowTypeOfCurrent](#gettablerowtypeofcurrent)() | Gets the type name of table rows that consists of the current row in referenced table. |
+| [getTableRowTypeOfData](#gettablerowtypeofdata)() | Gets the type name of table rows that consists of data region of referenced table. Default is "Data", so in formula "#Data" represents the data region of the table. |
+| [getTableRowTypeOfHeaders](#gettablerowtypeofheaders)() | Gets the type name of table rows that consists of the table header. Default is "Headers", so in formula "#Headers" represents the table header. |
+| [getTableRowTypeOfTotals](#gettablerowtypeoftotals)() | Gets the type name of table rows that consists of the total row of referenced table. |
+| [getTotalName](#gettotalname)(int) | Gets the total name of specific function. |
+| [setBooleanValueString](#setbooleanvaluestring)(bool, str) | Sets the display string value for cell's boolean value |
+| [setChartSettings](../../asposecells.api/globalizationsettings/#setchartsettings)(ChartGlobalizationSettings) | Sets the globalization settings for Chart. |
+| [setColumnSeparatorOfFormulaArray](#setcolumnseparatorofformulaarray)(str) | Sets the separator for the items in array's row data in formula. |
+| [setCommentTitleName](#setcommenttitlename)(int, str) | Gets the locale dependent comment title name according to comment title type. |
+| [setGrandTotalName](#setgrandtotalname)(int, str) | Sets the grand total name of specific function. |
+| [setListSeparator](#setlistseparator)(str) | Sets the separator for list, parameters of function, ...etc. |
+| [setLocalBuiltInName](#setlocalbuiltinname)(str, str, bool) | Sets the locale dependent text for the built-in name with given standard name text. |
+| [setLocalFunctionName](#setlocalfunctionname)(str, str, bool) | Sets the locale dependent function name corresponding to given standard function name. |
+| [setPivotSettings](../../asposecells.api/globalizationsettings/#setpivotsettings)(PivotGlobalizationSettings) | Sets the globalization settings for the pivot table. |
+| [setRowSeparatorOfFormulaArray](#setrowseparatorofformulaarray)(str) | Sets the separator for rows in array data in formula. |
+| [setStandardBuiltInName](#setstandardbuiltinname)(str, str, bool) | Sets the locale dependent function name according to given standard function name. |
+| [setStandardFunctionName](#setstandardfunctionname)(str, str, bool) | Sets the locale dependent function name according to given standard function name. |
+| [setStandardHeaderFooterFontStyleName](#setstandardheaderfooterfontstylename)(str, str) | Sets the locale dependent function name according to given standard function name. |
+| [setTableRowTypeOfAll](#settablerowtypeofall)(str) | Sets the type name of table rows that consists of all rows in referenced table. |
+| [setTableRowTypeOfCurrent](#settablerowtypeofcurrent)(str) | Sets the type name of table rows that consists of the current row in referenced table. |
+| [setTableRowTypeOfData](#settablerowtypeofdata)(str) | Sets the type name of table rows that consists of data region of referenced table. |
+| [setTableRowTypeOfHeaders](#settablerowtypeofheaders)(str) | Sets the type name of table rows that consists of the table header. |
+| [setTableRowTypeOfTotals](#settablerowtypeoftotals)(str) | Sets the type name of table rows that consists of the total row of referenced table. |
+| [setTotalName](#settotalname)(int, str) | Sets the total name of specific function. |
 
 ### SettableGlobalizationSettings() {#constructor}
 
-### SettableGlobalizationSettings.ListSeparator property {#listseparator}
+Initializes a new instance of the SettableGlobalizationSettings class.
 
-Gets the separator for list, parameters of function, ...etc.
+### getBooleanValueString(bool) {#getbooleanvaluestring}
 
-**Type:** char
+Gets the display string value for cell's boolean value
 
-### SettableGlobalizationSettings.RowSeparatorOfFormulaArray property {#rowseparatorofformulaarray}
+```python
+def getBooleanValueString(self, bv : bool) -> str
+```
 
-Gets the separator for rows in array data in formula.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| bv | bool | boolean value |
 
-**Type:** char
+**Returns:** By default returns "TRUE" for true value and "FALSE" for false value.
 
-### SettableGlobalizationSettings.ColumnSeparatorOfFormulaArray property {#columnseparatorofformulaarray}
+### getColumnSeparatorOfFormulaArray() {#getcolumnseparatorofformulaarray}
 
 Gets the separator for the items in array's row data in formula.
 
-**Type:** char
+```python
+def getColumnSeparatorOfFormulaArray(self) -> str
+```
 
-### SettableGlobalizationSettings.ChartSettings property {#chartsettings}
+**Returns:** str
 
-Gets or sets the globalization settings for Chart.
+### getCommentTitleName(int) {#getcommenttitlename}
 
-**Type:** ChartGlobalizationSettings
+Gets the locale dependent comment title name according to comment title type.
 
-### SettableGlobalizationSettings.PivotSettings property {#pivotsettings}
-
-Gets or sets the globalization settings for pivot table.
-
-**Type:** PivotGlobalizationSettings
-
-### getTotalName(functionType) {#gettotalname}
-
-Gets the total name of specific function.
+```python
+def getCommentTitleName(self, type : int) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| functionType | int | A ConsolidationFunction value. The function type. |
+| type | int | CommentTitleType. type of comment title |
 
-**Returns:** The total name of the function.
+**Returns:** locale dependent comment title name
 
-### setTotalName(functionType, name) {#settotalname}
+### getErrorValueString(str) {#geterrorvaluestring}
 
-Sets the total name of specific function.
+Gets the display string value for cell's error value
+
+```python
+def getErrorValueString(self, err : str) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| functionType | int | A ConsolidationFunction value. The function type. |
-| name | String | The total name of the function. |
+| err | str | error values such as #VALUE!,#NAME? |
 
-### getGrandTotalName(functionType) {#getgrandtotalname}
+**Returns:** By default returns the error value itself
+
+### getGrandTotalName(int) {#getgrandtotalname}
 
 Gets the grand total name of the function.
 
+```python
+def getGrandTotalName(self, functionType : int) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| functionType | int | A ConsolidationFunction value. The function type. |
+| functionType | int | ConsolidationFunction. The function type. |
 
 **Returns:** The grand total name of the function.
 
-### setGrandTotalName(functionType, name) {#setgrandtotalname}
+### getListSeparator() {#getlistseparator}
 
-Sets the grand total name of specific function.
+Gets the separator for list, parameters of function, ...etc.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| functionType | int | A ConsolidationFunction value. The function type. |
-| name | String | The grand total name of the function. |
+```python
+def getListSeparator(self) -> str
+```
 
-### getTableRowTypeOfHeaders() {#gettablerowtypeofheaders}
+**Returns:** str
 
-Gets the type name of table rows that consists of the table header. Default is "Headers", so in formula "#Headers" represents the table header.
+### getLocalBuiltInName(str) {#getlocalbuiltinname}
 
-**Returns:** the type name of table rows
+Gets the locale dependent text for built-in Name according to given standard text.
 
-### setTableRowTypeOfHeaders(name) {#settablerowtypeofheaders}
-
-Sets the type name of table rows that consists of the table header.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | the type name of table rows |
-
-### getTableRowTypeOfData() {#gettablerowtypeofdata}
-
-Gets the type name of table rows that consists of data region of referenced table. Default is "Data", so in formula "#Data" represents the data region of the table.
-
-**Returns:** the type name of table rows
-
-### setTableRowTypeOfData(name) {#settablerowtypeofdata}
-
-Sets the type name of table rows that consists of data region of referenced table.
+```python
+def getLocalBuiltInName(self, standardName : str) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | the type name of table rows |
+| standardName | str | Standard(en-US locale) text of built-in Name. |
+
+**Returns:** Locale dependent text. The locale was specified by the Workbook for which this settings is used.
+
+### getLocalFunctionName(str) {#getlocalfunctionname}
+
+Gets the locale dependent function name according to given standard function name.
+
+```python
+def getLocalFunctionName(self, standardName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| standardName | str | Standard(en-US locale) function name. |
+
+**Returns:** Locale dependent function name. The locale was specified by the Workbook for which this settings is used.
+
+### getRowSeparatorOfFormulaArray() {#getrowseparatorofformulaarray}
+
+Gets the separator for rows in array data in formula.
+
+```python
+def getRowSeparatorOfFormulaArray(self) -> str
+```
+
+**Returns:** str
+
+### getStandardBuiltInName(str) {#getstandardbuiltinname}
+
+Gets the standard text of built-in Name according to given locale dependent text.
+
+```python
+def getStandardBuiltInName(self, localName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| localName | str | Locale dependent text of built-in Name. The locale was specified by the Workbook for which this settings is used. |
+
+**Returns:** Standard(en-US locale) text.
+
+### getStandardFunctionName(str) {#getstandardfunctionname}
+
+Gets the standard function name according to given locale dependent function name.
+
+```python
+def getStandardFunctionName(self, localName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| localName | str | Locale dependent function name. The locale was specified by the Workbook for which this settings is used. |
+
+**Returns:** Standard(en-US locale) function name.
+
+### getStandardHeaderFooterFontStyleName(str) {#getstandardheaderfooterfontstylename}
+
+Gets standard English font style name(Regular, Bold, Italic) for Header/Footer according to given locale font style name.
+
+```python
+def getStandardHeaderFooterFontStyleName(self, localfontStyleName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| localfontStyleName | str | Locale font style name for Header/Footer. |
+
+**Returns:** Standard English font style name(Regular, Bold, Italic)
 
 ### getTableRowTypeOfAll() {#gettablerowtypeofall}
 
 Gets the type name of table rows that consists of all rows in referenced table.
 
-**Returns:** the type name of table rows
+```python
+def getTableRowTypeOfAll(self) -> str
+```
 
-### setTableRowTypeOfAll(name) {#settablerowtypeofall}
-
-Sets the type name of table rows that consists of all rows in referenced table.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | the type name of table rows |
-
-### getTableRowTypeOfTotals() {#gettablerowtypeoftotals}
-
-Gets the type name of table rows that consists of the total row of referenced table.
-
-**Returns:** the type name of table rows
-
-### setTableRowTypeOfTotals(name) {#settablerowtypeoftotals}
-
-Sets the type name of table rows that consists of the total row of referenced table.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | the type name of table rows |
+**Returns:** str
 
 ### getTableRowTypeOfCurrent() {#gettablerowtypeofcurrent}
 
 Gets the type name of table rows that consists of the current row in referenced table.
 
-**Returns:** the type name of table rows
+```python
+def getTableRowTypeOfCurrent(self) -> str
+```
 
-### setTableRowTypeOfCurrent(name) {#settablerowtypeofcurrent}
+**Returns:** str
 
-Sets the type name of table rows that consists of the current row in referenced table.
+### getTableRowTypeOfData() {#gettablerowtypeofdata}
+
+Gets the type name of table rows that consists of data region of referenced table. Default is "Data", so in formula "#Data" represents the data region of the table.
+
+```python
+def getTableRowTypeOfData(self) -> str
+```
+
+**Returns:** str
+
+### getTableRowTypeOfHeaders() {#gettablerowtypeofheaders}
+
+Gets the type name of table rows that consists of the table header. Default is "Headers", so in formula "#Headers" represents the table header.
+
+```python
+def getTableRowTypeOfHeaders(self) -> str
+```
+
+**Returns:** str
+
+### getTableRowTypeOfTotals() {#gettablerowtypeoftotals}
+
+Gets the type name of table rows that consists of the total row of referenced table.
+
+```python
+def getTableRowTypeOfTotals(self) -> str
+```
+
+**Returns:** str
+
+### getTotalName(int) {#gettotalname}
+
+Gets the total name of specific function.
+
+```python
+def getTotalName(self, functionType : int) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | the type name of table rows |
+| functionType | int | ConsolidationFunction. The function type. |
 
-### getErrorValueString(err) {#geterrorvaluestring}
+**Returns:** The total name of the function.
 
-Gets the display string value for cell's error value
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| err | String | error values such as #VALUE!,#NAME? |
-
-**Returns:** By default returns the error value itself
-
-### getBooleanValueString(bv) {#getbooleanvaluestring}
-
-Gets the display string value for cell's boolean value
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| bv | boolean | boolean value |
-
-**Returns:** By default returns "TRUE" for true value and "FALSE" for false value.
-
-### setBooleanValueString(bv, name) {#setbooleanvaluestring}
+### setBooleanValueString(bool, str) {#setbooleanvaluestring}
 
 Sets the display string value for cell's boolean value
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| bv | boolean | boolean value |
-| name | String | string value of the boolean value |
-
-### getLocalFunctionName(standardName) {#getlocalfunctionname}
-
-Gets the locale dependent function name according to given standard function name.
+```python
+def setBooleanValueString(self, bv : bool, name : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| standardName | String | Standard(en-US locale) function name. |
+| bv | bool | boolean value |
+| name | str | string value of the boolean value |
 
-**Returns:** Locale dependent function name. The locale was specified by the Workbook for which this settings is used.
+**Returns:** None
 
-### setLocalFunctionName(standardName, localName, bidirectional) {#setlocalfunctionname}
-
-Sets the locale dependent function name corresponding to given standard function name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| standardName | String | Standard(en-US locale) function name. |
-| localName | String | Locale dependent function name |
-| bidirectional | boolean | Whether map the local function name to standard function name automatically. If true, the local name will be mapped to standard name automatically so user does not need to call setStandardFunctionName(java.lang.String, java.lang.String, boolean) again for the same standard and local names pair |
-
-### getStandardFunctionName(localName) {#getstandardfunctionname}
-
-Gets the standard function name according to given locale dependent function name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| localName | String | Locale dependent function name. The locale was specified by the Workbook for which this settings is used. |
-
-**Returns:** Standard(en-US locale) function name.
-
-### setStandardFunctionName(localName, standardName, bidirectional) {#setstandardfunctionname}
-
-Sets the locale dependent function name according to given standard function name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| localName | String | Locale dependent function name |
-| standardName | String | Standard(en-US locale) function name. |
-| bidirectional | boolean | Whether map the standard function name to local function name automatically. If true, the standar name will be mapped to local name automatically so user does not need to call setLocalFunctionName(java.lang.String, java.lang.String, boolean) again for the same standard and local names pair |
-
-### getLocalBuiltInName(standardName) {#getlocalbuiltinname}
-
-Gets the locale dependent text for built-in Name according to given standard text.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| standardName | String | Standard(en-US locale) text of built-in Name. |
-
-**Returns:** Locale dependent text. The locale was specified by the Workbook for which this settings is used.
-
-### setLocalBuiltInName(standardName, localName, bidirectional) {#setlocalbuiltinname}
-
-Sets the locale dependent text for the built-in name with given standard name text.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| standardName | String | Standard(en-US locale) name text of built-in name. |
-| localName | String | Locale dependent name text |
-| bidirectional | boolean | Whether map the local name text to standard name text automatically. If true, the local name text will be mapped to standard name text automatically so user does not need to call setStandardBuiltInName(java.lang.String, java.lang.String, boolean) again for the same standard and local names pair |
-
-### getStandardBuiltInName(localName) {#getstandardbuiltinname}
-
-Gets the standard text of built-in Name according to given locale dependent text.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| localName | String | Locale dependent text of built-in Name. The locale was specified by the Workbook for which this settings is used. |
-
-**Returns:** Standard(en-US locale) text.
-
-### setStandardBuiltInName(localName, standardName, bidirectional) {#setstandardbuiltinname}
-
-Sets the locale dependent function name according to given standard function name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| localName | String | Locale dependent function name |
-| standardName | String | Standard(en-US locale) function name. |
-| bidirectional | boolean | Whether map the standard name text to local name text automatically. If true, the standar name text will be mapped to local name text automatically so user does not need to call setLocalBuiltInName(java.lang.String, java.lang.String, boolean) again for the same standard and local names pair |
-
-### setListSeparator(c) {#setlistseparator}
-
-Sets the separator for list, parameters of function, ...etc.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| c | char | the specified separator |
-
-### setRowSeparatorOfFormulaArray(c) {#setrowseparatorofformulaarray}
-
-Sets the separator for rows in array data in formula.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| c | char | the specified separator |
-
-### setColumnSeparatorOfFormulaArray(c) {#setcolumnseparatorofformulaarray}
+### setColumnSeparatorOfFormulaArray(str) {#setcolumnseparatorofformulaarray}
 
 Sets the separator for the items in array's row data in formula.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| c | char | the specified separator |
-
-### getStandardHeaderFooterFontStyleName(localfontStyleName) {#getstandardheaderfooterfontstylename}
-
-Gets standard English font style name(Regular, Bold, Italic) for Header/Footer according to given locale font style name.
+```python
+def setColumnSeparatorOfFormulaArray(self, c : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| localfontStyleName | String | Locale font style name for Header/Footer. |
+| c | str | the specified separator |
 
-**Returns:** Standard English font style name(Regular, Bold, Italic)
+**Returns:** None
 
-### setStandardHeaderFooterFontStyleName(localfontStyleName, standardName) {#setstandardheaderfooterfontstylename}
+### setCommentTitleName(int, str) {#setcommenttitlename}
+
+Gets the locale dependent comment title name according to comment title type.
+
+```python
+def setCommentTitleName(self, type : int, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | CommentTitleType. type of comment title |
+| name | str | locale dependent comment title name |
+
+**Returns:** None
+
+### setGrandTotalName(int, str) {#setgrandtotalname}
+
+Sets the grand total name of specific function.
+
+```python
+def setGrandTotalName(self, functionType : int, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| functionType | int | ConsolidationFunction. The function type. |
+| name | str | The grand total name of the function. |
+
+**Returns:** None
+
+### setListSeparator(str) {#setlistseparator}
+
+Sets the separator for list, parameters of function, ...etc.
+
+```python
+def setListSeparator(self, c : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| c | str | the specified separator |
+
+**Returns:** None
+
+### setLocalBuiltInName(str, str, bool) {#setlocalbuiltinname}
+
+Sets the locale dependent text for the built-in name with given standard name text.
+
+```python
+def setLocalBuiltInName(self, standardName : str, localName : str, bidirectional : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| standardName | str | Standard(en-US locale) name text of built-in name. |
+| localName | str | Locale dependent name text |
+| bidirectional | bool | Whether map the local name text to standard name text automatically. |
+
+**Returns:** None
+
+### setLocalFunctionName(str, str, bool) {#setlocalfunctionname}
+
+Sets the locale dependent function name corresponding to given standard function name.
+
+```python
+def setLocalFunctionName(self, standardName : str, localName : str, bidirectional : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| standardName | str | Standard(en-US locale) function name. |
+| localName | str | Locale dependent function name |
+| bidirectional | bool | Whether map the local function name to standard function name automatically. |
+
+**Returns:** None
+
+### setRowSeparatorOfFormulaArray(str) {#setrowseparatorofformulaarray}
+
+Sets the separator for rows in array data in formula.
+
+```python
+def setRowSeparatorOfFormulaArray(self, c : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| c | str | the specified separator |
+
+**Returns:** None
+
+### setStandardBuiltInName(str, str, bool) {#setstandardbuiltinname}
 
 Sets the locale dependent function name according to given standard function name.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| localfontStyleName | String | Locale font style name for Header/Footer. |
-| standardName | String | Standard(en-US locale) function name. |
-
-### getCommentTitleName(type) {#getcommenttitlename}
-
-Gets the locale dependent comment title name according to comment title type.
+```python
+def setStandardBuiltInName(self, localName : str, standardName : str, bidirectional : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A CommentTitleType value. type of comment title |
+| localName | str | Locale dependent function name |
+| standardName | str | Standard(en-US locale) function name. |
+| bidirectional | bool | Whether map the standard name text to local name text automatically. |
 
-**Returns:** locale dependent comment title name
+**Returns:** None
 
-### setCommentTitleName(type, name) {#setcommenttitlename}
+### setStandardFunctionName(str, str, bool) {#setstandardfunctionname}
 
-Gets the locale dependent comment title name according to comment title type.
+Sets the locale dependent function name according to given standard function name.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A CommentTitleType value. type of comment title |
-| name | String | locale dependent comment title name |
-
-### getPivotTotalName() {#getpivottotalname}
-
-Gets the name of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or more PivotFields in the data area.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of "Total" label
-
-### getPivotGrandTotalName() {#getpivotgrandtotalname}
-
-Gets the name of "Grand Total" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of "Grand Total" label
-
-### getMultipleItemsName() {#getmultipleitemsname}
-
-Gets the name of "(Multiple Items)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of "(Multiple Items)" label
-
-### getAllName() {#getallname}
-
-Gets the name of "(All)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use GlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of "(All)" label
-
-### getProtectionNameOfPivotTable() {#getprotectionnameofpivottable}
-
-Gets the protection name in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetTextOfProtectedName(string) method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The protection name of PivotTable
-
-### getColumnLabelsOfPivotTable() {#getcolumnlabelsofpivottable}
-
-Gets the name of "Column Labels" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of column labels
-
-### getRowLabelsNameOfPivotTable() {#getrowlabelsnameofpivottable}
-
-Gets the name of "Row Labels" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of row labels
-
-### getEmptyDataName() {#getemptydataname}
-
-Gets the name of "(blank)" label in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of empty data
-
-### getDataFieldHeaderNameOfPivotTable() {#getdatafieldheadernameofpivottable}
-
-Gets the the name of the value area field header in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The name of data field header name
-
-### getSubTotalName(subTotalType) {#getsubtotalname}
-
-Gets the name of PivotFieldSubtotalType type in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetColumnLabelsOfPivotTable() method. This property will be removed 12 months later since December 2022. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def setStandardFunctionName(self, localName : str, standardName : str, bidirectional : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| subTotalType | int | A PivotFieldSubtotalType value. The PivotFieldSubtotalType type |
+| localName | str | Locale dependent function name |
+| standardName | str | Standard(en-US locale) function name. |
+| bidirectional | bool | Whether map the standard function name to local function name automatically. |
 
-**Returns:** The name of PivotFieldSubtotalType type
+**Returns:** None
 
-### getDefaultSheetName() {#getdefaultsheetname}
+### setStandardHeaderFooterFontStyleName(str, str) {#setstandardheaderfooterfontstylename}
 
-Gets the default sheet name for adding worksheet automatically. Default is "Sheet".
+Sets the locale dependent function name according to given standard function name.
 
-The automatically added(such as by WorksheetCollection.add() ) sheet's name will be the specified name plus sequence number. For example, for Germany user maybe wants the sheet name to be "Tabellenblatt2" instead of "Sheet2". Then user may implement this method to return "Tabellenblatt".
-
-**Returns:** the default sheet name for adding worksheet automatically
-
-### compare(v1, v2, ignoreCase) {#compare}
-
-Compares two string values according to certain collation rules.
+```python
+def setStandardHeaderFooterFontStyleName(self, localfontStyleName : str, standardName : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| v1 | String | the first string |
-| v2 | String | the second string |
-| ignoreCase | boolean | whether ignore case when comparing values |
+| localfontStyleName | str | Locale font style name for Header/Footer. |
+| standardName | str | Standard(en-US locale) function name. |
 
-**Returns:** Integer that indicates the lexical relationship between the two comparands
+**Returns:** None
 
-### getCollationKey(v, ignoreCase) {#getcollationkey}
+### setTableRowTypeOfAll(str) {#settablerowtypeofall}
 
-Transforms the string into a comparable object according to certain collation rules.
+Sets the type name of table rows that consists of all rows in referenced table.
+
+```python
+def setTableRowTypeOfAll(self, name : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| v | String | String value needs to be compared with others. |
-| ignoreCase | boolean | whether ignore case when comparing values |
+| name | str | the type name of table rows |
 
-**Returns:** Object can be used to compare or sort string values
+**Returns:** None
+
+### setTableRowTypeOfCurrent(str) {#settablerowtypeofcurrent}
+
+Sets the type name of table rows that consists of the current row in referenced table.
+
+```python
+def setTableRowTypeOfCurrent(self, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | the type name of table rows |
+
+**Returns:** None
+
+### setTableRowTypeOfData(str) {#settablerowtypeofdata}
+
+Sets the type name of table rows that consists of data region of referenced table.
+
+```python
+def setTableRowTypeOfData(self, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | the type name of table rows |
+
+**Returns:** None
+
+### setTableRowTypeOfHeaders(str) {#settablerowtypeofheaders}
+
+Sets the type name of table rows that consists of the table header.
+
+```python
+def setTableRowTypeOfHeaders(self, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | the type name of table rows |
+
+**Returns:** None
+
+### setTableRowTypeOfTotals(str) {#settablerowtypeoftotals}
+
+Sets the type name of table rows that consists of the total row of referenced table.
+
+```python
+def setTableRowTypeOfTotals(self, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | the type name of table rows |
+
+**Returns:** None
+
+### setTotalName(int, str) {#settotalname}
+
+Sets the total name of specific function.
+
+```python
+def setTotalName(self, functionType : int, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| functionType | int | ConsolidationFunction. The function type. |
+| name | str | The total name of the function. |
+
+**Returns:** None
+
+### See Also
+
+* class [GlobalizationSettings](../globalizationsettings/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

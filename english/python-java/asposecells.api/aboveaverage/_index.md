@@ -2,47 +2,117 @@
 title: "AboveAverage Class"
 linktitle: "AboveAverage"
 articleTitle: "AboveAverage"
-second_title: "Aspose.Cells for Python via Java"
-description: "Describe the AboveAverage conditional formatting rule."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AboveAverage class. Describe the AboveAverage conditional formatting rule. This conditional formatting rule highlights cells that are above o..."
 type: docs
-weight: 10
-url: /python-java/asposecells.api/aboveaverage/
+weight: 20
+url: "/python-java/asposecells.api/aboveaverage/"
+keywords: "AboveAverage, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AboveAverage class
 
 Describe the AboveAverage conditional formatting rule. This conditional formatting rule highlights cells that are above or below the average for all values in the range.
+
+```python
+class AboveAverage
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [AboveAverage](#constructor) |  |
+| [AboveAverage](#constructor)() | Initializes a new instance of the AboveAverage class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsAboveAverage](#isaboveaverage) | boolean | Get or set the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default va |
-| [IsEqualAverage](#isequalaverage) | boolean | Get or set the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself |
-| [StdDev](#stddev) | int | Get or set the number of standard deviations to include above or below the average in the conditional formatting rule. T |
+| Name | Description |
+| --- | --- |
+| [getStdDev](#getstddev)() | Gets the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0. |
+| [isAboveAverage](#isaboveaverage)() | Gets the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default value is true. |
+| [isEqualAverage](#isequalaverage)() | Gets the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself, or exclusive of that value. 'true' indicates to include the average value in the criteria. Default value is false. |
+| [setAboveAverage](#setaboveaverage)(bool) | Sets the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default value is true. |
+| [setEqualAverage](#setequalaverage)(bool) | Sets the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself, or exclusive of that value. 'true' indicates to include the average value in the criteria. Default value is false. |
+| [setStdDev](#setstddev)(int) | Sets the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0. |
 
 ### AboveAverage() {#constructor}
 
-### AboveAverage.IsAboveAverage property {#isaboveaverage}
+Initializes a new instance of the AboveAverage class.
 
-Get or set the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default value is true.
+### getStdDev() {#getstddev}
 
-**Type:** boolean
+Gets the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0.
 
-### AboveAverage.IsEqualAverage property {#isequalaverage}
+```python
+def getStdDev(self) -> int
+```
 
-Get or set the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself, or exclusive of that value. 'true' indicates to include the average value in the criteria. Default value is false.
+**Returns:** int
 
-**Type:** boolean
+### isAboveAverage() {#isaboveaverage}
 
-### AboveAverage.StdDev property {#stddev}
+Gets the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default value is true.
 
-Get or set the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0.
+```python
+def isAboveAverage(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
+
+### isEqualAverage() {#isequalaverage}
+
+Gets the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself, or exclusive of that value. 'true' indicates to include the average value in the criteria. Default value is false.
+
+```python
+def isEqualAverage(self) -> bool
+```
+
+**Returns:** bool
+
+### setAboveAverage(bool) {#setaboveaverage}
+
+Sets the flag indicating whether the rule is an "above average" rule. 'true' indicates 'above average'. Default value is true.
+
+```python
+def setAboveAverage(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEqualAverage(bool) {#setequalaverage}
+
+Sets the flag indicating whether the 'aboveAverage' and 'belowAverage' criteria is inclusive of the average itself, or exclusive of that value. 'true' indicates to include the average value in the criteria. Default value is false.
+
+```python
+def setEqualAverage(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setStdDev(int) {#setstddev}
+
+Sets the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0.
+
+```python
+def setStdDev(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

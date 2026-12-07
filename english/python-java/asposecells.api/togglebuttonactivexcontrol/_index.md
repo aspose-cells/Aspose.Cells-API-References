@@ -2,207 +2,258 @@
 title: "ToggleButtonActiveXControl Class"
 linktitle: "ToggleButtonActiveXControl"
 articleTitle: "ToggleButtonActiveXControl"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a ToggleButton ActiveX control."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ToggleButtonActiveXControl class. Represents a ToggleButton ActiveX control."
 type: docs
-weight: 7070
-url: /python-java/asposecells.api/togglebuttonactivexcontrol/
+weight: 7720
+url: "/python-java/asposecells.api/togglebuttonactivexcontrol/"
+keywords: "ToggleButtonActiveXControl, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ToggleButtonActiveXControl class
 
 Represents a ToggleButton ActiveX control.
 
-## Properties
+```python
+class ToggleButtonActiveXControl : ActiveXControl
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getAccelerator](#getaccelerator)() | Gets the accelerator key for the control. |
+| [getBackOleColor](../../asposecells.api/activexcontrolbase/#getbackolecolor)() | Gets the ole color of the background. |
+| [getCaption](#getcaption)() | Gets the descriptive text that appears on a control. |
+| [getData](../../asposecells.api/activexcontrol/#getdata)() | Gets the binary data of the control. |
+| [getFont](../../asposecells.api/activexcontrol/#getfont)() | Represents the font of the control. |
+| [getForeOleColor](../../asposecells.api/activexcontrolbase/#getforeolecolor)() | Gets the ole color of the foreground. |
+| [getHeight](../../asposecells.api/activexcontrolbase/#getheight)() | Gets the height of the control in unit of points. |
+| [getIMEMode](../../asposecells.api/activexcontrol/#getimemode)() | Gets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [getLinkedCell](../../asposecells.api/activexcontrolbase/#getlinkedcell)() | Gets the linked cell. |
+| [getListFillRange](../../asposecells.api/activexcontrolbase/#getlistfillrange)() | Gets the list fill range. |
+| [getMouseIcon](../../asposecells.api/activexcontrolbase/#getmouseicon)() | Gets a custom icon to display as the mouse pointer for the control. |
+| [getMousePointer](../../asposecells.api/activexcontrolbase/#getmousepointer)() | Gets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [getPicture](#getpicture)() | Gets the data of the picture. |
+| [getPicturePosition](#getpictureposition)() | Gets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [getShadow](../../asposecells.api/activexcontrolbase/#getshadow)() | Indicates whether to show a shadow. |
+| [getSpecialEffect](#getspecialeffect)() | Gets the special effect of the control. See ControlSpecialEffectType |
+| [getTextAlign](../../asposecells.api/activexcontrol/#gettextalign)() | Represents how to align the text used by the control. See TextAlignmentType |
+| [getType](#gettype)() | Gets the type of the ActiveX control. See ControlType |
+| [getValue](#getvalue)() | Indicates if the control is checked or not. See CheckValueType |
+| [getWidth](../../asposecells.api/activexcontrolbase/#getwidth)() | Gets the width of the control in unit of points. |
+| [getWorkbook](../../asposecells.api/activexcontrolbase/#getworkbook)() | Gets the ActiveXControlBase.getWorkbook() object. |
+| [isAutoSize](../../asposecells.api/activexcontrol/#isautosize)() | Indicates whether the control will automatically resize to display its entire contents. |
+| [isEnabled](../../asposecells.api/activexcontrol/#isenabled)() | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [isLocked](../../asposecells.api/activexcontrol/#islocked)() | Indicates whether data in the control is locked for editing. |
+| [isTransparent](../../asposecells.api/activexcontrol/#istransparent)() | Indicates whether the control is transparent. |
+| [isTripleState](#istriplestate)() | Indicates how the specified control will display Null values. |
+| [isVisible](../../asposecells.api/activexcontrolbase/#isvisible)() | Indicates whether this control is visible. |
+| [setAccelerator](#setaccelerator)(str) | Sets the accelerator key for the control. |
+| [setAutoSize](../../asposecells.api/activexcontrol/#setautosize)(bool) | Indicates whether the control will automatically resize to display its entire contents. |
+| [setBackOleColor](../../asposecells.api/activexcontrolbase/#setbackolecolor)(int) | Sets the ole color of the background. |
+| [setCaption](#setcaption)(str) | Sets the descriptive text that appears on a control. |
+| [setEnabled](../../asposecells.api/activexcontrol/#setenabled)(bool) | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [setForeOleColor](../../asposecells.api/activexcontrolbase/#setforeolecolor)(int) | Sets the ole color of the foreground. |
+| [setHeight](../../asposecells.api/activexcontrolbase/#setheight)(float) | Sets the height of the control in unit of points. |
+| [setIMEMode](../../asposecells.api/activexcontrol/#setimemode)(int) | Sets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [setLinkedCell](../../asposecells.api/activexcontrolbase/#setlinkedcell)(str) | Sets the linked cell. |
+| [setListFillRange](../../asposecells.api/activexcontrolbase/#setlistfillrange)(str) | Sets the list fill range. |
+| [setLocked](../../asposecells.api/activexcontrol/#setlocked)(bool) | Indicates whether data in the control is locked for editing. |
+| [setMouseIcon](../../asposecells.api/activexcontrolbase/#setmouseicon)(list[int]) | Sets a custom icon to display as the mouse pointer for the control. |
+| [setMousePointer](../../asposecells.api/activexcontrolbase/#setmousepointer)(int) | Sets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [setPicture](#setpicture)(list[int]) | Sets the data of the picture. |
+| [setPicturePosition](#setpictureposition)(int) | Sets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [setShadow](../../asposecells.api/activexcontrolbase/#setshadow)(bool) | Indicates whether to show a shadow. |
+| [setSpecialEffect](#setspecialeffect)(int) | Sets the special effect of the control. See ControlSpecialEffectType |
+| [setTextAlign](../../asposecells.api/activexcontrol/#settextalign)(int) | Represents how to align the text used by the control. See TextAlignmentType |
+| [setTransparent](../../asposecells.api/activexcontrol/#settransparent)(bool) | Indicates whether the control is transparent. |
+| [setTripleState](#settriplestate)(bool) | Indicates how the specified control will display Null values. |
+| [setValue](#setvalue)(int) | Indicates if the control is checked or not. See CheckValueType |
+| [setVisible](../../asposecells.api/activexcontrolbase/#setvisible)(bool) | Indicates whether this control is visible. |
+| [setWidth](../../asposecells.api/activexcontrolbase/#setwidth)(float) | Sets the width of the control in unit of points. |
+
+### getAccelerator() {#getaccelerator}
+
+Gets the accelerator key for the control.
+
+```python
+def getAccelerator(self) -> str
+```
+
+**Returns:** str
+
+### getCaption() {#getcaption}
+
+Gets the descriptive text that appears on a control.
+
+```python
+def getCaption(self) -> str
+```
+
+**Returns:** str
+
+### getPicture() {#getpicture}
+
+Gets the data of the picture.
+
+```python
+def getPicture(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getPicturePosition() {#getpictureposition}
+
+Gets the location of the control's picture relative to its caption. See ControlPicturePositionType
+
+```python
+def getPicturePosition(self) -> int
+```
+
+**Returns:** int
+
+### getSpecialEffect() {#getspecialeffect}
+
+Gets the special effect of the control. See ControlSpecialEffectType
+
+```python
+def getSpecialEffect(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Gets the type of the ActiveX control. See ControlType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getValue() {#getvalue}
+
+Indicates if the control is checked or not. See CheckValueType
+
+```python
+def getValue(self) -> int
+```
+
+**Returns:** int
+
+### isTripleState() {#istriplestate}
+
+Indicates how the specified control will display Null values.
+
+```python
+def isTripleState(self) -> bool
+```
+
+**Returns:** bool
+
+### setAccelerator(str) {#setaccelerator}
+
+Sets the accelerator key for the control.
+
+```python
+def setAccelerator(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Type](#type) | int | Gets the type of the ActiveX control. The value of the property is ControlType integer constant. |
-| [Caption](#caption) | String | Gets and set the descriptive text that appears on a control. |
-| [PicturePosition](#pictureposition) | int | Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPictureP |
-| [SpecialEffect](#specialeffect) | int | Gets and sets the special effect of the control. The value of the property is ControlSpecialEffectType integer constant. |
-| [Picture](#picture) | byte[] | Gets and sets the data of the picture. |
-| [Accelerator](#accelerator) | char | Gets and sets the accelerator key for the control. |
-| [Value](#value) | int | Indicates if the control is checked or not. The value of the property is CheckValueType integer constant. |
-| [IsTripleState](#istriplestate) | boolean | Indicates how the specified control will display Null values. Setting Description True The control will cycle through st |
-| [IsEnabled](#isenabled) | boolean | Indicates whether the control can receive the focus and respond to user-generated events. |
-| [IsLocked](#islocked) | boolean | Indicates whether data in the control is locked for editing. |
-| [IsTransparent](#istransparent) | boolean | Indicates whether the control is transparent. |
-| [IsAutoSize](#isautosize) | boolean | Indicates whether the control will automatically resize to display its entire contents. |
-| [IMEMode](#imemode) | int | Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of th |
-| [Font](#font) | Font | Represents the font of the control. |
-| [TextAlign](#textalign) | int | Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant. |
-| [Data](#data) | byte[] | Gets and sets the binary data of the control. |
-| [Workbook](#workbook) | Workbook | Gets the Workbook object. |
-| [Width](#width) | float | Gets and sets the width of the control in unit of points. |
-| [Height](#height) | float | Gets and sets the height of the control in unit of points. |
-| [MouseIcon](#mouseicon) | byte[] | Gets and sets a custom icon to display as the mouse pointer for the control. |
-| [MousePointer](#mousepointer) | int | Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMouse |
-| [ForeOleColor](#foreolecolor) | int | Gets and sets the ole color of the foreground. Not applies to Image control. |
-| [BackOleColor](#backolecolor) | int | Gets and sets the ole color of the background. |
-| [IsVisible](#isvisible) | boolean | Indicates whether this control is visible. |
-| [Shadow](#shadow) | boolean | Indicates whether to show a shadow. |
-| [LinkedCell](#linkedcell) | String | Gets and sets the linked cell. |
-| [ListFillRange](#listfillrange) | String | Gets and sets the list fill range. |
+| value | str |  |
 
-### ToggleButtonActiveXControl.Type property {#type}
+**Returns:** None
 
-Gets the type of the ActiveX control. The value of the property is ControlType integer constant.
+### setCaption(str) {#setcaption}
 
-**Type:** int
+Sets the descriptive text that appears on a control.
 
-### ToggleButtonActiveXControl.Caption property {#caption}
+```python
+def setCaption(self, value : str) -> None
+```
 
-Gets and set the descriptive text that appears on a control.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** String
+**Returns:** None
 
-### ToggleButtonActiveXControl.PicturePosition property {#pictureposition}
+### setPicture(list[int]) {#setpicture}
 
-Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPicturePositionType integer constant.
+Sets the data of the picture.
 
-**Type:** int
+```python
+def setPicture(self, value : list[int]) -> None
+```
 
-### ToggleButtonActiveXControl.SpecialEffect property {#specialeffect}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
 
-Gets and sets the special effect of the control. The value of the property is ControlSpecialEffectType integer constant.
+**Returns:** None
 
-**Type:** int
+### setPicturePosition(int) {#setpictureposition}
 
-### ToggleButtonActiveXControl.Picture property {#picture}
+Sets the location of the control's picture relative to its caption. See ControlPicturePositionType
 
-Gets and sets the data of the picture.
+```python
+def setPicturePosition(self, value : int) -> None
+```
 
-**Type:** byte[]
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### ToggleButtonActiveXControl.Accelerator property {#accelerator}
+**Returns:** None
 
-Gets and sets the accelerator key for the control.
+### setSpecialEffect(int) {#setspecialeffect}
 
-**Type:** char
+Sets the special effect of the control. See ControlSpecialEffectType
 
-### ToggleButtonActiveXControl.Value property {#value}
+```python
+def setSpecialEffect(self, value : int) -> None
+```
 
-Indicates if the control is checked or not. The value of the property is CheckValueType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### ToggleButtonActiveXControl.IsTripleState property {#istriplestate}
+### setTripleState(bool) {#settriplestate}
 
-Indicates how the specified control will display Null values. Setting Description True The control will cycle through states for Yes, No, and Null values. The control appears dimmed (grayed) when its Value property is set to Null. False (Default) The control will cycle through states for Yes and No values. Null values display as if they were No values.
+Indicates how the specified control will display Null values.
 
-**Type:** boolean
+```python
+def setTripleState(self, value : bool) -> None
+```
 
-### ToggleButtonActiveXControl.IsEnabled property {#isenabled}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether the control can receive the focus and respond to user-generated events.
+**Returns:** None
 
-**Type:** boolean
+### setValue(int) {#setvalue}
 
-### ToggleButtonActiveXControl.IsLocked property {#islocked}
+Indicates if the control is checked or not. See CheckValueType
 
-Indicates whether data in the control is locked for editing.
+```python
+def setValue(self, value : int) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### ToggleButtonActiveXControl.IsTransparent property {#istransparent}
+**Returns:** None
 
-Indicates whether the control is transparent.
+### See Also
 
-**Type:** boolean
+* class [ActiveXControl](../activexcontrol/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### ToggleButtonActiveXControl.IsAutoSize property {#isautosize}
-
-Indicates whether the control will automatically resize to display its entire contents.
-
-**Type:** boolean
-
-### ToggleButtonActiveXControl.IMEMode property {#imemode}
-
-Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of the property is InputMethodEditorMode integer constant.
-
-**Type:** int
-
-### ToggleButtonActiveXControl.Font property {#font}
-
-Represents the font of the control.
-
-**Type:** Font
-
-### ToggleButtonActiveXControl.TextAlign property {#textalign}
-
-Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### ToggleButtonActiveXControl.Data property {#data}
-
-Gets and sets the binary data of the control.
-
-**Type:** byte[]
-
-### ToggleButtonActiveXControl.Workbook property {#workbook}
-
-Gets the Workbook object.
-
-**Type:** Workbook
-
-### ToggleButtonActiveXControl.Width property {#width}
-
-Gets and sets the width of the control in unit of points.
-
-**Type:** float
-
-### ToggleButtonActiveXControl.Height property {#height}
-
-Gets and sets the height of the control in unit of points.
-
-**Type:** float
-
-### ToggleButtonActiveXControl.MouseIcon property {#mouseicon}
-
-Gets and sets a custom icon to display as the mouse pointer for the control.
-
-**Type:** byte[]
-
-### ToggleButtonActiveXControl.MousePointer property {#mousepointer}
-
-Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMousePointerType integer constant.
-
-**Type:** int
-
-### ToggleButtonActiveXControl.ForeOleColor property {#foreolecolor}
-
-Gets and sets the ole color of the foreground. Not applies to Image control.
-
-**Type:** int
-
-### ToggleButtonActiveXControl.BackOleColor property {#backolecolor}
-
-Gets and sets the ole color of the background.
-
-**Type:** int
-
-### ToggleButtonActiveXControl.IsVisible property {#isvisible}
-
-Indicates whether this control is visible.
-
-**Type:** boolean
-
-### ToggleButtonActiveXControl.Shadow property {#shadow}
-
-Indicates whether to show a shadow.
-
-**Type:** boolean
-
-### ToggleButtonActiveXControl.LinkedCell property {#linkedcell}
-
-Gets and sets the linked cell.
-
-**Type:** String
-
-### ToggleButtonActiveXControl.ListFillRange property {#listfillrange}
-
-Gets and sets the list fill range.
-
-**Type:** String

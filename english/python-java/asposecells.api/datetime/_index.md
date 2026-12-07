@@ -2,145 +2,198 @@
 title: "DateTime Class"
 linktitle: "DateTime"
 articleTitle: "DateTime"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents an instant in time, typically expressed as a date and time of day."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DateTime class. Represents an instant in time, typically expressed as a date and time of day."
 type: docs
-weight: 1640
-url: /python-java/asposecells.api/datetime/
+weight: 1790
+url: "/python-java/asposecells.api/datetime/"
+keywords: "DateTime, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DateTime class
 
 Represents an instant in time, typically expressed as a date and time of day.
+
+```python
+class DateTime
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [DateTime](#constructor) | Initializes a new instance of the DateTime object to the specified year, month, and day. |
-| [DateTime](#constructor) | Initializes a new instance of the DateTime object to the specified year, month, day, hour, minute, and second. |
-| [DateTime](#constructor) | Initializes a new instance of the DateTime object to the specified year, month, day, hour, minute, second, and milliseco |
-| [DateTime](#constructor) | Initializes a new instance of the DateTime object to the specified Date object |
-| [DateTime](#constructor) | Initializes a new instance of the DateTime object to the specified Calendar object |
+| [DateTime](#constructor)() | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_1)(int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_2)(int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_3)(int, int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_4)(int, int, int, int, int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_5)(int, int, int, int, int, int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_6)(int, int, int, int, int, int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_7)(int, int, int, int, int, int, int, int) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_8)(Date) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_9)(Calendar) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_10)(Date, bool) | Initializes a new instance of the DateTime class. |
+| [DateTime](#constructor_11)(Calendar, bool) | Initializes a new instance of the DateTime class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [toDate](#todate) | Converts the value of the current DateTime object to Date object. |
-| [toCalendar](#tocalendar) | Converts the value of the current DateTime object to Calendar object. |
-| [toUniversalTime](#touniversaltime) | Converts the value of the current DateTime object to Coordinated Universal Time(UTC). |
-| [toLocalTime](#tolocaltime) | Converts the value of the current DateTime object to local time. |
-| [addDays](#adddays) | Adds the specified number of days to the value of this instance. |
-| [addHours](#addhours) | Adds the specified number of hours to the value of this instance. |
-| [addMilliseconds](#addmilliseconds) | Adds the specified number of milliseconds to the value of this instance. |
-| [addMinutes](#addminutes) | Adds the specified number of minutes to the value of this instance. |
-| [addMonths](#addmonths) | Adds the specified number of months to the value of this instance. |
-| [addSeconds](#addseconds) | Adds the specified number of seconds to the value of this instance. |
-| [addYears](#addyears) | Adds the specified number of years to the value of this instance. |
-| [compareTo](#compareto) | Compares the value of this instance to a specified object that contains a specified DateTime value, and returns an integ |
-| [hashCode](#hashcode) | Returns the hash code for this instance. |
-| [equals](#equals) | Returns a value indicating whether this instance is equal to a specified object. |
-| [getDay](#getday) | Gets the day of the month represented by this instance. |
-| [getDayOfWeek](#getdayofweek) | Gets the day of the week represented by this instance. |
-| [getDayOfYear](#getdayofyear) | Gets the day of the year represented by this instance. |
-| [getHour](#gethour) | Gets the hour component of the date represented by this instance. |
-| [getMillisecond](#getmillisecond) | Gets the milliseconds component of the date represented by this instance. |
-| [getMinute](#getminute) | Gets the minute component of the date represented by this instance. |
-| [getMonth](#getmonth) | Gets the month component of the date represented by this instance. |
-| [getNow](#getnow) | Gets a DateTime object that is set to the current date and time on this computer, expressed as the local time. |
-| [getSecond](#getsecond) | Gets the seconds component of the date represented by this instance. |
-| [getYear](#getyear) | Gets the year component of the date represented by this instance. |
-| [toString](#tostring) | Converts the value of the current DateTime object to its equivalent string representation. |
+| [addDays](#adddays)(float) | Adds the specified number of days to the value of this instance. |
+| [addHours](#addhours)(float) | Adds the specified number of hours to the value of this instance. |
+| [addMilliseconds](#addmilliseconds)(float) | Adds the specified number of milliseconds to the value of this instance. |
+| [addMinutes](#addminutes)(float) | Adds the specified number of minutes to the value of this instance. |
+| [addMonths](#addmonths)(int) | Adds the specified number of months to the value of this instance. |
+| [addSeconds](#addseconds)(float) | Adds the specified number of seconds to the value of this instance. |
+| [addYears](#addyears)(int) | Adds the specified number of years to the value of this instance. |
+| [compareTo](#compareto)(Any) | Compares the value of this instance to a specified object that contains a specified DateTime value, and returns an integer that indicates whether this instance is earlier than, the same as, or later than the specified DateTime value. |
+| [compareTo](#compareto_1)(DateTime) | Compares the value of this instance to a specified DateTime value and returns an integer that indicates whether this instance is earlier than, the same as, or later than the specified DateTime value. |
+| [equals](#equals)(Any) | Returns a value indicating whether this instance is equal to a specified object. |
+| [getDay](#getday)() | Gets the day of the month represented by this instance. |
+| [getDayOfWeek](#getdayofweek)() | Gets the day of the week represented by this instance. |
+| [getDayOfYear](#getdayofyear)() | Gets the day of the year represented by this instance. |
+| [getHour](#gethour)() | Gets the hour component of the date represented by this instance. |
+| [getMillisecond](#getmillisecond)() | Gets the milliseconds component of the date represented by this instance. |
+| [getMinute](#getminute)() | Gets the minute component of the date represented by this instance. |
+| [getMonth](#getmonth)() | Gets the month component of the date represented by this instance. |
+| [getNow](#getnow)() | Gets a DateTime object that is set to the current date and time on this computer, expressed as the local time. |
+| [getSecond](#getsecond)() | Gets the seconds component of the date represented by this instance. |
+| [getYear](#getyear)() | Gets the year component of the date represented by this instance. |
+| [hashCode](#hashcode)() | Returns the hash code for this instance. |
+| [toCalendar](#tocalendar)() | Converts the value of the current DateTime object to Calendar object. |
+| [toDate](#todate)() | Converts the value of the current DateTime object to Date object. |
+| [toLocalTime](#tolocaltime)() | Converts the value of the current DateTime object to local time. |
+| [toString](#tostring)() | Converts the value of the current DateTime object to its equivalent string representation. |
+| [toUniversalTime](#touniversaltime)() | Converts the value of the current DateTime object to Coordinated Universal Time(UTC). |
 
-### DateTime(year, month, day) (1 of 5) {#constructor}
+### DateTime() {#constructor}
 
-Initializes a new instance of the DateTime object to the specified year, month, and day.
+Initializes a new instance of the DateTime class.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| year | int | The year (1 through 9999). |
-| month | int | The month (1 through 12). |
-| day | int | The day (1 through the number of days in month). |
+### DateTime(int) {#constructor_1}
 
----
-
-### DateTime(year, month, day, hour, minute, second) (2 of 5) {#constructor-1}
-
-Initializes a new instance of the DateTime object to the specified year, month, day, hour, minute, and second.
+Initializes a new instance of the DateTime class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| year | int | The year (1 through 9999). |
-| month | int | The month (1 through 12). |
-| day | int | The day (1 through the number of days in month). |
-| hour | int | The hours (0 through 23). |
-| minute | int | The minutes (0 through 59). |
-| second | int | The seconds (0 through 59). |
+| value | int |  |
 
----
+### DateTime(int, int) {#constructor_2}
 
-### DateTime(year, month, day, hour, minute, second, millisecond) (3 of 5) {#constructor-2}
-
-Initializes a new instance of the DateTime object to the specified year, month, day, hour, minute, second, and millisecond.
+Initializes a new instance of the DateTime class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| year | int | The year (1 through 9999). |
-| month | int | The month (1 through 12). |
-| day | int | The day (1 through the number of days in month). |
-| hour | int | The hours (0 through 23). |
-| minute | int | The minutes (0 through 59). |
-| second | int | The seconds (0 through 59). |
-| millisecond | int | The milliseconds (0 through 999). |
+| value | int |  |
+| value2 | int |  |
 
----
+### DateTime(int, int, int) {#constructor_3}
 
-### DateTime(date) (4 of 5) {#constructor-3}
-
-Initializes a new instance of the DateTime object to the specified Date object
+Initializes a new instance of the DateTime class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| date | Date | The Date object |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
 
----
+### DateTime(int, int, int, int, int, int) {#constructor_4}
 
-### DateTime(cld) (5 of 5) {#constructor-4}
-
-Initializes a new instance of the DateTime object to the specified Calendar object
+Initializes a new instance of the DateTime class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cld | Calendar | The Calendar object |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| value5 | int |  |
+| value6 | int |  |
 
-### toDate() {#todate}
+### DateTime(int, int, int, int, int, int, int) {#constructor_5}
 
-Converts the value of the current DateTime object to Date object.
+Initializes a new instance of the DateTime class.
 
-**Returns:** Date object
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| value5 | int |  |
+| value6 | int |  |
+| value7 | int |  |
 
-### toCalendar() {#tocalendar}
+### DateTime(int, int, int, int, int, int, int) {#constructor_6}
 
-Converts the value of the current DateTime object to Calendar object.
+Initializes a new instance of the DateTime class.
 
-**Returns:** Calendar object
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| value5 | int |  |
+| value6 | int |  |
+| value7 | int |  |
 
-### toUniversalTime() {#touniversaltime}
+### DateTime(int, int, int, int, int, int, int, int) {#constructor_7}
 
-Converts the value of the current DateTime object to Coordinated Universal Time(UTC).
+Initializes a new instance of the DateTime class.
 
-**Returns:** A DateTime object of UTC
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| value5 | int |  |
+| value6 | int |  |
+| value7 | int |  |
+| value8 | int |  |
 
-### toLocalTime() {#tolocaltime}
+### DateTime(Date) {#constructor_8}
 
-Converts the value of the current DateTime object to local time.
+Initializes a new instance of the DateTime class.
 
-**Returns:** A DateTime object of local
+| Parameter | Type | Description |
+| --- | --- | --- |
+| date | Date |  |
 
-### addDays(value) {#adddays}
+### DateTime(Calendar) {#constructor_9}
+
+Initializes a new instance of the DateTime class.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| calendar | Calendar |  |
+
+### DateTime(Date, bool) {#constructor_10}
+
+Initializes a new instance of the DateTime class.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| date | Date |  |
+| value | bool |  |
+
+### DateTime(Calendar, bool) {#constructor_11}
+
+Initializes a new instance of the DateTime class.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| calendar | Calendar |  |
+| value | bool |  |
+
+### addDays(float) {#adddays}
 
 Adds the specified number of days to the value of this instance.
+
+```python
+def addDays(self, value : float) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -148,9 +201,13 @@ Adds the specified number of days to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of days represented by value.
 
-### addHours(value) {#addhours}
+### addHours(float) {#addhours}
 
 Adds the specified number of hours to the value of this instance.
+
+```python
+def addHours(self, value : float) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -158,9 +215,13 @@ Adds the specified number of hours to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of hours represented by value.
 
-### addMilliseconds(value) {#addmilliseconds}
+### addMilliseconds(float) {#addmilliseconds}
 
 Adds the specified number of milliseconds to the value of this instance.
+
+```python
+def addMilliseconds(self, value : float) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -168,9 +229,13 @@ Adds the specified number of milliseconds to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of milliseconds represented by value.
 
-### addMinutes(value) {#addminutes}
+### addMinutes(float) {#addminutes}
 
 Adds the specified number of minutes to the value of this instance.
+
+```python
+def addMinutes(self, value : float) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -178,9 +243,13 @@ Adds the specified number of minutes to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of minutes represented by value.
 
-### addMonths(months) {#addmonths}
+### addMonths(int) {#addmonths}
 
 Adds the specified number of months to the value of this instance.
+
+```python
+def addMonths(self, months : int) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -188,9 +257,13 @@ Adds the specified number of months to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and months.
 
-### addSeconds(value) {#addseconds}
+### addSeconds(float) {#addseconds}
 
 Adds the specified number of seconds to the value of this instance.
+
+```python
+def addSeconds(self, value : float) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -198,9 +271,13 @@ Adds the specified number of seconds to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of seconds represented by value.
 
-### addYears(value) {#addyears}
+### addYears(int) {#addyears}
 
 Adds the specified number of years to the value of this instance.
+
+```python
+def addYears(self, value : int) -> DateTime
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -208,21 +285,27 @@ Adds the specified number of years to the value of this instance.
 
 **Returns:** A DateTime object whose value is the sum of the date and time represented by this instance and the number of years represented by value.
 
-### compareTo(value) (1 of 2) {#compareto}
+### compareTo(Any) {#compareto}
 
 Compares the value of this instance to a specified object that contains a specified DateTime value, and returns an integer that indicates whether this instance is earlier than, the same as, or later than the specified DateTime value.
 
+```python
+def compareTo(self, value : Any) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | A boxed DateTime object to compare, or null. |
+| value | Any | A boxed DateTime object to compare, or null. |
 
 **Returns:** A signed number indicating the relative values of this instance and value. Value Description Less than zero This instance is earlier than value. Zero This instance is the same as value. Greater than zero This instance is later than value, or value is null.
 
----
-
-### compareTo(value) (2 of 2) {#compareto-1}
+### compareTo(DateTime) {#compareto_1}
 
 Compares the value of this instance to a specified DateTime value and returns an integer that indicates whether this instance is earlier than, the same as, or later than the specified DateTime value.
+
+```python
+def compareTo(self, value : DateTime) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -230,19 +313,17 @@ Compares the value of this instance to a specified DateTime value and returns an
 
 **Returns:** A signed number indicating the relative values of this instance and the value parameter. Value Description Less than zero This instance is earlier than value. Zero This instance is the same as value. Greater than zero This instance is later than value.
 
-### hashCode() {#hashcode}
-
-Returns the hash code for this instance.
-
-**Returns:** A 32-bit signed integer hash code.
-
-### equals(value) {#equals}
+### equals(Any) {#equals}
 
 Returns a value indicating whether this instance is equal to a specified object.
 
+```python
+def equals(self, value : Any) -> bool
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | Object | An object to compare to this instance. |
+| value | Any | An object to compare to this instance. |
 
 **Returns:** true if value is an instance of DateTime and equals the value of this instance; otherwise, false.
 
@@ -250,64 +331,164 @@ Returns a value indicating whether this instance is equal to a specified object.
 
 Gets the day of the month represented by this instance.
 
-**Returns:** The day component, expressed as a value between 1 and 31.
+```python
+def getDay(self) -> int
+```
+
+**Returns:** int
 
 ### getDayOfWeek() {#getdayofweek}
 
 Gets the day of the week represented by this instance.
 
-**Returns:** the day of the week of this DateTime value.
+```python
+def getDayOfWeek(self) -> int
+```
+
+**Returns:** int
 
 ### getDayOfYear() {#getdayofyear}
 
 Gets the day of the year represented by this instance.
 
-**Returns:** The day of the year, expressed as a value between 1 and 366.
+```python
+def getDayOfYear(self) -> int
+```
+
+**Returns:** int
 
 ### getHour() {#gethour}
 
 Gets the hour component of the date represented by this instance.
 
-**Returns:** The hour component, expressed as a value between 0 and 23.
+```python
+def getHour(self) -> int
+```
+
+**Returns:** int
 
 ### getMillisecond() {#getmillisecond}
 
 Gets the milliseconds component of the date represented by this instance.
 
-**Returns:** The milliseconds component, expressed as a value between 0 and 999.
+```python
+def getMillisecond(self) -> int
+```
+
+**Returns:** int
 
 ### getMinute() {#getminute}
 
 Gets the minute component of the date represented by this instance.
 
-**Returns:** The minute component, expressed as a value between 0 and 59.
+```python
+def getMinute(self) -> int
+```
+
+**Returns:** int
 
 ### getMonth() {#getmonth}
 
 Gets the month component of the date represented by this instance.
 
-**Returns:** The month component, expressed as a value between 1 and 12.
+```python
+def getMonth(self) -> int
+```
+
+**Returns:** int
 
 ### getNow() {#getnow}
 
 Gets a DateTime object that is set to the current date and time on this computer, expressed as the local time.
 
-**Returns:** A DateTime object whose value is the current local date and time.
+```python
+def getNow(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
 ### getSecond() {#getsecond}
 
 Gets the seconds component of the date represented by this instance.
 
-**Returns:** The seconds, between 0 and 59.
+```python
+def getSecond(self) -> int
+```
+
+**Returns:** int
 
 ### getYear() {#getyear}
 
 Gets the year component of the date represented by this instance.
 
-**Returns:** The year, between 1 and 9999.
+```python
+def getYear(self) -> int
+```
+
+**Returns:** int
+
+### hashCode() {#hashcode}
+
+Returns the hash code for this instance.
+
+```python
+def hashCode(self) -> int
+```
+
+**Returns:** int
+
+### toCalendar() {#tocalendar}
+
+Converts the value of the current DateTime object to Calendar object.
+
+```python
+def toCalendar(self) -> Calendar
+```
+
+**Returns:** Calendar
+
+### toDate() {#todate}
+
+Converts the value of the current DateTime object to Date object.
+
+```python
+def toDate(self) -> Date
+```
+
+**Returns:** [Date](https://docs.oracle.com/javase/8/docs/api/java/util/Date.html)
+
+### toLocalTime() {#tolocaltime}
+
+Converts the value of the current DateTime object to local time.
+
+```python
+def toLocalTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
 ### toString() {#tostring}
 
 Converts the value of the current DateTime object to its equivalent string representation.
 
-**Returns:** A string representation of the value of the current DateTime object.
+```python
+def toString(self) -> str
+```
+
+**Returns:** str
+
+### toUniversalTime() {#touniversaltime}
+
+Converts the value of the current DateTime object to Coordinated Universal Time(UTC).
+
+```python
+def toUniversalTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

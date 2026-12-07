@@ -2,116 +2,164 @@
 title: "TableStyleCollection Class"
 linktitle: "TableStyleCollection"
 articleTitle: "TableStyleCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all custom table styles."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TableStyleCollection class. Represents all custom table styles."
 type: docs
-weight: 6530
-url: /python-java/asposecells.api/tablestylecollection/
+weight: 7170
+url: "/python-java/asposecells.api/tablestylecollection/"
+keywords: "TableStyleCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TableStyleCollection class
 
 Represents all custom table styles.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [DefaultTableStyleName](#defaulttablestylename) | String | Gets and sets the default style name of the table. |
-| [DefaultPivotStyleName](#defaultpivotstylename) | String | Gets and sets the default style name of pivot table . |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | TableStyle | Gets the table style by the index. |
-| [Item (java.lang.String)](#itemjavalangstring) | TableStyle | Gets the table style by the name. |
+```python
+class TableStyleCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [addTableStyle](#addtablestyle) | Adds a custom table style. |
-| [addPivotTableStyle](#addpivottablestyle) | Adds a custom pivot table style. |
-| [getBuiltinTableStyle](#getbuiltintablestyle) | Gets the builtin table style |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addPivotTableStyle](#addpivottablestyle)(str) | Adds a custom pivot table style. |
+| [addTableStyle](#addtablestyle)(str) | Adds a custom table style. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the table style by the index. |
+| [get](#get_1)(str) | Gets the table style by the name. |
+| [getBuiltinTableStyle](#getbuiltintablestyle)(int) | Gets the builtin table style |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getDefaultPivotStyleName](#getdefaultpivotstylename)() | Gets the default style name of pivot table . |
+| [getDefaultTableStyleName](#getdefaulttablestylename)() | Gets the default style name of the table. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setDefaultPivotStyleName](#setdefaultpivotstylename)(str) | Sets the default style name of pivot table . |
+| [setDefaultTableStyleName](#setdefaulttablestylename)(str) | Sets the default style name of the table. |
 
-### TableStyleCollection.DefaultTableStyleName property {#defaulttablestylename}
-
-Gets and sets the default style name of the table.
-
-**Type:** String
-
-### TableStyleCollection.DefaultPivotStyleName property {#defaultpivotstylename}
-
-Gets and sets the default style name of pivot table .
-
-**Type:** String
-
-### TableStyleCollection.Count property {#count}
-
-**Type:** int
-
-### TableStyleCollection.Item (int) property {#itemint}
-
-Gets the table style by the index.
-
-**Type:** TableStyle
-
-### TableStyleCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the table style by the name.
-
-**Type:** TableStyle
-
-### addTableStyle(name) {#addtablestyle}
-
-Adds a custom table style.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The table style name. |
-
-**Returns:** The index of the table style.
-
-### addPivotTableStyle(name) {#addpivottablestyle}
+### addPivotTableStyle(str) {#addpivottablestyle}
 
 Adds a custom pivot table style.
 
+```python
+def addPivotTableStyle(self, name : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The pivot table style name. |
+| name | str | The pivot table style name. |
 
 **Returns:** The index of the pivot table style.
 
-### getBuiltinTableStyle(type) {#getbuiltintablestyle}
+### addTableStyle(str) {#addtablestyle}
 
-Gets the builtin table style
+Adds a custom table style.
+
+```python
+def addTableStyle(self, name : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A TableStyleType value. The builtin table style type. |
+| name | str | The table style name. |
 
-### clear() {#clear}
+**Returns:** The index of the table style.
 
-### removeAt(index) {#removeat}
+### get(int) {#get}
 
-### iterator() {#iterator}
+Gets the table style by the index.
 
-### get(index) {#get}
+```python
+def get(self, index : int) -> TableStyle
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The position of the table style in the list. |
 
-### contains(value) {#contains}
+**Returns:** The table style object.
 
-Reserved for internal use.
+### get(str) {#get_1}
 
-### add(value) {#add}
+Gets the table style by the name.
 
-Reserved for internal use.
+```python
+def get(self, name : str) -> TableStyle
+```
 
-### indexOf(value) {#indexof}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The table style name. |
 
-Reserved for internal use.
+**Returns:** The table style object.
+
+### getBuiltinTableStyle(int) {#getbuiltintablestyle}
+
+Gets the builtin table style
+
+```python
+def getBuiltinTableStyle(self, type : int) -> TableStyle
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | TableStyleType. The builtin table style type. |
+
+**Returns:** [TableStyle](../../../asposecells.api/tablestyle/)
+
+### getDefaultPivotStyleName() {#getdefaultpivotstylename}
+
+Gets the  default style name of pivot table .
+
+```python
+def getDefaultPivotStyleName(self) -> str
+```
+
+**Returns:** str
+
+### getDefaultTableStyleName() {#getdefaulttablestylename}
+
+Gets the default style name of the table.
+
+```python
+def getDefaultTableStyleName(self) -> str
+```
+
+**Returns:** str
+
+### setDefaultPivotStyleName(str) {#setdefaultpivotstylename}
+
+Sets the  default style name of pivot table .
+
+```python
+def setDefaultPivotStyleName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setDefaultTableStyleName(str) {#setdefaulttablestylename}
+
+Sets the default style name of the table.
+
+```python
+def setDefaultTableStyleName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

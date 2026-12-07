@@ -2,60 +2,47 @@
 title: "VerticalPageBreakCollection Class"
 linktitle: "VerticalPageBreakCollection"
 articleTitle: "VerticalPageBreakCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of VerticalPageBreak objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.VerticalPageBreakCollection class. Encapsulates a collection of VerticalPageBreak objects."
 type: docs
-weight: 7350
-url: /python-java/asposecells.api/verticalpagebreakcollection/
+weight: 8000
+url: "/python-java/asposecells.api/verticalpagebreakcollection/"
+keywords: "VerticalPageBreakCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## VerticalPageBreakCollection class
 
-Encapsulates a collection of VerticalPageBreak objects.
+Encapsulates a collection of [VerticalPageBreak](../verticalpagebreak/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | VerticalPageBreak | Gets the VerticalPageBreak element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | VerticalPageBreak | Gets the VerticalPageBreak element with the specified cell name. |
+```python
+class VerticalPageBreakCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a vertical page break to the collection.
+| [add](#add)(int, int, int) | Adds a vertical page break to the collection. |
+| [add](#add_1)(int) | Adds a vertical page break to the collection. |
+| [add](#add_2)(int, int) | Adds a vertical page break to the collection. |
+| [add](#add_3)(str) | Adds a vertical page break to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the VerticalPageBreak element at the specified index. |
+| [get](#get_1)(str) | Gets the VerticalPageBreak element with the specified cell name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Removes the VPageBreak element at a specified name. |
 
-This method is used to add a vertical pagebreak within a print area. |
-| [removeAt](#removeat) | Removes the VPageBreak element at a specified name. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### VerticalPageBreakCollection.Count property {#count}
-
-**Type:** int
-
-### VerticalPageBreakCollection.Item (int) property {#itemint}
-
-Gets the VerticalPageBreak element at the specified index.
-
-**Type:** VerticalPageBreak
-
-### VerticalPageBreakCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the VerticalPageBreak element with the specified cell name.
-
-**Type:** VerticalPageBreak
-
-### add(startRow, endRow, column) (1 of 5) {#add}
+### add(int, int, int) {#add}
 
 Adds a vertical page break to the collection.
 
-This method is used to add a vertical pagebreak within a print area.
+```python
+def add(self, startRow : int, endRow : int, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -65,13 +52,13 @@ This method is used to add a vertical pagebreak within a print area.
 
 **Returns:** VerticalPageBreak object index.
 
----
-
-### add(column) (2 of 5) {#add-1}
+### add(int) {#add_1}
 
 Adds a vertical page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -79,13 +66,13 @@ Page break is added in the top left of the cell. Please set a horizontal page br
 
 **Returns:** VerticalPageBreak object index.
 
----
-
-### add(row, column) (3 of 5) {#add-2}
+### add(int, int) {#add_2}
 
 Adds a vertical page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, row : int, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -94,46 +81,65 @@ Page break is added in the top left of the cell. Please set a horizontal page br
 
 **Returns:** VerticalPageBreak object index.
 
----
-
-### add(cellName) (4 of 5) {#add-3}
+### add(str) {#add_3}
 
 Adds a vertical page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, cellName : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | Cell name. |
+| cellName | str | Cell name. |
 
 **Returns:** VerticalPageBreak object index.
 
----
+### get(int) {#get}
 
-### add(value) (5 of 5) {#add-4}
+Gets the VerticalPageBreak element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> VerticalPageBreak
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
+
+Gets the VerticalPageBreak element with the specified cell name.
+
+```python
+def get(self, cellName : str) -> VerticalPageBreak
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellName | str | Cell name. |
+
+**Returns:** The element with the specified cell name.
+
+### removeAt(int) {#removeat}
 
 Removes the VPageBreak element at a specified name.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | Element index, zero based. |
 
-### clear() {#clear}
+**Returns:** None
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

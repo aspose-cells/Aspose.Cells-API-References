@@ -2,246 +2,285 @@
 title: "ChartArea Class"
 linktitle: "ChartArea"
 articleTitle: "ChartArea"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents the chart area in the worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ChartArea class. Encapsulates the object that represents the chart area in the worksheet."
 type: docs
-weight: 720
-url: /python-java/asposecells.api/chartarea/
+weight: 780
+url: "/python-java/asposecells.api/chartarea/"
+keywords: "ChartArea, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ChartArea class
 
 Encapsulates the object that represents the chart area in the worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [X](#x) | int | Gets or gets the horizontal offset from its upper left corner column. |
-| [Y](#y) | int | Gets or gets the vertical offset from its upper left corner row. |
-| [Height](#height) | int | Gets or sets the vertical offset from its lower right corner row. |
-| [Width](#width) | int | Gets or sets the horizontal offset from its lower right corner column. |
-| [XRatioToChart](#xratiotochart) | float |  |
-| [YRatioToChart](#yratiotochart) | float |  |
-| [HeightRatioToChart](#heightratiotochart) | float |  |
-| [WidthRatioToChart](#widthratiotochart) | float |  |
-| [Font](#font) | Font | Gets a Font object of the specified chartarea object. |
-| [IsInnerMode](#isinnermode) | boolean | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the  |
-| [Chart](#chart) | Chart | Gets the chart to which this object belongs. |
-| [Border](#border) | Line | Gets the Line . |
-| [Area](#area) | Area | Gets the area . |
-| [TextFont](#textfont) | Font | Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame |
-| [TextOptions](#textoptions) | TextOptions | Gets and sets the options of the text. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
-| [Background](#background) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: Thi |
-| [IsAutomaticSize](#isautomaticsize) | boolean | Indicates whether the chart frame is automatic sized. |
-| [Shadow](#shadow) | boolean | True if the frame has a shadow. |
-| [ShapeProperties](#shapeproperties) | ShapePropertyCollection | Gets the ShapeProperties object. |
-| [IsDefaultPosBeSet](#isdefaultposbeset) | boolean | Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set. |
-| [DefaultX](#defaultx) | int | Represents x of default position |
-| [DefaultY](#defaulty) | int | Represents y of default position |
-| [DefaultWidth](#defaultwidth) | int | Represents width of default position |
-| [DefaultHeight](#defaultheight) | int | Represents height of default position |
-| [DefaultXRatioToChart](#defaultxratiotochart) | float |  |
-| [DefaultYRatioToChart](#defaultyratiotochart) | float |  |
-| [DefaultWidthRatioToChart](#defaultwidthratiotochart) | float |  |
-| [DefaultHeightRatioToChart](#defaultheightratiotochart) | float |  |
-| [XPixel](#xpixel) | int |  |
-| [YPixel](#ypixel) | int |  |
-| [WidthPixel](#widthpixel) | int | Represents width |
-| [HeightPixel](#heightpixel) | int | Represents height |
+```python
+class ChartArea : ChartFrame
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setPositionAuto](#setpositionauto) | Set position of the frame to automatic |
+| [getArea](../../asposecells.api/chartframe/#getarea)() | Gets the ChartFrame.getArea(). |
+| [getAutoScaleFont](../../asposecells.api/chartframe/#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackground](../../asposecells.api/chartframe/#getbackground)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBackgroundMode](../../asposecells.api/chartframe/#getbackgroundmode)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBorder](../../asposecells.api/chartframe/#getborder)() | Gets the Line. |
+| [getChart](../../asposecells.api/chartframe/#getchart)() | Gets the chart to which this object belongs. |
+| [getDefaultHeight](../../asposecells.api/chartframe/#getdefaultheight)() | :deprecated: Use ChartFrame.DefaultHeightRatioToChart property, instead. |
+| [getDefaultHeightRatioToChart](../../asposecells.api/chartframe/#getdefaultheightratiotochart)() | Represents the height of the default position in units of the fraction of the chart area. |
+| [getDefaultWidth](../../asposecells.api/chartframe/#getdefaultwidth)() | :deprecated: Use ChartFrame.DefaultWidthRatioToChart property, instead. |
+| [getDefaultWidthRatioToChart](../../asposecells.api/chartframe/#getdefaultwidthratiotochart)() | Represents width of default position in units of Fraction of the chart area. |
+| [getDefaultX](../../asposecells.api/chartframe/#getdefaultx)() | :deprecated: Use ChartFrame.DefaultXRatioToChart property, instead. |
+| [getDefaultXRatioToChart](../../asposecells.api/chartframe/#getdefaultxratiotochart)() | Represents x of default position in units of Fraction of the chart area. |
+| [getDefaultY](../../asposecells.api/chartframe/#getdefaulty)() | :deprecated: Use ChartFrame.DefaultYRatioToChart property, instead. |
+| [getDefaultYRatioToChart](../../asposecells.api/chartframe/#getdefaultyratiotochart)() | Represents y of the default position in units of the fraction of the chart area. |
+| [getFont](#getfont)() | Gets a ChartArea.getFont() object of the specified ChartArea object. |
+| [getHeight](#getheight)() | :deprecated: Use ChartArea.HeightRatioToChart property, instead. |
+| [getHeightPixel](../../asposecells.api/chartframe/#getheightpixel)() | Gets the height of the frame in units of pixels. |
+| [getHeightRatioToChart](#getheightratiotochart)() | Gets the vertical offset from its lower right corner row, in units of ratio of the chart area. |
+| [getShadow](../../asposecells.api/chartframe/#getshadow)() | True if the frame has a shadow. |
+| [getShapeProperties](../../asposecells.api/chartframe/#getshapeproperties)() | Gets the ChartFrame.getShapeProperties() object. |
+| [getTextFont](../../asposecells.api/chartframe/#gettextfont)() | :deprecated: Use ChartFrame.Font property instead. |
+| [getTextOptions](../../asposecells.api/chartframe/#gettextoptions)() | Gets the options of the text. |
+| [getWidth](#getwidth)() | :deprecated: Use ChartArea.WidthRatioToChart property, instead. |
+| [getWidthPixel](../../asposecells.api/chartframe/#getwidthpixel)() | Gets the width of frame in units of Pixel. |
+| [getWidthRatioToChart](#getwidthratiotochart)() | Gets the horizontal offset from its lower right corner column, in units of ratio of the chart area. |
+| [getX](#getx)() | :deprecated: Use ChartArea.XRatioToChart property, instead. |
+| [getXPixel](../../asposecells.api/chartframe/#getxpixel)() | Gets the x coordinate of the upper left corner in units of Pixel. |
+| [getXRatioToChart](#getxratiotochart)() | Gets the horizontal offset from the upper-left corner column, as a ratio of the chart area. |
+| [getY](#gety)() | :deprecated: Use ChartArea.YRatioToChart property, instead. |
+| [getYPixel](../../asposecells.api/chartframe/#getypixel)() | Gets the y coordinate of the upper left corner in units of pixels. |
+| [getYRatioToChart](#getyratiotochart)() | Gets or gets the vertical offset from its upper left corner row, in units of ratio of the chart area. |
+| [isAutomaticSize](../../asposecells.api/chartframe/#isautomaticsize)() | Indicates whether the chart frame is automatic sized. |
+| [isDefaultPosBeSet](../../asposecells.api/chartframe/#isdefaultposbeset)() | Indicates whether the default position (DefaultX, DefaultY, DefaultWidth and DefaultHeight) is set. |
+| [isInnerMode](../../asposecells.api/chartframe/#isinnermode)() | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [setAutoScaleFont](../../asposecells.api/chartframe/#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setAutomaticSize](../../asposecells.api/chartframe/#setautomaticsize)(bool) | Indicates whether the chart frame is automatic sized. |
+| [setBackground](../../asposecells.api/chartframe/#setbackground)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setBackgroundMode](../../asposecells.api/chartframe/#setbackgroundmode)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setHeight](#setheight)(int) | :deprecated: Use ChartArea.HeightRatioToChart property, instead. |
+| [setHeightPixel](../../asposecells.api/chartframe/#setheightpixel)(int) | Sets the height of the frame in units of pixels. |
+| [setHeightRatioToChart](#setheightratiotochart)(float) | Sets the vertical offset from its lower right corner row, in units of ratio of the chart area. |
+| [setInnerMode](../../asposecells.api/chartframe/#setinnermode)(bool) | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [setPositionAuto](../../asposecells.api/chartframe/#setpositionauto)() | Set position of the frame to automatic |
+| [setShadow](../../asposecells.api/chartframe/#setshadow)(bool) | True if the frame has a shadow. |
+| [setWidth](#setwidth)(int) | :deprecated: Use ChartArea.WidthRatioToChart property, instead. |
+| [setWidthPixel](../../asposecells.api/chartframe/#setwidthpixel)(int) | Sets the width of frame in units of Pixel. |
+| [setWidthRatioToChart](#setwidthratiotochart)(float) | Sets the horizontal offset from its lower right corner column, in units of ratio of the chart area. |
+| [setX](#setx)(int) | :deprecated: Use ChartArea.XRatioToChart property, instead. |
+| [setXPixel](../../asposecells.api/chartframe/#setxpixel)(int) | Sets the x coordinate of the upper left corner in units of Pixel. |
+| [setXRatioToChart](#setxratiotochart)(float) | Sets the horizontal offset from the upper-left corner column, as a ratio of the chart area. |
+| [setY](#sety)(int) | :deprecated: Use ChartArea.YRatioToChart property, instead. |
+| [setYPixel](../../asposecells.api/chartframe/#setypixel)(int) | Sets the y coordinate of the upper left corner in units of pixels. |
+| [setYRatioToChart](#setyratiotochart)(float) | Gets or gets the vertical offset from its upper left corner row, in units of ratio of the chart area. |
 
-### ChartArea.X property {#x}
+### getFont() {#getfont}
 
-Gets or gets the horizontal offset from its upper left corner column.
+Gets a ChartArea.getFont() object of the specified ChartArea object.
 
-**Type:** int
+```python
+def getFont(self) -> Font
+```
 
-### ChartArea.Y property {#y}
+**Returns:** [Font](../../../asposecells.api/font/)
 
-Gets or gets the vertical offset from its upper left corner row.
+### getHeight() {#getheight}
 
-**Type:** int
+:deprecated: Use ChartArea.HeightRatioToChart property, instead.
 
-### ChartArea.Height property {#height}
+```python
+def getHeight(self) -> int
+```
 
-Gets or sets the vertical offset from its lower right corner row.
+**Returns:** int
 
-**Type:** int
+### getHeightRatioToChart() {#getheightratiotochart}
 
-### ChartArea.Width property {#width}
+Gets the vertical offset from its lower right corner row, in units of ratio of the chart area.
 
-Gets or sets the horizontal offset from its lower right corner column.
+```python
+def getHeightRatioToChart(self) -> float
+```
 
-**Type:** int
+**Returns:** float
 
-### ChartArea.XRatioToChart property {#xratiotochart}
+### getWidth() {#getwidth}
 
-**Type:** float
+:deprecated: Use ChartArea.WidthRatioToChart property, instead.
 
-### ChartArea.YRatioToChart property {#yratiotochart}
+```python
+def getWidth(self) -> int
+```
 
-**Type:** float
+**Returns:** int
 
-### ChartArea.HeightRatioToChart property {#heightratiotochart}
+### getWidthRatioToChart() {#getwidthratiotochart}
 
-**Type:** float
+Gets the horizontal offset from its lower right corner column, in units of ratio of the chart area.
 
-### ChartArea.WidthRatioToChart property {#widthratiotochart}
+```python
+def getWidthRatioToChart(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### ChartArea.Font property {#font}
+### getX() {#getx}
 
-Gets a Font object of the specified chartarea object.
+:deprecated: Use ChartArea.XRatioToChart property, instead.
 
-**Type:** Font
+```python
+def getX(self) -> int
+```
 
-### ChartArea.IsInnerMode property {#isinnermode}
+**Returns:** int
 
-Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. Only for Xlsx file.
+### getXRatioToChart() {#getxratiotochart}
 
-**Type:** boolean
+Gets the horizontal offset from the upper-left corner column, as a ratio of the chart area.
 
-### ChartArea.Chart property {#chart}
+```python
+def getXRatioToChart(self) -> float
+```
 
-Gets the chart to which this object belongs.
+**Returns:** float
 
-**Type:** Chart
+### getY() {#gety}
 
-### ChartArea.Border property {#border}
+:deprecated: Use ChartArea.YRatioToChart property, instead.
 
-Gets the Line .
+```python
+def getY(self) -> int
+```
 
-**Type:** Line
+**Returns:** int
 
-### ChartArea.Area property {#area}
+### getYRatioToChart() {#getyratiotochart}
 
-Gets the area .
+Gets or gets the vertical offset from its upper left corner row, in units of ratio of the chart area.
 
-**Type:** Area
+```python
+def getYRatioToChart(self) -> float
+```
 
-### ChartArea.TextFont property {#textfont}
+**Returns:** float
 
-Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame.Font property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
+### setHeight(int) {#setheight}
 
-**Type:** Font
+:deprecated: Use ChartArea.HeightRatioToChart property, instead.
 
-### ChartArea.TextOptions property {#textoptions}
+```python
+def setHeight(self, value : int) -> None
+```
 
-Gets and sets the options of the text.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** TextOptions
+**Returns:** None
 
-### ChartArea.AutoScaleFont property {#autoscalefont}
+### setHeightRatioToChart(float) {#setheightratiotochart}
 
-True if the text in the object changes font size when the object size changes. The default value is True.
+Sets the vertical offset from its lower right corner row, in units of ratio of the chart area.
 
-**Type:** boolean
+```python
+def setHeightRatioToChart(self, value : float) -> None
+```
 
-### ChartArea.BackgroundMode property {#backgroundmode}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
+**Returns:** None
 
-**Type:** int
+### setWidth(int) {#setwidth}
 
-### ChartArea.Background property {#background}
+:deprecated: Use ChartArea.WidthRatioToChart property, instead.
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: This member is now obsolete. Instead, please use ChartFrame.BackgroundMode property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def setWidth(self, value : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### ChartArea.IsAutomaticSize property {#isautomaticsize}
+**Returns:** None
 
-Indicates whether the chart frame is automatic sized.
+### setWidthRatioToChart(float) {#setwidthratiotochart}
 
-**Type:** boolean
+Sets the horizontal offset from its lower right corner column, in units of ratio of the chart area.
 
-### ChartArea.Shadow property {#shadow}
+```python
+def setWidthRatioToChart(self, value : float) -> None
+```
 
-True if the frame has a shadow.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-**Type:** boolean
+**Returns:** None
 
-### ChartArea.ShapeProperties property {#shapeproperties}
+### setX(int) {#setx}
 
-Gets the ShapeProperties object.
+:deprecated: Use ChartArea.XRatioToChart property, instead.
 
-**Type:** ShapePropertyCollection
+```python
+def setX(self, value : int) -> None
+```
 
-### ChartArea.IsDefaultPosBeSet property {#isdefaultposbeset}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set.
+**Returns:** None
 
-**Type:** boolean
+### setXRatioToChart(float) {#setxratiotochart}
 
-### ChartArea.DefaultX property {#defaultx}
+Sets the horizontal offset from the upper-left corner column, as a ratio of the chart area.
 
-Represents x of default position
+```python
+def setXRatioToChart(self, value : float) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-### ChartArea.DefaultY property {#defaulty}
+**Returns:** None
 
-Represents y of default position
+### setY(int) {#sety}
 
-**Type:** int
+:deprecated: Use ChartArea.YRatioToChart property, instead.
 
-### ChartArea.DefaultWidth property {#defaultwidth}
+```python
+def setY(self, value : int) -> None
+```
 
-Represents width of default position
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### ChartArea.DefaultHeight property {#defaultheight}
+### setYRatioToChart(float) {#setyratiotochart}
 
-Represents height of default position
+Gets or gets the vertical offset from its upper left corner row, in units of ratio of the chart area.
 
-**Type:** int
+```python
+def setYRatioToChart(self, value : float) -> None
+```
 
-### ChartArea.DefaultXRatioToChart property {#defaultxratiotochart}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-**Type:** float
+**Returns:** None
 
-### ChartArea.DefaultYRatioToChart property {#defaultyratiotochart}
+### See Also
 
-**Type:** float
+* class [ChartFrame](../chartframe/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### ChartArea.DefaultWidthRatioToChart property {#defaultwidthratiotochart}
-
-**Type:** float
-
-### ChartArea.DefaultHeightRatioToChart property {#defaultheightratiotochart}
-
-**Type:** float
-
-### ChartArea.XPixel property {#xpixel}
-
-**Type:** int
-
-### ChartArea.YPixel property {#ypixel}
-
-**Type:** int
-
-### ChartArea.WidthPixel property {#widthpixel}
-
-Represents width
-
-**Type:** int
-
-### ChartArea.HeightPixel property {#heightpixel}
-
-Represents height
-
-**Type:** int
-
-### setPositionAuto() {#setpositionauto}
-
-Set position of the frame to automatic

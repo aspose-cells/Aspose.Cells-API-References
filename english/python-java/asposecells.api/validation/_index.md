@@ -2,234 +2,305 @@
 title: "Validation Class"
 linktitle: "Validation"
 articleTitle: "Validation"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents data validation.settings."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Validation class. Represents data validation.settings."
 type: docs
-weight: 7230
-url: /python-java/asposecells.api/validation/
+weight: 7880
+url: "/python-java/asposecells.api/validation/"
+keywords: "Validation, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Validation class
 
 Represents data validation.settings.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Operator](#operator) | int | Represents the operator for the data validation. The value of the property is OperatorType integer constant. |
-| [AlertStyle](#alertstyle) | int | Represents the validation alert style. The value of the property is ValidationAlertType integer constant. |
-| [Type](#type) | int | Represents the data validation type. The value of the property is ValidationType integer constant. |
-| [InputMessage](#inputmessage) | String | Represents the data validation input message. |
-| [InputTitle](#inputtitle) | String | Represents the title of the data-validation input dialog box. |
-| [ErrorMessage](#errormessage) | String | Represents the data validation error message. |
-| [ErrorTitle](#errortitle) | String | Represents the title of the data-validation error dialog box. |
-| [ShowInput](#showinput) | boolean | Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data valid |
-| [ShowError](#showerror) | boolean | Indicates whether the data validation error message will be displayed whenever the user enters invalid data. |
-| [IgnoreBlank](#ignoreblank) | boolean | Indicates whether blank values are permitted by the range data validation. |
-| [Formula1](#formula1) | String | Represents the value or expression associated with the data validation. |
-| [Formula2](#formula2) | String | Represents the value or expression associated with the data validation. |
-| [Value1](#value1) | Object | Represents the first value associated with the data validation. |
-| [Value2](#value2) | Object | Represents the second value associated with the data validation. |
-| [InCellDropDown](#incelldropdown) | boolean | Indicates whether data validation displays a drop-down list that contains acceptable values. |
-| [Areas](#areas) | CellArea[] | Gets all CellArea which contain the data validation settings. |
+```python
+class Validation
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getFormula1](#getformula1) | Gets the value or expression associated with this validation. |
-| [getFormula2](#getformula2) | Gets the value or expression associated with this validation. |
-| [setFormula1](#setformula1) | Sets the value or expression associated with this validation. |
-| [setFormula2](#setformula2) | Sets the value or expression associated with this validation. |
-| [getListValue](#getlistvalue) | Get the value for list of the validation for the specified cell.
+| [addArea](#addarea)(CellArea) | Applies the validation to the area. |
+| [addArea](#addarea_1)(CellArea, bool, bool) | Applies the validation to the area. |
+| [addAreas](#addareas)(list[CellArea], bool, bool) | Applies the validation to given areas. |
+| [copy](#copy)(Validation, CopyOptions) | Copy validation. |
+| [getAlertStyle](#getalertstyle)() | Represents the validation alert style. See ValidationAlertType |
+| [getAreas](#getareas)() | Gets all CellArea which contain the data validation settings. |
+| [getErrorMessage](#geterrormessage)() | Represents the data validation error message. |
+| [getErrorTitle](#geterrortitle)() | Represents the title of the data-validation error dialog box. |
+| [getFormula1](#getformula1)(bool, bool) | Gets the value or expression associated with this validation. |
+| [getFormula1](#getformula1_1)(bool, bool, int, int) | Gets the value or expression associated with this validation for specific cell. |
+| [getFormula1](#getformula1_2)() | Represents the value or expression associated with the data validation. |
+| [getFormula2](#getformula2)(bool, bool) | Gets the value or expression associated with this validation. |
+| [getFormula2](#getformula2_1)(bool, bool, int, int) | Gets the value or expression associated with this validation for specific cell. |
+| [getFormula2](#getformula2_2)() | Represents the value or expression associated with the data validation. |
+| [getIgnoreBlank](#getignoreblank)() | Indicates whether blank values are permitted by the range data validation. |
+| [getInCellDropDown](#getincelldropdown)() | Indicates whether data validation displays a drop-down list that contains acceptable values. |
+| [getInputMessage](#getinputmessage)() | Represents the data validation input message. |
+| [getInputTitle](#getinputtitle)() | Represents the title of the data-validation input dialog box. |
+| [getListValue](#getlistvalue)(int, int) | Get the value for list of the validation for the specified cell. |
+| [getOperator](#getoperator)() | Represents the operator for the data validation. See OperatorType |
+| [getShowError](#getshowerror)() | Indicates whether the data validation error message will be displayed whenever the user enters invalid data. |
+| [getShowInput](#getshowinput)() | Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data validation range. |
+| [getType](#gettype)() | Represents the data validation type. See ValidationType |
+| [getValue](#getvalue)(int, int, bool) | Get the value of validation on the specific cell. |
+| [getValue1](#getvalue1)() | Represents the first value associated with the data validation. |
+| [getValue2](#getvalue2)() | Represents the second value associated with the data validation. |
+| [removeACell](#removeacell)(int, int) | Remove the validation settings in the cell. |
+| [removeArea](#removearea)(CellArea) | Remove the validation settings in the range. |
+| [removeAreas](#removeareas)(list[CellArea]) | Removes this validation from given areas. |
+| [setAlertStyle](#setalertstyle)(int) | Represents the validation alert style. See ValidationAlertType |
+| [setErrorMessage](#seterrormessage)(str) | Represents the data validation error message. |
+| [setErrorTitle](#seterrortitle)(str) | Represents the title of the data-validation error dialog box. |
+| [setFormula1](#setformula1)(str, bool, bool) | Sets the value or expression associated with this validation. |
+| [setFormula1](#setformula1_1)(str) | Represents the value or expression associated with the data validation. |
+| [setFormula2](#setformula2)(str, bool, bool) | Sets the value or expression associated with this validation. |
+| [setFormula2](#setformula2_1)(str) | Represents the value or expression associated with the data validation. |
+| [setIgnoreBlank](#setignoreblank)(bool) | Indicates whether blank values are permitted by the range data validation. |
+| [setInCellDropDown](#setincelldropdown)(bool) | Indicates whether data validation displays a drop-down list that contains acceptable values. |
+| [setInputMessage](#setinputmessage)(str) | Represents the data validation input message. |
+| [setInputTitle](#setinputtitle)(str) | Represents the title of the data-validation input dialog box. |
+| [setOperator](#setoperator)(int) | Represents the operator for the data validation. See OperatorType |
+| [setShowError](#setshowerror)(bool) | Indicates whether the data validation error message will be displayed whenever the user enters invalid data. |
+| [setShowInput](#setshowinput)(bool) | Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data validation range. |
+| [setType](#settype)(int) | Represents the data validation type. See ValidationType |
+| [setValue1](#setvalue1)(Any) | Represents the first value associated with the data validation. |
+| [setValue2](#setvalue2)(Any) | Represents the second value associated with the data validation. |
 
-Only for validation whose type is List and has been ap |
-| [getValue](#getvalue) | Get the value of validation on the specific cell. |
-| [addArea](#addarea) | Applies the validation to the area.
+### addArea(CellArea) {#addarea}
 
-It is equivalent to use addArea(com.aspose.cells.CellArea, boolean, boolean) with c |
-| [addAreas](#addareas) | Applies the validation to given areas.
+Applies the validation to the area.
 
-In this method, we will remove all old validations in given area. For the top-le |
-| [removeArea](#removearea) | Remove the validation settings in the range. |
-| [removeAreas](#removeareas) | Removes this validation from given areas. |
-| [removeACell](#removeacell) | Remove the validation settings in the cell. |
-| [copy](#copy) | Copy validation. |
+```python
+def addArea(self, cellArea : CellArea) -> None
+```
 
-### Validation.Operator property {#operator}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellArea | CellArea | The area. |
 
-Represents the operator for the data validation. The value of the property is OperatorType integer constant.
+**Returns:** None
 
-**Type:** int
+### addArea(CellArea, bool, bool) {#addarea_1}
 
-### Validation.AlertStyle property {#alertstyle}
+Applies the validation to the area.
 
-Represents the validation alert style. The value of the property is ValidationAlertType integer constant.
+```python
+def addArea(self, cellArea : CellArea, checkIntersection : bool, checkEdge : bool) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellArea | CellArea | The area. |
+| checkIntersection | bool | Whether check the intersection of given area with existing validations' areas. |
+| checkEdge | bool | Whether check the edge of this validation's applied areas. |
 
-### Validation.Type property {#type}
+**Returns:** None
 
-Represents the data validation type. The value of the property is ValidationType integer constant.
+### addAreas(list[CellArea], bool, bool) {#addareas}
 
-**Type:** int
+Applies the validation to given areas.
 
-### Validation.InputMessage property {#inputmessage}
+```python
+def addAreas(self, areas : list[CellArea], checkIntersection : bool, checkEdge : bool) -> None
+```
 
-Represents the data validation input message.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| areas | list[CellArea] | The areas. |
+| checkIntersection | bool | Whether check the intersection of given area with existing validations' areas. |
+| checkEdge | bool | Whether check the edge of this validation's applied areas. |
 
-**Type:** String
+**Returns:** None
 
-### Validation.InputTitle property {#inputtitle}
+### copy(Validation, CopyOptions) {#copy}
 
-Represents the title of the data-validation input dialog box.
+Copy validation.
 
-**Type:** String
+```python
+def copy(self, source : Validation, copyOption : CopyOptions) -> None
+```
 
-### Validation.ErrorMessage property {#errormessage}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | Validation | The source validation. |
+| copyOption | CopyOptions | The copy option. |
 
-Represents the data validation error message.
+**Returns:** None
 
-**Type:** String
+### getAlertStyle() {#getalertstyle}
 
-### Validation.ErrorTitle property {#errortitle}
+Represents the validation alert style. See ValidationAlertType
 
-Represents the title of the data-validation error dialog box.
+```python
+def getAlertStyle(self) -> int
+```
 
-**Type:** String
+**Returns:** int
 
-### Validation.ShowInput property {#showinput}
-
-Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data validation range.
-
-**Type:** boolean
-
-### Validation.ShowError property {#showerror}
-
-Indicates whether the data validation error message will be displayed whenever the user enters invalid data.
-
-**Type:** boolean
-
-### Validation.IgnoreBlank property {#ignoreblank}
-
-Indicates whether blank values are permitted by the range data validation.
-
-**Type:** boolean
-
-### Validation.Formula1 property {#formula1}
-
-Represents the value or expression associated with the data validation.
-
-**Type:** String
-
-### Validation.Formula2 property {#formula2}
-
-Represents the value or expression associated with the data validation.
-
-**Type:** String
-
-### Validation.Value1 property {#value1}
-
-Represents the first value associated with the data validation.
-
-**Type:** Object
-
-### Validation.Value2 property {#value2}
-
-Represents the second value associated with the data validation.
-
-**Type:** Object
-
-### Validation.InCellDropDown property {#incelldropdown}
-
-Indicates whether data validation displays a drop-down list that contains acceptable values.
-
-**Type:** boolean
-
-### Validation.Areas property {#areas}
+### getAreas() {#getareas}
 
 Gets all CellArea which contain the data validation settings.
 
-**Type:** CellArea[]
+```python
+def getAreas(self) -> list[CellArea]
+```
 
-### getFormula1(isR1C1, isLocal) (1 of 2) {#getformula1}
+**Returns:** list[CellArea]
+
+### getErrorMessage() {#geterrormessage}
+
+Represents the data validation error message.
+
+```python
+def getErrorMessage(self) -> str
+```
+
+**Returns:** str
+
+### getErrorTitle() {#geterrortitle}
+
+Represents the title of the data-validation error dialog box.
+
+```python
+def getErrorTitle(self) -> str
+```
+
+**Returns:** str
+
+### getFormula1(bool, bool) {#getformula1}
 
 Gets the value or expression associated with this validation.
 
+```python
+def getFormula1(self, isR1C1 : bool, isLocal : bool) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| isR1C1 | bool | Whether the formula needs to be formatted as R1C1. |
+| isLocal | bool | Whether the formula needs to be formatted by locale. |
 
 **Returns:** The value or expression associated with this validation.
 
----
-
-### getFormula1(isR1C1, isLocal, row, column) (2 of 2) {#getformula1-1}
+### getFormula1(bool, bool, int, int) {#getformula1_1}
 
 Gets the value or expression associated with this validation for specific cell.
 
+```python
+def getFormula1(self, isR1C1 : bool, isLocal : bool, row : int, column : int) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| isR1C1 | bool | Whether the formula needs to be formatted as R1C1. |
+| isLocal | bool | Whether the formula needs to be formatted by locale. |
 | row | int | The row index. |
 | column | int | The column index. |
 
 **Returns:** The value or expression associated with this validation.
 
-### getFormula2(isR1C1, isLocal) (1 of 2) {#getformula2}
+### getFormula1() {#getformula1_2}
+
+Represents the value or expression associated with the data validation.
+
+```python
+def getFormula1(self) -> str
+```
+
+**Returns:** str
+
+### getFormula2(bool, bool) {#getformula2}
 
 Gets the value or expression associated with this validation.
 
+```python
+def getFormula2(self, isR1C1 : bool, isLocal : bool) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| isR1C1 | bool | Whether the formula needs to be formatted as R1C1. |
+| isLocal | bool | Whether the formula needs to be formatted by locale. |
 
 **Returns:** The value or expression associated with this validation.
 
----
-
-### getFormula2(isR1C1, isLocal, row, column) (2 of 2) {#getformula2-1}
+### getFormula2(bool, bool, int, int) {#getformula2_1}
 
 Gets the value or expression associated with this validation for specific cell.
 
+```python
+def getFormula2(self, isR1C1 : bool, isLocal : bool, row : int, column : int) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| isR1C1 | bool | Whether the formula needs to be formatted as R1C1. |
+| isLocal | bool | Whether the formula needs to be formatted by locale. |
 | row | int | The row index. |
 | column | int | The column index. |
 
 **Returns:** The value or expression associated with this validation.
 
-### setFormula1(formula, isR1C1, isLocal) {#setformula1}
+### getFormula2() {#getformula2_2}
 
-Sets the value or expression associated with this validation.
+Represents the value or expression associated with the data validation.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The value or expression associated with this format condition. |
-| isR1C1 | boolean | Whether the formula is R1C1 formula. |
-| isLocal | boolean | Whether the formula is locale formatted. |
+```python
+def getFormula2(self) -> str
+```
 
-### setFormula2(formula, isR1C1, isLocal) {#setformula2}
+**Returns:** str
 
-Sets the value or expression associated with this validation.
+### getIgnoreBlank() {#getignoreblank}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The value or expression associated with this format condition. |
-| isR1C1 | boolean | Whether the formula is R1C1 formula. |
-| isLocal | boolean | Whether the formula is locale formatted. |
+Indicates whether blank values are permitted by the range data validation.
 
-### getListValue(row, column) {#getlistvalue}
+```python
+def getIgnoreBlank(self) -> bool
+```
+
+**Returns:** bool
+
+### getInCellDropDown() {#getincelldropdown}
+
+Indicates whether data validation displays a drop-down list that contains acceptable values.
+
+```python
+def getInCellDropDown(self) -> bool
+```
+
+**Returns:** bool
+
+### getInputMessage() {#getinputmessage}
+
+Represents the data validation input message.
+
+```python
+def getInputMessage(self) -> str
+```
+
+**Returns:** str
+
+### getInputTitle() {#getinputtitle}
+
+Represents the title of the data-validation input dialog box.
+
+```python
+def getInputTitle(self) -> str
+```
+
+**Returns:** str
+
+### getListValue(int, int) {#getlistvalue}
 
 Get the value for list of the validation for the specified cell.
 
-Only for validation whose type is List and has been applied to given cell, otherwise null will be returned.
+```python
+def getListValue(self, row : int, column : int) -> Any
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -238,82 +309,369 @@ Only for validation whose type is List and has been applied to given cell, other
 
 **Returns:** The value to produce the list of this validation for the specified cell. If the list references to a range, then the returned value will be a ReferredArea object; Otherwise the returned value may be null, object[], or simple object.
 
-### getValue(row, column, isValue1) {#getvalue}
+### getOperator() {#getoperator}
+
+Represents the operator for the data validation. See OperatorType
+
+```python
+def getOperator(self) -> int
+```
+
+**Returns:** int
+
+### getShowError() {#getshowerror}
+
+Indicates whether the data validation error message will be displayed whenever the user enters invalid data.
+
+```python
+def getShowError(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowInput() {#getshowinput}
+
+Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data validation range.
+
+```python
+def getShowInput(self) -> bool
+```
+
+**Returns:** bool
+
+### getType() {#gettype}
+
+Represents the data validation type. See ValidationType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getValue(int, int, bool) {#getvalue}
 
 Get the value of validation on the specific cell.
+
+```python
+def getValue(self, row : int, column : int, isValue1 : bool) -> Any
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The row index. |
 | column | int | The column index. |
-| isValue1 | boolean | Indicates whether getting the first value. |
+| isValue1 | bool | Indicates whether getting the first value. |
 
-### addArea(cellArea) (1 of 2) {#addarea}
+**Returns:** Any
 
-Applies the validation to the area.
+### getValue1() {#getvalue1}
 
-It is equivalent to use addArea(com.aspose.cells.CellArea, boolean, boolean) with checking intersection and edge.
+Represents the first value associated with the data validation.
+
+```python
+def getValue1(self) -> Any
+```
+
+**Returns:** Any
+
+### getValue2() {#getvalue2}
+
+Represents the second value associated with the data validation.
+
+```python
+def getValue2(self) -> Any
+```
+
+**Returns:** Any
+
+### removeACell(int, int) {#removeacell}
+
+Remove the validation settings in the cell.
+
+```python
+def removeACell(self, row : int, column : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellArea | CellArea | The area. |
+| row | int | The row index. |
+| column | int | The column index. |
 
----
+**Returns:** None
 
-### addArea(cellArea, checkIntersection, checkEdge) (2 of 2) {#addarea-1}
-
-Applies the validation to the area.
-
-In this method, we will remove all old validations in given area. For the top-left one of Validation's applied ranges, firstly its StartRow is smallest, secondly its StartColumn is the smallest one of those areas who have the same smallest StartRow.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cellArea | CellArea | The area. |
-| checkIntersection | boolean | Whether check the intersection of given area with existing validations' areas. If one validation has been applied in given area(or part of it), then the existing validation should be removed at first from given area. Otherwise corruption may be caused for the generated Validations. If user is sure that the added area does not intersect with any existing area, this parameter can be set as false for performance consideration. |
-| checkEdge | boolean | Whether check the edge of this validation's applied areas. Validation's internal settings depend on the top-left one of its applied ranges, so if given area will become the new top-left one of the applied ranges, the internal settings should be changed and rebuilt, otherwise unexpected result may be caused. If user is sure that the added area is not the top-left one, this parameter can be set as false for performance consideration. |
-
-### addAreas(areas, checkIntersection, checkEdge) {#addareas}
-
-Applies the validation to given areas.
-
-In this method, we will remove all old validations in given area. For the top-left one of Validation's applied ranges, firstly its StartRow is smallest, secondly its StartColumn is the smallest one of those areas who have the same smallest StartRow.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| areas | CellArea[] | The areas. |
-| checkIntersection | boolean | Whether check the intersection of given area with existing validations' areas. If one validation has been applied in given area(or part of it), then the existing validation should be removed at first from given area. Otherwise corruption may be caused for the generated Validations. If user is sure that all the added areas do not intersect with any existing area, this parameter can be set as false for performance consideration. |
-| checkEdge | boolean | Whether check the edge of this validation's applied areas. Validation's internal settings depend on the top-left one of its applied ranges, so if one of given areas will become the new top-left one of the applied ranges, the internal settings should be changed and rebuilt, otherwise unexpected result may be caused. If user is sure that no one of those added areas is the top-left, this parameter can be set as false for performance consideration. |
-
-### removeArea(cellArea) {#removearea}
+### removeArea(CellArea) {#removearea}
 
 Remove the validation settings in the range.
+
+```python
+def removeArea(self, cellArea : CellArea) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | cellArea | CellArea | the areas where this validation settings should be removed. |
 
-### removeAreas(areas) {#removeareas}
+**Returns:** None
+
+### removeAreas(list[CellArea]) {#removeareas}
 
 Removes this validation from given areas.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| areas | CellArea[] | the areas where this validation settings should be removed. |
-
-### removeACell(row, column) {#removeacell}
-
-Remove the validation settings in the cell.
+```python
+def removeAreas(self, areas : list[CellArea]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| row | int | The row index. |
-| column | int | The column index. |
+| areas | list[CellArea] | the areas where this validation settings should be removed. |
 
-### copy(source, copyOption) {#copy}
+**Returns:** None
 
-Copy validation.
+### setAlertStyle(int) {#setalertstyle}
+
+Represents the validation alert style. See ValidationAlertType
+
+```python
+def setAlertStyle(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| source | Validation | The source validation. |
-| copyOption | CopyOptions | The copy option. |
+| value | int |  |
+
+**Returns:** None
+
+### setErrorMessage(str) {#seterrormessage}
+
+Represents the data validation error message.
+
+```python
+def setErrorMessage(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setErrorTitle(str) {#seterrortitle}
+
+Represents the title of the data-validation error dialog box.
+
+```python
+def setErrorTitle(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setFormula1(str, bool, bool) {#setformula1}
+
+Sets the value or expression associated with this validation.
+
+```python
+def setFormula1(self, formula : str, isR1C1 : bool, isLocal : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str | The value or expression associated with this format condition. |
+| isR1C1 | bool | Whether the formula is R1C1 formula. |
+| isLocal | bool | Whether the formula is locale formatted. |
+
+**Returns:** None
+
+### setFormula1(str) {#setformula1_1}
+
+Represents the value or expression associated with the data validation.
+
+```python
+def setFormula1(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setFormula2(str, bool, bool) {#setformula2}
+
+Sets the value or expression associated with this validation.
+
+```python
+def setFormula2(self, formula : str, isR1C1 : bool, isLocal : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str | The value or expression associated with this format condition. |
+| isR1C1 | bool | Whether the formula is R1C1 formula. |
+| isLocal | bool | Whether the formula is locale formatted. |
+
+**Returns:** None
+
+### setFormula2(str) {#setformula2_1}
+
+Represents the value or expression associated with the data validation.
+
+```python
+def setFormula2(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setIgnoreBlank(bool) {#setignoreblank}
+
+Indicates whether blank values are permitted by the range data validation.
+
+```python
+def setIgnoreBlank(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setInCellDropDown(bool) {#setincelldropdown}
+
+Indicates whether data validation displays a drop-down list that contains acceptable values.
+
+```python
+def setInCellDropDown(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setInputMessage(str) {#setinputmessage}
+
+Represents the data validation input message.
+
+```python
+def setInputMessage(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setInputTitle(str) {#setinputtitle}
+
+Represents the title of the data-validation input dialog box.
+
+```python
+def setInputTitle(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOperator(int) {#setoperator}
+
+Represents the operator for the data validation. See OperatorType
+
+```python
+def setOperator(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setShowError(bool) {#setshowerror}
+
+Indicates whether the data validation error message will be displayed whenever the user enters invalid data.
+
+```python
+def setShowError(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowInput(bool) {#setshowinput}
+
+Indicates whether the data validation input message will be displayed whenever the user selects a cell in the data validation range.
+
+```python
+def setShowInput(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setType(int) {#settype}
+
+Represents the data validation type. See ValidationType
+
+```python
+def setType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setValue1(Any) {#setvalue1}
+
+Represents the first value associated with the data validation.
+
+```python
+def setValue1(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### setValue2(Any) {#setvalue2}
+
+Represents the second value associated with the data validation.
+
+```python
+def setValue2(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

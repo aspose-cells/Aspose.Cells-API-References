@@ -2,84 +2,107 @@
 title: "CustomFilterCollection Class"
 linktitle: "CustomFilterCollection"
 articleTitle: "CustomFilterCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the custom filters."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CustomFilterCollection class. Represents the custom filters."
 type: docs
-weight: 1400
-url: /python-java/asposecells.api/customfiltercollection/
+weight: 1480
+url: "/python-java/asposecells.api/customfiltercollection/"
+keywords: "CustomFilterCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CustomFilterCollection class
 
 Represents the custom filters.
+
+```python
+class CustomFilterCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [CustomFilterCollection](#constructor) | Constructs new instance. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [And](#and) | boolean | Indicates whether the two criteria have an "and" relationship. |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | CustomFilter | Gets the custom filter in the specific index. |
+| [CustomFilterCollection](#constructor)() | Initializes a new instance of the CustomFilterCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [custom](#custom) |  |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [custom](#custom)(int, Any, bool, int, Any) | Filters a list with custom criteria. |
+| [get](#get)(int) | Gets the custom filter in the specific index. |
+| [getAnd](#getand)() | Indicates whether the two criteria have an "and" relationship. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setAnd](#setand)(bool) | Indicates whether the two criteria have an "and" relationship. |
 
 ### CustomFilterCollection() {#constructor}
 
-Constructs new instance.
+Initializes a new instance of the CustomFilterCollection class.
 
-### CustomFilterCollection.And property {#and}
+### custom(int, Any, bool, int, Any) {#custom}
 
-Indicates whether the two criteria have an "and" relationship.
+Filters a list with custom criteria.
 
-**Type:** boolean
+```python
+def custom(self, operatorType1 : int, criteria1 : Any, isAnd : bool, operatorType2 : int, criteria2 : Any) -> None
+```
 
-### CustomFilterCollection.Count property {#count}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| operatorType1 | int | FilterOperatorType. The filter operator type |
+| criteria1 | Any | The custom criteria |
+| isAnd | bool |  |
+| operatorType2 | int | FilterOperatorType. The filter operator type |
+| criteria2 | Any | The custom criteria |
 
-**Type:** int
+**Returns:** None
 
-### CustomFilterCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the custom filter in the specific index.
 
-**Type:** CustomFilter
+```python
+def get(self, index : int) -> CustomFilter
+```
 
-### custom(operatorType1, criteria1, isAnd, operatorType2, criteria2) {#custom}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### clear() {#clear}
+**Returns:** [CustomFilter](../../../asposecells.api/customfilter/)
 
-### removeAt(index) {#removeat}
+### getAnd() {#getand}
 
-### iterator() {#iterator}
+Indicates whether the two criteria have an "and" relationship.
 
-### get(index) {#get}
+```python
+def getAnd(self) -> bool
+```
 
-Reserved for internal use.
+**Returns:** bool
 
-### contains(value) {#contains}
+### setAnd(bool) {#setand}
 
-Reserved for internal use.
+Indicates whether the two criteria have an "and" relationship.
 
-### add(value) {#add}
+```python
+def setAnd(self, value : bool) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### indexOf(value) {#indexof}
+**Returns:** None
 
-Reserved for internal use.
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

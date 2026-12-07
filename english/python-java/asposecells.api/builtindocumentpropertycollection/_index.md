@@ -2,348 +2,940 @@
 title: "BuiltInDocumentPropertyCollection Class"
 linktitle: "BuiltInDocumentPropertyCollection"
 articleTitle: "BuiltInDocumentPropertyCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "A collection of built-in document properties."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.BuiltInDocumentPropertyCollection class. A collection of built-in document properties."
 type: docs
-weight: 410
-url: /python-java/asposecells.api/builtindocumentpropertycollection/
+weight: 470
+url: "/python-java/asposecells.api/builtindocumentpropertycollection/"
+keywords: "BuiltInDocumentPropertyCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## BuiltInDocumentPropertyCollection class
 
 A collection of built-in document properties.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Language](#language) | String | Gets or sets the document's language. |
-| [Author](#author) | String | Gets or sets the name of the document's author. |
-| [Bytes](#bytes) | int | Represents an estimate of the number of bytes in the document. |
-| [Characters](#characters) | int | Represents an estimate of the number of characters in the document. |
-| [CharactersWithSpaces](#characterswithspaces) | int | Represents an estimate of the number of characters (including spaces) in the document. |
-| [Comments](#comments) | String | Gets or sets the document comments. |
-| [Category](#category) | String | Gets or sets the category of the document. |
-| [ContentType](#contenttype) | String | Gets or sets the content type of the document. |
-| [ContentStatus](#contentstatus) | String | Gets or sets the content status of the document. |
-| [Company](#company) | String | Gets or sets the company property. |
-| [HyperlinkBase](#hyperlinkbase) | String | Gets or sets the hyperlinkbase property. |
-| [CreatedTime](#createdtime) | DateTime | Gets or sets date of the document creation in local timezone. Aspose.Cells does not update this property when you modify |
-| [CreatedUniversalTime](#createduniversaltime) | DateTime | Gets or sets the Universal time of the document creation. Aspose.Cells does not update this property when you modify the |
-| [Keywords](#keywords) | String | Gets or sets the document keywords. |
-| [LastPrinted](#lastprinted) | DateTime | Gets or sets the date when the document was last printed in local timezone. If the document was never printed, this prop |
-| [LastPrintedUniversalTime](#lastprinteduniversaltime) | DateTime | Gets or sets the Universal time when the document was last printed. |
-| [LastSavedBy](#lastsavedby) | String | Gets or sets the name of the last author. Aspose.Cells does not update this property when you modify the document. |
-| [LastSavedTime](#lastsavedtime) | DateTime | Gets or sets the time of the last save in local timezone. Aspose.Cells does not update this property when you modify the |
-| [LastSavedUniversalTime](#lastsaveduniversaltime) | DateTime | Gets or sets the universal time of the last save. Aspose.Cells does not update this property when you modify the documen |
-| [Lines](#lines) | int | Represents an estimate of the number of lines in the document. Aspose.Cells does not update this property when you modif |
-| [Manager](#manager) | String | Gets or sets the manager property. |
-| [NameOfApplication](#nameofapplication) | String | Gets or sets the name of the application. |
-| [Pages](#pages) | int | Represents an estimate of the number of pages in the document. |
-| [Paragraphs](#paragraphs) | int | Represents an estimate of the number of paragraphs in the document. |
-| [RevisionNumber](#revisionnumber) | String | Gets or sets the document revision number. Aspose.Cells does not update this property when you modify the document. |
-| [Subject](#subject) | String | Gets or sets the subject of the document. |
-| [Template](#template) | String | Gets or sets the informational name of the document template. |
-| [Title](#title) | String | Gets or sets the title of the document. |
-| [TotalEditingTime](#totaleditingtime) | float | Gets or sets the total editing time in minutes. |
-| [Version](#version) | String | Represents the version number of the application that created the document. It's format is "00.0000",for example : 12.00 |
-| [DocumentVersion](#documentversion) | String | Represents the version of the file. |
-| [ScaleCrop](#scalecrop) | boolean | Indicates the display mode of the document thumbnail. |
-| [LinksUpToDate](#linksuptodate) | boolean | Indicates whether hyperlinks in a document are up-to-date. |
-| [Words](#words) | int | Represents an estimate of the number of words in the document. |
-| [Count](#count) | int |  |
-| [Item (java.lang.String)](#itemjavalangstring) | DocumentProperty | Returns a DocumentProperty object by the name of the property. The string names of the properties correspond to the name |
-| [Item (int)](#itemint) | DocumentProperty | Returns a DocumentProperty object by index. |
+```python
+class BuiltInDocumentPropertyCollection : DocumentPropertyCollection
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [contains](#contains) | Returns true if a property with the specified name exists in the collection. |
-| [indexOf](#indexof) | Gets the index of a property by name. |
-| [remove](#remove) | Removes a property with the specified name from the collection. |
-| [removeAt](#removeat) | Removes a property at the specified index. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/documentpropertycollection/#contains)(str) | Returns true if a property with the specified name exists in the collection. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(str) | Returns a DocumentProperty object by the name of the property. |
+| [get](../../asposecells.api/documentpropertycollection/#get)(int) | Returns a DocumentProperty object by index. |
+| [getAuthor](#getauthor)() | Gets the name of the document's author. |
+| [getBytes](#getbytes)() | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [getCategory](#getcategory)() | Gets the category of the document. |
+| [getCharacters](#getcharacters)() | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [getCharactersWithSpaces](#getcharacterswithspaces)() | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [getComments](#getcomments)() | Gets the document comments. |
+| [getCompany](#getcompany)() | Gets the company property. |
+| [getContentStatus](#getcontentstatus)() | Gets the content status of the document. |
+| [getContentType](#getcontenttype)() | Gets the content type of the document. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getCreatedTime](#getcreatedtime)() | Gets date of the document creation in local timezone. |
+| [getCreatedUniversalTime](#getcreateduniversaltime)() | Gets the Universal time of the document creation. |
+| [getDocumentVersion](#getdocumentversion)() | Represents the version of the file. |
+| [getHyperlinkBase](#gethyperlinkbase)() | Gets the hyperlinkbase property. |
+| [getKeywords](#getkeywords)() | Gets the document keywords. |
+| [getLanguage](#getlanguage)() | Gets the document's language. |
+| [getLastPrinted](#getlastprinted)() | Gets the date when the document was last printed in local timezone. |
+| [getLastPrintedUniversalTime](#getlastprinteduniversaltime)() | Gets the Universal time when the document was last printed. |
+| [getLastSavedBy](#getlastsavedby)() | Gets the name of the last author. |
+| [getLastSavedTime](#getlastsavedtime)() | Gets the time of the last save in local timezone. |
+| [getLastSavedUniversalTime](#getlastsaveduniversaltime)() | Gets the universal time of the last save. |
+| [getLines](#getlines)() | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [getLinksUpToDate](#getlinksuptodate)() | Indicates whether hyperlinks in a document are up-to-date. |
+| [getManager](#getmanager)() | Gets the manager property. |
+| [getNameOfApplication](#getnameofapplication)() | Gets the name of the application. |
+| [getPages](#getpages)() | Represents an estimate of the number of pages in the document. |
+| [getParagraphs](#getparagraphs)() | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [getRevisionNumber](#getrevisionnumber)() | Gets the document revision number. |
+| [getScaleCrop](#getscalecrop)() | Indicates the display mode of the document thumbnail. |
+| [getSubject](#getsubject)() | Gets the subject of the document. |
+| [getTemplate](#gettemplate)() | Gets the informational name of the document template. |
+| [getTitle](#gettitle)() | Gets the title of the document. |
+| [getTotalEditingTime](#gettotaleditingtime)() | Gets the total editing time in minutes. |
+| [getVersion](#getversion)() | Represents the version number of the application that created the document. |
+| [getWords](#getwords)() | Represents an estimate of the number of words in the document. |
+| [indexOf](../../asposecells.api/documentpropertycollection/#indexof)(str) | Gets the index of a property by name. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](../../asposecells.api/documentpropertycollection/#remove)(str) | Removes a property with the specified name from the collection. |
+| [removeAt](../../asposecells.api/documentpropertycollection/#removeat)(int) | Removes a property at the specified index. |
+| [setAuthor](#setauthor)(str) | Sets the name of the document's author. |
+| [setBytes](#setbytes)(int) | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [setCategory](#setcategory)(str) | Sets the category of the document. |
+| [setCharacters](#setcharacters)(int) | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [setCharactersWithSpaces](#setcharacterswithspaces)(int) | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [setComments](#setcomments)(str) | Sets the document comments. |
+| [setCompany](#setcompany)(str) | Sets the company property. |
+| [setContentStatus](#setcontentstatus)(str) | Sets the content status of the document. |
+| [setContentType](#setcontenttype)(str) | Sets the content type of the document. |
+| [setCreatedTime](#setcreatedtime)(DateTime) | Sets date of the document creation in local timezone. |
+| [setCreatedUniversalTime](#setcreateduniversaltime)(DateTime) | Sets the Universal time of the document creation. |
+| [setDocumentVersion](#setdocumentversion)(str) | Represents the version of the file. |
+| [setHyperlinkBase](#sethyperlinkbase)(str) | Sets the hyperlinkbase property. |
+| [setKeywords](#setkeywords)(str) | Sets the document keywords. |
+| [setLanguage](#setlanguage)(str) | Sets the document's language. |
+| [setLastPrinted](#setlastprinted)(DateTime) | Sets the date when the document was last printed in local timezone. |
+| [setLastPrintedUniversalTime](#setlastprinteduniversaltime)(DateTime) | Sets the Universal time when the document was last printed. |
+| [setLastSavedBy](#setlastsavedby)(str) | Sets the name of the last author. |
+| [setLastSavedTime](#setlastsavedtime)(DateTime) | Sets the time of the last save in local timezone. |
+| [setLastSavedUniversalTime](#setlastsaveduniversaltime)(DateTime) | Sets the universal time of the last save. |
+| [setLines](#setlines)(int) | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [setLinksUpToDate](#setlinksuptodate)(bool) | Indicates whether hyperlinks in a document are up-to-date. |
+| [setManager](#setmanager)(str) | Sets the manager property. |
+| [setNameOfApplication](#setnameofapplication)(str) | Sets the name of the application. |
+| [setPages](#setpages)(int) | Represents an estimate of the number of pages in the document. |
+| [setParagraphs](#setparagraphs)(int) | :deprecated: This property is written for Word and PowerPoint. Excel will omit this property |
+| [setRevisionNumber](#setrevisionnumber)(str) | Sets the document revision number. |
+| [setScaleCrop](#setscalecrop)(bool) | Indicates the display mode of the document thumbnail. |
+| [setSubject](#setsubject)(str) | Sets the subject of the document. |
+| [setTemplate](#settemplate)(str) | Sets the informational name of the document template. |
+| [setTitle](#settitle)(str) | Sets the title of the document. |
+| [setTotalEditingTime](#settotaleditingtime)(float) | Sets the total editing time in minutes. |
+| [setVersion](#setversion)(str) | Represents the version number of the application that created the document. |
+| [setWords](#setwords)(int) | Represents an estimate of the number of words in the document. |
+
+### get(str) {#get}
+
+Returns a DocumentProperty object by the name of the property.
+
+```python
+def get(self, name : str) -> DocumentProperty
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The case-insensitive name of the property to retrieve. |
+
+**Returns:** [DocumentProperty](../../../asposecells.api/documentproperty/)
+
+### getAuthor() {#getauthor}
+
+Gets the name of the document's author.
+
+```python
+def getAuthor(self) -> str
+```
 
-### BuiltInDocumentPropertyCollection.Language property {#language}
+**Returns:** str
 
-Gets or sets the document's language.
+### getBytes() {#getbytes}
 
-**Type:** String
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
 
-### BuiltInDocumentPropertyCollection.Author property {#author}
+```python
+def getBytes(self) -> int
+```
 
-Gets or sets the name of the document's author.
+**Returns:** int
 
-**Type:** String
+### getCategory() {#getcategory}
 
-### BuiltInDocumentPropertyCollection.Bytes property {#bytes}
+Gets the category of the document.
 
-Represents an estimate of the number of bytes in the document.
+```python
+def getCategory(self) -> str
+```
 
-**Type:** int
+**Returns:** str
 
-### BuiltInDocumentPropertyCollection.Characters property {#characters}
+### getCharacters() {#getcharacters}
 
-Represents an estimate of the number of characters in the document.
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
 
-**Type:** int
+```python
+def getCharacters(self) -> int
+```
 
-### BuiltInDocumentPropertyCollection.CharactersWithSpaces property {#characterswithspaces}
+**Returns:** int
 
-Represents an estimate of the number of characters (including spaces) in the document.
+### getCharactersWithSpaces() {#getcharacterswithspaces}
 
-**Type:** int
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
 
-### BuiltInDocumentPropertyCollection.Comments property {#comments}
+```python
+def getCharactersWithSpaces(self) -> int
+```
 
-Gets or sets the document comments.
+**Returns:** int
 
-**Type:** String
+### getComments() {#getcomments}
 
-### BuiltInDocumentPropertyCollection.Category property {#category}
+Gets the document comments.
 
-Gets or sets the category of the document.
+```python
+def getComments(self) -> str
+```
 
-**Type:** String
+**Returns:** str
 
-### BuiltInDocumentPropertyCollection.ContentType property {#contenttype}
+### getCompany() {#getcompany}
 
-Gets or sets the content type of the document.
+Gets the company property.
 
-**Type:** String
+```python
+def getCompany(self) -> str
+```
 
-### BuiltInDocumentPropertyCollection.ContentStatus property {#contentstatus}
+**Returns:** str
 
-Gets or sets the content status of the document.
+### getContentStatus() {#getcontentstatus}
 
-**Type:** String
+Gets the content status of the document.
 
-### BuiltInDocumentPropertyCollection.Company property {#company}
+```python
+def getContentStatus(self) -> str
+```
 
-Gets or sets the company property.
+**Returns:** str
 
-**Type:** String
+### getContentType() {#getcontenttype}
 
-### BuiltInDocumentPropertyCollection.HyperlinkBase property {#hyperlinkbase}
+Gets the content type of the document.
 
-Gets or sets the hyperlinkbase property.
+```python
+def getContentType(self) -> str
+```
 
-**Type:** String
+**Returns:** str
 
-### BuiltInDocumentPropertyCollection.CreatedTime property {#createdtime}
+### getCreatedTime() {#getcreatedtime}
 
-Gets or sets date of the document creation in local timezone. Aspose.Cells does not update this property when you modify the document.
+Gets date of the document creation in local timezone.
 
-**Type:** DateTime
+```python
+def getCreatedTime(self) -> DateTime
+```
 
-### BuiltInDocumentPropertyCollection.CreatedUniversalTime property {#createduniversaltime}
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
-Gets or sets the Universal time of the document creation. Aspose.Cells does not update this property when you modify the document.
+### getCreatedUniversalTime() {#getcreateduniversaltime}
 
-**Type:** DateTime
+Gets the Universal time of the document creation.
 
-### BuiltInDocumentPropertyCollection.Keywords property {#keywords}
+```python
+def getCreatedUniversalTime(self) -> DateTime
+```
 
-Gets or sets the document keywords.
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.LastPrinted property {#lastprinted}
-
-Gets or sets the date when the document was last printed in local timezone. If the document was never printed, this property will return DateTime.MinValue. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** DateTime
-
-### BuiltInDocumentPropertyCollection.LastPrintedUniversalTime property {#lastprinteduniversaltime}
-
-Gets or sets the Universal time when the document was last printed.
-
-**Type:** DateTime
-
-### BuiltInDocumentPropertyCollection.LastSavedBy property {#lastsavedby}
-
-Gets or sets the name of the last author. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.LastSavedTime property {#lastsavedtime}
-
-Gets or sets the time of the last save in local timezone. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** DateTime
-
-### BuiltInDocumentPropertyCollection.LastSavedUniversalTime property {#lastsaveduniversaltime}
-
-Gets or sets the universal time of the last save. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** DateTime
-
-### BuiltInDocumentPropertyCollection.Lines property {#lines}
-
-Represents an estimate of the number of lines in the document. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** int
-
-### BuiltInDocumentPropertyCollection.Manager property {#manager}
-
-Gets or sets the manager property.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.NameOfApplication property {#nameofapplication}
-
-Gets or sets the name of the application.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.Pages property {#pages}
-
-Represents an estimate of the number of pages in the document.
-
-**Type:** int
-
-### BuiltInDocumentPropertyCollection.Paragraphs property {#paragraphs}
-
-Represents an estimate of the number of paragraphs in the document.
-
-**Type:** int
-
-### BuiltInDocumentPropertyCollection.RevisionNumber property {#revisionnumber}
-
-Gets or sets the document revision number. Aspose.Cells does not update this property when you modify the document.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.Subject property {#subject}
-
-Gets or sets the subject of the document.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.Template property {#template}
-
-Gets or sets the informational name of the document template.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.Title property {#title}
-
-Gets or sets the title of the document.
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.TotalEditingTime property {#totaleditingtime}
-
-Gets or sets the total editing time in minutes.
-
-**Type:** float
-
-### BuiltInDocumentPropertyCollection.Version property {#version}
-
-Represents the version number of the application that created the document. It's format is "00.0000",for example : 12.0000
-
-**Type:** String
-
-### BuiltInDocumentPropertyCollection.DocumentVersion property {#documentversion}
+### getDocumentVersion() {#getdocumentversion}
 
 Represents the version of the file.
 
-**Type:** String
+```python
+def getDocumentVersion(self) -> str
+```
 
-### BuiltInDocumentPropertyCollection.ScaleCrop property {#scalecrop}
+**Returns:** str
 
-Indicates the display mode of the document thumbnail.
+### getHyperlinkBase() {#gethyperlinkbase}
 
-**Type:** boolean
+Gets the hyperlinkbase property.
 
-### BuiltInDocumentPropertyCollection.LinksUpToDate property {#linksuptodate}
+```python
+def getHyperlinkBase(self) -> str
+```
+
+**Returns:** str
+
+### getKeywords() {#getkeywords}
+
+Gets the document keywords.
+
+```python
+def getKeywords(self) -> str
+```
+
+**Returns:** str
+
+### getLanguage() {#getlanguage}
+
+Gets the document's language.
+
+```python
+def getLanguage(self) -> str
+```
+
+**Returns:** str
+
+### getLastPrinted() {#getlastprinted}
+
+Gets the date when the document was last printed in local timezone.
+
+```python
+def getLastPrinted(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getLastPrintedUniversalTime() {#getlastprinteduniversaltime}
+
+Gets the Universal time when the document was last printed.
+
+```python
+def getLastPrintedUniversalTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getLastSavedBy() {#getlastsavedby}
+
+Gets the name of the last author.
+
+```python
+def getLastSavedBy(self) -> str
+```
+
+**Returns:** str
+
+### getLastSavedTime() {#getlastsavedtime}
+
+Gets the time of the last save in local timezone.
+
+```python
+def getLastSavedTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getLastSavedUniversalTime() {#getlastsaveduniversaltime}
+
+Gets the universal time of the last save.
+
+```python
+def getLastSavedUniversalTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getLines() {#getlines}
+
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
+
+```python
+def getLines(self) -> int
+```
+
+**Returns:** int
+
+### getLinksUpToDate() {#getlinksuptodate}
 
 Indicates whether hyperlinks in a document are up-to-date.
 
-**Type:** boolean
+```python
+def getLinksUpToDate(self) -> bool
+```
 
-### BuiltInDocumentPropertyCollection.Words property {#words}
+**Returns:** bool
+
+### getManager() {#getmanager}
+
+Gets the manager property.
+
+```python
+def getManager(self) -> str
+```
+
+**Returns:** str
+
+### getNameOfApplication() {#getnameofapplication}
+
+Gets the name of the application.
+
+```python
+def getNameOfApplication(self) -> str
+```
+
+**Returns:** str
+
+### getPages() {#getpages}
+
+Represents an estimate of the number of pages in the document.
+
+```python
+def getPages(self) -> int
+```
+
+**Returns:** int
+
+### getParagraphs() {#getparagraphs}
+
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
+
+```python
+def getParagraphs(self) -> int
+```
+
+**Returns:** int
+
+### getRevisionNumber() {#getrevisionnumber}
+
+Gets the document revision number.
+
+```python
+def getRevisionNumber(self) -> str
+```
+
+**Returns:** str
+
+### getScaleCrop() {#getscalecrop}
+
+Indicates the display mode of the document thumbnail.
+
+```python
+def getScaleCrop(self) -> bool
+```
+
+**Returns:** bool
+
+### getSubject() {#getsubject}
+
+Gets the subject of the document.
+
+```python
+def getSubject(self) -> str
+```
+
+**Returns:** str
+
+### getTemplate() {#gettemplate}
+
+Gets the informational name of the document template.
+
+```python
+def getTemplate(self) -> str
+```
+
+**Returns:** str
+
+### getTitle() {#gettitle}
+
+Gets the title of the document.
+
+```python
+def getTitle(self) -> str
+```
+
+**Returns:** str
+
+### getTotalEditingTime() {#gettotaleditingtime}
+
+Gets the total editing time in minutes.
+
+```python
+def getTotalEditingTime(self) -> float
+```
+
+**Returns:** float
+
+### getVersion() {#getversion}
+
+Represents the version number of the application that created the document.
+
+```python
+def getVersion(self) -> str
+```
+
+**Returns:** str
+
+### getWords() {#getwords}
 
 Represents an estimate of the number of words in the document.
 
-**Type:** int
+```python
+def getWords(self) -> int
+```
 
-### BuiltInDocumentPropertyCollection.Count property {#count}
+**Returns:** int
 
-**Type:** int
+### setAuthor(str) {#setauthor}
 
-### BuiltInDocumentPropertyCollection.Item (java.lang.String) property {#itemjavalangstring}
+Sets the name of the document's author.
 
-Returns a DocumentProperty object by the name of the property. The string names of the properties correspond to the names of the typed properties available from BuiltInDocumentPropertyCollection . If you request a property that is not present in the document, but the name of the property is recognized as a valid built-in name, a new DocumentProperty is created, added to the collection and returned. The newly created property is assigned a default value (empty string, zero, false or DateTime.MinValue depending on the type of the built-in property). If you request a property that is not present in the document and the name is not recognized as a built-in name, a null is returned.
-
-**Type:** DocumentProperty
-
-### BuiltInDocumentPropertyCollection.Item (int) property {#itemint}
-
-Returns a DocumentProperty object by index.
-
-**Type:** DocumentProperty
-
-### contains(name) (1 of 2) {#contains}
-
-Returns true if a property with the specified name exists in the collection.
+```python
+def setAuthor(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| value | str |  |
 
-**Returns:** True if the property exists in the collection; false otherwise.
+**Returns:** None
 
----
+### setBytes(int) {#setbytes}
 
-### contains(value) (2 of 2) {#contains-1}
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
 
-Reserved for internal use.
-
-### indexOf(name) (1 of 2) {#indexof}
-
-Gets the index of a property by name.
+```python
+def setBytes(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| value | int |  |
 
-**Returns:** The zero based index. Negative value if not found.
+**Returns:** None
 
----
+### setCategory(str) {#setcategory}
 
-### indexOf(value) (2 of 2) {#indexof-1}
+Sets the category of the document.
 
-Reserved for internal use.
-
-### remove(name) {#remove}
-
-Removes a property with the specified name from the collection.
+```python
+def setCategory(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| value | str |  |
 
-### removeAt(index) {#removeat}
+**Returns:** None
 
-Removes a property at the specified index.
+### setCharacters(int) {#setcharacters}
+
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
+
+```python
+def setCharacters(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | The zero based index. |
+| value | int |  |
 
-### clear() {#clear}
+**Returns:** None
 
-### iterator() {#iterator}
+### setCharactersWithSpaces(int) {#setcharacterswithspaces}
 
-### get(index) {#get}
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
 
-Reserved for internal use.
+```python
+def setCharactersWithSpaces(self, value : int) -> None
+```
 
-### add(value) {#add}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Reserved for internal use.
+**Returns:** None
+
+### setComments(str) {#setcomments}
+
+Sets the document comments.
+
+```python
+def setComments(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setCompany(str) {#setcompany}
+
+Sets the company property.
+
+```python
+def setCompany(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setContentStatus(str) {#setcontentstatus}
+
+Sets the content status of the document.
+
+```python
+def setContentStatus(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setContentType(str) {#setcontenttype}
+
+Sets the content type of the document.
+
+```python
+def setContentType(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setCreatedTime(DateTime) {#setcreatedtime}
+
+Sets date of the document creation in local timezone.
+
+```python
+def setCreatedTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setCreatedUniversalTime(DateTime) {#setcreateduniversaltime}
+
+Sets the Universal time of the document creation.
+
+```python
+def setCreatedUniversalTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setDocumentVersion(str) {#setdocumentversion}
+
+Represents the version of the file.
+
+```python
+def setDocumentVersion(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setHyperlinkBase(str) {#sethyperlinkbase}
+
+Sets the hyperlinkbase property.
+
+```python
+def setHyperlinkBase(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setKeywords(str) {#setkeywords}
+
+Sets the document keywords.
+
+```python
+def setKeywords(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLanguage(str) {#setlanguage}
+
+Sets the document's language.
+
+```python
+def setLanguage(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLastPrinted(DateTime) {#setlastprinted}
+
+Sets the date when the document was last printed in local timezone.
+
+```python
+def setLastPrinted(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setLastPrintedUniversalTime(DateTime) {#setlastprinteduniversaltime}
+
+Sets the Universal time when the document was last printed.
+
+```python
+def setLastPrintedUniversalTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setLastSavedBy(str) {#setlastsavedby}
+
+Sets the name of the last author.
+
+```python
+def setLastSavedBy(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLastSavedTime(DateTime) {#setlastsavedtime}
+
+Sets the time of the last save in local timezone.
+
+```python
+def setLastSavedTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setLastSavedUniversalTime(DateTime) {#setlastsaveduniversaltime}
+
+Sets the universal time of the last save.
+
+```python
+def setLastSavedUniversalTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setLines(int) {#setlines}
+
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
+
+```python
+def setLines(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setLinksUpToDate(bool) {#setlinksuptodate}
+
+Indicates whether hyperlinks in a document are up-to-date.
+
+```python
+def setLinksUpToDate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setManager(str) {#setmanager}
+
+Sets the manager property.
+
+```python
+def setManager(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNameOfApplication(str) {#setnameofapplication}
+
+Sets the name of the application.
+
+```python
+def setNameOfApplication(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setPages(int) {#setpages}
+
+Represents an estimate of the number of pages in the document.
+
+```python
+def setPages(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setParagraphs(int) {#setparagraphs}
+
+:deprecated: This property is written for Word and PowerPoint. Excel will omit this property
+
+```python
+def setParagraphs(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setRevisionNumber(str) {#setrevisionnumber}
+
+Sets the document revision number.
+
+```python
+def setRevisionNumber(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setScaleCrop(bool) {#setscalecrop}
+
+Indicates the display mode of the document thumbnail.
+
+```python
+def setScaleCrop(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSubject(str) {#setsubject}
+
+Sets the subject of the document.
+
+```python
+def setSubject(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTemplate(str) {#settemplate}
+
+Sets the informational name of the document template.
+
+```python
+def setTemplate(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTitle(str) {#settitle}
+
+Sets the title of the document.
+
+```python
+def setTitle(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTotalEditingTime(float) {#settotaleditingtime}
+
+Sets the total editing time in minutes.
+
+```python
+def setTotalEditingTime(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setVersion(str) {#setversion}
+
+Represents the version number of the application that created the document.
+
+```python
+def setVersion(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setWords(int) {#setwords}
+
+Represents an estimate of the number of words in the document.
+
+```python
+def setWords(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [DocumentPropertyCollection](../documentpropertycollection/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

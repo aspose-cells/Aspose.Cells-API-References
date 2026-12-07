@@ -2,60 +2,125 @@
 title: "QueryTable Class"
 linktitle: "QueryTable"
 articleTitle: "QueryTable"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents QueryTable information."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.QueryTable class. Represents QueryTable information."
 type: docs
-weight: 5220
-url: /python-java/asposecells.api/querytable/
+weight: 5770
+url: "/python-java/asposecells.api/querytable/"
+keywords: "QueryTable, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## QueryTable class
 
 Represents QueryTable information.
 
-## Properties
+```python
+class QueryTable
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ConnectionId](#connectionid) | int | Gets the connection id of the query table. |
-| [ExternalConnection](#externalconnection) | ExternalConnection | Gets the relate external connection. |
-| [Name](#name) | String | Gets the name of querytable. |
-| [ResultRange](#resultrange) | Range | Gets the range of the result. |
-| [PreserveFormatting](#preserveformatting) | boolean | Returns or sets the PreserveFormatting of the object. |
-| [AdjustColumnWidth](#adjustcolumnwidth) | boolean | Returns or sets the AdjustColumnWidth of the object. |
+## Methods
 
-### QueryTable.ConnectionId property {#connectionid}
+| Name | Description |
+| --- | --- |
+| [getAdjustColumnWidth](#getadjustcolumnwidth)() | Returns or sets the AdjustColumnWidth of the object. |
+| [getConnectionId](#getconnectionid)() | Gets the connection id of the query table. |
+| [getExternalConnection](#getexternalconnection)() | Gets the relate external connection. |
+| [getName](#getname)() | Gets the name of querytable. |
+| [getPreserveFormatting](#getpreserveformatting)() | Returns or sets the PreserveFormatting of the object. |
+| [getResultRange](#getresultrange)() | Gets the range of the result. |
+| [setAdjustColumnWidth](#setadjustcolumnwidth)(bool) | Returns or sets the AdjustColumnWidth of the object. |
+| [setPreserveFormatting](#setpreserveformatting)(bool) | Returns or sets the PreserveFormatting of the object. |
 
-Gets the connection id of the query table.
-
-**Type:** int
-
-### QueryTable.ExternalConnection property {#externalconnection}
-
-Gets the relate external connection.
-
-**Type:** ExternalConnection
-
-### QueryTable.Name property {#name}
-
-Gets the name of querytable.
-
-**Type:** String
-
-### QueryTable.ResultRange property {#resultrange}
-
-Gets the range of the result.
-
-**Type:** Range
-
-### QueryTable.PreserveFormatting property {#preserveformatting}
-
-Returns or sets the PreserveFormatting of the object.
-
-**Type:** boolean
-
-### QueryTable.AdjustColumnWidth property {#adjustcolumnwidth}
+### getAdjustColumnWidth() {#getadjustcolumnwidth}
 
 Returns or sets the AdjustColumnWidth of the object.
 
-**Type:** boolean
+```python
+def getAdjustColumnWidth(self) -> bool
+```
+
+**Returns:** bool
+
+### getConnectionId() {#getconnectionid}
+
+Gets the connection id of the query table.
+
+```python
+def getConnectionId(self) -> int
+```
+
+**Returns:** int
+
+### getExternalConnection() {#getexternalconnection}
+
+Gets the relate external connection.
+
+```python
+def getExternalConnection(self) -> ExternalConnection
+```
+
+**Returns:** [ExternalConnection](../../../asposecells.api/externalconnection/)
+
+### getName() {#getname}
+
+Gets the name of querytable.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getPreserveFormatting() {#getpreserveformatting}
+
+Returns or sets the PreserveFormatting of the object.
+
+```python
+def getPreserveFormatting(self) -> bool
+```
+
+**Returns:** bool
+
+### getResultRange() {#getresultrange}
+
+Gets the range of the result.
+
+```python
+def getResultRange(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### setAdjustColumnWidth(bool) {#setadjustcolumnwidth}
+
+Returns or sets the AdjustColumnWidth of the object.
+
+```python
+def setAdjustColumnWidth(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPreserveFormatting(bool) {#setpreserveformatting}
+
+Returns or sets the PreserveFormatting of the object.
+
+```python
+def setPreserveFormatting(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

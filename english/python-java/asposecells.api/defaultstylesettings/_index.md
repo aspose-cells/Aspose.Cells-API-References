@@ -2,53 +2,159 @@
 title: "DefaultStyleSettings Class"
 linktitle: "DefaultStyleSettings"
 articleTitle: "DefaultStyleSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Settings for the default values of workbook's style properties."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DefaultStyleSettings class. Settings for the default values of workbook's style properties."
 type: docs
-weight: 1700
-url: /python-java/asposecells.api/defaultstylesettings/
+weight: 1860
+url: "/python-java/asposecells.api/defaultstylesettings/"
+keywords: "DefaultStyleSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DefaultStyleSettings class
 
 Settings for the default values of workbook's style properties.
 
-## Properties
+```python
+class DefaultStyleSettings
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getBuiltInPreference](#getbuiltinpreference)() | Indicates whether property for number format is preferable when the style defines both built-in number and custom pattern. Default value is false, that means by default custom pattern will be used to format values as long as it is not empty for one style. |
+| [getFontName](#getfontname)() | Gets the default font name for the workbook |
+| [getFontSize](#getfontsize)() | Gets the default standard font size for the workbook. |
+| [getHorizontalAlignment](#gethorizontalalignment)() | Gets the default value for horizontal alignment See TextAlignmentType |
+| [getVerticalAlignment](#getverticalalignment)() | Gets the default value for vertical alignment See TextAlignmentType |
+| [setBuiltInPreference](#setbuiltinpreference)(bool) | Indicates whether property for number format is preferable when the style defines both built-in number and custom pattern. Default value is false, that means by default custom pattern will be used to format values as long as it is not empty for one style. |
+| [setFontName](#setfontname)(str) | Sets the default font name for the workbook |
+| [setFontSize](#setfontsize)(float) | Sets the default standard font size for the workbook. |
+| [setHorizontalAlignment](#sethorizontalalignment)(int) | Sets the default value for horizontal alignment See TextAlignmentType |
+| [setVerticalAlignment](#setverticalalignment)(int) | Sets the default value for vertical alignment See TextAlignmentType |
+
+### getBuiltInPreference() {#getbuiltinpreference}
+
+Indicates whether property for number format is preferable when the style defines both built-in number and custom pattern. Default value is false, that means by default custom pattern will be used to format values as long as it is not empty for one style.
+
+```python
+def getBuiltInPreference(self) -> bool
+```
+
+**Returns:** bool
+
+### getFontName() {#getfontname}
+
+Gets the default font name for the workbook
+
+```python
+def getFontName(self) -> str
+```
+
+**Returns:** str
+
+### getFontSize() {#getfontsize}
+
+Gets the default standard font size for the workbook.
+
+```python
+def getFontSize(self) -> float
+```
+
+**Returns:** float
+
+### getHorizontalAlignment() {#gethorizontalalignment}
+
+Gets the default value for horizontal alignment See TextAlignmentType
+
+```python
+def getHorizontalAlignment(self) -> int
+```
+
+**Returns:** int
+
+### getVerticalAlignment() {#getverticalalignment}
+
+Gets the default value for vertical alignment See TextAlignmentType
+
+```python
+def getVerticalAlignment(self) -> int
+```
+
+**Returns:** int
+
+### setBuiltInPreference(bool) {#setbuiltinpreference}
+
+Indicates whether property for number format is preferable when the style defines both built-in number and custom pattern. Default value is false, that means by default custom pattern will be used to format values as long as it is not empty for one style.
+
+```python
+def setBuiltInPreference(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [BuiltInPreference](#builtinpreference) | boolean | Indicates whether property for number format is preferrable when the style defines both built-in number and custom patte |
-| [FontName](#fontname) | String | Gets/Sets the default font name for the workbook |
-| [FontSize](#fontsize) | float | Gets/Sets the default standard font size for the workbook. |
-| [HorizontalAlignment](#horizontalalignment) | int | Gets/Sets the default value for horizontal alignment The value of the property is TextAlignmentType integer constant. |
-| [VerticalAlignment](#verticalalignment) | int | Gets/Sets the default value for vertical alignment The value of the property is TextAlignmentType integer constant. |
+| value | bool |  |
 
-### DefaultStyleSettings.BuiltInPreference property {#builtinpreference}
+**Returns:** None
 
-Indicates whether property for number format is preferrable when the style defines both built-in number and custom pattern. Default value is false, that means by default custom pattern will be used to format values as long as it is not empty for one style. When loading workbook from existing template file, maybe both built-in number and custom pattern are defined for one style. This property determine whether we should use the built-in number or the custom pattern when formatting values with the style.
+### setFontName(str) {#setfontname}
 
-**Type:** boolean
+Sets the default font name for the workbook
 
-### DefaultStyleSettings.FontName property {#fontname}
+```python
+def setFontName(self, value : str) -> None
+```
 
-Gets/Sets the default font name for the workbook
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** String
+**Returns:** None
 
-### DefaultStyleSettings.FontSize property {#fontsize}
+### setFontSize(float) {#setfontsize}
 
-Gets/Sets the default standard font size for the workbook.
+Sets the default standard font size for the workbook.
 
-**Type:** float
+```python
+def setFontSize(self, value : float) -> None
+```
 
-### DefaultStyleSettings.HorizontalAlignment property {#horizontalalignment}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-Gets/Sets the default value for horizontal alignment The value of the property is TextAlignmentType integer constant.
+**Returns:** None
 
-**Type:** int
+### setHorizontalAlignment(int) {#sethorizontalalignment}
 
-### DefaultStyleSettings.VerticalAlignment property {#verticalalignment}
+Sets the default value for horizontal alignment See TextAlignmentType
 
-Gets/Sets the default value for vertical alignment The value of the property is TextAlignmentType integer constant.
+```python
+def setHorizontalAlignment(self, value : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setVerticalAlignment(int) {#setverticalalignment}
+
+Sets the default value for vertical alignment See TextAlignmentType
+
+```python
+def setVerticalAlignment(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

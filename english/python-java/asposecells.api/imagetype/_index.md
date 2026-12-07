@@ -2,32 +2,42 @@
 title: "ImageType Enum"
 linktitle: "ImageType"
 articleTitle: "ImageType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ImageType enum. Specifies the type (format) of an image."
 type: docs
-weight: 3120
-url: /python-java/asposecells.api/imagetype/
+weight: 3410
+url: "/python-java/asposecells.api/imagetype/"
+product_version: "26.11"
 ---
-
 ## ImageType enumeration
 
-Utility class containing constants. Specifies the type (format) of an image.
+Specifies the type (format) of an image.
 
-## Values
+```python
+enum ImageType
+```
 
-| Name | Description |
-| --- | --- |
-| UNKNOWN | An unknown image type. |
-| EMF | Windows Enhanced Metafile. |
-| WMF | Windows Metafile. |
-| PICT | Macintosh PICT. |
-| JPEG | JPEG JFIF. |
-| PNG | Portable Network Graphics. |
-| BMP | Windows Bitmap |
-| GIF | Gif |
-| TIFF | Tiff |
-| SVG | Svg |
-| SVM | Svm |
-| GLTF | glTF |
-| OFFICE_COMPATIBLE_EMF | Windows Enhanced Metafile which is more compatible with Office. |
-| WEB_P | Weppy image format |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| UNKNOWN |  | An unknown image type. |
+| EMF |  | Windows Enhanced Metafile. |
+| WMF |  | Windows Metafile. |
+| PICT |  | Macintosh PICT. |
+| JPEG |  | JPEG JFIF. |
+| PNG |  | Portable Network Graphics. |
+| BMP |  | Windows Bitmap |
+| GIF |  | Gif |
+| TIFF |  | Tiff |
+| SVG |  | Svg |
+| SVM |  | Svm |
+| GLTF |  | glTF |
+| OFFICE_COMPATIBLE_EMF |  | Windows Enhanced Metafile which is more compatible with Office. |
+| WEB_P |  | Weppy image format |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

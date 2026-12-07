@@ -2,175 +2,349 @@
 title: "PivotGlobalizationSettings Class"
 linktitle: "PivotGlobalizationSettings"
 articleTitle: "PivotGlobalizationSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the globalization settings for pivot tables."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotGlobalizationSettings class. Represents the globalization settings for pivot tables."
 type: docs
-weight: 4690
-url: /python-java/asposecells.api/pivotglobalizationsettings/
+weight: 5210
+url: "/python-java/asposecells.api/pivotglobalizationsettings/"
+keywords: "PivotGlobalizationSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotGlobalizationSettings class
 
 Represents the globalization settings for pivot tables.
+
+```python
+class PivotGlobalizationSettings
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PivotGlobalizationSettings](#constructor) |  |
+| [PivotGlobalizationSettings](#constructor)() | Initializes a new instance of the PivotGlobalizationSettings class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getTextOfTotal](#gettextoftotal) | Gets the text of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or m |
-| [getTextOfGrandTotal](#gettextofgrandtotal) | Gets the text of "Grand Total" label in the PivotTable. |
-| [getTextOfMultipleItems](#gettextofmultipleitems) | Gets the text of "(Multiple Items)" label in the PivotTable. |
-| [getTextOfAll](#gettextofall) | Gets the text of "(All)" label in the PivotTable. |
-| [getTextOfProtection](#gettextofprotection) | Gets the protection name in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSe |
-| [getTextOfProtectedName](#gettextofprotectedname) | Gets the text for specified protected name.
-
-In Ms Excel, some names are not allowed to be used as the name of PivotFiel |
-| [getTextOfColumnLabels](#gettextofcolumnlabels) | Gets the text of "Column Labels" label in the PivotTable. |
-| [getTextOfRowLabels](#gettextofrowlabels) | Gets the text of "Row Labels" label in the PivotTable. |
-| [getTextOfEmptyData](#gettextofemptydata) | Gets the text of "(blank)" label in the PivotTable. |
-| [getTextOfDataFieldHeader](#gettextofdatafieldheader) | Gets the the text of the value area field header in the PivotTable. |
-| [getShortTextOf12Months](#getshorttextof12months) | Gets all short formatted string of 12 months. |
-| [getTextOf4Quaters](#gettextof4quaters) | Gets the local text of 4 Quaters. |
-| [getTextOfYears](#gettextofyears) | Gets the local text of "Years". |
-| [getTextOfQuarters](#gettextofquarters) | Get the local text of "Quarters". |
-| [getTextOfMonths](#gettextofmonths) | Gets the local text of "Months". |
-| [getTextOfDays](#gettextofdays) | Gets the local text of "Days". |
-| [getTextOfHours](#gettextofhours) | Gets the local text of "Hours". |
-| [getTextOfMinutes](#gettextofminutes) | Gets the local text of "Minutes". |
-| [getTextOfSeconds](#gettextofseconds) | Gets the local text of "Seconds" |
-| [getTextOfRange](#gettextofrange) | Gets the local text of "Range" |
-| [getTextOfAllPeriods](#gettextofallperiods) |  |
-| [getNameOfDataField](#getnameofdatafield) |  |
-| [getTextOfSubTotal](#gettextofsubtotal) | Gets the text of PivotFieldSubtotalType type in the PivotTable. |
+| [getFormatOfDayGroup](#getformatofdaygroup)() | Gets the number format of pivot day group. Only used when grouping the pivot field by days. The default vaule is "d-MMM"; |
+| [getNameOfDataField](#getnameofdatafield)(int, str) | Gets the display name of data pivot field. The default format is "Sum Of Field". |
+| [getShortTextOf12Months](#getshorttextof12months)() | Gets all short formatted string of 12 months. |
+| [getTextOf24Hours](#gettextof24hours)() | Gets all local formatted string of 24 hours. The default value is 12 AM, 1 AM, 2 AM, 3 AM, 4 AM, 5 AM, 6 AM, 7 AM, 8 AM, 9 AM, 10 AM, 11 AM, 12 PM, 1 PM, 2 PM, 3 PM, 4 PM, 5 PM, 6 PM, 7 PM, 8 PM, 9 PM, 10 PM, 11 PM. |
+| [getTextOf4Quarters](#gettextof4quarters)() | Gets the local text of 4 Quarters. |
+| [getTextOf4Quaters](#gettextof4quaters)() | :deprecated: Use PivotGlobalizationSettings.GetTextOf4Quarters() method instead. |
+| [getTextOfAll](#gettextofall)() | Gets the text of "(All)" label in the PivotTable. |
+| [getTextOfAllPeriods](#gettextofallperiods)() | Gets the localized text of "All Periods". |
+| [getTextOfColumnLabels](#gettextofcolumnlabels)() | Gets the text of "Column Labels" label in the PivotTable. |
+| [getTextOfDataFieldHeader](#gettextofdatafieldheader)() | Gets the the text of the value area field header in the PivotTable. |
+| [getTextOfDays](#gettextofdays)() | Gets the local text of "Days". |
+| [getTextOfEmptyData](#gettextofemptydata)() | Gets the text of "(blank)" label in the PivotTable. |
+| [getTextOfGrandTotal](#gettextofgrandtotal)() | Gets the text of "Grand Total" label in the PivotTable. |
+| [getTextOfHours](#gettextofhours)() | Gets the local text of "Hours". |
+| [getTextOfMinutes](#gettextofminutes)() | Gets the local text of "Minutes". |
+| [getTextOfMonths](#gettextofmonths)() | Gets the local text of "Months". |
+| [getTextOfMultipleItems](#gettextofmultipleitems)() | Gets the text of "(Multiple Items)" label in the PivotTable. |
+| [getTextOfOr](#gettextofor)() | Gets all local formatted string of "or". |
+| [getTextOfProtectedName](#gettextofprotectedname)(str) | Gets the text for specified protected name. |
+| [getTextOfProtection](#gettextofprotection)() | :deprecated: Use PivotGlobalizationSettings.GetTextOfProtectedName(string) method instead. |
+| [getTextOfQuarters](#gettextofquarters)() | Get the local text of "Quarters". |
+| [getTextOfRange](#gettextofrange)() | Gets the local text of "Range" |
+| [getTextOfRowLabels](#gettextofrowlabels)() | Gets the text of "Row Labels" label in the PivotTable. |
+| [getTextOfSeconds](#gettextofseconds)() | Gets the local text of "Seconds" |
+| [getTextOfSubTotal](#gettextofsubtotal)(int) | Gets the text of PivotFieldSubtotalType type in the PivotTable. |
+| [getTextOfTotal](#gettextoftotal)() | Gets the text of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or more PivotFields in the data area. |
+| [getTextOfYears](#gettextofyears)() | Gets the local text of "Years". |
 
 ### PivotGlobalizationSettings() {#constructor}
 
-### getTextOfTotal() {#gettextoftotal}
+Initializes a new instance of the PivotGlobalizationSettings class.
 
-Gets the text of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or more PivotFields in the data area.
+### getFormatOfDayGroup() {#getformatofdaygroup}
 
-**Returns:** The text of "Total" label
+Gets the number format of pivot day group. Only used when grouping the pivot field by days. The default vaule is "d-MMM";
 
-### getTextOfGrandTotal() {#gettextofgrandtotal}
+```python
+def getFormatOfDayGroup(self) -> str
+```
 
-Gets the text of "Grand Total" label in the PivotTable.
+**Returns:** str
 
-**Returns:** The text of "Grand Total" label
+### getNameOfDataField(int, str) {#getnameofdatafield}
 
-### getTextOfMultipleItems() {#gettextofmultipleitems}
+Gets the display name of data pivot field. The default format is "Sum Of Field".
 
-Gets the text of "(Multiple Items)" label in the PivotTable.
-
-**Returns:** The text of "(Multiple Items)" label
-
-### getTextOfAll() {#gettextofall}
-
-Gets the text of "(All)" label in the PivotTable.
-
-**Returns:** The text of "(All)" label
-
-### getTextOfProtection() {#gettextofprotection}
-
-Gets the protection name in the PivotTable.
-
-NOTE: This member is now obsolete. Instead, please use PivotGlobalizationSettings.GetTextOfProtectedName(string) method. This property will be removed 12 months later since March 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** The protection name of PivotTable
-
-### getTextOfProtectedName(protectedName) {#gettextofprotectedname}
-
-Gets the text for specified protected name.
-
-In Ms Excel, some names are not allowed to be used as the name of PivotFields in PivotTable. They are different in different region, user may specify them explicitly according to the used region.
+```python
+def getNameOfDataField(self, function : int, name : str) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| protectedName | String | The protected name in PivotTable. |
+| function | int | ConsolidationFunction. The function is used to summarize values of pivot field. |
+| name | str | The original name of the pivot field. |
 
-**Returns:** The local prorected names of PivotTable.
-
-### getTextOfColumnLabels() {#gettextofcolumnlabels}
-
-Gets the text of "Column Labels" label in the PivotTable.
-
-**Returns:** The text of column labels
-
-### getTextOfRowLabels() {#gettextofrowlabels}
-
-Gets the text of "Row Labels" label in the PivotTable.
-
-**Returns:** The text of row labels
-
-### getTextOfEmptyData() {#gettextofemptydata}
-
-Gets the text of "(blank)" label in the PivotTable.
-
-**Returns:** The text of empty data
-
-### getTextOfDataFieldHeader() {#gettextofdatafieldheader}
-
-Gets the the text of the value area field header in the PivotTable.
-
-**Returns:** The text of data field header name
+**Returns:** str
 
 ### getShortTextOf12Months() {#getshorttextof12months}
 
 Gets all short formatted string of 12 months.
 
+```python
+def getShortTextOf12Months(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getTextOf24Hours() {#gettextof24hours}
+
+Gets all local formatted string of 24 hours. The default value is 12 AM, 1 AM, 2 AM, 3 AM, 4 AM, 5 AM, 6 AM, 7 AM, 8 AM, 9 AM, 10 AM, 11 AM, 12 PM, 1 PM, 2 PM, 3 PM, 4 PM, 5 PM, 6 PM, 7 PM, 8 PM, 9 PM, 10 PM, 11 PM.
+
+```python
+def getTextOf24Hours(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getTextOf4Quarters() {#gettextof4quarters}
+
+Gets the local text of 4 Quarters.
+
+```python
+def getTextOf4Quarters(self) -> list[str]
+```
+
+**Returns:** list[str]
+
 ### getTextOf4Quaters() {#gettextof4quaters}
 
-Gets the local text of 4 Quaters.
+:deprecated: Use PivotGlobalizationSettings.GetTextOf4Quarters() method instead.
 
-### getTextOfYears() {#gettextofyears}
+```python
+def getTextOf4Quaters(self) -> list[str]
+```
 
-Gets the local text of "Years".
+**Returns:** list[str]
 
-### getTextOfQuarters() {#gettextofquarters}
+### getTextOfAll() {#gettextofall}
 
-Get the local text of "Quarters".
+Gets the text of "(All)" label in the PivotTable.
 
-### getTextOfMonths() {#gettextofmonths}
+```python
+def getTextOfAll(self) -> str
+```
 
-Gets the local text of "Months".
+**Returns:** str
+
+### getTextOfAllPeriods() {#gettextofallperiods}
+
+Gets the localized text of "All Periods".
+
+```python
+def getTextOfAllPeriods(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfColumnLabels() {#gettextofcolumnlabels}
+
+Gets the text of "Column Labels" label in the PivotTable.
+
+```python
+def getTextOfColumnLabels(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfDataFieldHeader() {#gettextofdatafieldheader}
+
+Gets the the text of the value area field header in the PivotTable.
+
+```python
+def getTextOfDataFieldHeader(self) -> str
+```
+
+**Returns:** str
 
 ### getTextOfDays() {#gettextofdays}
 
 Gets the local text of "Days".
 
+```python
+def getTextOfDays(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfEmptyData() {#gettextofemptydata}
+
+Gets the text of "(blank)" label in the PivotTable.
+
+```python
+def getTextOfEmptyData(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfGrandTotal() {#gettextofgrandtotal}
+
+Gets the text of "Grand Total" label in the PivotTable.
+
+```python
+def getTextOfGrandTotal(self) -> str
+```
+
+**Returns:** str
+
 ### getTextOfHours() {#gettextofhours}
 
 Gets the local text of "Hours".
+
+```python
+def getTextOfHours(self) -> str
+```
+
+**Returns:** str
 
 ### getTextOfMinutes() {#gettextofminutes}
 
 Gets the local text of "Minutes".
 
-### getTextOfSeconds() {#gettextofseconds}
+```python
+def getTextOfMinutes(self) -> str
+```
 
-Gets the local text of "Seconds"
+**Returns:** str
+
+### getTextOfMonths() {#gettextofmonths}
+
+Gets the local text of "Months".
+
+```python
+def getTextOfMonths(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfMultipleItems() {#gettextofmultipleitems}
+
+Gets the text of "(Multiple Items)" label in the PivotTable.
+
+```python
+def getTextOfMultipleItems(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfOr() {#gettextofor}
+
+Gets all local formatted string of "or".
+
+```python
+def getTextOfOr(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfProtectedName(str) {#gettextofprotectedname}
+
+Gets the text for specified protected name.
+
+```python
+def getTextOfProtectedName(self, protectedName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| protectedName | str | The protected name in PivotTable. |
+
+**Returns:** The local prorected names of PivotTable.
+
+### getTextOfProtection() {#gettextofprotection}
+
+:deprecated: Use PivotGlobalizationSettings.GetTextOfProtectedName(string) method instead.
+
+```python
+def getTextOfProtection(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfQuarters() {#gettextofquarters}
+
+Get the local text of "Quarters".
+
+```python
+def getTextOfQuarters(self) -> str
+```
+
+**Returns:** str
 
 ### getTextOfRange() {#gettextofrange}
 
 Gets the local text of "Range"
 
-### getTextOfAllPeriods() {#gettextofallperiods}
+```python
+def getTextOfRange(self) -> str
+```
 
-### getNameOfDataField(function, name) {#getnameofdatafield}
+**Returns:** str
 
-### getTextOfSubTotal(subTotalType) {#gettextofsubtotal}
+### getTextOfRowLabels() {#gettextofrowlabels}
+
+Gets the text of "Row Labels" label in the PivotTable.
+
+```python
+def getTextOfRowLabels(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfSeconds() {#gettextofseconds}
+
+Gets the local text of "Seconds"
+
+```python
+def getTextOfSeconds(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfSubTotal(int) {#gettextofsubtotal}
 
 Gets the text of PivotFieldSubtotalType type in the PivotTable.
 
+```python
+def getTextOfSubTotal(self, subTotalType : int) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| subTotalType | int | A PivotFieldSubtotalType value. The PivotFieldSubtotalType |
+| subTotalType | int | PivotFieldSubtotalType. The PivotFieldSubtotalType |
 
 **Returns:** The text of given type
+
+### getTextOfTotal() {#gettextoftotal}
+
+Gets the text of "Total" label in the PivotTable. You need to override this method when the PivotTable contains two or more PivotFields in the data area.
+
+```python
+def getTextOfTotal(self) -> str
+```
+
+**Returns:** str
+
+### getTextOfYears() {#gettextofyears}
+
+Gets the local text of "Years".
+
+```python
+def getTextOfYears(self) -> str
+```
+
+**Returns:** str
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

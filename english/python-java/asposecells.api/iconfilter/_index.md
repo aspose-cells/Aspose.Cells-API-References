@@ -2,32 +2,81 @@
 title: "IconFilter Class"
 linktitle: "IconFilter"
 articleTitle: "IconFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents icon filter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.IconFilter class. Represents icon filter."
 type: docs
-weight: 3040
-url: /python-java/asposecells.api/iconfilter/
+weight: 3290
+url: "/python-java/asposecells.api/iconfilter/"
+keywords: "IconFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## IconFilter class
 
 Represents icon filter.
 
-## Properties
+```python
+class IconFilter
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getIconId](#geticonid)() | Gets Zero-based index of an icon in an icon set. |
+| [getIconSetType](#geticonsettype)() | Gets which icon set is used for this filter criteria. See IconSetType |
+| [setIconId](#seticonid)(int) | Sets Zero-based index of an icon in an icon set. |
+| [setIconSetType](#seticonsettype)(int) | Sets which icon set is used for this filter criteria. See IconSetType |
+
+### getIconId() {#geticonid}
+
+Gets Zero-based index of an icon in an icon set.
+
+```python
+def getIconId(self) -> int
+```
+
+**Returns:** int
+
+### getIconSetType() {#geticonsettype}
+
+Gets which icon set is used for this filter criteria. See IconSetType
+
+```python
+def getIconSetType(self) -> int
+```
+
+**Returns:** int
+
+### setIconId(int) {#seticonid}
+
+Sets Zero-based index of an icon in an icon set.
+
+```python
+def setIconId(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [IconSetType](#iconsettype) | int | Gets and sets which icon set is used in the filter criteria. The value of the property is IconSetType integer constant. |
-| [IconId](#iconid) | int | Gets and sets Zero-based index of an icon in an icon set. |
+| value | int |  |
 
-### IconFilter.IconSetType property {#iconsettype}
+**Returns:** None
 
-Gets and sets which icon set is used in the filter criteria. The value of the property is IconSetType integer constant.
+### setIconSetType(int) {#seticonsettype}
 
-**Type:** int
+Sets which icon set is used for this filter criteria. See IconSetType
 
-### IconFilter.IconId property {#iconid}
+```python
+def setIconSetType(self, value : int) -> None
+```
 
-Gets and sets Zero-based index of an icon in an icon set.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

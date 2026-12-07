@@ -2,241 +2,611 @@
 title: "PaginatedSaveOptions Class"
 linktitle: "PaginatedSaveOptions"
 articleTitle: "PaginatedSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options for pagination."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PaginatedSaveOptions class. Represents the options for pagination."
 type: docs
-weight: 4200
-url: /python-java/asposecells.api/paginatedsaveoptions/
+weight: 4680
+url: "/python-java/asposecells.api/paginatedsaveoptions/"
+keywords: "PaginatedSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PaginatedSaveOptions class
 
 Represents the options for pagination.
 
-## Properties
+```python
+class PaginatedSaveOptions : SaveOptions
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [DefaultFont](#defaultfont) | String | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckWorkbookDefaultFont](#checkworkbookdefaultfont) | boolean | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckFontCompatibility](#checkfontcompatibility) | boolean | Indicates whether to check font compatibility for every character in text. The default value is true. Disable this prope |
-| [IsFontSubstitutionCharGranularity](#isfontsubstitutionchargranularity) | boolean | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is fa |
-| [OnePagePerSheet](#onepagepersheet) | boolean | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetu |
-| [AllColumnsInOnePagePerSheet](#allcolumnsinonepagepersheet) | boolean | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The wid |
-| [IgnoreError](#ignoreerror) | boolean | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
-| [OutputBlankPageWhenNothingToPrint](#outputblankpagewhennothingtoprint) | boolean | Indicates whether to output a blank page when there is nothing to print. Default is true. |
-| [PageIndex](#pageindex) | int | Gets or sets the 0-based index of the first page to save. Default is 0. |
-| [PageCount](#pagecount) | int | Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered.. |
-| [PrintingPageType](#printingpagetype) | int | Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in |
-| [GridlineType](#gridlinetype) | int | Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type. |
-| [GridlineColor](#gridlinecolor) | Color |  |
-| [TextCrossType](#textcrosstype) | int | Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossT |
-| [DefaultEditLanguage](#defaulteditlanguage) | int | Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/re |
-| [SheetSet](#sheetset) | SheetSet | Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible . |
-| [DrawObjectEventHandler](#drawobjecteventhandler) | DrawObjectEventHandler | Implements this interface to get DrawObject and Bound when rendering. |
-| [PageSavingCallback](#pagesavingcallback) | IPageSavingCallback | Control/Indicate progress of page saving process. |
-| [EmfRenderSetting](#emfrendersetting) | int | Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identi |
-| [CustomRenderSettings](#customrendersettings) | CustomRenderSettings |  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+## Constructors
 
-### PaginatedSaveOptions.DefaultFont property {#defaultfont}
+| Name | Description |
+| --- | --- |
+| [PaginatedSaveOptions](#constructor)() | Initializes a new instance of the PaginatedSaveOptions class. |
 
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
+## Methods
 
-**Type:** String
+| Name | Description |
+| --- | --- |
+| [getAllColumnsInOnePagePerSheet](#getallcolumnsinonepagepersheet)() | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getCheckFontCompatibility](#getcheckfontcompatibility)() | Indicates whether to check font compatibility for every character in text. |
+| [getCheckWorkbookDefaultFont](#getcheckworkbookdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getCustomRenderSettings](#getcustomrendersettings)() | Gets custom settings during rendering. |
+| [getDefaultEditLanguage](#getdefaulteditlanguage)() | Gets default edit language. See DefaultEditLanguage |
+| [getDefaultFont](#getdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [getDrawObjectEventHandler](#getdrawobjecteventhandler)() | Implements this interface to get DrawObject and Bound when rendering. |
+| [getEmfRenderSetting](#getemfrendersetting)() | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getGridlineColor](#getgridlinecolor)() | Gets gridline color. |
+| [getGridlineType](#getgridlinetype)() | Gets gridline type. See GridlineType |
+| [getIgnoreError](#getignoreerror)() | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getOnePagePerSheet](#getonepagepersheet)() | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [getOutputBlankPageWhenNothingToPrint](#getoutputblankpagewhennothingtoprint)() | Indicates whether to output a blank page when there is nothing to print. |
+| [getPageCount](#getpagecount)() | Gets the number of pages to save. |
+| [getPageIndex](#getpageindex)() | Gets the 0-based index of the first page to save. |
+| [getPageSavingCallback](#getpagesavingcallback)() | Control/Indicate progress of page saving process. |
+| [getPrintingPageType](#getprintingpagetype)() | Indicates which pages will not be printed. See PrintingPageType |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getRenderingBehavior](#getrenderingbehavior)() | Gets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSheetSet](#getsheetset)() | Gets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). The following code only renders active sheet to pdf. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getTextCrossType](#gettextcrosstype)() | Gets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [isFontSubstitutionCharGranularity](#isfontsubstitutionchargranularity)() | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setAllColumnsInOnePagePerSheet](#setallcolumnsinonepagepersheet)(bool) | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setCheckFontCompatibility](#setcheckfontcompatibility)(bool) | Indicates whether to check font compatibility for every character in text. |
+| [setCheckWorkbookDefaultFont](#setcheckworkbookdefaultfont)(bool) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setCustomRenderSettings](#setcustomrendersettings)(CustomRenderSettings) | Sets custom settings during rendering. |
+| [setDefaultEditLanguage](#setdefaulteditlanguage)(int) | Sets default edit language. See DefaultEditLanguage |
+| [setDefaultFont](#setdefaultfont)(str) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [setDrawObjectEventHandler](#setdrawobjecteventhandler)(DrawObjectEventHandler) | Implements this interface to get DrawObject and Bound when rendering. |
+| [setEmfRenderSetting](#setemfrendersetting)(int) | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setFontSubstitutionCharGranularity](#setfontsubstitutionchargranularity)(bool) | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setGridlineColor](#setgridlinecolor)(Color) | Sets gridline color. |
+| [setGridlineType](#setgridlinetype)(int) | Sets gridline type. See GridlineType |
+| [setIgnoreError](#setignoreerror)(bool) | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setOnePagePerSheet](#setonepagepersheet)(bool) | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [setOutputBlankPageWhenNothingToPrint](#setoutputblankpagewhennothingtoprint)(bool) | Indicates whether to output a blank page when there is nothing to print. |
+| [setPageCount](#setpagecount)(int) | Sets the number of pages to save. |
+| [setPageIndex](#setpageindex)(int) | Sets the 0-based index of the first page to save. |
+| [setPageSavingCallback](#setpagesavingcallback)(IPageSavingCallback) | Control/Indicate progress of page saving process. |
+| [setPrintingPageType](#setprintingpagetype)(int) | Indicates which pages will not be printed. See PrintingPageType |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setRenderingBehavior](#setrenderingbehavior)(int) | Sets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [setSheetSet](#setsheetset)(SheetSet) | Sets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setTextCrossType](#settextcrosstype)(int) | Sets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-### PaginatedSaveOptions.CheckWorkbookDefaultFont property {#checkworkbookdefaultfont}
+### PaginatedSaveOptions() {#constructor}
 
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. Default is true.
+Initializes a new instance of the PaginatedSaveOptions class.
 
-**Type:** boolean
-
-### PaginatedSaveOptions.CheckFontCompatibility property {#checkfontcompatibility}
-
-Indicates whether to check font compatibility for every character in text. The default value is true. Disable this property may give better performance. But when the default or specified font of text/character cannot be used to render it, unreadable characters(such as block) maybe occur in the generated pdf. For such situation user should keep this property as true so that alternative font can be searched and used to render the text instead;
-
-**Type:** boolean
-
-### PaginatedSaveOptions.IsFontSubstitutionCharGranularity property {#isfontsubstitutionchargranularity}
-
-Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is false. We will try default font of Workbook and PdfSaveOption/system for cell font first.
-
-**Type:** boolean
-
-### PaginatedSaveOptions.OnePagePerSheet property {#onepagepersheet}
-
-If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
-
-**Type:** boolean
-
-### PaginatedSaveOptions.AllColumnsInOnePagePerSheet property {#allcolumnsinonepagepersheet}
+### getAllColumnsInOnePagePerSheet() {#getallcolumnsinonepagepersheet}
 
 If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect.
 
-**Type:** boolean
+```python
+def getAllColumnsInOnePagePerSheet(self) -> bool
+```
 
-### PaginatedSaveOptions.IgnoreError property {#ignoreerror}
+**Returns:** bool
 
-Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc.
+### getCheckFontCompatibility() {#getcheckfontcompatibility}
 
-**Type:** boolean
+Indicates whether to check font compatibility for every character in text.
 
-### PaginatedSaveOptions.OutputBlankPageWhenNothingToPrint property {#outputblankpagewhennothingtoprint}
+```python
+def getCheckFontCompatibility(self) -> bool
+```
 
-Indicates whether to output a blank page when there is nothing to print. Default is true.
+**Returns:** bool
 
-**Type:** boolean
+### getCheckWorkbookDefaultFont() {#getcheckworkbookdefaultfont}
 
-### PaginatedSaveOptions.PageIndex property {#pageindex}
+When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first.
 
-Gets or sets the 0-based index of the first page to save. Default is 0.
+```python
+def getCheckWorkbookDefaultFont(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
 
-### PaginatedSaveOptions.PageCount property {#pagecount}
+### getCustomRenderSettings() {#getcustomrendersettings}
 
-Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered..
+Gets custom settings during rendering.
 
-**Type:** int
+```python
+def getCustomRenderSettings(self) -> CustomRenderSettings
+```
 
-### PaginatedSaveOptions.PrintingPageType property {#printingpagetype}
+**Returns:** [CustomRenderSettings](../../../asposecells.api/customrendersettings/)
 
-Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in the sheet is sparse, there will be some pages are totally blank in the output pdf file. If you don't want these blank pages, you can use this option to omit them.
+### getDefaultEditLanguage() {#getdefaulteditlanguage}
 
-**Type:** int
+Gets default edit language. See DefaultEditLanguage
 
-### PaginatedSaveOptions.GridlineType property {#gridlinetype}
+```python
+def getDefaultEditLanguage(self) -> int
+```
 
-Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type.
+**Returns:** int
 
-**Type:** int
+### getDefaultFont() {#getdefaultfont}
 
-### PaginatedSaveOptions.GridlineColor property {#gridlinecolor}
+When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
 
-**Type:** Color
+```python
+def getDefaultFont(self) -> str
+```
 
-### PaginatedSaveOptions.TextCrossType property {#textcrosstype}
+**Returns:** str
 
-Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossType integer constant.
-
-**Type:** int
-
-### PaginatedSaveOptions.DefaultEditLanguage property {#defaulteditlanguage}
-
-Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/render different layouts for text paragraph when different edit languages is set. Default is DefaultEditLanguage.AUTO .
-
-**Type:** int
-
-### PaginatedSaveOptions.SheetSet property {#sheetset}
-
-Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible .
-
-**Type:** SheetSet
-
-### PaginatedSaveOptions.DrawObjectEventHandler property {#drawobjecteventhandler}
+### getDrawObjectEventHandler() {#getdrawobjecteventhandler}
 
 Implements this interface to get DrawObject and Bound when rendering.
 
-**Type:** DrawObjectEventHandler
+```python
+def getDrawObjectEventHandler(self) -> DrawObjectEventHandler
+```
 
-### PaginatedSaveOptions.PageSavingCallback property {#pagesavingcallback}
+**Returns:** [DrawObjectEventHandler](../../../asposecells.api/drawobjecteventhandler/)
+
+### getEmfRenderSetting() {#getemfrendersetting}
+
+Setting for rendering Emf metafile. See EmfRenderSetting
+
+```python
+def getEmfRenderSetting(self) -> int
+```
+
+**Returns:** int
+
+### getGridlineColor() {#getgridlinecolor}
+
+Gets gridline color.
+
+```python
+def getGridlineColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getGridlineType() {#getgridlinetype}
+
+Gets gridline type. See GridlineType
+
+```python
+def getGridlineType(self) -> int
+```
+
+**Returns:** int
+
+### getIgnoreError() {#getignoreerror}
+
+Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc.
+
+```python
+def getIgnoreError(self) -> bool
+```
+
+**Returns:** bool
+
+### getOnePagePerSheet() {#getonepagepersheet}
+
+If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
+
+```python
+def getOnePagePerSheet(self) -> bool
+```
+
+**Returns:** bool
+
+### getOutputBlankPageWhenNothingToPrint() {#getoutputblankpagewhennothingtoprint}
+
+Indicates whether to output a blank page when there is nothing to print.
+
+```python
+def getOutputBlankPageWhenNothingToPrint(self) -> bool
+```
+
+**Returns:** bool
+
+### getPageCount() {#getpagecount}
+
+Gets the number of pages to save.
+
+```python
+def getPageCount(self) -> int
+```
+
+**Returns:** int
+
+### getPageIndex() {#getpageindex}
+
+Gets the 0-based index of the first page to save.
+
+```python
+def getPageIndex(self) -> int
+```
+
+**Returns:** int
+
+### getPageSavingCallback() {#getpagesavingcallback}
 
 Control/Indicate progress of page saving process.
 
-**Type:** IPageSavingCallback
+```python
+def getPageSavingCallback(self) -> IPageSavingCallback
+```
 
-### PaginatedSaveOptions.EmfRenderSetting property {#emfrendersetting}
+**Returns:** [IPageSavingCallback](../../../asposecells.api/ipagesavingcallback/)
 
-Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identified as "EMF+ Dual" can contain both EMF+ records and EMF records. Either type of record can be used to render the image, only EMF+ records, or only EMF records. When EmfRenderSetting.EMF_PLUS_PREFER is set, then EMF+ records will be parsed while rendering to page, otherwise only EMF records will be parsed. Default value is EmfRenderSetting.EMF_ONLY .
+### getPrintingPageType() {#getprintingpagetype}
 
-**Type:** int
+Indicates which pages will not be printed. See PrintingPageType
 
-### PaginatedSaveOptions.CustomRenderSettings property {#customrendersettings}
+```python
+def getPrintingPageType(self) -> int
+```
 
-**Type:** CustomRenderSettings
+**Returns:** int
 
-### PaginatedSaveOptions.SaveFormat property {#saveformat}
+### getRenderingBehavior() {#getrenderingbehavior}
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+Gets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior
 
-**Type:** int
+```python
+def getRenderingBehavior(self) -> int
+```
 
-### PaginatedSaveOptions.ClearData property {#cleardata}
+**Returns:** int
 
-Make the workbook empty after saving the file.
+### getSheetSet() {#getsheetset}
 
-**Type:** boolean
+Gets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). The following code only renders active sheet to pdf.
 
-### PaginatedSaveOptions.CachedFileFolder property {#cachedfilefolder}
+```python
+def getSheetSet(self) -> SheetSet
+```
 
-The cached file folder is used to store some large data.
+**Returns:** [SheetSet](../../../asposecells.api/sheetset/)
 
-**Type:** String
+### getTextCrossType() {#gettextcrosstype}
 
-### PaginatedSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+Gets displaying text type when the text width is larger than cell width. See TextCrossType
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+```python
+def getTextCrossType(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### PaginatedSaveOptions.MergeAreas property {#mergeareas}
+### isFontSubstitutionCharGranularity() {#isfontsubstitutionchargranularity}
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+Indicates whether to only substitute the font of character when the cell font is not compatibility for it.
 
-**Type:** boolean
+```python
+def isFontSubstitutionCharGranularity(self) -> bool
+```
 
-### PaginatedSaveOptions.CreateDirectory property {#createdirectory}
+**Returns:** bool
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+### setAllColumnsInOnePagePerSheet(bool) {#setallcolumnsinonepagepersheet}
 
-**Type:** boolean
+If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect.
 
-### PaginatedSaveOptions.SortNames property {#sortnames}
+```python
+def setAllColumnsInOnePagePerSheet(self, value : bool) -> None
+```
 
-Indicates whether sorting defined names before saving file.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### PaginatedSaveOptions.SortExternalNames property {#sortexternalnames}
+### setCheckFontCompatibility(bool) {#setcheckfontcompatibility}
 
-Indicates whether sorting external defined names before saving file.
+Indicates whether to check font compatibility for every character in text.
 
-**Type:** boolean
+```python
+def setCheckFontCompatibility(self, value : bool) -> None
+```
 
-### PaginatedSaveOptions.RefreshChartCache property {#refreshchartcache}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether refreshing chart cache data
+**Returns:** None
 
-**Type:** boolean
+### setCheckWorkbookDefaultFont(bool) {#setcheckworkbookdefaultfont}
 
-### PaginatedSaveOptions.WarningCallback property {#warningcallback}
+When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first.
 
-Gets or sets warning callback.
+```python
+def setCheckWorkbookDefaultFont(self, value : bool) -> None
+```
 
-**Type:** IWarningCallback
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### PaginatedSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
+**Returns:** None
 
-**Type:** boolean
+### setCustomRenderSettings(CustomRenderSettings) {#setcustomrendersettings}
 
-### PaginatedSaveOptions.UpdateSmartArt property {#updatesmartart}
+Sets custom settings during rendering.
 
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
+```python
+def setCustomRenderSettings(self, value : CustomRenderSettings) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CustomRenderSettings |  |
 
-### PaginatedSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
+**Returns:** None
 
-**Type:** boolean
+### setDefaultEditLanguage(int) {#setdefaulteditlanguage}
+
+Sets default edit language. See DefaultEditLanguage
+
+```python
+def setDefaultEditLanguage(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDefaultFont(str) {#setdefaultfont}
+
+When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
+
+```python
+def setDefaultFont(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setDrawObjectEventHandler(DrawObjectEventHandler) {#setdrawobjecteventhandler}
+
+Implements this interface to get DrawObject and Bound when rendering.
+
+```python
+def setDrawObjectEventHandler(self, value : DrawObjectEventHandler) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DrawObjectEventHandler |  |
+
+**Returns:** None
+
+### setEmfRenderSetting(int) {#setemfrendersetting}
+
+Setting for rendering Emf metafile. See EmfRenderSetting
+
+```python
+def setEmfRenderSetting(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setFontSubstitutionCharGranularity(bool) {#setfontsubstitutionchargranularity}
+
+Indicates whether to only substitute the font of character when the cell font is not compatibility for it.
+
+```python
+def setFontSubstitutionCharGranularity(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setGridlineColor(Color) {#setgridlinecolor}
+
+Sets gridline color.
+
+```python
+def setGridlineColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setGridlineType(int) {#setgridlinetype}
+
+Sets gridline type. See GridlineType
+
+```python
+def setGridlineType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setIgnoreError(bool) {#setignoreerror}
+
+Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc.
+
+```python
+def setIgnoreError(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setOnePagePerSheet(bool) {#setonepagepersheet}
+
+If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
+
+```python
+def setOnePagePerSheet(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setOutputBlankPageWhenNothingToPrint(bool) {#setoutputblankpagewhennothingtoprint}
+
+Indicates whether to output a blank page when there is nothing to print.
+
+```python
+def setOutputBlankPageWhenNothingToPrint(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPageCount(int) {#setpagecount}
+
+Sets the number of pages to save.
+
+```python
+def setPageCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPageIndex(int) {#setpageindex}
+
+Sets the 0-based index of the first page to save.
+
+```python
+def setPageIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPageSavingCallback(IPageSavingCallback) {#setpagesavingcallback}
+
+Control/Indicate progress of page saving process.
+
+```python
+def setPageSavingCallback(self, value : IPageSavingCallback) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | IPageSavingCallback |  |
+
+**Returns:** None
+
+### setPrintingPageType(int) {#setprintingpagetype}
+
+Indicates which pages will not be printed. See PrintingPageType
+
+```python
+def setPrintingPageType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setRenderingBehavior(int) {#setrenderingbehavior}
+
+Sets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior
+
+```python
+def setRenderingBehavior(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSheetSet(SheetSet) {#setsheetset}
+
+Sets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible().
+
+```python
+def setSheetSet(self, value : SheetSet) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | SheetSet |  |
+
+**Returns:** None
+
+### setTextCrossType(int) {#settextcrosstype}
+
+Sets displaying text type when the text width is larger than cell width. See TextCrossType
+
+```python
+def setTextCrossType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

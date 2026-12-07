@@ -2,21 +2,31 @@
 title: "CopyFormatType Enum"
 linktitle: "CopyFormatType"
 articleTitle: "CopyFormatType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CopyFormatType enum. Represents the type of copying format when inserting rows."
 type: docs
-weight: 1330
-url: /python-java/asposecells.api/copyformattype/
+weight: 1410
+url: "/python-java/asposecells.api/copyformattype/"
+product_version: "26.11"
 ---
-
 ## CopyFormatType enumeration
 
-Utility class containing constants. Represents type of copying format when inserting rows.
+Represents the type of copying format when inserting rows.
 
-## Values
+```python
+enum CopyFormatType
+```
 
-| Name | Description |
-| --- | --- |
-| SAME_AS_ABOVE | Formats same as above row. |
-| SAME_AS_BELOW | Formats same as below row. |
-| CLEAR | Clears formatting. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| SAME_AS_ABOVE |  | Formats same as above row. |
+| SAME_AS_BELOW |  | Formats same as below row. |
+| CLEAR |  | Clears formatting. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

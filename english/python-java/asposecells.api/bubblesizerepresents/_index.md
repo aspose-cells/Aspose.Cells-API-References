@@ -2,20 +2,30 @@
 title: "BubbleSizeRepresents Enum"
 linktitle: "BubbleSizeRepresents"
 articleTitle: "BubbleSizeRepresents"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.BubbleSizeRepresents enum. Represents what the bubble size represents on a bubble chart."
 type: docs
-weight: 400
-url: /python-java/asposecells.api/bubblesizerepresents/
+weight: 460
+url: "/python-java/asposecells.api/bubblesizerepresents/"
+product_version: "26.11"
 ---
-
 ## BubbleSizeRepresents enumeration
 
-Utility class containing constants. Represents what the bubble size represents on a bubble chart.
+Represents what the bubble size represents on a bubble chart.
 
-## Values
+```python
+enum BubbleSizeRepresents
+```
 
-| Name | Description |
-| --- | --- |
-| SIZE_IS_AREA | Represents the value of Series.BubbleSizes is area of the bubble. |
-| SIZE_IS_WIDTH | Represents the value of Series.BubbleSizes is width of the bubble. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| SIZE_IS_AREA |  | Represents the value of Series.getBubbleSizes(), which is the area of the bubble. |
+| SIZE_IS_WIDTH |  | Represents the value of Series.getBubbleSizes() is width of the bubble. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

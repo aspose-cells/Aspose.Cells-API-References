@@ -2,70 +2,63 @@
 title: "ErrorCheckOptionCollection Class"
 linktitle: "ErrorCheckOptionCollection"
 articleTitle: "ErrorCheckOptionCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all error check option."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ErrorCheckOptionCollection class. Represents all error check option."
 type: docs
-weight: 2130
-url: /python-java/asposecells.api/errorcheckoptioncollection/
+weight: 2330
+url: "/python-java/asposecells.api/errorcheckoptioncollection/"
+keywords: "ErrorCheckOptionCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ErrorCheckOptionCollection class
 
 Represents all error check option.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ErrorCheckOption | Gets ErrorCheckOption object by the given index. |
+```python
+class ErrorCheckOptionCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Add an error check option. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)() | Add an error check option. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets ErrorCheckOption object by the given index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ErrorCheckOptionCollection.Count property {#count}
-
-**Type:** int
-
-### ErrorCheckOptionCollection.Item (int) property {#itemint}
-
-Gets ErrorCheckOption object by the given index.
-
-**Type:** ErrorCheckOption
-
-### add() (1 of 2) {#add}
+### add() {#add}
 
 Add an error check option.
 
----
+```python
+def add(self) -> int
+```
 
-### add(value) (2 of 2) {#add-1}
+**Returns:** int
 
-Reserved for internal use.
+### get(int) {#get}
 
-### clear() {#clear}
+Gets ErrorCheckOption object by the given index.
 
-### removeAt(index) {#removeat}
+```python
+def get(self, index : int) -> ErrorCheckOption
+```
 
-### iterator() {#iterator}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index |
 
-### get(index) {#get}
+**Returns:** Return ErrorCheckOption object
 
-Reserved for internal use.
+### See Also
 
-### contains(value) {#contains}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

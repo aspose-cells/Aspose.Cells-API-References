@@ -2,72 +2,183 @@
 title: "VbaProjectReference Class"
 linktitle: "VbaProjectReference"
 articleTitle: "VbaProjectReference"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the reference of VBA project."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.VbaProjectReference class. Represents the reference of VBA project."
 type: docs
-weight: 7310
-url: /python-java/asposecells.api/vbaprojectreference/
+weight: 7960
+url: "/python-java/asposecells.api/vbaprojectreference/"
+keywords: "VbaProjectReference, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## VbaProjectReference class
 
 Represents the reference of VBA project.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of this reference. The value of the property is VbaProjectReferenceType integer constant. |
-| [Name](#name) | String | Gets and sets the name of the reference. |
-| [Libid](#libid) | String | Gets and sets the Libid of the reference. |
-| [Twiddledlibid](#twiddledlibid) | String | Gets and sets the twiddled Libid of the reference. Only for control reference. |
-| [ExtendedLibid](#extendedlibid) | String | Gets and sets the extended Libid of the reference. Only for control reference. |
-| [RelativeLibid](#relativelibid) | String | Gets and sets the referenced VBA project's identifier with an relative path. Only for project reference. |
+```python
+class VbaProjectReference
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [copy](#copy) |  |
+| [copy](#copy)(VbaProjectReference) |  |
+| [getExtendedLibid](#getextendedlibid)() | Gets the extended Libid of the reference. |
+| [getLibid](#getlibid)() | Gets the Libid of the reference. |
+| [getName](#getname)() | Gets the name of the reference. |
+| [getRelativeLibid](#getrelativelibid)() | Gets the referenced VBA project's identifier with an relative path. |
+| [getTwiddledlibid](#gettwiddledlibid)() | Gets the twiddled Libid of the reference. |
+| [getType](#gettype)() | Gets the type of this reference. See VbaProjectReferenceType |
+| [setExtendedLibid](#setextendedlibid)(str) | Sets the extended Libid of the reference. |
+| [setLibid](#setlibid)(str) | Sets the Libid of the reference. |
+| [setName](#setname)(str) | Sets the name of the reference. |
+| [setRelativeLibid](#setrelativelibid)(str) | Sets the referenced VBA project's identifier with an relative path. |
+| [setTwiddledlibid](#settwiddledlibid)(str) | Sets the twiddled Libid of the reference. |
 
-### VbaProjectReference.Type property {#type}
+### copy(VbaProjectReference) {#copy}
 
-Gets the type of this reference. The value of the property is VbaProjectReferenceType integer constant.
-
-**Type:** int
-
-### VbaProjectReference.Name property {#name}
-
-Gets and sets the name of the reference.
-
-**Type:** String
-
-### VbaProjectReference.Libid property {#libid}
-
-Gets and sets the Libid of the reference.
-
-**Type:** String
-
-### VbaProjectReference.Twiddledlibid property {#twiddledlibid}
-
-Gets and sets the twiddled Libid of the reference. Only for control reference.
-
-**Type:** String
-
-### VbaProjectReference.ExtendedLibid property {#extendedlibid}
-
-Gets and sets the extended Libid of the reference. Only for control reference.
-
-**Type:** String
-
-### VbaProjectReference.RelativeLibid property {#relativelibid}
-
-Gets and sets the referenced VBA project's identifier with an relative path. Only for project reference.
-
-**Type:** String
-
-### copy(source) {#copy}
+```python
+def copy(self, source : VbaProjectReference) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | source | VbaProjectReference |  |
+
+**Returns:** None
+
+### getExtendedLibid() {#getextendedlibid}
+
+Gets the extended Libid of the reference.
+
+```python
+def getExtendedLibid(self) -> str
+```
+
+**Returns:** str
+
+### getLibid() {#getlibid}
+
+Gets the Libid of the reference.
+
+```python
+def getLibid(self) -> str
+```
+
+**Returns:** str
+
+### getName() {#getname}
+
+Gets the name of the reference.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getRelativeLibid() {#getrelativelibid}
+
+Gets the referenced VBA project's identifier with an relative path.
+
+```python
+def getRelativeLibid(self) -> str
+```
+
+**Returns:** str
+
+### getTwiddledlibid() {#gettwiddledlibid}
+
+Gets the twiddled Libid of the reference.
+
+```python
+def getTwiddledlibid(self) -> str
+```
+
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the type of this reference. See VbaProjectReferenceType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setExtendedLibid(str) {#setextendedlibid}
+
+Sets the extended Libid of the reference.
+
+```python
+def setExtendedLibid(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLibid(str) {#setlibid}
+
+Sets the Libid of the reference.
+
+```python
+def setLibid(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the reference.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setRelativeLibid(str) {#setrelativelibid}
+
+Sets the referenced VBA project's identifier with an relative path.
+
+```python
+def setRelativeLibid(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTwiddledlibid(str) {#settwiddledlibid}
+
+Sets the twiddled Libid of the reference.
+
+```python
+def setTwiddledlibid(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

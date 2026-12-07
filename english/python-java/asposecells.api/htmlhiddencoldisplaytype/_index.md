@@ -2,20 +2,30 @@
 title: "HtmlHiddenColDisplayType Enum"
 linktitle: "HtmlHiddenColDisplayType"
 articleTitle: "HtmlHiddenColDisplayType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlHiddenColDisplayType enum. Represents two types of showing the hidden columns in html."
 type: docs
-weight: 2890
-url: /python-java/asposecells.api/htmlhiddencoldisplaytype/
+weight: 3130
+url: "/python-java/asposecells.api/htmlhiddencoldisplaytype/"
+product_version: "26.11"
 ---
-
 ## HtmlHiddenColDisplayType enumeration
 
-Utility class containing constants. Represents two types of showing the hidden columns in html.
+Represents two types of showing the hidden columns in html.
 
-## Values
+```python
+enum HtmlHiddenColDisplayType
+```
 
-| Name | Description |
-| --- | --- |
-| HIDDEN | Hidden the hidden columns in html page. |
-| REMOVE | Remove the hidden columns in html page. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| HIDDEN |  | Hidden the hidden columns in html page. |
+| REMOVE |  | Remove the hidden columns in html page. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

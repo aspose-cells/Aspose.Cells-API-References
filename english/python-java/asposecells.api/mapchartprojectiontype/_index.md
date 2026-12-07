@@ -2,22 +2,32 @@
 title: "MapChartProjectionType Enum"
 linktitle: "MapChartProjectionType"
 articleTitle: "MapChartProjectionType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MapChartProjectionType enum. Represents the projection type of the map chart."
 type: docs
-weight: 3540
-url: /python-java/asposecells.api/mapchartprojectiontype/
+weight: 4010
+url: "/python-java/asposecells.api/mapchartprojectiontype/"
+product_version: "26.11"
 ---
-
 ## MapChartProjectionType enumeration
 
-Utility class containing constants. Represents projection type of the map chart.
+Represents the projection type of the map chart.
 
-## Values
+```python
+enum MapChartProjectionType
+```
 
-| Name | Description |
-| --- | --- |
-| AUTOMATIC | Automatic |
-| MERCATOR | Mercator |
-| MILLER | Miller |
-| ALBERS | Albers |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTOMATIC |  | Automatic |
+| MERCATOR |  | Mercator |
+| MILLER |  | Miller |
+| ALBERS |  | Albers |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

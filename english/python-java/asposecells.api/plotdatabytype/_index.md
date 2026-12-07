@@ -2,20 +2,30 @@
 title: "PlotDataByType Enum"
 linktitle: "PlotDataByType"
 articleTitle: "PlotDataByType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PlotDataByType enum. Represents the type of data plot by row or column."
 type: docs
-weight: 4940
-url: /python-java/asposecells.api/plotdatabytype/
+weight: 5490
+url: "/python-java/asposecells.api/plotdatabytype/"
+product_version: "26.11"
 ---
-
 ## PlotDataByType enumeration
 
-Utility class containing constants. Represents the type of data plot by row or column.
+Represents the type of data plot by row or column.
 
-## Values
+```python
+enum PlotDataByType
+```
 
-| Name | Description |
-| --- | --- |
-| ROW | By row. |
-| COLUMN | By column. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| ROW |  | Sorted by row. |
+| COLUMN |  | By column. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

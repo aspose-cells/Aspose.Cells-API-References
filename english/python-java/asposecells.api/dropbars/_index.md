@@ -2,32 +2,51 @@
 title: "DropBars Class"
 linktitle: "DropBars"
 articleTitle: "DropBars"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the up/down bars in a chart."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DropBars class. Represents the up and down bars in a chart."
 type: docs
-weight: 1860
-url: /python-java/asposecells.api/dropbars/
+weight: 2060
+url: "/python-java/asposecells.api/dropbars/"
+keywords: "DropBars, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DropBars class
 
-Represents the up/down bars in a chart.
+Represents the up and down bars in a chart.
 
-## Properties
+```python
+class DropBars
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Border](#border) | Line | Gets the border Line . |
-| [Area](#area) | Area | Gets the Area . |
+## Methods
 
-### DropBars.Border property {#border}
+| Name | Description |
+| --- | --- |
+| [getArea](#getarea)() | Gets the DropBars.getArea(). |
+| [getBorder](#getborder)() | Gets the border Line. |
 
-Gets the border Line .
+### getArea() {#getarea}
 
-**Type:** Line
+Gets the DropBars.getArea().
 
-### DropBars.Area property {#area}
+```python
+def getArea(self) -> Area
+```
 
-Gets the Area .
+**Returns:** [Area](../../../asposecells.api/area/)
 
-**Type:** Area
+### getBorder() {#getborder}
+
+Gets the border Line.
+
+```python
+def getBorder(self) -> Line
+```
+
+**Returns:** [Line](../../../asposecells.api/line/)
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

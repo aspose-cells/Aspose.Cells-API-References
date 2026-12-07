@@ -2,239 +2,207 @@
 title: "AbstractTextLoadOptions Class"
 linktitle: "AbstractTextLoadOptions"
 articleTitle: "AbstractTextLoadOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Common options for loading text values"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AbstractTextLoadOptions class. Common options for loading text values"
 type: docs
-weight: 60
-url: /python-java/asposecells.api/abstracttextloadoptions/
+weight: 110
+url: "/python-java/asposecells.api/abstracttextloadoptions/"
+keywords: "AbstractTextLoadOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AbstractTextLoadOptions class
 
 Common options for loading text values
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Encoding](#encoding) | Encoding | Gets and sets the default encoding. Only applies for csv file. |
-| [LoadStyleStrategy](#loadstylestrategy) | int | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. The value of |
-| [ConvertNumericData](#convertnumericdata) | boolean | Gets or sets a value that indicates whether the string in text file is converted to numeric data. |
-| [ConvertDateTimeData](#convertdatetimedata) | boolean | Gets or sets a value that indicates whether the string in text file is converted to date data. |
-| [KeepPrecision](#keepprecision) | boolean | Indicates whether not parsing a string value if the length is 15. |
-| [LoadFormat](#loadformat) | int | Gets the load format. The value of the property is LoadFormat integer constant. |
-| [Password](#password) | String | Gets and set the password of the workbook. |
-| [ParsingFormulaOnOpen](#parsingformulaonopen) | boolean | Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file becau |
-| [ParsingPivotCachedRecords](#parsingpivotcachedrecords) | boolean | Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel |
-| [LanguageCode](#languagecode) | int | Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value |
-| [Region](#region) | int | Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the propert |
-| [Locale](#locale) | Locale | Gets and sets the Locale used for workbook at the time the file was loaded. |
-| [DefaultStyleSettings](#defaultstylesettings) | DefaultStyleSettings | Gets the default style settings for initializing styles of the workbook |
-| [StandardFont](#standardfont) | String | Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This pr |
-| [StandardFontSize](#standardfontsize) | float | Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This p |
-| [InterruptMonitor](#interruptmonitor) | AbstractInterruptMonitor | Gets and sets the interrupt monitor. |
-| [IgnoreNotPrinted](#ignorenotprinted) | boolean | Ignore the data which are not printed if directly printing the file Only for xlsx file. |
-| [CheckDataValid](#checkdatavalid) | boolean | Check whether data is valid in the template file. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputt |
-| [KeepUnparsedData](#keepunparseddata) | boolean | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For sce |
-| [LoadFilter](#loadfilter) | LoadFilter | The filter to denote how to load data. |
-| [LightCellsDataHandler](#lightcellsdatahandler) | LightCellsDataHandler | The data handler for processing cells data when reading template file. |
-| [MemorySetting](#memorysetting) | int | Gets or sets the memory usage options. The value of the property is MemorySetting integer constant. |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [AutoFitterOptions](#autofitteroptions) | AutoFitterOptions | Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now. |
-| [AutoFilter](#autofilter) | boolean | Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the correspondin |
-| [FontConfigs](#fontconfigs) | IndividualFontConfigs | Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
-| [IgnoreUselessShapes](#ignoreuselessshapes) | boolean | Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identica |
-| [PreservePaddingSpacesInFormula](#preservepaddingspacesinformula) | boolean | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting |
+```python
+class AbstractTextLoadOptions : LoadOptions
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setPaperSize](#setpapersize) | Sets the default print paper size from default printer's setting.
+| [getAutoFilter](../../asposecells.api/loadoptions/#getautofilter)() | Indicates whether auto filtering the data when loading the files. |
+| [getAutoFitterOptions](../../asposecells.api/loadoptions/#getautofitteroptions)() | Gets the auto fitter options |
+| [getCheckDataValid](../../asposecells.api/loadoptions/#getcheckdatavalid)() | Check whether data is valid in the template file. |
+| [getCheckExcelRestriction](../../asposecells.api/loadoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [getConvertDateTimeData](#getconvertdatetimedata)() | Gets a value that indicates whether the string in text file is converted to date data. Default value is true. |
+| [getConvertNumericData](#getconvertnumericdata)() | Gets a value that indicates whether the string in text file is converted to numeric data. Default value is true. |
+| [getDefaultStyleSettings](../../asposecells.api/loadoptions/#getdefaultstylesettings)() | Gets the default style settings for initializing styles of the workbook |
+| [getEncoding](#getencoding)() | Gets the default encoding. Only applies for csv file. |
+| [getFontConfigs](../../asposecells.api/loadoptions/#getfontconfigs)() | Gets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [getIgnoreNotPrinted](../../asposecells.api/loadoptions/#getignorenotprinted)() | Ignore the data which are not printed if directly printing the file |
+| [getIgnoreUselessShapes](../../asposecells.api/loadoptions/#getignoreuselessshapes)() | Indicates whether ignoring useless shapes. |
+| [getInterruptMonitor](../../asposecells.api/loadoptions/#getinterruptmonitor)() | Gets the interrupt monitor. |
+| [getKeepPrecision](#getkeepprecision)() | Indicates whether not parsing a string value if the length is 15. |
+| [getKeepUnparsedData](../../asposecells.api/loadoptions/#getkeepunparseddata)() | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [getLanguageCode](../../asposecells.api/loadoptions/#getlanguagecode)() | Gets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [getLightCellsDataHandler](../../asposecells.api/loadoptions/#getlightcellsdatahandler)() | The data handler for processing cells data when reading template file. |
+| [getLoadFilter](../../asposecells.api/loadoptions/#getloadfilter)() | The filter to denote how to load data. |
+| [getLoadFormat](../../asposecells.api/loadoptions/#getloadformat)() | Gets the load format. See LoadFormat |
+| [getLoadStyleStrategy](#getloadstylestrategy)() | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy |
+| [getLocale](../../asposecells.api/loadoptions/#getlocale)() | Gets the regional settings used for the Workbook that will be loaded. |
+| [getMemorySetting](../../asposecells.api/loadoptions/#getmemorysetting)() | Gets the memory mode for loaded workbook. See MemorySetting |
+| [getParsingFormulaOnOpen](../../asposecells.api/loadoptions/#getparsingformulaonopen)() | Indicates whether parsing the formula when reading the file. |
+| [getParsingPivotCachedRecords](../../asposecells.api/loadoptions/#getparsingpivotcachedrecords)() | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [getPassword](../../asposecells.api/loadoptions/#getpassword)() | Gets the password of the workbook. |
+| [getPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#getpreservepaddingspacesinformula)() | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [getRegion](../../asposecells.api/loadoptions/#getregion)() | Gets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [getStandardFont](../../asposecells.api/loadoptions/#getstandardfont)() | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [getStandardFontSize](../../asposecells.api/loadoptions/#getstandardfontsize)() | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [getWarningCallback](../../asposecells.api/loadoptions/#getwarningcallback)() | Gets warning callback. |
+| [setAutoFilter](../../asposecells.api/loadoptions/#setautofilter)(bool) | Indicates whether auto filtering the data when loading the files. |
+| [setAutoFitterOptions](../../asposecells.api/loadoptions/#setautofitteroptions)(AutoFitterOptions) | Sets the auto fitter options |
+| [setCheckDataValid](../../asposecells.api/loadoptions/#setcheckdatavalid)(bool) | Check whether data is valid in the template file. |
+| [setCheckExcelRestriction](../../asposecells.api/loadoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [setConvertDateTimeData](#setconvertdatetimedata)(bool) | Sets a value that indicates whether the string in text file is converted to date data. Default value is true. |
+| [setConvertNumericData](#setconvertnumericdata)(bool) | Sets a value that indicates whether the string in text file is converted to numeric data. Default value is true. |
+| [setEncoding](#setencoding)(Encoding) | Sets the default encoding. Only applies for csv file. |
+| [setFontConfigs](../../asposecells.api/loadoptions/#setfontconfigs)(IndividualFontConfigs) | Sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [setIgnoreNotPrinted](../../asposecells.api/loadoptions/#setignorenotprinted)(bool) | Ignore the data which are not printed if directly printing the file |
+| [setIgnoreUselessShapes](../../asposecells.api/loadoptions/#setignoreuselessshapes)(bool) | Indicates whether ignoring useless shapes. |
+| [setInterruptMonitor](../../asposecells.api/loadoptions/#setinterruptmonitor)(AbstractInterruptMonitor) | Sets the interrupt monitor. |
+| [setKeepPrecision](#setkeepprecision)(bool) | Indicates whether not parsing a string value if the length is 15. |
+| [setKeepUnparsedData](../../asposecells.api/loadoptions/#setkeepunparseddata)(bool) | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [setLanguageCode](../../asposecells.api/loadoptions/#setlanguagecode)(int) | Sets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [setLightCellsDataHandler](../../asposecells.api/loadoptions/#setlightcellsdatahandler)(LightCellsDataHandler) | The data handler for processing cells data when reading template file. |
+| [setLoadFilter](../../asposecells.api/loadoptions/#setloadfilter)(LoadFilter) | The filter to denote how to load data. |
+| [setLoadStyleStrategy](#setloadstylestrategy)(int) | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy |
+| [setLocale](../../asposecells.api/loadoptions/#setlocale)(Locale) | Sets the regional settings used for the Workbook that will be loaded. |
+| [setMemorySetting](../../asposecells.api/loadoptions/#setmemorysetting)(int) | Sets the memory mode for loaded workbook. See MemorySetting |
+| [setPaperSize](../../asposecells.api/loadoptions/#setpapersize)(int) | Sets the default print paper size from default printer's setting. |
+| [setParsingFormulaOnOpen](../../asposecells.api/loadoptions/#setparsingformulaonopen)(bool) | Indicates whether parsing the formula when reading the file. |
+| [setParsingPivotCachedRecords](../../asposecells.api/loadoptions/#setparsingpivotcachedrecords)(bool) | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [setPassword](../../asposecells.api/loadoptions/#setpassword)(str) | Sets the password of the workbook. |
+| [setPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#setpreservepaddingspacesinformula)(bool) | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [setRegion](../../asposecells.api/loadoptions/#setregion)(int) | Sets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [setStandardFont](../../asposecells.api/loadoptions/#setstandardfont)(str) | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [setStandardFontSize](../../asposecells.api/loadoptions/#setstandardfontsize)(float) | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [setWarningCallback](../../asposecells.api/loadoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-If there is no setting about paper size,MS Excel will |
+### getConvertDateTimeData() {#getconvertdatetimedata}
 
-### AbstractTextLoadOptions.Encoding property {#encoding}
+Gets a value that indicates whether the string in text file is converted to date data. Default value is true.
 
-Gets and sets the default encoding. Only applies for csv file.
+```python
+def getConvertDateTimeData(self) -> bool
+```
 
-**Type:** Encoding
+**Returns:** bool
 
-### AbstractTextLoadOptions.LoadStyleStrategy property {#loadstylestrategy}
+### getConvertNumericData() {#getconvertnumericdata}
 
-Indicates the strategy to apply style for parsed values when converting string value to number or datetime. The value of the property is TxtLoadStyleStrategy integer constant.
+Gets a value that indicates whether the string in text file is converted to numeric data. Default value is true.
 
-**Type:** int
+```python
+def getConvertNumericData(self) -> bool
+```
 
-### AbstractTextLoadOptions.ConvertNumericData property {#convertnumericdata}
+**Returns:** bool
 
-Gets or sets a value that indicates whether the string in text file is converted to numeric data.
+### getEncoding() {#getencoding}
 
-**Type:** boolean
+Gets the default encoding. Only applies for csv file.
 
-### AbstractTextLoadOptions.ConvertDateTimeData property {#convertdatetimedata}
+```python
+def getEncoding(self) -> Encoding
+```
 
-Gets or sets a value that indicates whether the string in text file is converted to date data.
+**Returns:** [Encoding](../../../asposecells.api/encoding/)
 
-**Type:** boolean
-
-### AbstractTextLoadOptions.KeepPrecision property {#keepprecision}
+### getKeepPrecision() {#getkeepprecision}
 
 Indicates whether not parsing a string value if the length is 15.
 
-**Type:** boolean
+```python
+def getKeepPrecision(self) -> bool
+```
 
-### AbstractTextLoadOptions.LoadFormat property {#loadformat}
+**Returns:** bool
 
-Gets the load format. The value of the property is LoadFormat integer constant.
+### getLoadStyleStrategy() {#getloadstylestrategy}
 
-**Type:** int
+Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy
 
-### AbstractTextLoadOptions.Password property {#password}
+```python
+def getLoadStyleStrategy(self) -> int
+```
 
-Gets and set the password of the workbook.
+**Returns:** int
 
-**Type:** String
+### setConvertDateTimeData(bool) {#setconvertdatetimedata}
 
-### AbstractTextLoadOptions.ParsingFormulaOnOpen property {#parsingformulaonopen}
+Sets a value that indicates whether the string in text file is converted to date data. Default value is true.
 
-Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file because the formulas in the files are stored with a string formula.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.ParsingPivotCachedRecords property {#parsingpivotcachedrecords}
-
-Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel Xlsx, Xltx, Xltm , Xlsm and xlsb file
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.LanguageCode property {#languagecode}
-
-Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value of the property is CountryCode integer constant.
-
-**Type:** int
-
-### AbstractTextLoadOptions.Region property {#region}
-
-Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the property is CountryCode integer constant. If you do not want to use the region saved in the file, please reset it after reading the file.
-
-**Type:** int
-
-### AbstractTextLoadOptions.Locale property {#locale}
-
-Gets and sets the Locale used for workbook at the time the file was loaded.
-
-**Type:** Locale
-
-### AbstractTextLoadOptions.DefaultStyleSettings property {#defaultstylesettings}
-
-Gets the default style settings for initializing styles of the workbook
-
-**Type:** DefaultStyleSettings
-
-### AbstractTextLoadOptions.StandardFont property {#standardfont}
-
-Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** String
-
-### AbstractTextLoadOptions.StandardFontSize property {#standardfontsize}
-
-Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** float
-
-### AbstractTextLoadOptions.InterruptMonitor property {#interruptmonitor}
-
-Gets and sets the interrupt monitor.
-
-**Type:** AbstractInterruptMonitor
-
-### AbstractTextLoadOptions.IgnoreNotPrinted property {#ignorenotprinted}
-
-Ignore the data which are not printed if directly printing the file Only for xlsx file.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.CheckDataValid property {#checkdatavalid}
-
-Check whether data is valid in the template file.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.KeepUnparsedData property {#keepunparseddata}
-
-Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For scenarios that user only needs to read some contents from template file and does not need to save the workbook back, set this property as false may improve performance, especially when using it together with some kind of LoadFilter,
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.LoadFilter property {#loadfilter}
-
-The filter to denote how to load data.
-
-**Type:** LoadFilter
-
-### AbstractTextLoadOptions.LightCellsDataHandler property {#lightcellsdatahandler}
-
-The data handler for processing cells data when reading template file.
-
-**Type:** LightCellsDataHandler
-
-### AbstractTextLoadOptions.MemorySetting property {#memorysetting}
-
-Gets or sets the memory usage options. The value of the property is MemorySetting integer constant.
-
-**Type:** int
-
-### AbstractTextLoadOptions.WarningCallback property {#warningcallback}
-
-Gets or sets warning callback.
-
-**Type:** IWarningCallback
-
-### AbstractTextLoadOptions.AutoFitterOptions property {#autofitteroptions}
-
-Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now.
-
-**Type:** AutoFitterOptions
-
-### AbstractTextLoadOptions.AutoFilter property {#autofilter}
-
-Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the corresponding rows is not hidden in the file. Now only works for SpreadSheetML file.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.FontConfigs property {#fontconfigs}
-
-Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load.
-
-**Type:** IndividualFontConfigs
-
-### AbstractTextLoadOptions.IgnoreUselessShapes property {#ignoreuselessshapes}
-
-Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identical shapes which are useless in some files, we can ingore them when loading files.
-
-**Type:** boolean
-
-### AbstractTextLoadOptions.PreservePaddingSpacesInFormula property {#preservepaddingspacesinformula}
-
-Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. After loading workbook from template file with this option, FormulaSettings.PreservePaddingSpaces will be set to the same value with this property.
-
-**Type:** boolean
-
-### setPaperSize(type) {#setpapersize}
-
-Sets the default print paper size from default printer's setting.
-
-If there is no setting about paper size,MS Excel will use default printer's setting.
+```python
+def setConvertDateTimeData(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A PaperSizeType value. The default paper size. |
+| value | bool |  |
+
+**Returns:** None
+
+### setConvertNumericData(bool) {#setconvertnumericdata}
+
+Sets a value that indicates whether the string in text file is converted to numeric data. Default value is true.
+
+```python
+def setConvertNumericData(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEncoding(Encoding) {#setencoding}
+
+Sets the default encoding. Only applies for csv file.
+
+```python
+def setEncoding(self, value : Encoding) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Encoding |  |
+
+**Returns:** None
+
+### setKeepPrecision(bool) {#setkeepprecision}
+
+Indicates whether not parsing a string value if the length is 15.
+
+```python
+def setKeepPrecision(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLoadStyleStrategy(int) {#setloadstylestrategy}
+
+Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy
+
+```python
+def setLoadStyleStrategy(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [LoadOptions](../loadoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

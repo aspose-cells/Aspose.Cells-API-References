@@ -2,53 +2,65 @@
 title: "RevisionQueryTable Class"
 linktitle: "RevisionQueryTable"
 articleTitle: "RevisionQueryTable"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision of a query table field change."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionQueryTable class. Represents a revision of a query table field change."
 type: docs
-weight: 5580
-url: /python-java/asposecells.api/revisionquerytable/
+weight: 6130
+url: "/python-java/asposecells.api/revisionquerytable/"
+keywords: "RevisionQueryTable, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionQueryTable class
 
 Represents a revision of a query table field change.
 
-## Properties
+```python
+class RevisionQueryTable : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of the revision. The value of the property is RevisionType integer constant. |
-| [CellArea](#cellarea) | CellArea | Gets the location of the affected query table. |
-| [FieldId](#fieldid) | int | Gets ID of the specific query table field that was removed. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionQueryTable.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getCellArea](#getcellarea)() | Gets the location of the affected query table. |
+| [getFieldId](#getfieldid)() | Gets ID of the specific query table field that was removed. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getType](#gettype)() | Represents the type of the revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Represents the type of the revision. The value of the property is RevisionType integer constant.
-
-**Type:** int
-
-### RevisionQueryTable.CellArea property {#cellarea}
+### getCellArea() {#getcellarea}
 
 Gets the location of the affected query table.
 
-**Type:** CellArea
+```python
+def getCellArea(self) -> CellArea
+```
 
-### RevisionQueryTable.FieldId property {#fieldid}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getFieldId() {#getfieldid}
 
 Gets ID of the specific query table field that was removed.
 
-**Type:** int
+```python
+def getFieldId(self) -> int
+```
 
-### RevisionQueryTable.Worksheet property {#worksheet}
+**Returns:** int
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Represents the type of the revision. See RevisionType
 
-### RevisionQueryTable.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

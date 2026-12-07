@@ -2,23 +2,33 @@
 title: "ColorType Enum"
 linktitle: "ColorType"
 articleTitle: "ColorType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ColorType enum. Represents all color type"
 type: docs
-weight: 990
-url: /python-java/asposecells.api/colortype/
+weight: 1050
+url: "/python-java/asposecells.api/colortype/"
+product_version: "26.11"
 ---
-
 ## ColorType enumeration
 
-Utility class containing constants. Represents all color type
+Represents all color type
 
-## Values
+```python
+enum ColorType
+```
 
-| Name | Description |
-| --- | --- |
-| AUTOMATIC | Automatic color. |
-| AUTOMATIC_INDEX | It's automatic color,but the displayed color depends the setting of the OS System. Not supported. |
-| RGB | The RGB color. |
-| INDEXED_COLOR | The color index in the color palette. |
-| THEME | The theme color. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTOMATIC |  | Automatic color. |
+| AUTOMATIC_INDEX |  | It's automatic color,but the displayed color depends the setting of the OS System. |
+| RGB |  | The RGB color. |
+| INDEXED_COLOR |  | The color index in the color palette. |
+| THEME |  | The theme color. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

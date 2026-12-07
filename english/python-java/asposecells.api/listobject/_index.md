@@ -2,199 +2,431 @@
 title: "ListObject Class"
 linktitle: "ListObject"
 articleTitle: "ListObject"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a list object on a worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ListObject class. Represents a table in a worksheet."
 type: docs
-weight: 3440
-url: /python-java/asposecells.api/listobject/
+weight: 3820
+url: "/python-java/asposecells.api/listobject/"
+keywords: "ListObject, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ListObject class
 
-Represents a list object on a worksheet. The ListObject object is a member of the ListObjects collection. The ListObjects collection contains all the list objects on a worksheet.
+Represents a table in a worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [StartRow](#startrow) | int | Gets the start row of the range. |
-| [StartColumn](#startcolumn) | int | Gets the start column of the range. |
-| [EndRow](#endrow) | int | Gets the end row of the range. |
-| [EndColumn](#endcolumn) | int | Gets the end column of the range. |
-| [ListColumns](#listcolumns) | ListColumnCollection | Gets ListColumns of the ListObject. |
-| [ShowHeaderRow](#showheaderrow) | boolean | Gets and sets whether this ListObject show header row. |
-| [ShowTotals](#showtotals) | boolean | Gets and sets whether this ListObject show total row. |
-| [DataRange](#datarange) | Range | Gets the data range of the ListObject. |
-| [QueryTable](#querytable) | QueryTable | Gets the linked QueryTable. |
-| [DataSourceType](#datasourcetype) | int | Gets the data source type of the table. The value of the property is TableDataSourceType integer constant. |
-| [HasAutoFilter](#hasautofilter) | boolean |  |
-| [AutoFilter](#autofilter) | AutoFilter | Gets auto filter. |
-| [DisplayName](#displayname) | String | Gets and sets the display name. |
-| [Comment](#comment) | String | Gets and sets the comment of the table. |
-| [ShowTableStyleFirstColumn](#showtablestylefirstcolumn) | boolean | Indicates whether the first column in the table should have the style applied. |
-| [ShowTableStyleLastColumn](#showtablestylelastcolumn) | boolean | Indicates whether the last column in the table should have the style applied. |
-| [ShowTableStyleRowStripes](#showtablestylerowstripes) | boolean | Indicates whether row stripe formatting is applied. |
-| [ShowTableStyleColumnStripes](#showtablestylecolumnstripes) | boolean | Indicates whether column stripe formatting is applied. |
-| [TableStyleType](#tablestyletype) | int | Gets and the built-in table style. The value of the property is TableStyleType integer constant. |
-| [TableStyleName](#tablestylename) | String | Gets and sets the table style name. |
-| [XmlMap](#xmlmap) | XmlMap | Gets an XmlMap used for this list. |
-| [AlternativeText](#alternativetext) | String | Gets and sets the alternative text. |
-| [AlternativeDescription](#alternativedescription) | String | Gets and sets the alternative description. |
+```python
+class ListObject
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [resize](#resize) | Resize the range of the list object. |
-| [putCellValue](#putcellvalue) | Put the value to the cell. |
-| [putCellFormula](#putcellformula) | Put the formula to the cell in the table. |
-| [updateColumnName](#updatecolumnname) | Updates all list columns' name from the worksheet.
+| [applyStyleToRange](#applystyletorange)() | Apply the table style to the range. |
+| [convertToRange](#converttorange)() | Convert the table to range. |
+| [convertToRange](#converttorange_1)(TableToRangeOptions) | Convert the table to range. |
+| [filter](#filter)() | :deprecated: Use set ListObject.HasAutoFilter property |
+| [getAlternativeDescription](#getalternativedescription)() | Gets the alternative description. |
+| [getAlternativeText](#getalternativetext)() | Gets the alternative text. |
+| [getAutoFilter](#getautofilter)() | Gets auto filter of this table. |
+| [getComment](#getcomment)() | Gets the comment of the table. |
+| [getDataRange](#getdatarange)() | Gets the data range of the Table. |
+| [getDataSourceType](#getdatasourcetype)() | Gets the data source type of the table. See TableDataSourceType |
+| [getDisplayName](#getdisplayname)() | Gets the display name of the table. |
+| [getEndColumn](#getendcolumn)() | Gets the end column of the range. |
+| [getEndRow](#getendrow)() | Gets the end row of the range. |
+| [getListColumns](#getlistcolumns)() | Gets the ListColumn list of this table. |
+| [getQueryTable](#getquerytable)() | Gets the linked QueryTable. |
+| [getShowHeaderRow](#getshowheaderrow)() | Gets whether this Table shows header row. |
+| [getShowTableStyleColumnStripes](#getshowtablestylecolumnstripes)() | Indicates whether column stripe formatting is applied to. |
+| [getShowTableStyleFirstColumn](#getshowtablestylefirstcolumn)() | Indicates whether the first column in the table is the style applied to. |
+| [getShowTableStyleLastColumn](#getshowtablestylelastcolumn)() | Indicates whether the last column in the table is the style applied to. |
+| [getShowTableStyleRowStripes](#getshowtablestylerowstripes)() | Indicates whether row stripe formatting is applied to. |
+| [getShowTotals](#getshowtotals)() | Gets whether this TAble shows total row. |
+| [getStartColumn](#getstartcolumn)() | Gets the start column of the range. |
+| [getStartRow](#getstartrow)() | Gets the start row of the range. |
+| [getTableStyleName](#gettablestylename)() | Gets the table style name. |
+| [getTableStyleType](#gettablestyletype)() | Gets and the built-in table style. See TableStyleType |
+| [getXmlMap](#getxmlmap)() | Gets an ListObject.getXmlMap() used for this list. |
+| [hasAutoFilter](#hasautofilter)() | Indicates whether auto filter is applied to this table. |
+| [putCellFormula](#putcellformula)(int, int, str) | Put the formula to the cell in the table. |
+| [putCellFormula](#putcellformula_1)(int, int, str, bool) | Put the formula to the cell in the table. |
+| [putCellValue](#putcellvalue)(int, int, Any) | Put the value to the cell. |
+| [putCellValue](#putcellvalue_1)(int, int, Any, bool) | Put the value to the cell. |
+| [removeAutoFilter](#removeautofilter)() | Removes auto filter which is applied to this table. |
+| [resize](#resize)(int, int, int, int, bool) | Resize the range of the list object. |
+| [setAlternativeDescription](#setalternativedescription)(str) | Sets the alternative description. |
+| [setAlternativeText](#setalternativetext)(str) | Sets the alternative text. |
+| [setComment](#setcomment)(str) | Sets the comment of the table. |
+| [setDisplayName](#setdisplayname)(str) | Sets the display name of the table. |
+| [setHasAutoFilter](#sethasautofilter)(bool) | Indicates whether auto filter is applied to this table. |
+| [setShowHeaderRow](#setshowheaderrow)(bool) | Sets whether this Table shows header row. |
+| [setShowTableStyleColumnStripes](#setshowtablestylecolumnstripes)(bool) | Indicates whether column stripe formatting is applied to. |
+| [setShowTableStyleFirstColumn](#setshowtablestylefirstcolumn)(bool) | Indicates whether the first column in the table is the style applied to. |
+| [setShowTableStyleLastColumn](#setshowtablestylelastcolumn)(bool) | Indicates whether the last column in the table is the style applied to. |
+| [setShowTableStyleRowStripes](#setshowtablestylerowstripes)(bool) | Indicates whether row stripe formatting is applied to. |
+| [setShowTotals](#setshowtotals)(bool) | Sets whether this TAble shows total row. |
+| [setTableStyleName](#settablestylename)(str) | Sets the table style name. |
+| [setTableStyleType](#settablestyletype)(int) | Gets and the built-in table style. See TableStyleType |
+| [updateColumnName](#updatecolumnname)() | Updates all list columns' name to cells in the table. |
 
-The value of the cells in the header row of the table must be same a |
-| [removeAutoFilter](#removeautofilter) |  |
-| [filter](#filter) | Filter the table. |
-| [applyStyleToRange](#applystyletorange) | Apply the table style to the range. |
-| [convertToRange](#converttorange) | Convert the table to range. |
+### applyStyleToRange() {#applystyletorange}
 
-### ListObject.StartRow property {#startrow}
+Apply the table style to the range.
 
-Gets the start row of the range.
+```python
+def applyStyleToRange(self) -> None
+```
 
-**Type:** int
+**Returns:** None
 
-### ListObject.StartColumn property {#startcolumn}
+### convertToRange() {#converttorange}
 
-Gets the start column of the range.
+Convert the table to range.
 
-**Type:** int
+```python
+def convertToRange(self) -> None
+```
 
-### ListObject.EndRow property {#endrow}
+**Returns:** None
 
-Gets the end row of the range.
+### convertToRange(TableToRangeOptions) {#converttorange_1}
 
-**Type:** int
+Convert the table to range.
 
-### ListObject.EndColumn property {#endcolumn}
+```python
+def convertToRange(self, options : TableToRangeOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | TableToRangeOptions | the options when converting table to range. |
+
+**Returns:** None
+
+### filter() {#filter}
+
+:deprecated: Use set ListObject.HasAutoFilter property
+
+```python
+def filter(self) -> AutoFilter
+```
+
+**Returns:** [AutoFilter](../../../asposecells.api/autofilter/)
+
+### getAlternativeDescription() {#getalternativedescription}
+
+Gets the alternative description.
+
+```python
+def getAlternativeDescription(self) -> str
+```
+
+**Returns:** str
+
+### getAlternativeText() {#getalternativetext}
+
+Gets the alternative text.
+
+```python
+def getAlternativeText(self) -> str
+```
+
+**Returns:** str
+
+### getAutoFilter() {#getautofilter}
+
+Gets auto filter of this table.
+
+```python
+def getAutoFilter(self) -> AutoFilter
+```
+
+**Returns:** [AutoFilter](../../../asposecells.api/autofilter/)
+
+### getComment() {#getcomment}
+
+Gets the comment of the table.
+
+```python
+def getComment(self) -> str
+```
+
+**Returns:** str
+
+### getDataRange() {#getdatarange}
+
+Gets the data range of the Table.
+
+```python
+def getDataRange(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getDataSourceType() {#getdatasourcetype}
+
+Gets the data source type of the table. See TableDataSourceType
+
+```python
+def getDataSourceType(self) -> int
+```
+
+**Returns:** int
+
+### getDisplayName() {#getdisplayname}
+
+Gets the display name of the table.
+
+```python
+def getDisplayName(self) -> str
+```
+
+**Returns:** str
+
+### getEndColumn() {#getendcolumn}
 
 Gets the end column of the range.
 
-**Type:** int
+```python
+def getEndColumn(self) -> int
+```
 
-### ListObject.ListColumns property {#listcolumns}
+**Returns:** int
 
-Gets ListColumns of the ListObject.
+### getEndRow() {#getendrow}
 
-**Type:** ListColumnCollection
+Gets the end  row of the range.
 
-### ListObject.ShowHeaderRow property {#showheaderrow}
+```python
+def getEndRow(self) -> int
+```
 
-Gets and sets whether this ListObject show header row.
+**Returns:** int
 
-**Type:** boolean
+### getListColumns() {#getlistcolumns}
 
-### ListObject.ShowTotals property {#showtotals}
+Gets the ListColumn list of this table.
 
-Gets and sets whether this ListObject show total row.
+```python
+def getListColumns(self) -> ListColumnCollection
+```
 
-**Type:** boolean
+**Returns:** [ListColumnCollection](../../../asposecells.api/listcolumncollection/)
 
-### ListObject.DataRange property {#datarange}
-
-Gets the data range of the ListObject.
-
-**Type:** Range
-
-### ListObject.QueryTable property {#querytable}
+### getQueryTable() {#getquerytable}
 
 Gets the linked QueryTable.
 
-**Type:** QueryTable
+```python
+def getQueryTable(self) -> QueryTable
+```
 
-### ListObject.DataSourceType property {#datasourcetype}
+**Returns:** [QueryTable](../../../asposecells.api/querytable/)
 
-Gets the data source type of the table. The value of the property is TableDataSourceType integer constant.
+### getShowHeaderRow() {#getshowheaderrow}
 
-**Type:** int
+Gets whether this Table shows header row.
 
-### ListObject.HasAutoFilter property {#hasautofilter}
+```python
+def getShowHeaderRow(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### ListObject.AutoFilter property {#autofilter}
+### getShowTableStyleColumnStripes() {#getshowtablestylecolumnstripes}
 
-Gets auto filter.
+Indicates whether column stripe formatting is applied to.
 
-**Type:** AutoFilter
+```python
+def getShowTableStyleColumnStripes(self) -> bool
+```
 
-### ListObject.DisplayName property {#displayname}
+**Returns:** bool
 
-Gets and sets the display name.
+### getShowTableStyleFirstColumn() {#getshowtablestylefirstcolumn}
 
-**Type:** String
+Indicates whether the first column in the table is the style applied to.
 
-### ListObject.Comment property {#comment}
+```python
+def getShowTableStyleFirstColumn(self) -> bool
+```
 
-Gets and sets the comment of the table.
+**Returns:** bool
 
-**Type:** String
+### getShowTableStyleLastColumn() {#getshowtablestylelastcolumn}
 
-### ListObject.ShowTableStyleFirstColumn property {#showtablestylefirstcolumn}
+Indicates whether the last column in the table is the style applied to.
 
-Indicates whether the first column in the table should have the style applied.
+```python
+def getShowTableStyleLastColumn(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### ListObject.ShowTableStyleLastColumn property {#showtablestylelastcolumn}
+### getShowTableStyleRowStripes() {#getshowtablestylerowstripes}
 
-Indicates whether the last column in the table should have the style applied.
+Indicates whether row stripe formatting is applied to.
 
-**Type:** boolean
+```python
+def getShowTableStyleRowStripes(self) -> bool
+```
 
-### ListObject.ShowTableStyleRowStripes property {#showtablestylerowstripes}
+**Returns:** bool
 
-Indicates whether row stripe formatting is applied.
+### getShowTotals() {#getshowtotals}
 
-**Type:** boolean
+Gets whether this TAble shows total row.
 
-### ListObject.ShowTableStyleColumnStripes property {#showtablestylecolumnstripes}
+```python
+def getShowTotals(self) -> bool
+```
 
-Indicates whether column stripe formatting is applied.
+**Returns:** bool
 
-**Type:** boolean
+### getStartColumn() {#getstartcolumn}
 
-### ListObject.TableStyleType property {#tablestyletype}
+Gets the start column of the range.
 
-Gets and the built-in table style. The value of the property is TableStyleType integer constant.
+```python
+def getStartColumn(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### ListObject.TableStyleName property {#tablestylename}
+### getStartRow() {#getstartrow}
 
-Gets and sets the table style name.
+Gets the start row of the range.
 
-**Type:** String
+```python
+def getStartRow(self) -> int
+```
 
-### ListObject.XmlMap property {#xmlmap}
+**Returns:** int
 
-Gets an XmlMap used for this list.
+### getTableStyleName() {#gettablestylename}
 
-**Type:** XmlMap
+Gets the table style name.
 
-### ListObject.AlternativeText property {#alternativetext}
+```python
+def getTableStyleName(self) -> str
+```
 
-Gets and sets the alternative text.
+**Returns:** str
 
-**Type:** String
+### getTableStyleType() {#gettablestyletype}
 
-### ListObject.AlternativeDescription property {#alternativedescription}
+Gets and the built-in table style. See TableStyleType
 
-Gets and sets the alternative description.
+```python
+def getTableStyleType(self) -> int
+```
 
-**Type:** String
+**Returns:** int
 
-### resize(startRow, startColumn, endRow, endColumn, hasHeaders) {#resize}
+### getXmlMap() {#getxmlmap}
+
+Gets an ListObject.getXmlMap() used for this list.
+
+```python
+def getXmlMap(self) -> XmlMap
+```
+
+**Returns:** [XmlMap](../../../asposecells.api/xmlmap/)
+
+### hasAutoFilter() {#hasautofilter}
+
+Indicates whether auto filter is applied to this table.
+
+```python
+def hasAutoFilter(self) -> bool
+```
+
+**Returns:** bool
+
+### putCellFormula(int, int, str) {#putcellformula}
+
+Put the formula to the cell in the table.
+
+```python
+def putCellFormula(self, rowOffset : int, columnOffset : int, formula : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rowOffset | int | The row offset in the table. |
+| columnOffset | int | The column offset in the table. |
+| formula | str | The formula of the cell. |
+
+**Returns:** None
+
+### putCellFormula(int, int, str, bool) {#putcellformula_1}
+
+Put the formula to the cell in the table.
+
+```python
+def putCellFormula(self, rowOffset : int, columnOffset : int, formula : str, isTotalsRowFormula : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rowOffset | int | The row offset in the table. |
+| columnOffset | int | The column offset in the table. |
+| formula | str | The formula of the cell. |
+| isTotalsRowFormula | bool |  |
+
+**Returns:** None
+
+### putCellValue(int, int, Any) {#putcellvalue}
+
+Put the value to the cell.
+
+```python
+def putCellValue(self, rowOffset : int, columnOffset : int, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rowOffset | int | The row offset in the table. |
+| columnOffset | int | The column offset in the table. |
+| value | Any | The cell value. |
+
+**Returns:** None
+
+### putCellValue(int, int, Any, bool) {#putcellvalue_1}
+
+Put the value to the cell.
+
+```python
+def putCellValue(self, rowOffset : int, columnOffset : int, value : Any, isTotalsRowLabel : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rowOffset | int | The row offset in the table. |
+| columnOffset | int | The column offset in the table. |
+| value | Any | The cell value. |
+| isTotalsRowLabel | bool |  |
+
+**Returns:** None
+
+### removeAutoFilter() {#removeautofilter}
+
+Removes auto filter which is applied to this table.
+
+```python
+def removeAutoFilter(self) -> None
+```
+
+**Returns:** None
+
+### resize(int, int, int, int, bool) {#resize}
 
 Resize the range of the list object.
+
+```python
+def resize(self, startRow : int, startColumn : int, endRow : int, endColumn : int, hasHeaders : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -202,80 +434,204 @@ Resize the range of the list object.
 | startColumn | int | The start column index of the new range. |
 | endRow | int | The end row index of the new range. |
 | endColumn | int | The end column index of the new range. |
-| hasHeaders | boolean | Whether this table has headers. |
+| hasHeaders | bool | Whether this table has headers. |
 
-### putCellValue(rowOffset, columnOffset, value) (1 of 2) {#putcellvalue}
+**Returns:** None
 
-Put the value to the cell.
+### setAlternativeDescription(str) {#setalternativedescription}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| rowOffset | int | The row offset in the table. |
-| columnOffset | int | The column offset in the table. |
-| value | Object | The cell value. |
+Sets the alternative description.
 
----
-
-### putCellValue(rowOffset, columnOffset, value, isTotalsRowLabel) (2 of 2) {#putcellvalue-1}
-
-Put the value to the cell.
+```python
+def setAlternativeDescription(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rowOffset | int | The row offset in the table. |
-| columnOffset | int | The column offset in the table. |
-| value | Object | The cell value. |
-| isTotalsRowLabel | boolean | Indicates whether it is a label for total row,only works for total row. If False and this row is total row, a new row will be inserted. |
+| value | str |  |
 
-### putCellFormula(rowOffset, columnOffset, formula) (1 of 2) {#putcellformula}
+**Returns:** None
 
-Put the formula to the cell in the table.
+### setAlternativeText(str) {#setalternativetext}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| rowOffset | int | The row offset in the table. |
-| columnOffset | int | The column offset in the table. |
-| formula | String | The formula of the cell. |
+Sets the alternative text.
 
----
-
-### putCellFormula(rowOffset, columnOffset, formula, isTotalsRowFormula) (2 of 2) {#putcellformula-1}
-
-Put the formula to the cell in the table.
+```python
+def setAlternativeText(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| rowOffset | int | The row offset in the table. |
-| columnOffset | int | The column offset in the table. |
-| formula | String | The formula of the cell. |
-| isTotalsRowFormula | boolean |  |
+| value | str |  |
+
+**Returns:** None
+
+### setComment(str) {#setcomment}
+
+Sets the comment of the table.
+
+```python
+def setComment(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setDisplayName(str) {#setdisplayname}
+
+Sets the display name of the table.
+
+```python
+def setDisplayName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setHasAutoFilter(bool) {#sethasautofilter}
+
+Indicates whether auto filter is applied to this table.
+
+```python
+def setHasAutoFilter(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowHeaderRow(bool) {#setshowheaderrow}
+
+Sets whether this Table shows header row.
+
+```python
+def setShowHeaderRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowTableStyleColumnStripes(bool) {#setshowtablestylecolumnstripes}
+
+Indicates whether column stripe formatting is applied to.
+
+```python
+def setShowTableStyleColumnStripes(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowTableStyleFirstColumn(bool) {#setshowtablestylefirstcolumn}
+
+Indicates whether the first column in the table is the style applied to.
+
+```python
+def setShowTableStyleFirstColumn(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowTableStyleLastColumn(bool) {#setshowtablestylelastcolumn}
+
+Indicates whether the last column in the table is the style applied to.
+
+```python
+def setShowTableStyleLastColumn(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowTableStyleRowStripes(bool) {#setshowtablestylerowstripes}
+
+Indicates whether row stripe formatting is applied to.
+
+```python
+def setShowTableStyleRowStripes(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowTotals(bool) {#setshowtotals}
+
+Sets whether this TAble shows total row.
+
+```python
+def setShowTotals(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTableStyleName(str) {#settablestylename}
+
+Sets the table style name.
+
+```python
+def setTableStyleName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTableStyleType(int) {#settablestyletype}
+
+Gets and the built-in table style. See TableStyleType
+
+```python
+def setTableStyleType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
 
 ### updateColumnName() {#updatecolumnname}
 
-Updates all list columns' name from the worksheet.
+Updates all list columns' name to cells in the table.
 
-The value of the cells in the header row of the table must be same as the name of the ListColumn; Cell.PutValue do not auto modify the name of the ListColumn for performance.
+```python
+def updateColumnName(self) -> None
+```
 
-### removeAutoFilter() {#removeautofilter}
+**Returns:** None
 
-### filter() {#filter}
+### See Also
 
-Filter the table.
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### applyStyleToRange() {#applystyletorange}
-
-Apply the table style to the range.
-
-### convertToRange() (1 of 2) {#converttorange}
-
-Convert the table to range.
-
----
-
-### convertToRange(options) (2 of 2) {#converttorange-1}
-
-Convert the table to range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| options | TableToRangeOptions | the options when converting table to range. |

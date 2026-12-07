@@ -2,23 +2,33 @@
 title: "PageLayoutAlignmentType Enum"
 linktitle: "PageLayoutAlignmentType"
 articleTitle: "PageLayoutAlignmentType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PageLayoutAlignmentType enum. Enumerates page layout alignment types."
 type: docs
-weight: 4150
-url: /python-java/asposecells.api/pagelayoutalignmenttype/
+weight: 4630
+url: "/python-java/asposecells.api/pagelayoutalignmenttype/"
+product_version: "26.11"
 ---
-
 ## PageLayoutAlignmentType enumeration
 
-Utility class containing constants. Enumerates page layout alignment types.
+Enumerates page layout alignment types.
 
-## Values
+```python
+enum PageLayoutAlignmentType
+```
 
-| Name | Description |
-| --- | --- |
-| BOTTOM | Represents bottom page layout alignment. |
-| CENTER | Represents center page layout alignment. |
-| LEFT | Represents left page layout alignment. |
-| RIGHT | Represents right page layout alignment. |
-| TOP | Represents top page layout alignment. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| BOTTOM |  | Represents bottom page layout alignment. |
+| CENTER |  | Represents center page layout alignment. |
+| LEFT |  | Represents left page layout alignment. |
+| RIGHT |  | Represents right page layout alignment. |
+| TOP |  | Represents top page layout alignment. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

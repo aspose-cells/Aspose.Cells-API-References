@@ -2,90 +2,119 @@
 title: "ScenarioCollection Class"
 linktitle: "ScenarioCollection"
 articleTitle: "ScenarioCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of scenarios."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ScenarioCollection class. Represents the list of scenarios."
 type: docs
-weight: 5670
-url: /python-java/asposecells.api/scenariocollection/
+weight: 6220
+url: "/python-java/asposecells.api/scenariocollection/"
+keywords: "ScenarioCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ScenarioCollection class
 
 Represents the list of scenarios.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [ActiveIndex](#activeindex) | int | Gets and sets which scenario is selected. |
-| [LastSelected](#lastselected) | int | Indicates which scenario was last selected by the user to be run/shown. |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Scenario | Gets the Scenario object by the index. |
+```python
+class ScenarioCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a scenario. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str) | Adds a scenario. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Scenario object by the index. |
+| [getActiveIndex](#getactiveindex)() | Gets which scenario is selected. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getLastSelected](#getlastselected)() | Indicates which scenario was last selected by the user to be run/shown. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setActiveIndex](#setactiveindex)(int) | Sets which scenario is selected. |
+| [setLastSelected](#setlastselected)(int) | Indicates which scenario was last selected by the user to be run/shown. |
 
-### ScenarioCollection.ActiveIndex property {#activeindex}
-
-Gets and sets which scenario is selected.
-
-**Type:** int
-
-### ScenarioCollection.LastSelected property {#lastselected}
-
-Indicates which scenario was last selected by the user to be run/shown.
-
-**Type:** int
-
-### ScenarioCollection.Count property {#count}
-
-**Type:** int
-
-### ScenarioCollection.Item (int) property {#itemint}
-
-Gets the Scenario object by the index.
-
-**Type:** Scenario
-
-### add(name) (1 of 2) {#add}
+### add(str) {#add}
 
 Adds a scenario.
 
+```python
+def add(self, name : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of scenario. |
+| name | str | The name of scenario. |
 
 **Returns:** The index in the list of scenarios.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets the Scenario object by the index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> Scenario
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The specific index in the list. |
 
-### removeAt(index) {#removeat}
+**Returns:** [Scenario](../../../asposecells.api/scenario/)
 
-### iterator() {#iterator}
+### getActiveIndex() {#getactiveindex}
 
-### get(index) {#get}
+Gets which scenario is selected.
 
-Reserved for internal use.
+```python
+def getActiveIndex(self) -> int
+```
 
-### contains(value) {#contains}
+**Returns:** int
 
-Reserved for internal use.
+### getLastSelected() {#getlastselected}
 
-### indexOf(value) {#indexof}
+Indicates which scenario was last selected by the user to be run/shown.
 
-Reserved for internal use.
+```python
+def getLastSelected(self) -> int
+```
+
+**Returns:** int
+
+### setActiveIndex(int) {#setactiveindex}
+
+Sets which scenario is selected.
+
+```python
+def setActiveIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setLastSelected(int) {#setlastselected}
+
+Indicates which scenario was last selected by the user to be run/shown.
+
+```python
+def setLastSelected(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

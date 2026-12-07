@@ -2,22 +2,32 @@
 title: "PaneStateType Enum"
 linktitle: "PaneStateType"
 articleTitle: "PaneStateType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PaneStateType enum. Represents state of the sheet's pane."
 type: docs
-weight: 4220
-url: /python-java/asposecells.api/panestatetype/
+weight: 4700
+url: "/python-java/asposecells.api/panestatetype/"
+product_version: "26.11"
 ---
-
 ## PaneStateType enumeration
 
-Utility class containing constants. Represents state of the sheet's pane.
+Represents state of the sheet's pane.
 
-## Values
+```python
+enum PaneStateType
+```
 
-| Name | Description |
-| --- | --- |
-| FROZEN | Panes are frozen, but were not before being frozen. |
-| FROZEN_SPLIT | Panes are frozen and were split before being frozen. |
-| SPLIT | Panes are split, but not frozen. |
-| NORMAL | Panes are not frozen and not split. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| FROZEN |  | Panes are frozen, but were not before being frozen. |
+| FROZEN_SPLIT |  | Panes are frozen and were split before being frozen. |
+| SPLIT |  | Panes are split, but not frozen. |
+| NORMAL |  | Panes are not frozen and not split. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

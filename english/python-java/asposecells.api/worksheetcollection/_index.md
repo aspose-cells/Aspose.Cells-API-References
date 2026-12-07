@@ -2,194 +2,649 @@
 title: "WorksheetCollection Class"
 linktitle: "WorksheetCollection"
 articleTitle: "WorksheetCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Worksheet objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WorksheetCollection class. Encapsulates a collection of Worksheet objects."
 type: docs
-weight: 7610
-url: /python-java/asposecells.api/worksheetcollection/
+weight: 8280
+url: "/python-java/asposecells.api/worksheetcollection/"
+keywords: "WorksheetCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WorksheetCollection class
 
-Encapsulates a collection of Worksheet objects.
+Encapsulates a collection of [Worksheet](../worksheet/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [WebExtensionTaskPanes](#webextensiontaskpanes) | WebExtensionTaskPaneCollection | Gets the list of task panes. |
-| [WebExtensions](#webextensions) | WebExtensionCollection | Gets the list of task panes. |
-| [ThreadedCommentAuthors](#threadedcommentauthors) | ThreadedCommentAuthorCollection | Gets the list of threaded comment authors. |
-| [IsRefreshAllConnections](#isrefreshallconnections) | boolean | Indicates whether refresh all connections on opening file in MS Excel. |
-| [Names](#names) | NameCollection | Gets the collection of all the Name objects in the spreadsheet. |
-| [ActiveSheetName](#activesheetname) | String | Represents the name of active worksheet when the spreadsheet is opened. |
-| [ActiveSheetIndex](#activesheetindex) | int | Represents the index of active worksheet when the spreadsheet is opened. Sheet index is zero based. |
-| [Dxfs](#dxfs) | DxfCollection | Gets the master differential formatting records. |
-| [XmlMaps](#xmlmaps) | XmlMapCollection | Gets and sets the XML maps in the workbook. |
-| [BuiltInDocumentProperties](#builtindocumentproperties) | BuiltInDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. A new pro |
-| [CustomDocumentProperties](#customdocumentproperties) | CustomDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
-| [OleSize](#olesize) | Object | Gets and Sets displayed size when Workbook file is used as an Ole object. Null means no ole size setting. |
-| [ExternalLinks](#externallinks) | ExternalLinkCollection | Represents external links in a workbook. |
-| [PivotCaches](#pivotcaches) | PivotCacheCollection |  |
-| [TableStyles](#tablestyles) | TableStyleCollection | Gets TableStyles object. |
-| [RevisionLogs](#revisionlogs) | RevisionLogCollection | Represents revision logs. |
-| [SensitivityLabels](#sensitivitylabels) | SensitivityLabelCollection |  |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Worksheet | Gets the Worksheet element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | Worksheet | Gets the Worksheet element with the specified name. |
+```python
+class WorksheetCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setOleSize](#setolesize) | Sets displayed size when Workbook file is used as an Ole object.
+| [add](#add)(int) | Adds a worksheet to the collection. |
+| [add](#add_1)() | Adds a worksheet to the collection. |
+| [add](#add_2)(str) | Adds a worksheet to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addCopy](#addcopy)(str) | Adds a worksheet to the collection and copies data from an existed worksheet. |
+| [addCopy](#addcopy_1)(int) | Adds a worksheet to the collection and copies data from an existed worksheet. |
+| [addCopy](#addcopy_2)(list[Worksheet], list[str]) | Copy a group of worksheets. |
+| [clear](#clear)() | Clear all worksheets. |
+| [clearPivottables](#clearpivottables)() | Clears pivot tables from the spreadsheet. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [createRange](#createrange)(str, int) | Creates a Range object from an address of the range. |
+| [createUnionRange](#createunionrange)(str, int) | Creates a Range object from an address of the range. |
+| [get](#get)(int) | Gets the Worksheet element at the specified index. |
+| [get](#get_1)(str) | Gets the Worksheet element with the specified name. |
+| [getActiveSheetIndex](#getactivesheetindex)() | Represents the index of active worksheet when the spreadsheet is opened. |
+| [getActiveSheetName](#getactivesheetname)() | Represents the name of active worksheet when the spreadsheet is opened. |
+| [getBuiltInDocumentProperties](#getbuiltindocumentproperties)() | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getCustomDocumentProperties](#getcustomdocumentproperties)() | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
+| [getDxfs](#getdxfs)() | Gets the master differential formatting records. |
+| [getExternalLinks](#getexternallinks)() | Represents external links in a workbook. |
+| [getNamedRanges](#getnamedranges)() | Gets all pre-defined named ranges in the spreadsheet. |
+| [getNamedRangesAndTables](#getnamedrangesandtables)() | Gets all pre-defined named ranges in the spreadsheet. |
+| [getNames](#getnames)() | Gets the collection of all the Name objects in the spreadsheet. |
+| [getOleSize](#getolesize)() | Gets displayed size when Workbook file is used as an Ole object. |
+| [getPivotCaches](#getpivotcaches)() | Gets all PivotCache. |
+| [getRangeByName](#getrangebyname)(str) | Gets Range object by pre-defined name. |
+| [getRangeByName](#getrangebyname_1)(str, int, bool) | Gets Range by pre-defined name or table's name |
+| [getRevisionLogs](#getrevisionlogs)() | Represents revision logs. |
+| [getSensitivityLabels](#getsensitivitylabels)() | Represents all sensitivity labels. |
+| [getSheetByCodeName](#getsheetbycodename)(str) | Gets the worksheet by the code name. |
+| [getTableStyles](#gettablestyles)() | Gets WorksheetCollection.getTableStyles() object. |
+| [getThreadedCommentAuthors](#getthreadedcommentauthors)() | Gets the list of threaded comment authors. |
+| [getWebExtensionTaskPanes](#getwebextensiontaskpanes)() | Gets the list of task panes. |
+| [getWebExtensions](#getwebextensions)() | Gets the list of task panes. |
+| [getXmlMaps](#getxmlmaps)() | Gets the XML maps in the workbook. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [insert](#insert)(int, int) | Insert a worksheet. |
+| [insert](#insert_1)(int, int, str) | Insert a worksheet. |
+| [isRefreshAllConnections](#isrefreshallconnections)() | Indicates whether refresh all connections on opening file in MS Excel. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [refreshAll](#refreshall)() | :deprecated: Use Workbook.RefreshAll() method instead. |
+| [refreshPivotTables](#refreshpivottables)() | Refreshes all the PivotTables in the Excel file. |
+| [refreshPivotTables](#refreshpivottables_1)(PivotTableRefreshOption) | Refreshes all the PivotTables in the Excel file. |
+| [registerAddInFunction](#registeraddinfunction)(str, str, bool) | Adds addin function into the workbook |
+| [registerAddInFunction](#registeraddinfunction_1)(int, str) | Adds addin function into the workbook |
+| [removeAt](#removeat)(str) | Removes the element at a specified name. |
+| [removeAt](#removeat_1)(int) | Removes the element at a specified index. |
+| [setActiveSheetIndex](#setactivesheetindex)(int) | Represents the index of active worksheet when the spreadsheet is opened. |
+| [setActiveSheetName](#setactivesheetname)(str) | Represents the name of active worksheet when the spreadsheet is opened. |
+| [setOleSize](#setolesize)(Any) | Sets displayed size when Workbook file is used as an Ole object. |
+| [setOleSize](#setolesize_1)(int, int, int, int) | Sets displayed size when Workbook file is used as an Ole object. |
+| [setRefreshAllConnections](#setrefreshallconnections)(bool) | Indicates whether refresh all connections on opening file in MS Excel. |
+| [setXmlMaps](#setxmlmaps)(XmlMapCollection) | Sets the XML maps in the workbook. |
+| [sortNames](#sortnames)() | Sorts the defined names. |
+| [swapSheet](#swapsheet)(int, int) | Swaps the two sheets. |
 
-This method is generally used to adjust display size i |
-| [clearPivottables](#clearpivottables) | Clears pivot tables from the spreadsheet. |
-| [refreshAll](#refreshall) | Refresh all pivot tables and charts with pivot source. |
-| [refreshPivotTables](#refreshpivottables) | Refreshes all the PivotTables in the Excel file. |
-| [createRange](#createrange) | Creates a Range object from an address of the range. |
-| [createUnionRange](#createunionrange) | Creates a Range object from an address of the range. |
-| [getSheetByCodeName](#getsheetbycodename) | Gets the worksheet by the code name. |
-| [sortNames](#sortnames) | Sorts the defined names.
+### add(int) {#add}
 
-If you create a large amount of named ranges in the Excel file, please call this method after  |
-| [insert](#insert) | Insert a worksheet. |
-| [add](#add) | Adds a worksheet to the collection. |
-| [swapSheet](#swapsheet) | Swaps the two sheets. |
-| [registerAddInFunction](#registeraddinfunction) | Adds addin function into the workbook |
-| [removeAt](#removeat) | Removes the element at a specified name. |
-| [clear](#clear) | Clear all worksheets.
+Adds a worksheet to the collection.
 
-A workbook must contains a worksheet. |
-| [addCopy](#addcopy) | Adds a worksheet to the collection and copies data from an existed worksheet. |
-| [getRangeByName](#getrangebyname) | Gets Range object by pre-defined name. |
-| [getNamedRanges](#getnamedranges) | Gets all pre-defined named ranges in the spreadsheet. |
-| [getNamedRangesAndTables](#getnamedrangesandtables) | Gets all pre-defined named ranges in the spreadsheet. |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+```python
+def add(self, type : int) -> int
+```
 
-### WorksheetCollection.WebExtensionTaskPanes property {#webextensiontaskpanes}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | SheetType. Worksheet type. |
 
-Gets the list of task panes.
+**Returns:** Worksheet object index.
 
-**Type:** WebExtensionTaskPaneCollection
+### add() {#add_1}
 
-### WorksheetCollection.WebExtensions property {#webextensions}
+Adds a worksheet to the collection.
 
-Gets the list of task panes.
+```python
+def add(self) -> int
+```
 
-**Type:** WebExtensionCollection
+**Returns:** int
 
-### WorksheetCollection.ThreadedCommentAuthors property {#threadedcommentauthors}
+### add(str) {#add_2}
 
-Gets the list of threaded comment authors.
+Adds a worksheet to the collection.
 
-**Type:** ThreadedCommentAuthorCollection
+```python
+def add(self, sheetName : str) -> Worksheet
+```
 
-### WorksheetCollection.IsRefreshAllConnections property {#isrefreshallconnections}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sheetName | str | Worksheet name |
 
-Indicates whether refresh all connections on opening file in MS Excel.
+**Returns:** Worksheet object.
 
-**Type:** boolean
+### addCopy(str) {#addcopy}
 
-### WorksheetCollection.Names property {#names}
+Adds a worksheet to the collection and copies data from an existed worksheet.
 
-Gets the collection of all the Name objects in the spreadsheet.
+```python
+def addCopy(self, sheetName : str) -> int
+```
 
-**Type:** NameCollection
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sheetName | str | Name of source worksheet. |
 
-### WorksheetCollection.ActiveSheetName property {#activesheetname}
+**Returns:** Worksheet object index.
 
-Represents the name of active worksheet when the spreadsheet is opened.
+### addCopy(int) {#addcopy_1}
 
-**Type:** String
+Adds a worksheet to the collection and copies data from an existed worksheet.
 
-### WorksheetCollection.ActiveSheetIndex property {#activesheetindex}
+```python
+def addCopy(self, sheetIndex : int) -> int
+```
 
-Represents the index of active worksheet when the spreadsheet is opened. Sheet index is zero based.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sheetIndex | int | Index of source worksheet. |
 
-**Type:** int
+**Returns:** Worksheet object index.
 
-### WorksheetCollection.Dxfs property {#dxfs}
+### addCopy(list[Worksheet], list[str]) {#addcopy_2}
 
-Gets the master differential formatting records.
+Copy a group of worksheets.
 
-**Type:** DxfCollection
+```python
+def addCopy(self, source : list[Worksheet], destSheetNames : list[str]) -> None
+```
 
-### WorksheetCollection.XmlMaps property {#xmlmaps}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | list[Worksheet] | The source worksheets. |
+| destSheetNames | list[str] | The names of the copied sheets. |
 
-Gets and sets the XML maps in the workbook.
+**Returns:** None
 
-**Type:** XmlMapCollection
+### clear() {#clear}
 
-### WorksheetCollection.BuiltInDocumentProperties property {#builtindocumentproperties}
+Clear all worksheets.
 
-Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. A new property cannot be added to built-in document properties list. You can only get a built-in property and change its value. The following is the built-in properties name list: Title Subject Author Keywords Comments Template Last Author Revision Number Application Name Last Print Date Creation Date Last Save Time Total Editing Time Number of Pages Number of Words Number of Characters Security Category Format Manager Company Number of Bytes Number of Lines Number of Paragraphs Number of Slides Number of Notes Number of Hidden Slides Number of Multimedia Clips
+```python
+def clear(self) -> None
+```
 
-**Type:** BuiltInDocumentPropertyCollection
+**Returns:** None
 
-### WorksheetCollection.CustomDocumentProperties property {#customdocumentproperties}
+### clearPivottables() {#clearpivottables}
 
-Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet.
+Clears pivot tables from the spreadsheet.
 
-**Type:** CustomDocumentPropertyCollection
+```python
+def clearPivottables(self) -> None
+```
 
-### WorksheetCollection.OleSize property {#olesize}
+**Returns:** None
 
-Gets and Sets displayed size when Workbook file is used as an Ole object. Null means no ole size setting.
+### createRange(str, int) {#createrange}
 
-**Type:** Object
+Creates a Range object from an address of the range.
 
-### WorksheetCollection.ExternalLinks property {#externallinks}
+```python
+def createRange(self, address : str, sheetIndex : int) -> Range
+```
 
-Represents external links in a workbook.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| address | str | The address of the range. |
+| sheetIndex | int | The sheet index. |
 
-**Type:** ExternalLinkCollection
+**Returns:** A Range object
 
-### WorksheetCollection.PivotCaches property {#pivotcaches}
+### createUnionRange(str, int) {#createunionrange}
 
-**Type:** PivotCacheCollection
+Creates a Range object from an address of the range.
 
-### WorksheetCollection.TableStyles property {#tablestyles}
+```python
+def createUnionRange(self, address : str, sheetIndex : int) -> UnionRange
+```
 
-Gets TableStyles object.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| address | str | The address of the range. |
+| sheetIndex | int | The sheet index. |
 
-**Type:** TableStyleCollection
+**Returns:** A Range object
 
-### WorksheetCollection.RevisionLogs property {#revisionlogs}
-
-Represents revision logs.
-
-**Type:** RevisionLogCollection
-
-### WorksheetCollection.SensitivityLabels property {#sensitivitylabels}
-
-**Type:** SensitivityLabelCollection
-
-### WorksheetCollection.Count property {#count}
-
-**Type:** int
-
-### WorksheetCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the Worksheet element at the specified index.
 
-**Type:** Worksheet
+```python
+def get(self, index : int) -> Worksheet
+```
 
-### WorksheetCollection.Item (java.lang.String) property {#itemjavalangstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
 
 Gets the Worksheet element with the specified name.
 
-**Type:** Worksheet
+```python
+def get(self, sheetName : str) -> Worksheet
+```
 
-### setOleSize(startRow, endRow, startColumn, endColumn) {#setolesize}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sheetName | str | Worksheet name |
+
+**Returns:** The element with the specified name.
+
+### getActiveSheetIndex() {#getactivesheetindex}
+
+Represents the index of active worksheet when the spreadsheet is opened.
+
+```python
+def getActiveSheetIndex(self) -> int
+```
+
+**Returns:** int
+
+### getActiveSheetName() {#getactivesheetname}
+
+Represents the name of active worksheet when the spreadsheet is opened.
+
+```python
+def getActiveSheetName(self) -> str
+```
+
+**Returns:** str
+
+### getBuiltInDocumentProperties() {#getbuiltindocumentproperties}
+
+Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet.
+
+```python
+def getBuiltInDocumentProperties(self) -> BuiltInDocumentPropertyCollection
+```
+
+**Returns:** [BuiltInDocumentPropertyCollection](../../../asposecells.api/builtindocumentpropertycollection/)
+
+### getCustomDocumentProperties() {#getcustomdocumentproperties}
+
+Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet.
+
+```python
+def getCustomDocumentProperties(self) -> CustomDocumentPropertyCollection
+```
+
+**Returns:** [CustomDocumentPropertyCollection](../../../asposecells.api/customdocumentpropertycollection/)
+
+### getDxfs() {#getdxfs}
+
+Gets the master differential formatting records.
+
+```python
+def getDxfs(self) -> DxfCollection
+```
+
+**Returns:** [DxfCollection](../../../asposecells.api/dxfcollection/)
+
+### getExternalLinks() {#getexternallinks}
+
+Represents external links in a workbook.
+
+```python
+def getExternalLinks(self) -> ExternalLinkCollection
+```
+
+**Returns:** [ExternalLinkCollection](../../../asposecells.api/externallinkcollection/)
+
+### getNamedRanges() {#getnamedranges}
+
+Gets all pre-defined named ranges in the spreadsheet.
+
+```python
+def getNamedRanges(self) -> list[Range]
+```
+
+**Returns:** list[Range]
+
+### getNamedRangesAndTables() {#getnamedrangesandtables}
+
+Gets all pre-defined named ranges in the spreadsheet.
+
+```python
+def getNamedRangesAndTables(self) -> list[Range]
+```
+
+**Returns:** list[Range]
+
+### getNames() {#getnames}
+
+Gets the collection of all the Name objects in the spreadsheet.
+
+```python
+def getNames(self) -> NameCollection
+```
+
+**Returns:** [NameCollection](../../../asposecells.api/namecollection/)
+
+### getOleSize() {#getolesize}
+
+Gets displayed size when Workbook file is used as an Ole object.
+
+```python
+def getOleSize(self) -> Any
+```
+
+**Returns:** Any
+
+### getPivotCaches() {#getpivotcaches}
+
+Gets all PivotCache.
+
+```python
+def getPivotCaches(self) -> PivotCacheCollection
+```
+
+**Returns:** [PivotCacheCollection](../../../asposecells.api/pivotcachecollection/)
+
+### getRangeByName(str) {#getrangebyname}
+
+Gets Range object by pre-defined name.
+
+```python
+def getRangeByName(self, rangeName : str) -> Range
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rangeName | str | Name of range. |
+
+**Returns:** Range object.Returns null if the named range does not exist.
+
+### getRangeByName(str, int, bool) {#getrangebyname_1}
+
+Gets Range by pre-defined name or table's name
+
+```python
+def getRangeByName(self, rangeName : str, currentSheetIndex : int, includeTable : bool) -> Range
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rangeName | str | Name of range or table's name. |
+| currentSheetIndex | int | The sheet index. -1 represents global . |
+| includeTable | bool | Indicates whether checking all tables. |
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getRevisionLogs() {#getrevisionlogs}
+
+Represents revision logs.
+
+```python
+def getRevisionLogs(self) -> RevisionLogCollection
+```
+
+**Returns:** [RevisionLogCollection](../../../asposecells.api/revisionlogcollection/)
+
+### getSensitivityLabels() {#getsensitivitylabels}
+
+Represents all sensitivity labels.
+
+```python
+def getSensitivityLabels(self) -> SensitivityLabelCollection
+```
+
+**Returns:** [SensitivityLabelCollection](../../../asposecells.api/sensitivitylabelcollection/)
+
+### getSheetByCodeName(str) {#getsheetbycodename}
+
+Gets the worksheet by the code name.
+
+```python
+def getSheetByCodeName(self, codeName : str) -> Worksheet
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| codeName | str | Worksheet code name. |
+
+**Returns:** The element with the specified code name.
+
+### getTableStyles() {#gettablestyles}
+
+Gets WorksheetCollection.getTableStyles() object.
+
+```python
+def getTableStyles(self) -> TableStyleCollection
+```
+
+**Returns:** [TableStyleCollection](../../../asposecells.api/tablestylecollection/)
+
+### getThreadedCommentAuthors() {#getthreadedcommentauthors}
+
+Gets the list of threaded comment authors.
+
+```python
+def getThreadedCommentAuthors(self) -> ThreadedCommentAuthorCollection
+```
+
+**Returns:** [ThreadedCommentAuthorCollection](../../../asposecells.api/threadedcommentauthorcollection/)
+
+### getWebExtensionTaskPanes() {#getwebextensiontaskpanes}
+
+Gets the list of task panes.
+
+```python
+def getWebExtensionTaskPanes(self) -> WebExtensionTaskPaneCollection
+```
+
+**Returns:** [WebExtensionTaskPaneCollection](../../../asposecells.api/webextensiontaskpanecollection/)
+
+### getWebExtensions() {#getwebextensions}
+
+Gets the list of task panes.
+
+```python
+def getWebExtensions(self) -> WebExtensionCollection
+```
+
+**Returns:** [WebExtensionCollection](../../../asposecells.api/webextensioncollection/)
+
+### getXmlMaps() {#getxmlmaps}
+
+Gets the XML maps in the workbook.
+
+```python
+def getXmlMaps(self) -> XmlMapCollection
+```
+
+**Returns:** [XmlMapCollection](../../../asposecells.api/xmlmapcollection/)
+
+### insert(int, int) {#insert}
+
+Insert a worksheet.
+
+```python
+def insert(self, index : int, sheetType : int) -> Worksheet
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The sheet index |
+| sheetType | int | SheetType. The sheet type. |
+
+**Returns:** Returns an inserted worksheet.
+
+### insert(int, int, str) {#insert_1}
+
+Insert a worksheet.
+
+```python
+def insert(self, index : int, sheetType : int, sheetName : str) -> Worksheet
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The sheet index |
+| sheetType | int | SheetType. The sheet type. |
+| sheetName | str | The sheet name. |
+
+**Returns:** Returns an inserted worksheet.
+
+### isRefreshAllConnections() {#isrefreshallconnections}
+
+Indicates whether refresh all connections on opening file in MS Excel.
+
+```python
+def isRefreshAllConnections(self) -> bool
+```
+
+**Returns:** bool
+
+### refreshAll() {#refreshall}
+
+:deprecated: Use Workbook.RefreshAll() method instead.
+
+```python
+def refreshAll(self) -> None
+```
+
+**Returns:** None
+
+### refreshPivotTables() {#refreshpivottables}
+
+Refreshes all the PivotTables in the Excel file.
+
+```python
+def refreshPivotTables(self) -> None
+```
+
+**Returns:** None
+
+### refreshPivotTables(PivotTableRefreshOption) {#refreshpivottables_1}
+
+Refreshes all the PivotTables in the Excel file.
+
+```python
+def refreshPivotTables(self, option : PivotTableRefreshOption) -> bool
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| option | PivotTableRefreshOption | for refreshing data source of the pivot tables. |
+
+**Returns:** bool
+
+### registerAddInFunction(str, str, bool) {#registeraddinfunction}
+
+Adds addin function into the workbook
+
+```python
+def registerAddInFunction(self, addInFile : str, functionName : str, lib : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| addInFile | str | the file contains the addin functions |
+| functionName | str | the addin function name |
+| lib | bool | whether the given addin file is in the directory or sub-directory of Workbook Add-In library. |
+
+**Returns:** ID of the data which contains given addin function
+
+### registerAddInFunction(int, str) {#registeraddinfunction_1}
+
+Adds addin function into the workbook
+
+```python
+def registerAddInFunction(self, id : int, functionName : str) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| id | int | ID of the data which contains addin functions, |
+| functionName | str | the addin function name |
+
+**Returns:** URL of the addin file which contains addin functions
+
+### removeAt(str) {#removeat}
+
+Removes the element at a specified name.
+
+```python
+def removeAt(self, name : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the element to remove. |
+
+**Returns:** None
+
+### removeAt(int) {#removeat_1}
+
+Removes the element at a specified index.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index value of the element to remove. |
+
+**Returns:** None
+
+### setActiveSheetIndex(int) {#setactivesheetindex}
+
+Represents the index of active worksheet when the spreadsheet is opened.
+
+```python
+def setActiveSheetIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setActiveSheetName(str) {#setactivesheetname}
+
+Represents the name of active worksheet when the spreadsheet is opened.
+
+```python
+def setActiveSheetName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOleSize(Any) {#setolesize}
 
 Sets displayed size when Workbook file is used as an Ole object.
 
-This method is generally used to adjust display size in ppt file or doc file.
+```python
+def setOleSize(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### setOleSize(int, int, int, int) {#setolesize_1}
+
+Sets displayed size when Workbook file is used as an Ole object.
+
+```python
+def setOleSize(self, startRow : int, endRow : int, startColumn : int, endColumn : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -198,280 +653,64 @@ This method is generally used to adjust display size in ppt file or doc file.
 | startColumn | int | Start column index. |
 | endColumn | int | End column index. |
 
-### clearPivottables() {#clearpivottables}
+**Returns:** None
 
-Clears pivot tables from the spreadsheet.
+### setRefreshAllConnections(bool) {#setrefreshallconnections}
 
-### refreshAll() {#refreshall}
+Indicates whether refresh all connections on opening file in MS Excel.
 
-Refresh all pivot tables and charts with pivot source.
-
-### refreshPivotTables() (1 of 2) {#refreshpivottables}
-
-Refreshes all the PivotTables in the Excel file.
-
----
-
-### refreshPivotTables(option) (2 of 2) {#refreshpivottables-1}
-
-Refreshes all the PivotTables in the Excel file.
+```python
+def setRefreshAllConnections(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | PivotTableRefreshOption | The option for refreshing data source of the pivot tables. |
+| value | bool |  |
 
-### createRange(address, sheetIndex) {#createrange}
+**Returns:** None
 
-Creates a Range object from an address of the range.
+### setXmlMaps(XmlMapCollection) {#setxmlmaps}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| address | String | The address of the range. |
-| sheetIndex | int | The sheet index. |
+Sets the XML maps in the workbook.
 
-**Returns:** A Range object
-
-### createUnionRange(address, sheetIndex) {#createunionrange}
-
-Creates a Range object from an address of the range.
+```python
+def setXmlMaps(self, value : XmlMapCollection) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| address | String | The address of the range. |
-| sheetIndex | int | The sheet index. |
+| value | XmlMapCollection |  |
 
-**Returns:** A Range object
-
-### getSheetByCodeName(codeName) {#getsheetbycodename}
-
-Gets the worksheet by the code name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| codeName | String | Worksheet code name. |
-
-**Returns:** The element with the specified code name.
+**Returns:** None
 
 ### sortNames() {#sortnames}
 
 Sorts the defined names.
 
-If you create a large amount of named ranges in the Excel file, please call this method after all named ranges are created and before saving
-
-### insert(index, sheetType) (1 of 2) {#insert}
-
-Insert a worksheet.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The sheet index |
-| sheetType | int | A SheetType value. The sheet type. |
-
-**Returns:** Returns an inserted worksheet.
-
----
-
-### insert(index, sheetType, sheetName) (2 of 2) {#insert-1}
-
-Insert a worksheet.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The sheet index |
-| sheetType | int | A SheetType value. The sheet type. |
-| sheetName | String | The sheet name. |
-
-**Returns:** Returns an inserted worksheet.
-
-### add(type) (1 of 4) {#add}
-
-Adds a worksheet to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A SheetType value. Worksheet type. |
-
-**Returns:** Worksheet object index.
-
-**Example:**
-
 ```python
-workbook = Workbook()
-workbook.getWorksheets().add(SheetType.CHART)
-cells = workbook.getWorksheets().get(0).getCells()
-cells.get("c2").putValue(5000)
-cells.get("c3").putValue(3000)
-cells.get("c4").putValue(4000)
-cells.get("c5").putValue(5000)
-cells.get("c6").putValue(6000)
-charts = workbook.getWorksheets().get(1).getCharts()
-chartIndex = charts.add(ChartType.COLUMN, 10, 10, 20, 20)
-chart = charts.get(chartIndex)
-chart.getNSeries().add("Sheet1!C2:C6", True)
-workbook.save("Book1.xlsx")
+def sortNames(self) -> None
 ```
 
----
+**Returns:** None
 
-### add() (2 of 4) {#add-1}
-
-Adds a worksheet to the collection.
-
-**Returns:** Worksheet object index.
-
----
-
-### add(sheetName) (3 of 4) {#add-2}
-
-Adds a worksheet to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sheetName | String | Worksheet name |
-
-**Returns:** Worksheet object.
-
----
-
-### add(value) (4 of 4) {#add-3}
-
-Reserved for internal use.
-
-### swapSheet(sheetIndex1, sheetIndex2) {#swapsheet}
+### swapSheet(int, int) {#swapsheet}
 
 Swaps the two sheets.
+
+```python
+def swapSheet(self, sheetIndex1 : int, sheetIndex2 : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | sheetIndex1 | int | The first worksheet. |
 | sheetIndex2 | int | The second worksheet. |
 
-### registerAddInFunction(addInFile, functionName, lib) (1 of 2) {#registeraddinfunction}
+**Returns:** None
 
-Adds addin function into the workbook
+### See Also
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| addInFile | String | the file contains the addin functions |
-| functionName | String | the addin function name |
-| lib | boolean | whether the given addin file is in the directory or sub-directory of Workbook Add-In library. This flag takes effect and makes difference when given addInFile is of relative path: true denotes the path is relative to Add-In library and false denotes the path is relative to this Workbook. |
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Returns:** ID of the data which contains given addin function
-
----
-
-### registerAddInFunction(id, functionName) (2 of 2) {#registeraddinfunction-1}
-
-Adds addin function into the workbook
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| id | int | ID of the data which contains addin functions, can be got by the first call of registerAddInFunction(java.lang.String, java.lang.String, boolean) for the same addin file. |
-| functionName | String | the addin function name |
-
-**Returns:** URL of the addin file which contains addin functions
-
-### removeAt(name) (1 of 2) {#removeat}
-
-Removes the element at a specified name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The name of the element to remove. |
-
----
-
-### removeAt(index) (2 of 2) {#removeat-1}
-
-Removes the element at a specified index.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The index value of the element to remove. |
-
-### clear() {#clear}
-
-Clear all worksheets.
-
-A workbook must contains a worksheet.
-
-### addCopy(sheetName) (1 of 3) {#addcopy}
-
-Adds a worksheet to the collection and copies data from an existed worksheet.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sheetName | String | Name of source worksheet. |
-
-**Returns:** Worksheet object index.
-
----
-
-### addCopy(sheetIndex) (2 of 3) {#addcopy-1}
-
-Adds a worksheet to the collection and copies data from an existed worksheet.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sheetIndex | int | Index of source worksheet. |
-
-**Returns:** Worksheet object index.
-
----
-
-### addCopy(source, destSheetNames) (3 of 3) {#addcopy-2}
-
-Copy a group of worksheets.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| source | Worksheet[] | The source worksheets. |
-| destSheetNames | String[] | The names of the copied sheets. |
-
-### getRangeByName(rangeName) (1 of 2) {#getrangebyname}
-
-Gets Range object by pre-defined name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| rangeName | String | Name of range. |
-
-**Returns:** Range object. Returns null if the named range does not exist.
-
----
-
-### getRangeByName(rangeName, currentSheetIndex, includeTable) (2 of 2) {#getrangebyname-1}
-
-Gets Range by pre-defined name or table's name
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| rangeName | String | Name of range or table's name. |
-| currentSheetIndex | int | The sheet index. -1 represents global . |
-| includeTable | boolean | Indicates whether checking all tables. |
-
-### getNamedRanges() {#getnamedranges}
-
-Gets all pre-defined named ranges in the spreadsheet.
-
-**Returns:** An array of Range objects. If the defined Name's reference is external or has multiple ranges, no Range object will be returned for this Name. Returns null if the named range does not exist.
-
-### getNamedRangesAndTables() {#getnamedrangesandtables}
-
-Gets all pre-defined named ranges in the spreadsheet.
-
-**Returns:** An array of Range objects. Returns null if the named range does not exist.
-
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -2,98 +2,299 @@
 title: "JsonLayoutOptions Class"
 linktitle: "JsonLayoutOptions"
 articleTitle: "JsonLayoutOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of json layout type."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.JsonLayoutOptions class. Represents the options of json layout type."
 type: docs
-weight: 3180
-url: /python-java/asposecells.api/jsonlayoutoptions/
+weight: 3540
+url: "/python-java/asposecells.api/jsonlayoutoptions/"
+keywords: "JsonLayoutOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## JsonLayoutOptions class
 
 Represents the options of json layout type.
+
+```python
+class JsonLayoutOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [JsonLayoutOptions](#constructor) | Constructor of loading JSON layout options. |
+| [JsonLayoutOptions](#constructor)() | Initializes a new instance of the JsonLayoutOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ArrayAsTable](#arrayastable) | boolean | Processes Array as table. |
-| [IgnoreNull](#ignorenull) | boolean | Indicates whether ignoring null value. |
-| [IgnoreArrayTitle](#ignorearraytitle) | boolean | Indicates whether ignore title if array is a property of object. NOTE: This property is now obsolete. Instead, please us |
-| [IgnoreObjectTitle](#ignoreobjecttitle) | boolean | Indicates whether ignore title if object is a property of object. NOTE: This property is now obsolete. Instead, please u |
-| [IgnoreTitle](#ignoretitle) | boolean | Ingores titles of attributes |
-| [ConvertNumericOrDate](#convertnumericordate) | boolean | Indicates whether converting the string in json to numeric or date value. |
-| [NumberFormat](#numberformat) | String | Gets and sets the format of numeric value. |
-| [DateFormat](#dateformat) | String | Gets and sets the format of date value. |
-| [TitleStyle](#titlestyle) | Style | Gets and sets the style of the title. |
-| [KeptSchema](#keptschema) | boolean | Indicates whether keeping schema of this json. Sometimes we will save the file to JSON after loading JSON file. |
+| Name | Description |
+| --- | --- |
+| [getArrayAsTable](#getarrayastable)() | Processes Array as table. |
+| [getConvertNumericOrDate](#getconvertnumericordate)() | Indicates whether converting the string in json to numeric or date value. |
+| [getDateFormat](#getdateformat)() | Gets the format of date value. |
+| [getIgnoreArrayTitle](#getignorearraytitle)() | :deprecated: Use JsonLayoutOptions.IgnoreTitle property instead. |
+| [getIgnoreNull](#getignorenull)() | Indicates whether ignoring null value. |
+| [getIgnoreObjectTitle](#getignoreobjecttitle)() | :deprecated: Use JsonLayoutOptions.IgnoreTitle property instead. |
+| [getIgnoreTitle](#getignoretitle)() | Ingores titles of attributes |
+| [getKeptSchema](#getkeptschema)() | Indicates whether keeping schema of this json. |
+| [getNumberFormat](#getnumberformat)() | Gets the format of numeric value. |
+| [getTitleStyle](#gettitlestyle)() | Gets the style of the title. |
+| [setArrayAsTable](#setarrayastable)(bool) | Processes Array as table. |
+| [setConvertNumericOrDate](#setconvertnumericordate)(bool) | Indicates whether converting the string in json to numeric or date value. |
+| [setDateFormat](#setdateformat)(str) | Sets the format of date value. |
+| [setIgnoreArrayTitle](#setignorearraytitle)(bool) | :deprecated: Use JsonLayoutOptions.IgnoreTitle property instead. |
+| [setIgnoreNull](#setignorenull)(bool) | Indicates whether ignoring null value. |
+| [setIgnoreObjectTitle](#setignoreobjecttitle)(bool) | :deprecated: Use JsonLayoutOptions.IgnoreTitle property instead. |
+| [setIgnoreTitle](#setignoretitle)(bool) | Ingores titles of attributes |
+| [setKeptSchema](#setkeptschema)(bool) | Indicates whether keeping schema of this json. |
+| [setNumberFormat](#setnumberformat)(str) | Sets the format of numeric value. |
+| [setTitleStyle](#settitlestyle)(Style) | Sets the style of the title. |
 
 ### JsonLayoutOptions() {#constructor}
 
-Constructor of loading JSON layout options.
+Initializes a new instance of the JsonLayoutOptions class.
 
-### JsonLayoutOptions.ArrayAsTable property {#arrayastable}
+### getArrayAsTable() {#getarrayastable}
 
 Processes Array as table.
 
-**Type:** boolean
+```python
+def getArrayAsTable(self) -> bool
+```
 
-### JsonLayoutOptions.IgnoreNull property {#ignorenull}
+**Returns:** bool
 
-Indicates whether ignoring null value.
-
-**Type:** boolean
-
-### JsonLayoutOptions.IgnoreArrayTitle property {#ignorearraytitle}
-
-Indicates whether ignore title if array is a property of object. NOTE: This property is now obsolete. Instead, please use JsonLayoutOptions.IgnoreTitle property instead. This property will be removed 6 months later since February 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### JsonLayoutOptions.IgnoreObjectTitle property {#ignoreobjecttitle}
-
-Indicates whether ignore title if object is a property of object. NOTE: This property is now obsolete. Instead, please use JsonLayoutOptions.IgnoreTitle property instead. This property will be removed 6 months later since February 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### JsonLayoutOptions.IgnoreTitle property {#ignoretitle}
-
-Ingores titles of attributes
-
-**Type:** boolean
-
-### JsonLayoutOptions.ConvertNumericOrDate property {#convertnumericordate}
+### getConvertNumericOrDate() {#getconvertnumericordate}
 
 Indicates whether converting the string in json to numeric or date value.
 
-**Type:** boolean
+```python
+def getConvertNumericOrDate(self) -> bool
+```
 
-### JsonLayoutOptions.NumberFormat property {#numberformat}
+**Returns:** bool
 
-Gets and sets the format of numeric value.
+### getDateFormat() {#getdateformat}
 
-**Type:** String
+Gets the format of date value.
 
-### JsonLayoutOptions.DateFormat property {#dateformat}
+```python
+def getDateFormat(self) -> str
+```
 
-Gets and sets the format of date value.
+**Returns:** str
 
-**Type:** String
+### getIgnoreArrayTitle() {#getignorearraytitle}
 
-### JsonLayoutOptions.TitleStyle property {#titlestyle}
+:deprecated: Use JsonLayoutOptions.IgnoreTitle property instead.
 
-Gets and sets the style of the title.
+```python
+def getIgnoreArrayTitle(self) -> bool
+```
 
-**Type:** Style
+**Returns:** bool
 
-### JsonLayoutOptions.KeptSchema property {#keptschema}
+### getIgnoreNull() {#getignorenull}
 
-Indicates whether keeping schema of this json. Sometimes we will save the file to JSON after loading JSON file.
+Indicates whether ignoring null value.
 
-**Type:** boolean
+```python
+def getIgnoreNull(self) -> bool
+```
+
+**Returns:** bool
+
+### getIgnoreObjectTitle() {#getignoreobjecttitle}
+
+:deprecated: Use JsonLayoutOptions.IgnoreTitle property instead.
+
+```python
+def getIgnoreObjectTitle(self) -> bool
+```
+
+**Returns:** bool
+
+### getIgnoreTitle() {#getignoretitle}
+
+Ingores titles of attributes
+
+```python
+def getIgnoreTitle(self) -> bool
+```
+
+**Returns:** bool
+
+### getKeptSchema() {#getkeptschema}
+
+Indicates whether keeping schema of this json.
+
+```python
+def getKeptSchema(self) -> bool
+```
+
+**Returns:** bool
+
+### getNumberFormat() {#getnumberformat}
+
+Gets the format of numeric value.
+
+```python
+def getNumberFormat(self) -> str
+```
+
+**Returns:** str
+
+### getTitleStyle() {#gettitlestyle}
+
+Gets the style of the title.
+
+```python
+def getTitleStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### setArrayAsTable(bool) {#setarrayastable}
+
+Processes Array as table.
+
+```python
+def setArrayAsTable(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setConvertNumericOrDate(bool) {#setconvertnumericordate}
+
+Indicates whether converting the string in json to numeric or date value.
+
+```python
+def setConvertNumericOrDate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDateFormat(str) {#setdateformat}
+
+Sets the format of date value.
+
+```python
+def setDateFormat(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setIgnoreArrayTitle(bool) {#setignorearraytitle}
+
+:deprecated: Use JsonLayoutOptions.IgnoreTitle property instead.
+
+```python
+def setIgnoreArrayTitle(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIgnoreNull(bool) {#setignorenull}
+
+Indicates whether ignoring null value.
+
+```python
+def setIgnoreNull(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIgnoreObjectTitle(bool) {#setignoreobjecttitle}
+
+:deprecated: Use JsonLayoutOptions.IgnoreTitle property instead.
+
+```python
+def setIgnoreObjectTitle(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIgnoreTitle(bool) {#setignoretitle}
+
+Ingores titles of attributes
+
+```python
+def setIgnoreTitle(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setKeptSchema(bool) {#setkeptschema}
+
+Indicates whether keeping schema of this json.
+
+```python
+def setKeptSchema(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setNumberFormat(str) {#setnumberformat}
+
+Sets the format of numeric value.
+
+```python
+def setNumberFormat(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTitleStyle(Style) {#settitlestyle}
+
+Sets the style of the title.
+
+```python
+def setTitleStyle(self, value : Style) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Style |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

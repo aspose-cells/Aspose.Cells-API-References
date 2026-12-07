@@ -2,67 +2,100 @@
 title: "PivotDateTimeRangeGroupSettings Class"
 linktitle: "PivotDateTimeRangeGroupSettings"
 articleTitle: "PivotDateTimeRangeGroupSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the field grouped by date time range."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotDateTimeRangeGroupSettings class. Represents the field grouped by date time range."
 type: docs
-weight: 4540
-url: /python-java/asposecells.api/pivotdatetimerangegroupsettings/
+weight: 5040
+url: "/python-java/asposecells.api/pivotdatetimerangegroupsettings/"
+keywords: "PivotDateTimeRangeGroupSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotDateTimeRangeGroupSettings class
 
 Represents the field grouped by date time range.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the data time group type. The value of the property is PivotFieldGroupType integer constant. |
-| [Start](#start) | DateTime | Gets the start date time of the group. |
-| [End](#end) | DateTime | Gets the end date time of the group. |
-| [Interval](#interval) | float | Gets the internal of the group. |
-| [GroupByTypes](#groupbytypes) | int[] | Gets the types of grouping by date time. |
+```python
+class PivotDateTimeRangeGroupSettings : PivotFieldGroupSettings
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [isGroupedBy](#isgroupedby) | Check whether the field is grouped by the type. |
+| [getEnd](#getend)() | Gets the end date time of the group. |
+| [getGroupByTypes](#getgroupbytypes)() | Gets the types of grouping by date time. See PivotGroupByType |
+| [getInterval](#getinterval)() | Gets the internal of the group. |
+| [getStart](#getstart)() | Gets the start date time of the group. |
+| [getType](#gettype)() | Gets the data time group type. See PivotFieldGroupType |
+| [isGroupedBy](#isgroupedby)(int) | Check whether the field is grouped by the type. |
 
-### PivotDateTimeRangeGroupSettings.Type property {#type}
-
-Gets the data time group type. The value of the property is PivotFieldGroupType integer constant.
-
-**Type:** int
-
-### PivotDateTimeRangeGroupSettings.Start property {#start}
-
-Gets the start date time of the group.
-
-**Type:** DateTime
-
-### PivotDateTimeRangeGroupSettings.End property {#end}
+### getEnd() {#getend}
 
 Gets the end date time of the group.
 
-**Type:** DateTime
+```python
+def getEnd(self) -> DateTime
+```
 
-### PivotDateTimeRangeGroupSettings.Interval property {#interval}
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getGroupByTypes() {#getgroupbytypes}
+
+Gets the types of grouping by date time. See PivotGroupByType
+
+```python
+def getGroupByTypes(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getInterval() {#getinterval}
 
 Gets the internal of the group.
 
-**Type:** float
+```python
+def getInterval(self) -> float
+```
 
-### PivotDateTimeRangeGroupSettings.GroupByTypes property {#groupbytypes}
+**Returns:** float
 
-Gets the types of grouping by date time.
+### getStart() {#getstart}
 
-**Type:** int[]
+Gets the start date time of the group.
 
-### isGroupedBy(type) {#isgroupedby}
+```python
+def getStart(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getType() {#gettype}
+
+Gets the data time group type. See PivotFieldGroupType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isGroupedBy(int) {#isgroupedby}
 
 Check whether the field is grouped by the type.
 
+```python
+def isGroupedBy(self, type : int) -> bool
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A PivotGroupByType value. The group type |
+| type | int | PivotGroupByType. The group type |
+
+**Returns:** bool
+
+### See Also
+
+* class [PivotFieldGroupSettings](../pivotfieldgroupsettings/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

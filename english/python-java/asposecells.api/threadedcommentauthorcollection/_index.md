@@ -2,71 +2,111 @@
 title: "ThreadedCommentAuthorCollection Class"
 linktitle: "ThreadedCommentAuthorCollection"
 articleTitle: "ThreadedCommentAuthorCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all persons who ."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ThreadedCommentAuthorCollection class. Represents all persons."
 type: docs
-weight: 6900
-url: /python-java/asposecells.api/threadedcommentauthorcollection/
+weight: 7540
+url: "/python-java/asposecells.api/threadedcommentauthorcollection/"
+keywords: "ThreadedCommentAuthorCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ThreadedCommentAuthorCollection class
 
-Represents all persons who .
+Represents all persons.
+
+```python
+class ThreadedCommentAuthorCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ThreadedCommentAuthorCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [CurrentPerson](#currentperson) | ThreadedCommentAuthor | Gets and sets the current user. |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ThreadedCommentAuthor | Gets the person who create threaded comments. |
-| [Item (java.lang.String)](#itemjavalangstring) | ThreadedCommentAuthor | Gets the person who create threaded comments. |
+| [ThreadedCommentAuthorCollection](#constructor)() | Initializes a new instance of the ThreadedCommentAuthorCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [indexOf](#indexof) | Gets the index of ThreadedCommentAuthor object |
-| [add](#add) | Adds one thread comment person. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
+| [add](#add)(str, str, str) | Adds one thread comment person. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the person who create threaded comments. |
+| [get](#get_1)(str) | Gets the person who create threaded comments. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getCurrentPerson](#getcurrentperson)() | Gets the current user. |
+| [indexOf](#indexof)(ThreadedCommentAuthor) | Gets the index of ThreadedCommentAuthor object |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setCurrentPerson](#setcurrentperson)(ThreadedCommentAuthor) | Sets the current user. |
 
 ### ThreadedCommentAuthorCollection() {#constructor}
 
-### ThreadedCommentAuthorCollection.CurrentPerson property {#currentperson}
+Initializes a new instance of the ThreadedCommentAuthorCollection class.
 
-Gets and sets the current user.
+### add(str, str, str) {#add}
 
-**Type:** ThreadedCommentAuthor
+Adds one thread comment person.
 
-### ThreadedCommentAuthorCollection.Count property {#count}
+```python
+def add(self, name : str, userId : str, providerId : str) -> int
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the person. |
+| userId | str |  |
+| providerId | str | The id of the provider |
 
-### ThreadedCommentAuthorCollection.Item (int) property {#itemint}
+**Returns:** int
+
+### get(int) {#get}
 
 Gets the person who create threaded comments.
 
-**Type:** ThreadedCommentAuthor
+```python
+def get(self, index : int) -> ThreadedCommentAuthor
+```
 
-### ThreadedCommentAuthorCollection.Item (java.lang.String) property {#itemjavalangstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index |
+
+**Returns:** [ThreadedCommentAuthor](../../../asposecells.api/threadedcommentauthor/)
+
+### get(str) {#get_1}
 
 Gets the person who create threaded comments.
 
-**Type:** ThreadedCommentAuthor
+```python
+def get(self, name : str) -> ThreadedCommentAuthor
+```
 
-### indexOf(author) (1 of 2) {#indexof}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the author. |
+
+**Returns:** [ThreadedCommentAuthor](../../../asposecells.api/threadedcommentauthor/)
+
+### getCurrentPerson() {#getcurrentperson}
+
+Gets the current user.
+
+```python
+def getCurrentPerson(self) -> ThreadedCommentAuthor
+```
+
+**Returns:** [ThreadedCommentAuthor](../../../asposecells.api/threadedcommentauthor/)
+
+### indexOf(ThreadedCommentAuthor) {#indexof}
 
 Gets the index of ThreadedCommentAuthor object
+
+```python
+def indexOf(self, author : ThreadedCommentAuthor) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -74,38 +114,23 @@ Gets the index of ThreadedCommentAuthor object
 
 **Returns:** The index in the ThreadedCommentAuthor collection
 
----
+### setCurrentPerson(ThreadedCommentAuthor) {#setcurrentperson}
 
-### indexOf(value) (2 of 2) {#indexof-1}
+Sets the current user.
 
-Reserved for internal use.
-
-### add(name, userId, providerId) (1 of 2) {#add}
-
-Adds one thread comment person.
+```python
+def setCurrentPerson(self, value : ThreadedCommentAuthor) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the person. |
-| userId | String |  |
-| providerId | String | The id of the provider |
+| value | ThreadedCommentAuthor |  |
 
----
+**Returns:** None
 
-### add(value) (2 of 2) {#add-1}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### clear() {#clear}
-
-### removeAt(index) {#removeat}
-
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.

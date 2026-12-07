@@ -2,22 +2,32 @@
 title: "TableDataSourceType Enum"
 linktitle: "TableDataSourceType"
 articleTitle: "TableDataSourceType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TableDataSourceType enum. Represents the table's data source type."
 type: docs
-weight: 6510
-url: /python-java/asposecells.api/tabledatasourcetype/
+weight: 7150
+url: "/python-java/asposecells.api/tabledatasourcetype/"
+product_version: "26.11"
 ---
-
 ## TableDataSourceType enumeration
 
-Utility class containing constants. Represents the table's data source type.
+Represents the table's data source type.
 
-## Values
+```python
+enum TableDataSourceType
+```
 
-| Name | Description |
-| --- | --- |
-| WORKSHEET | Excel Worksheet Table |
-| SHARE_POINT | Read-write SharePoint linked List |
-| XML | XML mapper Table |
-| QUERY_TABLE | Query Table |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| WORKSHEET |  | Excel Worksheet Table |
+| SHARE_POINT |  | Read-write SharePoint linked List |
+| XML |  | XML mapper Table |
+| QUERY_TABLE |  | Query Table |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,23 +2,33 @@
 title: "ShiftType Enum"
 linktitle: "ShiftType"
 articleTitle: "ShiftType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShiftType enum. Represent the shift options when deleting a range of cells."
 type: docs
-weight: 6020
-url: /python-java/asposecells.api/shifttype/
+weight: 6610
+url: "/python-java/asposecells.api/shifttype/"
+product_version: "26.11"
 ---
-
 ## ShiftType enumeration
 
-Utility class containing constants. Represent the shift options when deleting a range of cells.
+Represent the shift options when deleting a range of cells.
 
-## Values
+```python
+enum ShiftType
+```
 
-| Name | Description |
-| --- | --- |
-| DOWN | Shift cells down. |
-| LEFT | Shift cells left. |
-| NONE | Do not shift cells. |
-| RIGHT | Shift cells right. |
-| UP | Shift cells up. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DOWN |  | Shift cells down. |
+| LEFT |  | Shift cells left. |
+| NONE |  | Do not shift cells. |
+| RIGHT |  | Shift cells right. |
+| UP |  | Shift cells up. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,58 +2,85 @@
 title: "SheetSet Class"
 linktitle: "SheetSet"
 articleTitle: "SheetSet"
-second_title: "Aspose.Cells for Python via Java"
-description: "Describes a set of sheets."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SheetSet class. Describes a set of sheets."
 type: docs
-weight: 6000
-url: /python-java/asposecells.api/sheetset/
+weight: 6590
+url: "/python-java/asposecells.api/sheetset/"
+keywords: "SheetSet, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SheetSet class
 
 Describes a set of sheets.
+
+```python
+class SheetSet
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SheetSet](#constructor) | Creates a sheet set based on exact sheet indexes. If a sheet is encountered that is not in the workbook, an exception wi |
-| [SheetSet](#constructor) |  |
+| [SheetSet](#constructor)(list[int]) | Initializes a new instance of the SheetSet class. |
+| [SheetSet](#constructor_1)(list[str]) | Initializes a new instance of the SheetSet class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Active](#active) | SheetSet | Gets a set with active sheet of the workbook. |
-| [Visible](#visible) | SheetSet | Gets a set with visible sheets of the workbook in their original order. |
-| [All](#all) | SheetSet | Gets a set with all sheets of the workbook in their original order. |
+| Name | Description |
+| --- | --- |
+| [getActive](#getactive)() | Gets a set with active sheet of the workbook. |
+| [getAll](#getall)() | Gets a set with all sheets of the workbook in their original order. |
+| [getVisible](#getvisible)() | Gets a set with visible sheets of the workbook in their original order. |
 
-### SheetSet(sheetIndexes) (1 of 2) {#constructor}
+### SheetSet(list[int]) {#constructor}
 
-Creates a sheet set based on exact sheet indexes. If a sheet is encountered that is not in the workbook, an exception will be thrown during rendering.
+Initializes a new instance of the SheetSet class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sheets |  | zero based sheet indexes. |
+| values | list[int] |  |
 
----
+### SheetSet(list[str]) {#constructor_1}
 
-### SheetSet(sheetNames) (2 of 2) {#constructor-1}
+Initializes a new instance of the SheetSet class.
 
-### SheetSet.Active property {#active}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| values | list[str] |  |
+
+### getActive() {#getactive}
 
 Gets a set with active sheet of the workbook.
 
-**Type:** SheetSet
+```python
+def getActive(self) -> SheetSet
+```
 
-### SheetSet.Visible property {#visible}
+**Returns:** [SheetSet](../../../asposecells.api/sheetset/)
 
-Gets a set with visible sheets of the workbook in their original order.
-
-**Type:** SheetSet
-
-### SheetSet.All property {#all}
+### getAll() {#getall}
 
 Gets a set with all sheets of the workbook in their original order.
 
-**Type:** SheetSet
+```python
+def getAll(self) -> SheetSet
+```
+
+**Returns:** [SheetSet](../../../asposecells.api/sheetset/)
+
+### getVisible() {#getvisible}
+
+Gets a set with visible sheets of the workbook in their original order.
+
+```python
+def getVisible(self) -> SheetSet
+```
+
+**Returns:** [SheetSet](../../../asposecells.api/sheetset/)
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

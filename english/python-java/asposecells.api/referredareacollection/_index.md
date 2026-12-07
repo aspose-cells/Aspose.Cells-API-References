@@ -2,62 +2,50 @@
 title: "ReferredAreaCollection Class"
 linktitle: "ReferredAreaCollection"
 articleTitle: "ReferredAreaCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all referred cells and areas."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ReferredAreaCollection class. Represents all referred cells and areas."
 type: docs
-weight: 5330
-url: /python-java/asposecells.api/referredareacollection/
+weight: 5880
+url: "/python-java/asposecells.api/referredareacollection/"
+keywords: "ReferredAreaCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ReferredAreaCollection class
 
 Represents all referred cells and areas.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ReferredArea |  |
+```python
+class ReferredAreaCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) |  |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ReferredAreaCollection.Count property {#count}
+### get(int) {#get}
 
-**Type:** int
+```python
+def get(self, index : int) -> ReferredArea
+```
 
-### ReferredAreaCollection.Item (int) property {#itemint}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-**Type:** ReferredArea
+**Returns:** [ReferredArea](../../../asposecells.api/referredarea/)
 
-### clear() {#clear}
+### See Also
 
-### removeAt(index) {#removeat}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -2,197 +2,160 @@
 title: "CustomDocumentPropertyCollection Class"
 linktitle: "CustomDocumentPropertyCollection"
 articleTitle: "CustomDocumentPropertyCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "A collection of custom document properties."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CustomDocumentPropertyCollection class. A collection of custom document properties."
 type: docs
-weight: 1380
-url: /python-java/asposecells.api/customdocumentpropertycollection/
+weight: 1460
+url: "/python-java/asposecells.api/customdocumentpropertycollection/"
+keywords: "CustomDocumentPropertyCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CustomDocumentPropertyCollection class
 
 A collection of custom document properties.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (java.lang.String)](#itemjavalangstring) | DocumentProperty | Returns a DocumentProperty object by the name of the property. Returns null if a property with the specified name is not |
-| [Item (int)](#itemint) | DocumentProperty | Returns a DocumentProperty object by index. |
+```python
+class CustomDocumentPropertyCollection : DocumentPropertyCollection
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Creates a new custom document property of the PropertyType.String data type. |
-| [addLinkToContent](#addlinktocontent) | Creates a new custom document property which links to content. |
-| [updateLinkedPropertyValue](#updatelinkedpropertyvalue) | Update custom document property value which links to content. |
-| [updateLinkedRange](#updatelinkedrange) | Update custom document property value to linked range. |
-| [contains](#contains) | Returns true if a property with the specified name exists in the collection. |
-| [indexOf](#indexof) | Gets the index of a property by name. |
-| [remove](#remove) | Removes a property with the specified name from the collection. |
-| [removeAt](#removeat) | Removes a property at the specified index. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
+| [add](#add)(str, str) | Creates a new custom document property of the PropertyType.String data type. |
+| [add](#add_1)(str, int) | Creates a new custom document property of the PropertyType.Number data type. |
+| [add](#add_2)(str, DateTime) | Creates a new custom document property of the PropertyType.DateTime data type. |
+| [add](#add_3)(str, bool) | Creates a new custom document property of the PropertyType.Boolean data type. |
+| [add](#add_4)(str, float) | Creates a new custom document property of the PropertyType.Float data type. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addLinkToContent](#addlinktocontent)(str, str) | Creates a new custom document property which links to content. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/documentpropertycollection/#contains)(str) | Returns true if a property with the specified name exists in the collection. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](../../asposecells.api/documentpropertycollection/#get)(str) | Returns a DocumentProperty object by the name of the property. |
+| [get](../../asposecells.api/documentpropertycollection/#get)(int) | Returns a DocumentProperty object by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/documentpropertycollection/#indexof)(str) | Gets the index of a property by name. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](../../asposecells.api/documentpropertycollection/#remove)(str) | Removes a property with the specified name from the collection. |
+| [removeAt](../../asposecells.api/documentpropertycollection/#removeat)(int) | Removes a property at the specified index. |
+| [updateLinkedPropertyValue](#updatelinkedpropertyvalue)() | Updates values of all custom properties that are linked to content(use cell value of linked range to update value of custom property). |
+| [updateLinkedRange](#updatelinkedrange)() | Updates all ranges that are linked to custom properties(use the value of custom document property to update cell value of linked range). |
 
-### CustomDocumentPropertyCollection.Count property {#count}
-
-**Type:** int
-
-### CustomDocumentPropertyCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Returns a DocumentProperty object by the name of the property. Returns null if a property with the specified name is not found.
-
-**Type:** DocumentProperty
-
-### CustomDocumentPropertyCollection.Item (int) property {#itemint}
-
-Returns a DocumentProperty object by index.
-
-**Type:** DocumentProperty
-
-### add(name, value) (1 of 6) {#add}
+### add(str, str) {#add}
 
 Creates a new custom document property of the PropertyType.String data type.
 
+```python
+def add(self, name : str, value : str) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
-| value | String | The value of the property. |
+| name | str | The name of the property. |
+| value | str | The value of the property. |
 
 **Returns:** The newly created property object.
 
----
-
-### add(name, value) (2 of 6) {#add-1}
+### add(str, int) {#add_1}
 
 Creates a new custom document property of the PropertyType.Number data type.
 
+```python
+def add(self, name : str, value : int) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
+| name | str | The name of the property. |
 | value | int | The value of the property. |
 
 **Returns:** The newly created property object.
 
----
-
-### add(name, value) (3 of 6) {#add-2}
+### add(str, DateTime) {#add_2}
 
 Creates a new custom document property of the PropertyType.DateTime data type.
 
+```python
+def add(self, name : str, value : DateTime) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
+| name | str | The name of the property. |
 | value | DateTime | The value of the property. |
 
 **Returns:** The newly created property object.
 
----
-
-### add(name, value) (4 of 6) {#add-3}
+### add(str, bool) {#add_3}
 
 Creates a new custom document property of the PropertyType.Boolean data type.
 
+```python
+def add(self, name : str, value : bool) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
-| value | boolean | The value of the property. |
+| name | str | The name of the property. |
+| value | bool | The value of the property. |
 
 **Returns:** The newly created property object.
 
----
-
-### add(name, value) (5 of 6) {#add-4}
+### add(str, float) {#add_4}
 
 Creates a new custom document property of the PropertyType.Float data type.
 
+```python
+def add(self, name : str, value : float) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
+| name | str | The name of the property. |
 | value | float | The value of the property. |
 
 **Returns:** The newly created property object.
 
----
-
-### add(value) (6 of 6) {#add-5}
-
-Reserved for internal use.
-
-### addLinkToContent(name, source) {#addlinktocontent}
+### addLinkToContent(str, str) {#addlinktocontent}
 
 Creates a new custom document property which links to content.
 
+```python
+def addLinkToContent(self, name : str, source : str) -> DocumentProperty
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
-| source | String | The source of the property |
+| name | str | The name of the property. |
+| source | str | The source of the property. It should be the name of named range. |
 
 **Returns:** The newly created property object.
 
 ### updateLinkedPropertyValue() {#updatelinkedpropertyvalue}
 
-Update custom document property value which links to content.
+Updates values of all custom properties that are linked to content(use cell value of linked range to update value of custom property).
+
+```python
+def updateLinkedPropertyValue(self) -> None
+```
+
+**Returns:** None
 
 ### updateLinkedRange() {#updatelinkedrange}
 
-Update custom document property value to linked range.
+Updates all ranges that are linked to custom properties(use the value of custom document property to update cell value of linked range).
 
-### contains(name) (1 of 2) {#contains}
+```python
+def updateLinkedRange(self) -> None
+```
 
-Returns true if a property with the specified name exists in the collection.
+**Returns:** None
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+### See Also
 
-**Returns:** True if the property exists in the collection; false otherwise.
+* class [DocumentPropertyCollection](../documentpropertycollection/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
----
-
-### contains(value) (2 of 2) {#contains-1}
-
-Reserved for internal use.
-
-### indexOf(name) (1 of 2) {#indexof}
-
-Gets the index of a property by name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
-
-**Returns:** The zero based index. Negative value if not found.
-
----
-
-### indexOf(value) (2 of 2) {#indexof-1}
-
-Reserved for internal use.
-
-### remove(name) {#remove}
-
-Removes a property with the specified name from the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
-
-### removeAt(index) {#removeat}
-
-Removes a property at the specified index.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The zero based index. |
-
-### clear() {#clear}
-
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.

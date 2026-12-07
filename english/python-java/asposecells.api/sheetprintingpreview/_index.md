@@ -2,40 +2,55 @@
 title: "SheetPrintingPreview Class"
 linktitle: "SheetPrintingPreview"
 articleTitle: "SheetPrintingPreview"
-second_title: "Aspose.Cells for Python via Java"
-description: "Worksheet printing preview."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SheetPrintingPreview class. Worksheet printing preview."
 type: docs
-weight: 5980
-url: /python-java/asposecells.api/sheetprintingpreview/
+weight: 6570
+url: "/python-java/asposecells.api/sheetprintingpreview/"
+keywords: "SheetPrintingPreview, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SheetPrintingPreview class
 
-Worksheet printing preview.
+[Worksheet](../worksheet/) printing preview.
+
+```python
+class SheetPrintingPreview
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SheetPrintingPreview](#constructor) | The construct of SheetPrintingPreview |
+| [SheetPrintingPreview](#constructor)(Worksheet, ImageOrPrintOptions) | Initializes a new instance of the SheetPrintingPreview class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [EvaluatedPageCount](#evaluatedpagecount) | int | Evaluate the total page count of this worksheet |
+| Name | Description |
+| --- | --- |
+| [getEvaluatedPageCount](#getevaluatedpagecount)() | Evaluate the total page count of this worksheet The following code shows the fastest way to get page count of a worksheet. |
 
-### SheetPrintingPreview(sheet, options) {#constructor}
+### SheetPrintingPreview(Worksheet, ImageOrPrintOptions) {#constructor}
 
-The construct of SheetPrintingPreview
+Initializes a new instance of the SheetPrintingPreview class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sheet | Worksheet | Indicate which spreadsheet to be printed. |
-| options | ImageOrPrintOptions | ImageOrPrintOptions contains some property of output |
+| worksheet | Worksheet |  |
+| imageOrPrintOptions | ImageOrPrintOptions |  |
 
-### SheetPrintingPreview.EvaluatedPageCount property {#evaluatedpagecount}
+### getEvaluatedPageCount() {#getevaluatedpagecount}
 
-Evaluate the total page count of this worksheet
+Evaluate the total page count of this worksheet The following code shows the fastest way to get page count of a worksheet.
 
-**Type:** int
+```python
+def getEvaluatedPageCount(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

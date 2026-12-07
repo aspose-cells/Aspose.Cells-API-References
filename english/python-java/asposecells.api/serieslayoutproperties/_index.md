@@ -2,103 +2,325 @@
 title: "SeriesLayoutProperties Class"
 linktitle: "SeriesLayoutProperties"
 articleTitle: "SeriesLayoutProperties"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the properties of series layout."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SeriesLayoutProperties class. Represents the properties of series layout."
 type: docs
-weight: 5750
-url: /python-java/asposecells.api/serieslayoutproperties/
+weight: 6340
+url: "/python-java/asposecells.api/serieslayoutproperties/"
+keywords: "SeriesLayoutProperties, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SeriesLayoutProperties class
 
 Represents the properties of series layout.
+
+```python
+class SeriesLayoutProperties
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SeriesLayoutProperties](#constructor) |  |
+| [SeriesLayoutProperties](#constructor)() | Initializes a new instance of the SeriesLayoutProperties class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ShowConnectorLines](#showconnectorlines) | boolean | Indicates whether showing connector lines between data points. |
-| [ShowMeanLine](#showmeanline) | boolean | Indicates whether showing the line connecting all mean points. |
-| [ShowOutlierPoints](#showoutlierpoints) | boolean | Indicates whether showing outlier data points. |
-| [ShowMeanMarker](#showmeanmarker) | boolean | Indicates whether showing markers denoting the mean. |
-| [ShowInnerPoints](#showinnerpoints) | boolean | Indicates whether showing non-outlier data points. |
-| [Subtotals](#subtotals) | int[] | Represents the index of a subtotal data point. |
-| [QuartileCalculation](#quartilecalculation) | int | Represents the statistical properties for the series. The value of the property is QuartileCalculationType integer const |
-| [MapLabelLayout](#maplabellayout) | int | Gets and sets the layout of map labels. The value of the property is MapChartLabelLayout integer constant. |
-| [IsIntervalLeftClosed](#isintervalleftclosed) | boolean | Indicates whether the interval is closed on the left side. |
-| [MapChartRegionType](#mapchartregiontype) | int | Gets and sets the region type of the map. The value of the property is MapChartRegionType integer constant. |
-| [MapChartProjectionType](#mapchartprojectiontype) | int | Gets and sets the projection type of the map. The value of the property is MapChartProjectionType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getMapChartProjectionType](#getmapchartprojectiontype)() | Gets the projection type of the map. See MapChartProjectionType |
+| [getMapChartRegionType](#getmapchartregiontype)() | Gets the region type of the map. See MapChartRegionType |
+| [getMapLabelLayout](#getmaplabellayout)() | Gets the layout of map labels. See MapChartLabelLayout |
+| [getQuartileCalculation](#getquartilecalculation)() | Represents the statistical properties for the series. See QuartileCalculationType |
+| [getShowConnectorLines](#getshowconnectorlines)() | Indicates whether connector lines are displayed between data points. |
+| [getShowInnerPoints](#getshowinnerpoints)() | Indicates whether to show non-outlier data points. |
+| [getShowMeanLine](#getshowmeanline)() | Indicates whether to show the line connecting all mean points. |
+| [getShowMeanMarker](#getshowmeanmarker)() | Indicates whether markers denoting the mean are shown. |
+| [getShowOutlierPoints](#getshowoutlierpoints)() | Indicates whether outlier data points are shown. |
+| [getSubtotals](#getsubtotals)() | Represents the index of a subtotal data point. |
+| [isIntervalLeftClosed](#isintervalleftclosed)() | Indicates whether the interval is closed on the left side. |
+| [setIntervalLeftClosed](#setintervalleftclosed)(bool) | Indicates whether the interval is closed on the left side. |
+| [setMapChartProjectionType](#setmapchartprojectiontype)(int) | Sets the projection type of the map. See MapChartProjectionType |
+| [setMapChartRegionType](#setmapchartregiontype)(int) | Sets the region type of the map. See MapChartRegionType |
+| [setMapLabelLayout](#setmaplabellayout)(int) | Sets the layout of map labels. See MapChartLabelLayout |
+| [setQuartileCalculation](#setquartilecalculation)(int) | Represents the statistical properties for the series. See QuartileCalculationType |
+| [setShowConnectorLines](#setshowconnectorlines)(bool) | Indicates whether connector lines are displayed between data points. |
+| [setShowInnerPoints](#setshowinnerpoints)(bool) | Indicates whether to show non-outlier data points. |
+| [setShowMeanLine](#setshowmeanline)(bool) | Indicates whether to show the line connecting all mean points. |
+| [setShowMeanMarker](#setshowmeanmarker)(bool) | Indicates whether markers denoting the mean are shown. |
+| [setShowOutlierPoints](#setshowoutlierpoints)(bool) | Indicates whether outlier data points are shown. |
+| [setSubtotals](#setsubtotals)(list[int]) | Represents the index of a subtotal data point. |
 
 ### SeriesLayoutProperties() {#constructor}
 
-### SeriesLayoutProperties.ShowConnectorLines property {#showconnectorlines}
+Initializes a new instance of the SeriesLayoutProperties class.
 
-Indicates whether showing connector lines between data points.
+### getMapChartProjectionType() {#getmapchartprojectiontype}
 
-**Type:** boolean
+Gets the projection type of the map. See MapChartProjectionType
 
-### SeriesLayoutProperties.ShowMeanLine property {#showmeanline}
+```python
+def getMapChartProjectionType(self) -> int
+```
 
-Indicates whether showing the line connecting all mean points.
+**Returns:** int
 
-**Type:** boolean
+### getMapChartRegionType() {#getmapchartregiontype}
 
-### SeriesLayoutProperties.ShowOutlierPoints property {#showoutlierpoints}
+Gets the region type of the map. See MapChartRegionType
 
-Indicates whether showing outlier data points.
+```python
+def getMapChartRegionType(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### SeriesLayoutProperties.ShowMeanMarker property {#showmeanmarker}
+### getMapLabelLayout() {#getmaplabellayout}
 
-Indicates whether showing markers denoting the mean.
+Gets the layout of map labels. See MapChartLabelLayout
 
-**Type:** boolean
+```python
+def getMapLabelLayout(self) -> int
+```
 
-### SeriesLayoutProperties.ShowInnerPoints property {#showinnerpoints}
+**Returns:** int
 
-Indicates whether showing non-outlier data points.
+### getQuartileCalculation() {#getquartilecalculation}
 
-**Type:** boolean
+Represents the statistical properties for the series. See QuartileCalculationType
 
-### SeriesLayoutProperties.Subtotals property {#subtotals}
+```python
+def getQuartileCalculation(self) -> int
+```
+
+**Returns:** int
+
+### getShowConnectorLines() {#getshowconnectorlines}
+
+Indicates whether connector lines are displayed between data points.
+
+```python
+def getShowConnectorLines(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowInnerPoints() {#getshowinnerpoints}
+
+Indicates whether to show non-outlier data points.
+
+```python
+def getShowInnerPoints(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowMeanLine() {#getshowmeanline}
+
+Indicates whether to show the line connecting all mean points.
+
+```python
+def getShowMeanLine(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowMeanMarker() {#getshowmeanmarker}
+
+Indicates whether markers denoting the mean are shown.
+
+```python
+def getShowMeanMarker(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowOutlierPoints() {#getshowoutlierpoints}
+
+Indicates whether outlier data points are shown.
+
+```python
+def getShowOutlierPoints(self) -> bool
+```
+
+**Returns:** bool
+
+### getSubtotals() {#getsubtotals}
 
 Represents the index of a subtotal data point.
 
-**Type:** int[]
+```python
+def getSubtotals(self) -> list[int]
+```
 
-### SeriesLayoutProperties.QuartileCalculation property {#quartilecalculation}
+**Returns:** list[int]
 
-Represents the statistical properties for the series. The value of the property is QuartileCalculationType integer constant.
-
-**Type:** int
-
-### SeriesLayoutProperties.MapLabelLayout property {#maplabellayout}
-
-Gets and sets the layout of map labels. The value of the property is MapChartLabelLayout integer constant.
-
-**Type:** int
-
-### SeriesLayoutProperties.IsIntervalLeftClosed property {#isintervalleftclosed}
+### isIntervalLeftClosed() {#isintervalleftclosed}
 
 Indicates whether the interval is closed on the left side.
 
-**Type:** boolean
+```python
+def isIntervalLeftClosed(self) -> bool
+```
 
-### SeriesLayoutProperties.MapChartRegionType property {#mapchartregiontype}
+**Returns:** bool
 
-Gets and sets the region type of the map. The value of the property is MapChartRegionType integer constant.
+### setIntervalLeftClosed(bool) {#setintervalleftclosed}
 
-**Type:** int
+Indicates whether the interval is closed on the left side.
 
-### SeriesLayoutProperties.MapChartProjectionType property {#mapchartprojectiontype}
+```python
+def setIntervalLeftClosed(self, value : bool) -> None
+```
 
-Gets and sets the projection type of the map. The value of the property is MapChartProjectionType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** int
+**Returns:** None
+
+### setMapChartProjectionType(int) {#setmapchartprojectiontype}
+
+Sets the projection type of the map. See MapChartProjectionType
+
+```python
+def setMapChartProjectionType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMapChartRegionType(int) {#setmapchartregiontype}
+
+Sets the region type of the map. See MapChartRegionType
+
+```python
+def setMapChartRegionType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMapLabelLayout(int) {#setmaplabellayout}
+
+Sets the layout of map labels. See MapChartLabelLayout
+
+```python
+def setMapLabelLayout(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setQuartileCalculation(int) {#setquartilecalculation}
+
+Represents the statistical properties for the series. See QuartileCalculationType
+
+```python
+def setQuartileCalculation(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setShowConnectorLines(bool) {#setshowconnectorlines}
+
+Indicates whether connector lines are displayed between data points.
+
+```python
+def setShowConnectorLines(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowInnerPoints(bool) {#setshowinnerpoints}
+
+Indicates whether to show non-outlier data points.
+
+```python
+def setShowInnerPoints(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowMeanLine(bool) {#setshowmeanline}
+
+Indicates whether to show the line connecting all mean points.
+
+```python
+def setShowMeanLine(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowMeanMarker(bool) {#setshowmeanmarker}
+
+Indicates whether markers denoting the mean are shown.
+
+```python
+def setShowMeanMarker(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowOutlierPoints(bool) {#setshowoutlierpoints}
+
+Indicates whether outlier data points are shown.
+
+```python
+def setShowOutlierPoints(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSubtotals(list[int]) {#setsubtotals}
+
+Represents the index of a subtotal data point.
+
+```python
+def setSubtotals(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

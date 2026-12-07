@@ -2,23 +2,33 @@
 title: "ControlSpecialEffectType Enum"
 linktitle: "ControlSpecialEffectType"
 articleTitle: "ControlSpecialEffectType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ControlSpecialEffectType enum. Represents the type of special effect."
 type: docs
-weight: 1300
-url: /python-java/asposecells.api/controlspecialeffecttype/
+weight: 1380
+url: "/python-java/asposecells.api/controlspecialeffecttype/"
+product_version: "26.11"
 ---
-
 ## ControlSpecialEffectType enumeration
 
-Utility class containing constants. Represents the type of special effect.
+Represents the type of special effect.
 
-## Values
+```python
+enum ControlSpecialEffectType
+```
 
-| Name | Description |
-| --- | --- |
-| FLAT | Flat |
-| RAISED | Raised |
-| SUNKEN | Sunken |
-| ETCHED | Etched |
-| BUMP | Bump |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| FLAT |  | Flat |
+| RAISED |  | Raised |
+| SUNKEN |  | Sunken |
+| ETCHED |  | Etched |
+| BUMP |  | Bump |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

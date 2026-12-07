@@ -2,68 +2,195 @@
 title: "TilePicOption Class"
 linktitle: "TilePicOption"
 articleTitle: "TilePicOption"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents tile picture as texture."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TilePicOption class. Represents tile picture as texture."
 type: docs
-weight: 6990
-url: /python-java/asposecells.api/tilepicoption/
+weight: 7640
+url: "/python-java/asposecells.api/tilepicoption/"
+keywords: "TilePicOption, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TilePicOption class
 
 Represents tile picture as texture.
+
+```python
+class TilePicOption
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TilePicOption](#constructor) |  |
+| [TilePicOption](#constructor)() | Initializes a new instance of the TilePicOption class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [OffsetX](#offsetx) | float | Gets or sets the X offset for tiling picture. |
-| [OffsetY](#offsety) | float | Gets or sets the Y offset for tiling picture. |
-| [ScaleX](#scalex) | float | Gets or sets the X scale for tiling picture. |
-| [ScaleY](#scaley) | float | Gets or sets the Y scale for tiling picture. |
-| [MirrorType](#mirrortype) | int | Gets or sets the mirror type for tiling. The value of the property is MirrorType integer constant. |
-| [AlignmentType](#alignmenttype) | int | Gets or sets the alignment for tiling. The value of the property is RectangleAlignmentType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getAlignmentType](#getalignmenttype)() | Gets the alignment for tiling. See RectangleAlignmentType |
+| [getMirrorType](#getmirrortype)() | Gets the mirror type for tiling. See MirrorType |
+| [getOffsetX](#getoffsetx)() | Gets the X offset for tiling picture. |
+| [getOffsetY](#getoffsety)() | Gets the Y offset for tiling picture. |
+| [getScaleX](#getscalex)() | Gets the X scale for tiling picture. |
+| [getScaleY](#getscaley)() | Gets the Y scale for tiling picture. |
+| [setAlignmentType](#setalignmenttype)(int) | Sets the alignment for tiling. See RectangleAlignmentType |
+| [setMirrorType](#setmirrortype)(int) | Sets the mirror type for tiling. See MirrorType |
+| [setOffsetX](#setoffsetx)(float) | Sets the X offset for tiling picture. |
+| [setOffsetY](#setoffsety)(float) | Sets the Y offset for tiling picture. |
+| [setScaleX](#setscalex)(float) | Sets the X scale for tiling picture. |
+| [setScaleY](#setscaley)(float) | Sets the Y scale for tiling picture. |
 
 ### TilePicOption() {#constructor}
 
-### TilePicOption.OffsetX property {#offsetx}
+Initializes a new instance of the TilePicOption class.
 
-Gets or sets the X offset for tiling picture.
+### getAlignmentType() {#getalignmenttype}
 
-**Type:** float
+Gets the alignment for tiling. See RectangleAlignmentType
 
-### TilePicOption.OffsetY property {#offsety}
+```python
+def getAlignmentType(self) -> int
+```
 
-Gets or sets the Y offset for tiling picture.
+**Returns:** int
 
-**Type:** float
+### getMirrorType() {#getmirrortype}
 
-### TilePicOption.ScaleX property {#scalex}
+Gets the mirror type for tiling. See MirrorType
 
-Gets or sets the X scale for tiling picture.
+```python
+def getMirrorType(self) -> int
+```
 
-**Type:** float
+**Returns:** int
 
-### TilePicOption.ScaleY property {#scaley}
+### getOffsetX() {#getoffsetx}
 
-Gets or sets the Y scale for tiling picture.
+Gets the X offset for tiling picture.
 
-**Type:** float
+```python
+def getOffsetX(self) -> float
+```
 
-### TilePicOption.MirrorType property {#mirrortype}
+**Returns:** float
 
-Gets or sets the mirror type for tiling. The value of the property is MirrorType integer constant.
+### getOffsetY() {#getoffsety}
 
-**Type:** int
+Gets the Y offset for tiling picture.
 
-### TilePicOption.AlignmentType property {#alignmenttype}
+```python
+def getOffsetY(self) -> float
+```
 
-Gets or sets the alignment for tiling. The value of the property is RectangleAlignmentType integer constant.
+**Returns:** float
 
-**Type:** int
+### getScaleX() {#getscalex}
+
+Gets the X scale for tiling picture.
+
+```python
+def getScaleX(self) -> float
+```
+
+**Returns:** float
+
+### getScaleY() {#getscaley}
+
+Gets the Y scale for tiling picture.
+
+```python
+def getScaleY(self) -> float
+```
+
+**Returns:** float
+
+### setAlignmentType(int) {#setalignmenttype}
+
+Sets the alignment for tiling. See RectangleAlignmentType
+
+```python
+def setAlignmentType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMirrorType(int) {#setmirrortype}
+
+Sets the mirror type for tiling. See MirrorType
+
+```python
+def setMirrorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOffsetX(float) {#setoffsetx}
+
+Sets the X offset for tiling picture.
+
+```python
+def setOffsetX(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setOffsetY(float) {#setoffsety}
+
+Sets the Y offset for tiling picture.
+
+```python
+def setOffsetY(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setScaleX(float) {#setscalex}
+
+Sets the X scale for tiling picture.
+
+```python
+def setScaleX(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setScaleY(float) {#setscaley}
+
+Sets the Y scale for tiling picture.
+
+```python
+def setScaleY(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

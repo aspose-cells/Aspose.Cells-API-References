@@ -2,20 +2,30 @@
 title: "SvgEmbeddedFontType Enum"
 linktitle: "SvgEmbeddedFontType"
 articleTitle: "SvgEmbeddedFontType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SvgEmbeddedFontType enum. Represents the embedded font type in Svg image."
 type: docs
-weight: 6460
-url: /python-java/asposecells.api/svgembeddedfonttype/
+weight: 7110
+url: "/python-java/asposecells.api/svgembeddedfonttype/"
+product_version: "26.11"
 ---
-
 ## SvgEmbeddedFontType enumeration
 
-Utility class containing constants.
+Represents the embedded font type in Svg image.
 
-## Values
+```python
+enum SvgEmbeddedFontType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE |  |
-| WOFF |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Not Embed font. |
+| WOFF |  | Embed WOFF font. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

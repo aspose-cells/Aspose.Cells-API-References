@@ -2,25 +2,40 @@
 title: "BulletValue Class"
 linktitle: "BulletValue"
 articleTitle: "BulletValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the value of the bullet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.BulletValue class. Represents the value of the bullet."
 type: docs
-weight: 450
-url: /python-java/asposecells.api/bulletvalue/
+weight: 510
+url: "/python-java/asposecells.api/bulletvalue/"
+keywords: "BulletValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## BulletValue class
 
 Represents the value of the bullet.
 
-## Properties
+```python
+class BulletValue
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the bullet's value. The value of the property is BulletType integer constant. |
+## Methods
 
-### BulletValue.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getType](#gettype)() | Gets the type of the bullet's value. See BulletType |
 
-Gets the type of the bullet's value. The value of the property is BulletType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the type of the bullet's value. See BulletType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,158 +2,230 @@
 title: "ActiveXControl Class"
 linktitle: "ActiveXControl"
 articleTitle: "ActiveXControl"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the ActiveX control."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ActiveXControl class. Represents the ActiveX control."
 type: docs
-weight: 90
-url: /python-java/asposecells.api/activexcontrol/
+weight: 140
+url: "/python-java/asposecells.api/activexcontrol/"
+keywords: "ActiveXControl, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ActiveXControl class
 
 Represents the ActiveX control.
 
-## Properties
+```python
+class ActiveXControl : ActiveXControlBase
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsEnabled](#isenabled) | boolean | Indicates whether the control can receive the focus and respond to user-generated events. |
-| [IsLocked](#islocked) | boolean | Indicates whether data in the control is locked for editing. |
-| [IsTransparent](#istransparent) | boolean | Indicates whether the control is transparent. |
-| [IsAutoSize](#isautosize) | boolean | Indicates whether the control will automatically resize to display its entire contents. |
-| [IMEMode](#imemode) | int | Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of th |
-| [Font](#font) | Font | Represents the font of the control. |
-| [TextAlign](#textalign) | int | Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant. |
-| [Data](#data) | byte[] | Gets and sets the binary data of the control. |
-| [Workbook](#workbook) | Workbook | Gets the Workbook object. |
-| [Type](#type) | int | Gets the type of the ActiveX control. The value of the property is ControlType integer constant. |
-| [Width](#width) | float | Gets and sets the width of the control in unit of points. |
-| [Height](#height) | float | Gets and sets the height of the control in unit of points. |
-| [MouseIcon](#mouseicon) | byte[] | Gets and sets a custom icon to display as the mouse pointer for the control. |
-| [MousePointer](#mousepointer) | int | Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMouse |
-| [ForeOleColor](#foreolecolor) | int | Gets and sets the ole color of the foreground. Not applies to Image control. |
-| [BackOleColor](#backolecolor) | int | Gets and sets the ole color of the background. |
-| [IsVisible](#isvisible) | boolean | Indicates whether this control is visible. |
-| [Shadow](#shadow) | boolean | Indicates whether to show a shadow. |
-| [LinkedCell](#linkedcell) | String | Gets and sets the linked cell. |
-| [ListFillRange](#listfillrange) | String | Gets and sets the list fill range. |
+## Methods
 
-### ActiveXControl.IsEnabled property {#isenabled}
+| Name | Description |
+| --- | --- |
+| [getBackOleColor](../../asposecells.api/activexcontrolbase/#getbackolecolor)() | Gets the ole color of the background. |
+| [getData](#getdata)() | Gets the binary data of the control. |
+| [getFont](#getfont)() | Represents the font of the control. |
+| [getForeOleColor](../../asposecells.api/activexcontrolbase/#getforeolecolor)() | Gets the ole color of the foreground. |
+| [getHeight](../../asposecells.api/activexcontrolbase/#getheight)() | Gets the height of the control in unit of points. |
+| [getIMEMode](#getimemode)() | Gets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [getLinkedCell](../../asposecells.api/activexcontrolbase/#getlinkedcell)() | Gets the linked cell. |
+| [getListFillRange](../../asposecells.api/activexcontrolbase/#getlistfillrange)() | Gets the list fill range. |
+| [getMouseIcon](../../asposecells.api/activexcontrolbase/#getmouseicon)() | Gets a custom icon to display as the mouse pointer for the control. |
+| [getMousePointer](../../asposecells.api/activexcontrolbase/#getmousepointer)() | Gets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [getShadow](../../asposecells.api/activexcontrolbase/#getshadow)() | Indicates whether to show a shadow. |
+| [getTextAlign](#gettextalign)() | Represents how to align the text used by the control. See TextAlignmentType |
+| [getType](../../asposecells.api/activexcontrolbase/#gettype)() | Gets the type of the ActiveX control. See ControlType |
+| [getWidth](../../asposecells.api/activexcontrolbase/#getwidth)() | Gets the width of the control in unit of points. |
+| [getWorkbook](../../asposecells.api/activexcontrolbase/#getworkbook)() | Gets the ActiveXControlBase.getWorkbook() object. |
+| [isAutoSize](#isautosize)() | Indicates whether the control will automatically resize to display its entire contents. |
+| [isEnabled](#isenabled)() | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [isLocked](#islocked)() | Indicates whether data in the control is locked for editing. |
+| [isTransparent](#istransparent)() | Indicates whether the control is transparent. |
+| [isVisible](../../asposecells.api/activexcontrolbase/#isvisible)() | Indicates whether this control is visible. |
+| [setAutoSize](#setautosize)(bool) | Indicates whether the control will automatically resize to display its entire contents. |
+| [setBackOleColor](../../asposecells.api/activexcontrolbase/#setbackolecolor)(int) | Sets the ole color of the background. |
+| [setEnabled](#setenabled)(bool) | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [setForeOleColor](../../asposecells.api/activexcontrolbase/#setforeolecolor)(int) | Sets the ole color of the foreground. |
+| [setHeight](../../asposecells.api/activexcontrolbase/#setheight)(float) | Sets the height of the control in unit of points. |
+| [setIMEMode](#setimemode)(int) | Sets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [setLinkedCell](../../asposecells.api/activexcontrolbase/#setlinkedcell)(str) | Sets the linked cell. |
+| [setListFillRange](../../asposecells.api/activexcontrolbase/#setlistfillrange)(str) | Sets the list fill range. |
+| [setLocked](#setlocked)(bool) | Indicates whether data in the control is locked for editing. |
+| [setMouseIcon](../../asposecells.api/activexcontrolbase/#setmouseicon)(list[int]) | Sets a custom icon to display as the mouse pointer for the control. |
+| [setMousePointer](../../asposecells.api/activexcontrolbase/#setmousepointer)(int) | Sets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [setShadow](../../asposecells.api/activexcontrolbase/#setshadow)(bool) | Indicates whether to show a shadow. |
+| [setTextAlign](#settextalign)(int) | Represents how to align the text used by the control. See TextAlignmentType |
+| [setTransparent](#settransparent)(bool) | Indicates whether the control is transparent. |
+| [setVisible](../../asposecells.api/activexcontrolbase/#setvisible)(bool) | Indicates whether this control is visible. |
+| [setWidth](../../asposecells.api/activexcontrolbase/#setwidth)(float) | Sets the width of the control in unit of points. |
 
-Indicates whether the control can receive the focus and respond to user-generated events.
+### getData() {#getdata}
 
-**Type:** boolean
+Gets the binary data of the control.
 
-### ActiveXControl.IsLocked property {#islocked}
+```python
+def getData(self) -> list[int]
+```
 
-Indicates whether data in the control is locked for editing.
+**Returns:** list[int]
 
-**Type:** boolean
-
-### ActiveXControl.IsTransparent property {#istransparent}
-
-Indicates whether the control is transparent.
-
-**Type:** boolean
-
-### ActiveXControl.IsAutoSize property {#isautosize}
-
-Indicates whether the control will automatically resize to display its entire contents.
-
-**Type:** boolean
-
-### ActiveXControl.IMEMode property {#imemode}
-
-Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of the property is InputMethodEditorMode integer constant.
-
-**Type:** int
-
-### ActiveXControl.Font property {#font}
+### getFont() {#getfont}
 
 Represents the font of the control.
 
-**Type:** Font
+```python
+def getFont(self) -> Font
+```
 
-### ActiveXControl.TextAlign property {#textalign}
+**Returns:** [Font](../../../asposecells.api/font/)
 
-Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant.
+### getIMEMode() {#getimemode}
 
-**Type:** int
+Gets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode
 
-### ActiveXControl.Data property {#data}
+```python
+def getIMEMode(self) -> int
+```
 
-Gets and sets the binary data of the control.
+**Returns:** int
 
-**Type:** byte[]
+### getTextAlign() {#gettextalign}
 
-### ActiveXControl.Workbook property {#workbook}
+Represents how to align the text used by the control. See TextAlignmentType
 
-Gets the Workbook object.
+```python
+def getTextAlign(self) -> int
+```
 
-**Type:** Workbook
+**Returns:** int
 
-### ActiveXControl.Type property {#type}
+### isAutoSize() {#isautosize}
 
-Gets the type of the ActiveX control. The value of the property is ControlType integer constant.
+Indicates whether the control will automatically resize to display its entire contents.
 
-**Type:** int
+```python
+def isAutoSize(self) -> bool
+```
 
-### ActiveXControl.Width property {#width}
+**Returns:** bool
 
-Gets and sets the width of the control in unit of points.
+### isEnabled() {#isenabled}
 
-**Type:** float
+Indicates whether the control can receive the focus and respond to user-generated events.
 
-### ActiveXControl.Height property {#height}
+```python
+def isEnabled(self) -> bool
+```
 
-Gets and sets the height of the control in unit of points.
+**Returns:** bool
 
-**Type:** float
+### isLocked() {#islocked}
 
-### ActiveXControl.MouseIcon property {#mouseicon}
+Indicates whether data in the control is locked for editing.
 
-Gets and sets a custom icon to display as the mouse pointer for the control.
+```python
+def isLocked(self) -> bool
+```
 
-**Type:** byte[]
+**Returns:** bool
 
-### ActiveXControl.MousePointer property {#mousepointer}
+### isTransparent() {#istransparent}
 
-Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMousePointerType integer constant.
+Indicates whether the control is transparent.
 
-**Type:** int
+```python
+def isTransparent(self) -> bool
+```
 
-### ActiveXControl.ForeOleColor property {#foreolecolor}
+**Returns:** bool
 
-Gets and sets the ole color of the foreground. Not applies to Image control.
+### setAutoSize(bool) {#setautosize}
 
-**Type:** int
+Indicates whether the control will automatically resize to display its entire contents.
 
-### ActiveXControl.BackOleColor property {#backolecolor}
+```python
+def setAutoSize(self, value : bool) -> None
+```
 
-Gets and sets the ole color of the background.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** int
+**Returns:** None
 
-### ActiveXControl.IsVisible property {#isvisible}
+### setEnabled(bool) {#setenabled}
 
-Indicates whether this control is visible.
+Indicates whether the control can receive the focus and respond to user-generated events.
 
-**Type:** boolean
+```python
+def setEnabled(self, value : bool) -> None
+```
 
-### ActiveXControl.Shadow property {#shadow}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether to show a shadow.
+**Returns:** None
 
-**Type:** boolean
+### setIMEMode(int) {#setimemode}
 
-### ActiveXControl.LinkedCell property {#linkedcell}
+Sets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode
 
-Gets and sets the linked cell.
+```python
+def setIMEMode(self, value : int) -> None
+```
 
-**Type:** String
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### ActiveXControl.ListFillRange property {#listfillrange}
+**Returns:** None
 
-Gets and sets the list fill range.
+### setLocked(bool) {#setlocked}
 
-**Type:** String
+Indicates whether data in the control is locked for editing.
+
+```python
+def setLocked(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTextAlign(int) {#settextalign}
+
+Represents how to align the text used by the control. See TextAlignmentType
+
+```python
+def setTextAlign(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTransparent(bool) {#settransparent}
+
+Indicates whether the control is transparent.
+
+```python
+def setTransparent(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [ActiveXControlBase](../activexcontrolbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

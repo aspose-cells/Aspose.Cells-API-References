@@ -2,22 +2,32 @@
 title: "TimelineLevelType Enum"
 linktitle: "TimelineLevelType"
 articleTitle: "TimelineLevelType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TimelineLevelType enum. Represents the level type of Timeline"
 type: docs
-weight: 7040
-url: /python-java/asposecells.api/timelineleveltype/
+weight: 7670
+url: "/python-java/asposecells.api/timelineleveltype/"
+product_version: "26.11"
 ---
-
 ## TimelineLevelType enumeration
 
-Utility class containing constants.
+Represents the level type of Timeline
 
-## Values
+```python
+enum TimelineLevelType
+```
 
-| Name | Description |
-| --- | --- |
-| YEAR |  |
-| QUARTER |  |
-| MONTH |  |
-| DAY |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| YEAR |  | Year |
+| QUARTER |  | Quarter |
+| MONTH |  | Month |
+| DAY |  | Day |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,25 +2,40 @@
 title: "CellsException Class"
 linktitle: "CellsException"
 articleTitle: "CellsException"
-second_title: "Aspose.Cells for Python via Java"
-description: "The exception that is thrown when Aspose.Cells specified error occurs."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CellsException class. The exception that is thrown when Aspose.Cells specified error occurs."
 type: docs
-weight: 660
-url: /python-java/asposecells.api/cellsexception/
+weight: 670
+url: "/python-java/asposecells.api/cellsexception/"
+keywords: "CellsException, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CellsException class
 
-The exception that is thrown when Aspose.Cells specified error occurs.
+The exception that is thrown when Aspose.[Cells](../cells/) specified error occurs.
 
-## Properties
+```python
+class CellsException
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Code](#code) | int | Represents custom exception code. The value of the property is ExceptionType integer constant. |
+## Methods
 
-### CellsException.Code property {#code}
+| Name | Description |
+| --- | --- |
+| [getCode](#getcode)() | Represents custom exception code. See ExceptionType |
 
-Represents custom exception code. The value of the property is ExceptionType integer constant.
+### getCode() {#getcode}
 
-**Type:** int
+Represents custom exception code. See ExceptionType
+
+```python
+def getCode(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

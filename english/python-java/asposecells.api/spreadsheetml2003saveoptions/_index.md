@@ -2,140 +2,152 @@
 title: "SpreadsheetML2003SaveOptions Class"
 linktitle: "SpreadsheetML2003SaveOptions"
 articleTitle: "SpreadsheetML2003SaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options for saving Excel 2003 spreadml file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SpreadsheetML2003SaveOptions class. Represents the options for saving Excel 2003 spreadml file."
 type: docs
-weight: 6360
-url: /python-java/asposecells.api/spreadsheetml2003saveoptions/
+weight: 6990
+url: "/python-java/asposecells.api/spreadsheetml2003saveoptions/"
+keywords: "SpreadsheetML2003SaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SpreadsheetML2003SaveOptions class
 
 Represents the options for saving Excel 2003 spreadml file.
+
+```python
+class SpreadsheetML2003SaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SpreadsheetML2003SaveOptions](#constructor) | Creates the options for saving Excel 2003 spreadml file. |
-| [SpreadsheetML2003SaveOptions](#constructor) | Creates the options for saving Excel 2003 spreadml file. NOTE: This constructor is now obsolete. Instead, please use Spr |
+| [SpreadsheetML2003SaveOptions](#constructor)() | Initializes a new instance of the SpreadsheetML2003SaveOptions class. |
+| [SpreadsheetML2003SaveOptions](#constructor_1)(int) | Initializes a new instance of the SpreadsheetML2003SaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsIndentedFormatting](#isindentedformatting) | boolean | Causes child elements to be indented. The default value is true. If the value is false, it will reduce the size of the x |
-| [LimitAsXls](#limitasxls) | boolean | Limit as xls, the max row index is 65535 and the max column index is 255. |
-| [ExportColumnIndexOfCell](#exportcolumnindexofcell) | boolean | The default value is false, it means that column index will be ignored if the cell is contiguous to the previous cell. |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getExportColumnIndexOfCell](#getexportcolumnindexofcell)() | The default value is false, it means that column index will be ignored if the cell is contiguous to the previous cell. |
+| [getLimitAsXls](#getlimitasxls)() | Limit as xls, the max row index is 65535 and the max column index is 255. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [isIndentedFormatting](#isindentedformatting)() | Causes child elements to be indented. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setExportColumnIndexOfCell](#setexportcolumnindexofcell)(bool) | The default value is false, it means that column index will be ignored if the cell is contiguous to the previous cell. |
+| [setIndentedFormatting](#setindentedformatting)(bool) | Causes child elements to be indented. |
+| [setLimitAsXls](#setlimitasxls)(bool) | Limit as xls, the max row index is 65535 and the max column index is 255. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-### SpreadsheetML2003SaveOptions() (1 of 2) {#constructor}
+### SpreadsheetML2003SaveOptions() {#constructor}
 
-Creates the options for saving Excel 2003 spreadml file.
+Initializes a new instance of the SpreadsheetML2003SaveOptions class.
 
----
+### SpreadsheetML2003SaveOptions(int) {#constructor_1}
 
-### SpreadsheetML2003SaveOptions(saveFormat) (2 of 2) {#constructor-1}
-
-Creates the options for saving Excel 2003 spreadml file. NOTE: This constructor is now obsolete. Instead, please use SpreadsheetML2003SaveOptions() constructor. This property will be removed 12 months later since January 2021. Aspose apologizes for any inconvenience you may have experienced.
+Initializes a new instance of the SpreadsheetML2003SaveOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The save format. |
+| value | int |  |
 
-### SpreadsheetML2003SaveOptions.IsIndentedFormatting property {#isindentedformatting}
+### getExportColumnIndexOfCell() {#getexportcolumnindexofcell}
 
-Causes child elements to be indented. The default value is true. If the value is false, it will reduce the size of the xml file
+The default value is false, it means that column index  will be ignored if the cell is contiguous to the previous cell.
 
-**Type:** boolean
+```python
+def getExportColumnIndexOfCell(self) -> bool
+```
 
-### SpreadsheetML2003SaveOptions.LimitAsXls property {#limitasxls}
+**Returns:** bool
+
+### getLimitAsXls() {#getlimitasxls}
 
 Limit as xls, the max row index is 65535 and the max column index is 255.
 
-**Type:** boolean
+```python
+def getLimitAsXls(self) -> bool
+```
 
-### SpreadsheetML2003SaveOptions.ExportColumnIndexOfCell property {#exportcolumnindexofcell}
+**Returns:** bool
 
-The default value is false, it means that column index will be ignored if the cell is contiguous to the previous cell.
+### isIndentedFormatting() {#isindentedformatting}
 
-**Type:** boolean
+Causes child elements to be indented.
 
-### SpreadsheetML2003SaveOptions.SaveFormat property {#saveformat}
+```python
+def isIndentedFormatting(self) -> bool
+```
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+**Returns:** bool
 
-**Type:** int
+### setExportColumnIndexOfCell(bool) {#setexportcolumnindexofcell}
 
-### SpreadsheetML2003SaveOptions.ClearData property {#cleardata}
+The default value is false, it means that column index  will be ignored if the cell is contiguous to the previous cell.
 
-Make the workbook empty after saving the file.
+```python
+def setExportColumnIndexOfCell(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### SpreadsheetML2003SaveOptions.CachedFileFolder property {#cachedfilefolder}
+**Returns:** None
 
-The cached file folder is used to store some large data.
+### setIndentedFormatting(bool) {#setindentedformatting}
 
-**Type:** String
+Causes child elements to be indented.
 
-### SpreadsheetML2003SaveOptions.ValidateMergedAreas property {#validatemergedareas}
+```python
+def setIndentedFormatting(self, value : bool) -> None
+```
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### SpreadsheetML2003SaveOptions.MergeAreas property {#mergeareas}
+### setLimitAsXls(bool) {#setlimitasxls}
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+Limit as xls, the max row index is 65535 and the max column index is 255.
 
-**Type:** boolean
+```python
+def setLimitAsXls(self, value : bool) -> None
+```
 
-### SpreadsheetML2003SaveOptions.CreateDirectory property {#createdirectory}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+**Returns:** None
 
-**Type:** boolean
+### See Also
 
-### SpreadsheetML2003SaveOptions.SortNames property {#sortnames}
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Indicates whether sorting defined names before saving file.
-
-**Type:** boolean
-
-### SpreadsheetML2003SaveOptions.SortExternalNames property {#sortexternalnames}
-
-Indicates whether sorting external defined names before saving file.
-
-**Type:** boolean
-
-### SpreadsheetML2003SaveOptions.RefreshChartCache property {#refreshchartcache}
-
-Indicates whether refreshing chart cache data
-
-**Type:** boolean
-
-### SpreadsheetML2003SaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-**Type:** boolean
-
-### SpreadsheetML2003SaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### SpreadsheetML2003SaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean

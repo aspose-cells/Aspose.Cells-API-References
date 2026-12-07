@@ -2,110 +2,126 @@
 title: "DocumentPropertyCollection Class"
 linktitle: "DocumentPropertyCollection"
 articleTitle: "DocumentPropertyCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Base class for BuiltInDocumentPropertyCollection and CustomDocumentPropertyCollection collections."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DocumentPropertyCollection class. Base class for BuiltInDocumentPropertyCollection and CustomDocumentPropertyCollection collections."
 type: docs
-weight: 1840
-url: /python-java/asposecells.api/documentpropertycollection/
+weight: 2010
+url: "/python-java/asposecells.api/documentpropertycollection/"
+keywords: "DocumentPropertyCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DocumentPropertyCollection class
 
-Base class for BuiltInDocumentPropertyCollection and CustomDocumentPropertyCollection collections.
+Base class for [BuiltInDocumentPropertyCollection](../builtindocumentpropertycollection/) and [CustomDocumentPropertyCollection](../customdocumentpropertycollection/) collections.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (java.lang.String)](#itemjavalangstring) | DocumentProperty | Returns a DocumentProperty object by the name of the property. Returns null if a property with the specified name is not |
-| [Item (int)](#itemint) | DocumentProperty | Returns a DocumentProperty object by index. |
+```python
+class DocumentPropertyCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [contains](#contains) | Returns true if a property with the specified name exists in the collection. |
-| [indexOf](#indexof) | Gets the index of a property by name. |
-| [remove](#remove) | Removes a property with the specified name from the collection. |
-| [removeAt](#removeat) | Removes a property at the specified index. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](#contains)(str) | Returns true if a property with the specified name exists in the collection. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(str) | Returns a DocumentProperty object by the name of the property. |
+| [get](#get_1)(int) | Returns a DocumentProperty object by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](#indexof)(str) | Gets the index of a property by name. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](#remove)(str) | Removes a property with the specified name from the collection. |
+| [removeAt](#removeat)(int) | Removes a property at the specified index. |
 
-### DocumentPropertyCollection.Count property {#count}
-
-**Type:** int
-
-### DocumentPropertyCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Returns a DocumentProperty object by the name of the property. Returns null if a property with the specified name is not found.
-
-**Type:** DocumentProperty
-
-### DocumentPropertyCollection.Item (int) property {#itemint}
-
-Returns a DocumentProperty object by index.
-
-**Type:** DocumentProperty
-
-### contains(name) (1 of 2) {#contains}
+### contains(str) {#contains}
 
 Returns true if a property with the specified name exists in the collection.
 
+```python
+def contains(self, name : str) -> bool
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| name | str | The case-insensitive name of the property. |
 
 **Returns:** True if the property exists in the collection; false otherwise.
 
----
+### get(str) {#get}
 
-### contains(value) (2 of 2) {#contains-1}
+Returns a DocumentProperty object by the name of the property.
 
-Reserved for internal use.
+```python
+def get(self, name : str) -> DocumentProperty
+```
 
-### indexOf(name) (1 of 2) {#indexof}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The case-insensitive name of the property to retrieve. |
+
+**Returns:** [DocumentProperty](../../../asposecells.api/documentproperty/)
+
+### get(int) {#get_1}
+
+Returns a DocumentProperty object by index.
+
+```python
+def get(self, index : int) -> DocumentProperty
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | Zero-based index of the DocumentProperty to retrieve. |
+
+**Returns:** [DocumentProperty](../../../asposecells.api/documentproperty/)
+
+### indexOf(str) {#indexof}
 
 Gets the index of a property by name.
 
+```python
+def indexOf(self, name : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| name | str | The case-insensitive name of the property. |
 
 **Returns:** The zero based index. Negative value if not found.
 
----
-
-### indexOf(value) (2 of 2) {#indexof-1}
-
-Reserved for internal use.
-
-### remove(name) {#remove}
+### remove(str) {#remove}
 
 Removes a property with the specified name from the collection.
 
+```python
+def remove(self, name : str) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The case-insensitive name of the property. |
+| name | str | The case-insensitive name of the property. |
 
-### removeAt(index) {#removeat}
+**Returns:** None
+
+### removeAt(int) {#removeat}
 
 Removes a property at the specified index.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The zero based index. |
 
-### clear() {#clear}
+**Returns:** None
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.

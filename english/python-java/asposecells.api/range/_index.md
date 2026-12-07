@@ -2,490 +2,311 @@
 title: "Range Class"
 linktitle: "Range"
 articleTitle: "Range"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents a range of cells within a spreadsheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Range class. Encapsulates the object that represents a range of cells within a spreadsheet."
 type: docs
-weight: 5270
-url: /python-java/asposecells.api/range/
+weight: 5820
+url: "/python-java/asposecells.api/range/"
+keywords: "Range, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Range class
 
 Encapsulates the object that represents a range of cells within a spreadsheet.
 
-## Properties
+```python
+class Range
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [CurrentRegion](#currentregion) | Range | Returns a Range object that represents the current region. The current region is a range bounded by any combination of b |
-| [Hyperlinks](#hyperlinks) | Hyperlink[] | Gets all hyperlink in the range. |
-| [RowCount](#rowcount) | int | Gets the count of rows in the range. |
-| [ColumnCount](#columncount) | int | Gets the count of columns in the range. |
-| [Name](#name) | String | Gets or sets the name of the range. Named range is supported. For example, range.Name = "Sheet1!MyRange"; |
-| [RefersTo](#refersto) | String | Gets the range's refers to. |
-| [Address](#address) | String | Gets address of the range. |
-| [Left](#left) | float | Gets the distance, in points, from the left edge of column A to the left edge of the range. |
-| [Top](#top) | float | Gets the distance, in points, from the top edge of row 1 to the top edge of the range. |
-| [Width](#width) | float | Gets the width of a range in points. |
-| [Height](#height) | float | Gets the width of a range in points. |
-| [FirstRow](#firstrow) | int | Gets the index of the first row of the range. |
-| [FirstColumn](#firstcolumn) | int | Gets the index of the first column of the range. |
-| [Value](#value) | Object | Gets and sets the value of the range. If the range contains multiple cells, the returned/applied object should be Object |
-| [ColumnWidth](#columnwidth) | float | Sets or gets the column width of this range |
-| [RowHeight](#rowheight) | float | Sets or gets the height of rows in this range |
-| [EntireColumn](#entirecolumn) | Range | Gets a Range object that represents the entire column (or columns) that contains the specified range. |
-| [EntireRow](#entirerow) | Range | Gets a Range object that represents the entire row (or rows) that contains the specified range. |
-| [Worksheet](#worksheet) | Worksheet | Gets the Worksheet object which contains this range. |
-| [Item (int, int)](#itemintint) | Cell | Gets Cell object in this range. |
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [Range](#constructor)(CellArea, Cells) | Initializes a new instance of the Range class. |
+| [Range](#constructor_1)(int, int, int, int, Cells) | Initializes a new instance of the Range class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [autoFill](#autofill) | Automaticall fill the target range. |
-| [addHyperlink](#addhyperlink) | Adds a hyperlink to a specified cell or a range of cells. |
-| [iterator](#iterator) | Gets the enumerator for cells in this Range.
-
-When traversing elements by the returned Enumerator, the cells collection  |
-| [isIntersect](#isintersect) | Indicates whether the range is intersect.
-
-If the two ranges area not in the same worksheet ,return false. |
-| [intersect](#intersect) | Returns a Range object that represents the rectangular intersection of two ranges.
-
-If the two ranges are not intersecte |
-| [unionRang](#unionrang) | Returns the union result of two ranges.
-
-NOTE: This method is now obsolete. Instead, please use Range.UnionRanges() meth |
-| [unionRanges](#unionranges) | Returns the union result of two ranges. |
-| [union](#union) | Returns the union of two ranges.
-
-NOTE: This method is now obsolete. Instead, please use Range.UnionRanges() method. Thi |
-| [isBlank](#isblank) | Indicates whether the range contains values. |
-| [merge](#merge) | Combines a range of cells into a single cell.
-
-Reference the merged cell via the address of the upper-left cell in the r |
-| [unMerge](#unmerge) | Unmerges merged cells of this range. |
-| [putValue](#putvalue) | Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will |
-| [setStyle](#setstyle) | Apply the cell style. |
-| [applyStyle](#applystyle) | Applies formats for a whole range.
-
-Each cell in this range will contains a Style object. So this is a memory-consuming  |
-| [setOutlineBorders](#setoutlineborders) | Sets the outline borders around a range of cells with same border style and color. |
-| [setOutlineBorder](#setoutlineborder) | Sets outline border around a range of cells. |
-| [setInsideBorders](#setinsideborders) | Set inside borders of the range. |
-| [moveTo](#moveto) | Move the current range to the dest range. |
-| [copyData](#copydata) | Copies cell data (including formulas) from a source range. |
-| [copyValue](#copyvalue) | Copies cell value from a source range. |
-| [copyStyle](#copystyle) | Copies style settings from a source range. |
-| [copy](#copy) | Copying the range with paste special options. |
-| [transpose](#transpose) | Transpose (rotate) data from rows to columns or vice versa. |
-| [getCellOrNull](#getcellornull) | Gets Cell object or null in this range. |
-| [getOffset](#getoffset) | Gets Range range by offset. |
-| [toString](#tostring) | Returns a string represents the current Range object. |
-| [toImage](#toimage) | Converts the range to image. |
-| [toJson](#tojson) | Convert the range to JSON value. |
-| [toHtml](#tohtml) | Convert the range to html . |
-| [clear](#clear) |  |
-| [clearContents](#clearcontents) |  |
-| [clearFormats](#clearformats) |  |
-| [clearComments](#clearcomments) |  |
-| [clearHyperlinks](#clearhyperlinks) |  |
-
-### Range.CurrentRegion property {#currentregion}
-
-Returns a Range object that represents the current region. The current region is a range bounded by any combination of blank rows and blank columns.
-
-**Type:** Range
-
-### Range.Hyperlinks property {#hyperlinks}
-
-Gets all hyperlink in the range.
-
-**Type:** Hyperlink[]
-
-### Range.RowCount property {#rowcount}
-
-Gets the count of rows in the range.
-
-**Type:** int
-
-### Range.ColumnCount property {#columncount}
-
-Gets the count of columns in the range.
-
-**Type:** int
-
-### Range.Name property {#name}
-
-Gets or sets the name of the range. Named range is supported. For example, range.Name = "Sheet1!MyRange";
-
-**Type:** String
-
-### Range.RefersTo property {#refersto}
-
-Gets the range's refers to.
-
-**Type:** String
-
-### Range.Address property {#address}
-
-Gets address of the range.
-
-**Type:** String
-
-### Range.Left property {#left}
-
-Gets the distance, in points, from the left edge of column A to the left edge of the range.
-
-**Type:** float
-
-### Range.Top property {#top}
-
-Gets the distance, in points, from the top edge of row 1 to the top edge of the range.
-
-**Type:** float
-
-### Range.Width property {#width}
-
-Gets the width of a range in points.
-
-**Type:** float
-
-### Range.Height property {#height}
-
-Gets the width of a range in points.
-
-**Type:** float
-
-### Range.FirstRow property {#firstrow}
-
-Gets the index of the first row of the range.
-
-**Type:** int
-
-### Range.FirstColumn property {#firstcolumn}
-
-Gets the index of the first column of the range.
-
-**Type:** int
-
-### Range.Value property {#value}
-
-Gets and sets the value of the range. If the range contains multiple cells, the returned/applied object should be Object[][].
-
-**Type:** Object
-
-### Range.ColumnWidth property {#columnwidth}
-
-Sets or gets the column width of this range
-
-**Type:** float
-
-### Range.RowHeight property {#rowheight}
-
-Sets or gets the height of rows in this range
-
-**Type:** float
-
-### Range.EntireColumn property {#entirecolumn}
-
-Gets a Range object that represents the entire column (or columns) that contains the specified range.
-
-**Type:** Range
-
-### Range.EntireRow property {#entirerow}
-
-Gets a Range object that represents the entire row (or rows) that contains the specified range.
-
-**Type:** Range
-
-### Range.Worksheet property {#worksheet}
-
-Gets the Worksheet object which contains this range.
-
-**Type:** Worksheet
-
-### Range.Item (int, int) property {#itemintint}
-
-Gets Cell object in this range.
-
-**Type:** Cell
-
-### autoFill(target) (1 of 2) {#autofill}
-
-Automaticall fill the target range.
+| [addHyperlink](#addhyperlink)(str, str, str) | Adds a hyperlink to a specified cell or a range of cells. |
+| [applyStyle](#applystyle)(Style, StyleFlag) | Applies formats for a whole range. |
+| [autoFill](#autofill)(Range) | Automaticall fill the target range. |
+| [autoFill](#autofill_1)(Range, int) | Automaticall fill the target range. |
+| [clear](#clear)() | Clears this range. |
+| [clearComments](#clearcomments)() | Clears the comments of this range. |
+| [clearContents](#clearcontents)() | Clears the contents of this range. |
+| [clearFormats](#clearformats)() | Clears the formats of this range. |
+| [clearHyperlinks](#clearhyperlinks)(bool) | Only removes hyperlinks. |
+| [copy](#copy)(Range, PasteOptions) | Copying the range with paste special options. |
+| [copy](#copy_1)(Range) | Copies data (including formulas), formatting, drawing objects etc. from a source range. |
+| [copyData](#copydata)(Range) | Copies cell data (including formulas) from a source range. |
+| [copyStyle](#copystyle)(Range) | Copies style settings from a source range. |
+| [copyValue](#copyvalue)(Range) | Copies cell value from a source range. |
+| [get](#get)(int, int) | Gets Cell object in this range. |
+| [getAddress](#getaddress)() | Gets address of the range. |
+| [getCellOrNull](#getcellornull)(int, int) | Gets Cell object or null in this range. |
+| [getColumnCount](#getcolumncount)() | Gets the count of columns in the range. |
+| [getColumnWidth](#getcolumnwidth)() | Sets or gets the column width of this range |
+| [getCurrentRegion](#getcurrentregion)() | Returns a Range object that represents the current region. The current region is a range bounded by any combination of blank rows and blank columns. |
+| [getEntireColumn](#getentirecolumn)() | Gets a Range object that represents the entire column (or columns) that contains the specified range. |
+| [getEntireRow](#getentirerow)() | Gets a Range object that represents the entire row (or rows) that contains the specified range. |
+| [getFirstColumn](#getfirstcolumn)() | Gets the index of the first column of the range. |
+| [getFirstRow](#getfirstrow)() | Gets the index of the first row of the range. |
+| [getHeight](#getheight)() | Gets the width of a range in points. |
+| [getHyperlinks](#gethyperlinks)() | Gets all hyperlink in the range. |
+| [getLeft](#getleft)() | Gets the distance, in points, from the left edge of column A to the left edge of the range. |
+| [getName](#getname)() | Gets the name of the range. |
+| [getOffset](#getoffset)(int, int) | Gets Range range by offset. |
+| [getRefersTo](#getrefersto)() | Gets the range's refers to. |
+| [getRowCount](#getrowcount)() | Gets the count of rows in the range. |
+| [getRowHeight](#getrowheight)() | Sets or gets the height of rows in this range |
+| [getTop](#gettop)() | Gets the distance, in points, from the top edge of row 1 to the top edge of the range. |
+| [getValue](#getvalue)() | Gets the value of the range. |
+| [getWidth](#getwidth)() | Gets the width of a range in points. |
+| [getWorksheet](#getworksheet)() | Gets the Range.getWorksheet()object which contains this range. |
+| [intersect](#intersect)(Range) | Returns a Range object that represents the rectangular intersection of two ranges. |
+| [isBlank](#isblank)() | Indicates whether the range contains values. |
+| [isIntersect](#isintersect)(Range) | Indicates whether the range is intersect. |
+| [iterator](#iterator)() | Gets the enumerator for cells in this Range. |
+| [merge](#merge)() | Combines a range of cells into a single cell. |
+| [moveTo](#moveto)(int, int) | Move the current range to the dest range. |
+| [putValue](#putvalue)(str, bool, bool) | Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset. |
+| [setColumnWidth](#setcolumnwidth)(float) | Sets or gets the column width of this range |
+| [setInsideBorders](#setinsideborders)(int, int, CellsColor) | Set inside borders of the range. |
+| [setName](#setname)(str) | Sets the name of the range. |
+| [setOutlineBorder](#setoutlineborder)(int, int, CellsColor) | Sets outline border around a range of cells. |
+| [setOutlineBorder](#setoutlineborder_1)(int, int, Color) | Sets outline border around a range of cells. |
+| [setOutlineBorders](#setoutlineborders)(int, CellsColor) | Sets the outline borders around a range of cells with same border style and color. |
+| [setOutlineBorders](#setoutlineborders_1)(int, Color) | Sets the outline borders around a range of cells with same border style and color. |
+| [setOutlineBorders](#setoutlineborders_2)(list[int], list[Color]) | Sets out line borders around a range of cells. |
+| [setRowHeight](#setrowheight)(float) | Sets or gets the height of rows in this range |
+| [setStyle](#setstyle)(Style, bool) | Apply the cell style. |
+| [setStyle](#setstyle_1)(Style) | Sets the style of the range. |
+| [setValue](#setvalue)(Any) | Sets the value of the range. |
+| [toHtml](#tohtml)(HtmlSaveOptions) | Convert the range to html . |
+| [toImage](#toimage)(ImageOrPrintOptions) | Converts the range to image. |
+| [toJson](#tojson)(JsonSaveOptions) | Convert the range to JSON value. |
+| [toString](#tostring)() | Returns a string represents the current Range object. |
+| [transpose](#transpose)() | Transpose (rotate) data from rows to columns or vice versa. |
+| [unMerge](#unmerge)() | Unmerges merged cells of this range. |
+| [union](#union)(Range) | :deprecated: Use Range.UnionRanges() instead. |
+| [unionRang](#unionrang)(Range) | :deprecated: Use Range.UnionRanges() instead. |
+| [unionRanges](#unionranges)(list[Range]) | Returns the union result of two ranges. |
+
+### Range(CellArea, Cells) {#constructor}
+
+Initializes a new instance of the Range class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| target | Range | the target range. |
+| cellArea | CellArea |  |
+| cells | Cells |  |
 
----
+### Range(int, int, int, int, Cells) {#constructor_1}
 
-### autoFill(target, autoFillType) (2 of 2) {#autofill-1}
-
-Automaticall fill the target range.
+Initializes a new instance of the Range class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| target | Range | The targed range. |
-| autoFillType | int | A AutoFillType value. The auto fill type. |
+| value | int |  |
+| value2 | int |  |
+| value3 | int |  |
+| value4 | int |  |
+| cells | Cells |  |
 
-### addHyperlink(address, textToDisplay, screenTip) {#addhyperlink}
+### addHyperlink(str, str, str) {#addhyperlink}
 
 Adds a hyperlink to a specified cell or a range of cells.
 
+```python
+def addHyperlink(self, address : str, textToDisplay : str, screenTip : str) -> Hyperlink
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| address | String | Address of the hyperlink. |
-| textToDisplay | String | The text to be displayed for the specified hyperlink. |
-| screenTip | String | The screenTip text for the specified hyperlink. |
+| address | str | Address of the hyperlink. |
+| textToDisplay | str | The text to be displayed for the specified hyperlink. |
+| screenTip | str | The screenTip text for the specified hyperlink. |
 
 **Returns:** Hyperlink object.
 
-### iterator() {#iterator}
-
-Gets the enumerator for cells in this Range.
-
-When traversing elements by the returned Enumerator, the cells collection should not be modified(such as operations that will cause new Cell/Row be instantiated or existing Cell/Row be deleted). Otherwise the enumerator may not be able to traverse all cells correctly(some elements may be traversed repeatedly or skipped).
-
-**Returns:** The cells enumerator
-
-### isIntersect(range) {#isintersect}
-
-Indicates whether the range is intersect.
-
-If the two ranges area not in the same worksheet ,return false.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | The range. |
-
-**Returns:** Whether the range is intersect.
-
-### intersect(range) {#intersect}
-
-Returns a Range object that represents the rectangular intersection of two ranges.
-
-If the two ranges are not intersected, returns null.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | The intersecting range. |
-
-**Returns:** Returns a Range object
-
-### unionRang(range) {#unionrang}
-
-Returns the union result of two ranges.
-
-NOTE: This method is now obsolete. Instead, please use Range.UnionRanges() method. This method will be removed 12 months later since May 2024. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | The range |
-
-**Returns:** The union of two ranges.
-
-### unionRanges(ranges) {#unionranges}
-
-Returns the union result of two ranges.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| ranges | Range[] | The range |
-
-**Returns:** The union of two ranges.
-
-### union(range) {#union}
-
-Returns the union of two ranges.
-
-NOTE: This method is now obsolete. Instead, please use Range.UnionRanges() method. This method will be removed 12 months later since November 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | The range |
-
-**Returns:** The union of two ranges.
-
-### isBlank() {#isblank}
-
-Indicates whether the range contains values.
-
-### merge() {#merge}
-
-Combines a range of cells into a single cell.
-
-Reference the merged cell via the address of the upper-left cell in the range.
-
-### unMerge() {#unmerge}
-
-Unmerges merged cells of this range.
-
-### putValue(stringValue, isConverted, setStyle) {#putvalue}
-
-Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stringValue | String | Input value |
-| isConverted | boolean | True: converted to other data type if appropriate. |
-| setStyle | boolean | True: set the number format to cell's style when converting to other data type |
-
-### setStyle(style, explicitFlag) (1 of 2) {#setstyle}
-
-Apply the cell style.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The cell style. |
-| explicitFlag | boolean | True, only overwriting formatting which is explicitly set. |
-
----
-
-### setStyle(style) (2 of 2) {#setstyle-1}
-
-Sets the style of the range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The Style object. |
-
-### applyStyle(style, flag) {#applystyle}
+### applyStyle(Style, StyleFlag) {#applystyle}
 
 Applies formats for a whole range.
 
-Each cell in this range will contains a Style object. So this is a memory-consuming method. Please use it carefully.
+```python
+def applyStyle(self, style : Style, flag : StyleFlag) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | style | Style | The style object which will be applied. |
 | flag | StyleFlag | Flags which indicates applied formatting properties. |
 
-### setOutlineBorders(borderStyle, borderColor) (1 of 3) {#setoutlineborders}
+**Returns:** None
 
-Sets the outline borders around a range of cells with same border style and color.
+### autoFill(Range) {#autofill}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| borderStyle | int | A CellBorderType value. Border style. |
-| borderColor | CellsColor | Border color. |
+Automaticall fill the target range.
 
----
-
-### setOutlineBorders(borderStyle, borderColor) (2 of 3) {#setoutlineborders-1}
-
-Sets the outline borders around a range of cells with same border style and color.
+```python
+def autoFill(self, target : Range) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| borderStyle | int | A CellBorderType value. Border style. |
-| borderColor | Color | Border color. |
+| target | Range | the target range. |
 
----
+**Returns:** None
 
-### setOutlineBorders(borderStyles, borderColors) (3 of 3) {#setoutlineborders-2}
+### autoFill(Range, int) {#autofill_1}
 
-Sets out line borders around a range of cells.
+Automaticall fill the target range.
 
-Both the length of borderStyles and borderStyles must be 4. The order of borderStyles and borderStyles must be top,bottom,left,right
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| borderStyles | Number Array | Border styles. |
-| borderColors | Color[] | Border colors. |
-
-### setOutlineBorder(borderEdge, borderStyle, borderColor) (1 of 2) {#setoutlineborder}
-
-Sets outline border around a range of cells.
+```python
+def autoFill(self, target : Range, autoFillType : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| borderEdge | int | A BorderType value. Border edge. |
-| borderStyle | int | A CellBorderType value. Border style. |
-| borderColor | CellsColor | Border color. |
+| target | Range | The targed range. |
+| autoFillType | int | AutoFillType. The auto fill type. |
 
----
+**Returns:** None
 
-### setOutlineBorder(borderEdge, borderStyle, borderColor) (2 of 2) {#setoutlineborder-1}
+### clear() {#clear}
 
-Sets outline border around a range of cells.
+Clears this range.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| borderEdge | int | A BorderType value. Border edge. |
-| borderStyle | int | A CellBorderType value. Border style. |
-| borderColor | Color | Border color. |
+```python
+def clear(self) -> None
+```
 
-### setInsideBorders(borderEdge, lineStyle, borderColor) {#setinsideborders}
+**Returns:** None
 
-Set inside borders of the range.
+### clearComments() {#clearcomments}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| borderEdge | int | A BorderType value. Inside borde type, only can be BorderType.VERTICAL and BorderType.HORIZONTAL . |
-| lineStyle | int | A CellBorderType value. The border style. |
-| borderColor | CellsColor | The color of the border. |
+Clears the comments of this range.
 
-### moveTo(destRow, destColumn) {#moveto}
+```python
+def clearComments(self) -> None
+```
 
-Move the current range to the dest range.
+**Returns:** None
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| destRow | int | The start row of the dest range. |
-| destColumn | int | The start column of the dest range. |
+### clearContents() {#clearcontents}
 
-### copyData(range) {#copydata}
+Clears the contents of this range.
 
-Copies cell data (including formulas) from a source range.
+```python
+def clearContents(self) -> None
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | Source Range object. |
+**Returns:** None
 
-### copyValue(range) {#copyvalue}
+### clearFormats() {#clearformats}
 
-Copies cell value from a source range.
+Clears the formats of this range.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | Range | Source Range object. |
+```python
+def clearFormats(self) -> None
+```
 
-### copyStyle(range) {#copystyle}
+**Returns:** None
 
-Copies style settings from a source range.
+### clearHyperlinks(bool) {#clearhyperlinks}
+
+Only removes hyperlinks.
+
+```python
+def clearHyperlinks(self, clearFormat : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| range | Range | Source Range object. |
+| clearFormat | bool |  |
 
-### copy(range, options) (1 of 2) {#copy}
+**Returns:** None
+
+### copy(Range, PasteOptions) {#copy}
 
 Copying the range with paste special options.
+
+```python
+def copy(self, range : Range, options : PasteOptions) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | range | Range | The source range. |
 | options | PasteOptions | The paste special options. |
 
----
+**Returns:** None
 
-### copy(range) (2 of 2) {#copy-1}
+### copy(Range) {#copy_1}
 
 Copies data (including formulas), formatting, drawing objects etc. from a source range.
+
+```python
+def copy(self, range : Range) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | range | Range | Source Range object. |
 
-### transpose() {#transpose}
+**Returns:** None
 
-Transpose (rotate) data from rows to columns or vice versa.
+### copyData(Range) {#copydata}
 
-### getCellOrNull(rowOffset, columnOffset) {#getcellornull}
+Copies cell data (including formulas) from a source range.
 
-Gets Cell object or null in this range.
+```python
+def copyData(self, range : Range) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range | Source Range object. |
+
+**Returns:** None
+
+### copyStyle(Range) {#copystyle}
+
+Copies style settings from a source range.
+
+```python
+def copyStyle(self, range : Range) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range | Source Range object. |
+
+**Returns:** None
+
+### copyValue(Range) {#copyvalue}
+
+Copies cell value from a source range.
+
+```python
+def copyValue(self, range : Range) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range | Source Range object. |
+
+**Returns:** None
+
+### get(int, int) {#get}
+
+Gets Cell object in this range.
+
+```python
+def get(self, rowOffset : int, columnOffset : int) -> Cell
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -494,49 +315,609 @@ Gets Cell object or null in this range.
 
 **Returns:** Cell object.
 
-### getOffset(rowOffset, columnOffset) {#getoffset}
+### getAddress() {#getaddress}
 
-Gets Range range by offset.
+Gets address of the range.
+
+```python
+def getAddress(self) -> str
+```
+
+**Returns:** str
+
+### getCellOrNull(int, int) {#getcellornull}
+
+Gets Cell object or null in this range.
+
+```python
+def getCellOrNull(self, rowOffset : int, columnOffset : int) -> Cell
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rowOffset | int | Row offset in this range, zero based. |
 | columnOffset | int | Column offset in this range, zero based. |
 
-### toString() {#tostring}
+**Returns:** Cell object.
 
-Returns a string represents the current Range object.
+### getColumnCount() {#getcolumncount}
 
-### toImage(options) {#toimage}
+Gets the count of columns in the range.
 
-Converts the range to image.
+```python
+def getColumnCount(self) -> int
+```
+
+**Returns:** int
+
+### getColumnWidth() {#getcolumnwidth}
+
+Sets or gets the column width of this range
+
+```python
+def getColumnWidth(self) -> float
+```
+
+**Returns:** float
+
+### getCurrentRegion() {#getcurrentregion}
+
+Returns a Range object that represents the current region. The current region is a range bounded by any combination of blank rows and blank columns.
+
+```python
+def getCurrentRegion(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getEntireColumn() {#getentirecolumn}
+
+Gets a Range object that represents the entire column (or columns) that contains the specified range.
+
+```python
+def getEntireColumn(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getEntireRow() {#getentirerow}
+
+Gets a Range object that represents the entire row (or rows) that contains the specified range.
+
+```python
+def getEntireRow(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getFirstColumn() {#getfirstcolumn}
+
+Gets the index of the first column of the range.
+
+```python
+def getFirstColumn(self) -> int
+```
+
+**Returns:** int
+
+### getFirstRow() {#getfirstrow}
+
+Gets the index of the first row of the range.
+
+```python
+def getFirstRow(self) -> int
+```
+
+**Returns:** int
+
+### getHeight() {#getheight}
+
+Gets the width of a range in points.
+
+```python
+def getHeight(self) -> float
+```
+
+**Returns:** float
+
+### getHyperlinks() {#gethyperlinks}
+
+Gets all hyperlink in the range.
+
+```python
+def getHyperlinks(self) -> list[Hyperlink]
+```
+
+**Returns:** list[Hyperlink]
+
+### getLeft() {#getleft}
+
+Gets the distance, in points, from the left edge of column A to the left edge of the range.
+
+```python
+def getLeft(self) -> float
+```
+
+**Returns:** float
+
+### getName() {#getname}
+
+Gets the name of the range.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getOffset(int, int) {#getoffset}
+
+Gets Range range by offset.
+
+```python
+def getOffset(self, rowOffset : int, columnOffset : int) -> Range
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | ImageOrPrintOptions | The options for converting this range to image |
+| rowOffset | int | Row offset in this range, zero based. |
+| columnOffset | int | Column offset in this range, zero based. |
 
-### toJson(options) {#tojson}
+**Returns:** [Range](../../../asposecells.api/range/)
 
-Convert the range to JSON value.
+### getRefersTo() {#getrefersto}
+
+Gets the range's refers to.
+
+```python
+def getRefersTo(self) -> str
+```
+
+**Returns:** str
+
+### getRowCount() {#getrowcount}
+
+Gets the count of rows in the range.
+
+```python
+def getRowCount(self) -> int
+```
+
+**Returns:** int
+
+### getRowHeight() {#getrowheight}
+
+Sets or gets the height of rows in this range
+
+```python
+def getRowHeight(self) -> float
+```
+
+**Returns:** float
+
+### getTop() {#gettop}
+
+Gets the distance, in points, from the top edge of row 1 to the top edge of the range.
+
+```python
+def getTop(self) -> float
+```
+
+**Returns:** float
+
+### getValue() {#getvalue}
+
+Gets the value of the range.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getWidth() {#getwidth}
+
+Gets the width of a range in points.
+
+```python
+def getWidth(self) -> float
+```
+
+**Returns:** float
+
+### getWorksheet() {#getworksheet}
+
+Gets the Range.getWorksheet()object which contains this range.
+
+```python
+def getWorksheet(self) -> Worksheet
+```
+
+**Returns:** [Worksheet](../../../asposecells.api/worksheet/)
+
+### intersect(Range) {#intersect}
+
+Returns a Range object that represents the rectangular intersection of two ranges.
+
+```python
+def intersect(self, range : Range) -> Range
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | JsonSaveOptions | The options of converting |
+| range | Range | The intersecting range. |
 
-### toHtml(saveOptions) {#tohtml}
+**Returns:** Returns a Range object
+
+### isBlank() {#isblank}
+
+Indicates whether the range contains values.
+
+```python
+def isBlank(self) -> bool
+```
+
+**Returns:** bool
+
+### isIntersect(Range) {#isintersect}
+
+Indicates whether the range is intersect.
+
+```python
+def isIntersect(self, range : Range) -> bool
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range | The range. |
+
+**Returns:** Whether the range is intersect.
+
+### iterator() {#iterator}
+
+Gets the enumerator for cells in this Range.
+
+```python
+def iterator(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### merge() {#merge}
+
+Combines a range of cells into a single cell.
+
+```python
+def merge(self) -> None
+```
+
+**Returns:** None
+
+### moveTo(int, int) {#moveto}
+
+Move the current range to the dest range.
+
+```python
+def moveTo(self, destRow : int, destColumn : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| destRow | int | The start row of the dest range. |
+| destColumn | int | The start column of the dest range. |
+
+**Returns:** None
+
+### putValue(str, bool, bool) {#putvalue}
+
+Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset.
+
+```python
+def putValue(self, stringValue : str, isConverted : bool, setStyle : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stringValue | str | Input value |
+| isConverted | bool | True: converted to other data type if appropriate. |
+| setStyle | bool | True: set the number format to cell's style when converting to other data type |
+
+**Returns:** None
+
+### setColumnWidth(float) {#setcolumnwidth}
+
+Sets or gets the column width of this range
+
+```python
+def setColumnWidth(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setInsideBorders(int, int, CellsColor) {#setinsideborders}
+
+Set inside borders of the range.
+
+```python
+def setInsideBorders(self, borderEdge : int, lineStyle : int, borderColor : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderEdge | int | BorderType. Inside borde type, only can be BorderType.VERTICAL and BorderType.HORIZONTAL. |
+| lineStyle | int | CellBorderType. The border style. |
+| borderColor | CellsColor | The color of the border. |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the range.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOutlineBorder(int, int, CellsColor) {#setoutlineborder}
+
+Sets outline border around a range of cells.
+
+```python
+def setOutlineBorder(self, borderEdge : int, borderStyle : int, borderColor : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderEdge | int | BorderType. Border edge. |
+| borderStyle | int | CellBorderType. Border style. |
+| borderColor | CellsColor | Border color. |
+
+**Returns:** None
+
+### setOutlineBorder(int, int, Color) {#setoutlineborder_1}
+
+Sets outline border around a range of cells.
+
+```python
+def setOutlineBorder(self, borderEdge : int, borderStyle : int, borderColor : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderEdge | int | BorderType. Border edge. |
+| borderStyle | int | CellBorderType. Border style. |
+| borderColor | Color | Border color. |
+
+**Returns:** None
+
+### setOutlineBorders(int, CellsColor) {#setoutlineborders}
+
+Sets the outline borders around a range of cells with same border style and color.
+
+```python
+def setOutlineBorders(self, borderStyle : int, borderColor : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderStyle | int | CellBorderType. Border style. |
+| borderColor | CellsColor | Border color. |
+
+**Returns:** None
+
+### setOutlineBorders(int, Color) {#setoutlineborders_1}
+
+Sets the outline borders around a range of cells with same border style and color.
+
+```python
+def setOutlineBorders(self, borderStyle : int, borderColor : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderStyle | int | CellBorderType. Border style. |
+| borderColor | Color | Border color. |
+
+**Returns:** None
+
+### setOutlineBorders(list[int], list[Color]) {#setoutlineborders_2}
+
+Sets out line borders around a range of cells.
+
+```python
+def setOutlineBorders(self, borderStyles : list[int], borderColors : list[Color]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| borderStyles | list[int] | CellBorderType. Border styles. |
+| borderColors | list[Color] | Border colors. |
+
+**Returns:** None
+
+### setRowHeight(float) {#setrowheight}
+
+Sets or gets the height of rows in this range
+
+```python
+def setRowHeight(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setStyle(Style, bool) {#setstyle}
+
+Apply the cell style.
+
+```python
+def setStyle(self, style : Style, explicitFlag : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The cell style. |
+| explicitFlag | bool | True, only overwriting formatting which is explicitly set. |
+
+**Returns:** None
+
+### setStyle(Style) {#setstyle_1}
+
+Sets the style of the range.
+
+```python
+def setStyle(self, style : Style) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The Style object. |
+
+**Returns:** None
+
+### setValue(Any) {#setvalue}
+
+Sets the value of the range.
+
+```python
+def setValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### toHtml(HtmlSaveOptions) {#tohtml}
 
 Convert the range to html .
+
+```python
+def toHtml(self, saveOptions : HtmlSaveOptions) -> list[int]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | saveOptions | HtmlSaveOptions | Options for coverting range to html. |
 
-### clear() {#clear}
+**Returns:** list[int]
 
-### clearContents() {#clearcontents}
+### toImage(ImageOrPrintOptions) {#toimage}
 
-### clearFormats() {#clearformats}
+Converts the range to image.
 
-### clearComments() {#clearcomments}
+```python
+def toImage(self, options : ImageOrPrintOptions) -> list[int]
+```
 
-### clearHyperlinks(clearFormat) {#clearhyperlinks}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | ImageOrPrintOptions | The options for converting this range to image |
+
+**Returns:** list[int]
+
+### toJson(JsonSaveOptions) {#tojson}
+
+Convert the range to JSON value.
+
+```python
+def toJson(self, options : JsonSaveOptions) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | JsonSaveOptions | The options of converting |
+
+**Returns:** str
+
+### toString() {#tostring}
+
+Returns a string represents the current Range object.
+
+```python
+def toString(self) -> str
+```
+
+**Returns:** str
+
+### transpose() {#transpose}
+
+Transpose (rotate) data from rows to columns or vice versa.
+
+```python
+def transpose(self) -> None
+```
+
+**Returns:** None
+
+### unMerge() {#unmerge}
+
+Unmerges merged cells of this range.
+
+```python
+def unMerge(self) -> None
+```
+
+**Returns:** None
+
+### union(Range) {#union}
+
+:deprecated: Use Range.UnionRanges() instead.
+
+```python
+def union(self, range : Range) -> list[Any]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range |  |
+
+**Returns:** list[Any]
+
+### unionRang(Range) {#unionrang}
+
+:deprecated: Use Range.UnionRanges() instead.
+
+```python
+def unionRang(self, range : Range) -> list[Range]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range |  |
+
+**Returns:** list[Range]
+
+### unionRanges(list[Range]) {#unionranges}
+
+Returns the union result of two ranges.
+
+```python
+def unionRanges(self, ranges : list[Range]) -> UnionRange
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ranges | list[Range] | The range |
+
+**Returns:** The union of two ranges.
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

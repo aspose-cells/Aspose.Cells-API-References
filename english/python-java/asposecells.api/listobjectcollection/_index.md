@@ -2,57 +2,46 @@
 title: "ListObjectCollection Class"
 linktitle: "ListObjectCollection"
 articleTitle: "ListObjectCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a collection of ListObject objects in the worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ListObjectCollection class. Represents a collection of ListObject objects in the worksheet."
 type: docs
-weight: 3450
-url: /python-java/asposecells.api/listobjectcollection/
+weight: 3830
+url: "/python-java/asposecells.api/listobjectcollection/"
+keywords: "ListObjectCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ListObjectCollection class
 
-Represents a collection of ListObject objects in the worksheet.
+Represents a collection of [ListObject](../listobject/) objects in the worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ListObject | Gets the ListObject by index. |
-| [Item (java.lang.String)](#itemjavalangstring) | ListObject | Gets the ListObject by specified name. |
+```python
+class ListObjectCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a ListObject to the worksheet. |
-| [removeAt](#removeat) |  |
-| [updateColumnName](#updatecolumnname) | Update all column name of the tables. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, int, bool) | Adds a ListObject to the worksheet. |
+| [add](#add_1)(str, str, bool) | Adds a ListObject to the worksheet. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the ListObject by index. |
+| [get](#get_1)(str) | Gets the ListObject by specified name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove ListObject by index. |
+| [updateColumnName](#updatecolumnname)() | Update all column name of the tables. |
 
-### ListObjectCollection.Count property {#count}
-
-**Type:** int
-
-### ListObjectCollection.Item (int) property {#itemint}
-
-Gets the ListObject by index.
-
-**Type:** ListObject
-
-### ListObjectCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the ListObject by specified name.
-
-**Type:** ListObject
-
-### add(startRow, startColumn, endRow, endColumn, hasHeaders) (1 of 3) {#add}
+### add(int, int, int, int, bool) {#add}
 
 Adds a ListObject to the worksheet.
+
+```python
+def add(self, startRow : int, startColumn : int, endRow : int, endColumn : int, hasHeaders : bool) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -60,48 +49,81 @@ Adds a ListObject to the worksheet.
 | startColumn | int | The start row of the list range. |
 | endRow | int | The start row of the list range. |
 | endColumn | int | The start row of the list range. |
-| hasHeaders | boolean | Whether the range has headers. |
+| hasHeaders | bool | Whether the range has headers. |
 
 **Returns:** The index of the new ListObject
 
----
-
-### add(startCell, endCell, hasHeaders) (2 of 3) {#add-1}
+### add(str, str, bool) {#add_1}
 
 Adds a ListObject to the worksheet.
 
+```python
+def add(self, startCell : str, endCell : str, hasHeaders : bool) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| startCell | String | The start cell of the list range. |
-| endCell | String | The end cell of the list range. |
-| hasHeaders | boolean | Whether the range has headers. |
+| startCell | str | The start cell of the list range. |
+| endCell | str | The end cell of the list range. |
+| hasHeaders | bool | Whether the range has headers. |
 
 **Returns:** The index of the new ListObject
 
----
+### get(int) {#get}
 
-### add(value) (3 of 3) {#add-2}
+Gets the ListObject by index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> ListObject
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** The ListObject
+
+### get(str) {#get_1}
+
+Gets the ListObject by specified name.
+
+```python
+def get(self, tableName : str) -> ListObject
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| tableName | str | ListObject name. |
+
+**Returns:** The ListObject
+
+### removeAt(int) {#removeat}
+
+Remove ListObject by index.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** None
 
 ### updateColumnName() {#updatecolumnname}
 
 Update all column name of the tables.
 
-### clear() {#clear}
+```python
+def updateColumnName(self) -> None
+```
 
-### iterator() {#iterator}
+**Returns:** None
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

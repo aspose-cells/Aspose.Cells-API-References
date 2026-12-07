@@ -2,161 +2,73 @@
 title: "Font Class"
 linktitle: "Font"
 articleTitle: "Font"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the font object used in a spreadsheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Font class. Encapsulates the font object used in a spreadsheet."
 type: docs
-weight: 2430
-url: /python-java/asposecells.api/font/
+weight: 2660
+url: "/python-java/asposecells.api/font/"
+keywords: "Font, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Font class
 
 Encapsulates the font object used in a spreadsheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Charset](#charset) | int | Represent the character set. |
-| [IsItalic](#isitalic) | boolean | Gets or sets a value indicating whether the font is italic. |
-| [IsBold](#isbold) | boolean | Gets or sets a value indicating whether the font is bold. |
-| [CapsType](#capstype) | int | Gets and sets the text caps type. The value of the property is TextCapsType integer constant. |
-| [StrikeType](#striketype) | int | Gets the strike type of the text. The value of the property is TextStrikeType integer constant. |
-| [IsStrikeout](#isstrikeout) | boolean | Gets or sets a value indicating whether the font is single strikeout. |
-| [ScriptOffset](#scriptoffset) | float | Gets and sets the script offset,in unit of percentage |
-| [IsSuperscript](#issuperscript) | boolean | Gets or sets a value indicating whether the font is super script. |
-| [IsSubscript](#issubscript) | boolean | Gets or sets a value indicating whether the font is subscript. |
-| [Underline](#underline) | int | Gets or sets the font underline type. The value of the property is FontUnderlineType integer constant. |
-| [Name](#name) | String | Gets or sets the name of the Font . |
-| [DoubleSize](#doublesize) | float | Gets and sets the double size of the font. |
-| [Size](#size) | int | Gets or sets the size of the font. |
-| [ThemeColor](#themecolor) | ThemeColor | Gets and sets the theme color. If the font color is not a theme color, NULL will be returned. |
-| [Color](#color) | Color | Gets or sets the com.aspose.cells.Color of the font. |
-| [ArgbColor](#argbcolor) | int | Gets and sets the color with a 32-bit ARGB value. |
-| [IsNormalizeHeights](#isnormalizeheights) | boolean | Indicates whether the normalization of height that is to be applied to the text run. |
-| [SchemeType](#schemetype) | int | Gets and sets the scheme type of the font. The value of the property is FontSchemeType integer constant. |
+```python
+class Font
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setName](#setname) |  |
-| [equals](#equals) | Checks if two fonts are equals. |
-| [toString](#tostring) | Returns a string represents the current Cell object. |
+| [equals](#equals)(Font) | Checks if two fonts are equals. |
+| [getArgbColor](#getargbcolor)() | Gets the color with a 32-bit ARGB value. |
+| [getCapsType](#getcapstype)() | :deprecated: Use TextOptions.CapsType property instead. |
+| [getCharset](#getcharset)() | Represent the character set. |
+| [getColor](#getcolor)() | Gets the Color of the font. |
+| [getDoubleSize](#getdoublesize)() | Gets the double size of the font. |
+| [getName](#getname)() | Gets the name of the Font. |
+| [getSchemeType](#getschemetype)() | Gets the scheme type of the font. See FontSchemeType |
+| [getScriptOffset](#getscriptoffset)() | Gets the script offset,in unit of percentage |
+| [getSize](#getsize)() | Gets the size of the font. |
+| [getStrikeType](#getstriketype)() | Gets the strike type of the text. See TextStrikeType |
+| [getThemeColor](#getthemecolor)() | Gets the theme color. |
+| [getUnderline](#getunderline)() | Gets the font underline type. See FontUnderlineType |
+| [isBold](#isbold)() | Gets a value indicating whether the font is bold. |
+| [isItalic](#isitalic)() | Gets a value indicating whether the font is italic. |
+| [isNormalizeHeights](#isnormalizeheights)() | :deprecated: Use TextOptions.IsNormalizeHeights property instead. |
+| [isStrikeout](#isstrikeout)() | Gets a value indicating whether the font is single strikeout. |
+| [isSubscript](#issubscript)() | Gets a value indicating whether the font is subscript. |
+| [isSuperscript](#issuperscript)() | Gets a value indicating whether the font is super script. |
+| [setArgbColor](#setargbcolor)(int) | Sets the color with a 32-bit ARGB value. |
+| [setBold](#setbold)(bool) | Sets a value indicating whether the font is bold. |
+| [setCapsType](#setcapstype)(int) | :deprecated: Use TextOptions.CapsType property instead. |
+| [setCharset](#setcharset)(int) | Represent the character set. |
+| [setColor](#setcolor)(Color) | Sets the Color of the font. |
+| [setDoubleSize](#setdoublesize)(float) | Sets the double size of the font. |
+| [setItalic](#setitalic)(bool) | Sets a value indicating whether the font is italic. |
+| [setName](#setname)(str) | Sets the name of the Font. |
+| [setName](#setname_1)(str, int) | Sets name and scheme of the font. |
+| [setNormalizeHeights](#setnormalizeheights)(bool) | :deprecated: Use TextOptions.IsNormalizeHeights property instead. |
+| [setSchemeType](#setschemetype)(int) | Sets the scheme type of the font. See FontSchemeType |
+| [setScriptOffset](#setscriptoffset)(float) | Sets the script offset,in unit of percentage |
+| [setSize](#setsize)(int) | Sets the size of the font. |
+| [setStrikeType](#setstriketype)(int) | Gets the strike type of the text. See TextStrikeType |
+| [setStrikeout](#setstrikeout)(bool) | Sets a value indicating whether the font is single strikeout. |
+| [setSubscript](#setsubscript)(bool) | Sets a value indicating whether the font is subscript. |
+| [setSuperscript](#setsuperscript)(bool) | Sets a value indicating whether the font is super script. |
+| [setThemeColor](#setthemecolor)(ThemeColor) | Sets the theme color. |
+| [setUnderline](#setunderline)(int) | Sets the font underline type. See FontUnderlineType |
+| [toString](#tostring)() | Returns a string represents the current Cell object. |
 
-### Font.Charset property {#charset}
-
-Represent the character set.
-
-**Type:** int
-
-### Font.IsItalic property {#isitalic}
-
-Gets or sets a value indicating whether the font is italic.
-
-**Type:** boolean
-
-### Font.IsBold property {#isbold}
-
-Gets or sets a value indicating whether the font is bold.
-
-**Type:** boolean
-
-### Font.CapsType property {#capstype}
-
-Gets and sets the text caps type. The value of the property is TextCapsType integer constant.
-
-**Type:** int
-
-### Font.StrikeType property {#striketype}
-
-Gets the strike type of the text. The value of the property is TextStrikeType integer constant.
-
-**Type:** int
-
-### Font.IsStrikeout property {#isstrikeout}
-
-Gets or sets a value indicating whether the font is single strikeout.
-
-**Type:** boolean
-
-### Font.ScriptOffset property {#scriptoffset}
-
-Gets and sets the script offset,in unit of percentage
-
-**Type:** float
-
-### Font.IsSuperscript property {#issuperscript}
-
-Gets or sets a value indicating whether the font is super script.
-
-**Type:** boolean
-
-### Font.IsSubscript property {#issubscript}
-
-Gets or sets a value indicating whether the font is subscript.
-
-**Type:** boolean
-
-### Font.Underline property {#underline}
-
-Gets or sets the font underline type. The value of the property is FontUnderlineType integer constant.
-
-**Type:** int
-
-### Font.Name property {#name}
-
-Gets or sets the name of the Font .
-
-**Type:** String
-
-### Font.DoubleSize property {#doublesize}
-
-Gets and sets the double size of the font.
-
-**Type:** float
-
-### Font.Size property {#size}
-
-Gets or sets the size of the font.
-
-**Type:** int
-
-### Font.ThemeColor property {#themecolor}
-
-Gets and sets the theme color. If the font color is not a theme color, NULL will be returned.
-
-**Type:** ThemeColor
-
-### Font.Color property {#color}
-
-Gets or sets the com.aspose.cells.Color of the font.
-
-**Type:** Color
-
-### Font.ArgbColor property {#argbcolor}
-
-Gets and sets the color with a 32-bit ARGB value.
-
-**Type:** int
-
-### Font.IsNormalizeHeights property {#isnormalizeheights}
-
-Indicates whether the normalization of height that is to be applied to the text run.
-
-**Type:** boolean
-
-### Font.SchemeType property {#schemetype}
-
-Gets and sets the scheme type of the font. The value of the property is FontSchemeType integer constant.
-
-**Type:** int
-
-### setName(name, type) {#setname}
-
-### equals(font) {#equals}
+### equals(Font) {#equals}
 
 Checks if two fonts are equals.
+
+```python
+def equals(self, font : Font) -> bool
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -164,6 +76,465 @@ Checks if two fonts are equals.
 
 **Returns:** True if equal to the compared font object.
 
+### getArgbColor() {#getargbcolor}
+
+Gets the color with a 32-bit ARGB value.
+
+```python
+def getArgbColor(self) -> int
+```
+
+**Returns:** int
+
+### getCapsType() {#getcapstype}
+
+:deprecated: Use TextOptions.CapsType property instead.
+
+```python
+def getCapsType(self) -> int
+```
+
+**Returns:** int
+
+### getCharset() {#getcharset}
+
+Represent the character set.
+
+```python
+def getCharset(self) -> int
+```
+
+**Returns:** int
+
+### getColor() {#getcolor}
+
+Gets the Color of the font.
+
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getDoubleSize() {#getdoublesize}
+
+Gets the double size of the font.
+
+```python
+def getDoubleSize(self) -> float
+```
+
+**Returns:** float
+
+### getName() {#getname}
+
+Gets the name of the Font.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getSchemeType() {#getschemetype}
+
+Gets the scheme type of the font. See FontSchemeType
+
+```python
+def getSchemeType(self) -> int
+```
+
+**Returns:** int
+
+### getScriptOffset() {#getscriptoffset}
+
+Gets the script offset,in unit of percentage
+
+```python
+def getScriptOffset(self) -> float
+```
+
+**Returns:** float
+
+### getSize() {#getsize}
+
+Gets the size of the font.
+
+```python
+def getSize(self) -> int
+```
+
+**Returns:** int
+
+### getStrikeType() {#getstriketype}
+
+Gets the strike type of the text. See TextStrikeType
+
+```python
+def getStrikeType(self) -> int
+```
+
+**Returns:** int
+
+### getThemeColor() {#getthemecolor}
+
+Gets the theme color.
+
+```python
+def getThemeColor(self) -> ThemeColor
+```
+
+**Returns:** [ThemeColor](../../../asposecells.api/themecolor/)
+
+### getUnderline() {#getunderline}
+
+Gets the font underline type. See FontUnderlineType
+
+```python
+def getUnderline(self) -> int
+```
+
+**Returns:** int
+
+### isBold() {#isbold}
+
+Gets a value indicating whether the font is bold.
+
+```python
+def isBold(self) -> bool
+```
+
+**Returns:** bool
+
+### isItalic() {#isitalic}
+
+Gets a value indicating whether the font is italic.
+
+```python
+def isItalic(self) -> bool
+```
+
+**Returns:** bool
+
+### isNormalizeHeights() {#isnormalizeheights}
+
+:deprecated: Use TextOptions.IsNormalizeHeights property instead.
+
+```python
+def isNormalizeHeights(self) -> bool
+```
+
+**Returns:** bool
+
+### isStrikeout() {#isstrikeout}
+
+Gets a value indicating whether the font is single strikeout.
+
+```python
+def isStrikeout(self) -> bool
+```
+
+**Returns:** bool
+
+### isSubscript() {#issubscript}
+
+Gets a value indicating whether the font is subscript.
+
+```python
+def isSubscript(self) -> bool
+```
+
+**Returns:** bool
+
+### isSuperscript() {#issuperscript}
+
+Gets a value indicating whether the font is super script.
+
+```python
+def isSuperscript(self) -> bool
+```
+
+**Returns:** bool
+
+### setArgbColor(int) {#setargbcolor}
+
+Sets the color with a 32-bit ARGB value.
+
+```python
+def setArgbColor(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setBold(bool) {#setbold}
+
+Sets a value indicating whether the font is bold.
+
+```python
+def setBold(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setCapsType(int) {#setcapstype}
+
+:deprecated: Use TextOptions.CapsType property instead.
+
+```python
+def setCapsType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCharset(int) {#setcharset}
+
+Represent the character set.
+
+```python
+def setCharset(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setColor(Color) {#setcolor}
+
+Sets the Color of the font.
+
+```python
+def setColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setDoubleSize(float) {#setdoublesize}
+
+Sets the double size of the font.
+
+```python
+def setDoubleSize(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setItalic(bool) {#setitalic}
+
+Sets a value indicating whether the font is italic.
+
+```python
+def setItalic(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the Font.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setName(str, int) {#setname_1}
+
+Sets name and scheme of the font.
+
+```python
+def setName(self, name : str, type : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str |  |
+| type | int | FontSchemeType. |
+
+**Returns:** None
+
+### setNormalizeHeights(bool) {#setnormalizeheights}
+
+:deprecated: Use TextOptions.IsNormalizeHeights property instead.
+
+```python
+def setNormalizeHeights(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSchemeType(int) {#setschemetype}
+
+Sets the scheme type of the font. See FontSchemeType
+
+```python
+def setSchemeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setScriptOffset(float) {#setscriptoffset}
+
+Sets the script offset,in unit of percentage
+
+```python
+def setScriptOffset(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSize(int) {#setsize}
+
+Sets the size of the font.
+
+```python
+def setSize(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setStrikeType(int) {#setstriketype}
+
+Gets the strike type of the text. See TextStrikeType
+
+```python
+def setStrikeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setStrikeout(bool) {#setstrikeout}
+
+Sets a value indicating whether the font is single strikeout.
+
+```python
+def setStrikeout(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSubscript(bool) {#setsubscript}
+
+Sets a value indicating whether the font is subscript.
+
+```python
+def setSubscript(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSuperscript(bool) {#setsuperscript}
+
+Sets a value indicating whether the font is super script.
+
+```python
+def setSuperscript(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setThemeColor(ThemeColor) {#setthemecolor}
+
+Sets the theme color.
+
+```python
+def setThemeColor(self, value : ThemeColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ThemeColor |  |
+
+**Returns:** None
+
+### setUnderline(int) {#setunderline}
+
+Sets the font underline type. See FontUnderlineType
+
+```python
+def setUnderline(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
 ### toString() {#tostring}
 
 Returns a string represents the current Cell object.
+
+```python
+def toString(self) -> str
+```
+
+**Returns:** str
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

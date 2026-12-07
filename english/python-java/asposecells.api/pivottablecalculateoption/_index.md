@@ -2,52 +2,143 @@
 title: "PivotTableCalculateOption Class"
 linktitle: "PivotTableCalculateOption"
 articleTitle: "PivotTableCalculateOption"
-second_title: "Aspose.Cells for Python via Java"
-description: "Rerepsents the options of calcuating the pivot table."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotTableCalculateOption class. Rerepsents the options of calculating data of the pivot table."
 type: docs
-weight: 4840
-url: /python-java/asposecells.api/pivottablecalculateoption/
+weight: 5370
+url: "/python-java/asposecells.api/pivottablecalculateoption/"
+keywords: "PivotTableCalculateOption, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotTableCalculateOption class
 
-Rerepsents the options of calcuating the pivot table.
+Rerepsents the options of calculating data of the pivot table.
+
+```python
+class PivotTableCalculateOption
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PivotTableCalculateOption](#constructor) |  |
+| [PivotTableCalculateOption](#constructor)() | Initializes a new instance of the PivotTableCalculateOption class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [RefreshData](#refreshdata) | boolean | Indicates whether refreshing data source of the pivottable. |
-| [RefreshCharts](#refreshcharts) | boolean | Indicates whether refreshing charts are based on this pivot table. |
-| [ReserveMissingPivotItemType](#reservemissingpivotitemtype) | int | Represents how to reserve missing pivot items. The value of the property is ReserveMissingPivotItemType integer constant |
-| [RefreshOption](#refreshoption) | PivotTableRefreshOption |  |
+| Name | Description |
+| --- | --- |
+| [getRefreshCharts](#getrefreshcharts)() | Indicates whether refreshing charts are based on this pivot table. |
+| [getRefreshData](#getrefreshdata)() | Indicates whether refreshing data source of the pivottable. |
+| [getRefreshOption](#getrefreshoption)() | Gets options for refreshing data source to pivot cache. |
+| [getReserveMissingPivotItemType](#getreservemissingpivotitemtype)() | Represents how to reserve missing pivot items. See ReserveMissingPivotItemType |
+| [setRefreshCharts](#setrefreshcharts)(bool) | Indicates whether refreshing charts are based on this pivot table. |
+| [setRefreshData](#setrefreshdata)(bool) | Indicates whether refreshing data source of the pivottable. |
+| [setRefreshOption](#setrefreshoption)(PivotTableRefreshOption) | Sets options for refreshing data source to pivot cache. |
+| [setReserveMissingPivotItemType](#setreservemissingpivotitemtype)(int) | Represents how to reserve missing pivot items. See ReserveMissingPivotItemType |
 
 ### PivotTableCalculateOption() {#constructor}
 
-### PivotTableCalculateOption.RefreshData property {#refreshdata}
+Initializes a new instance of the PivotTableCalculateOption class.
 
-Indicates whether refreshing data source of the pivottable.
-
-**Type:** boolean
-
-### PivotTableCalculateOption.RefreshCharts property {#refreshcharts}
+### getRefreshCharts() {#getrefreshcharts}
 
 Indicates whether refreshing charts are based on this pivot table.
 
-**Type:** boolean
+```python
+def getRefreshCharts(self) -> bool
+```
 
-### PivotTableCalculateOption.ReserveMissingPivotItemType property {#reservemissingpivotitemtype}
+**Returns:** bool
 
-Represents how to reserve missing pivot items. The value of the property is ReserveMissingPivotItemType integer constant. Only works when RefreshData is true.
+### getRefreshData() {#getrefreshdata}
 
-**Type:** int
+Indicates whether refreshing data source of the pivottable.
 
-### PivotTableCalculateOption.RefreshOption property {#refreshoption}
+```python
+def getRefreshData(self) -> bool
+```
 
-**Type:** PivotTableRefreshOption
+**Returns:** bool
+
+### getRefreshOption() {#getrefreshoption}
+
+Gets options for refreshing data source to pivot cache.
+
+```python
+def getRefreshOption(self) -> PivotTableRefreshOption
+```
+
+**Returns:** [PivotTableRefreshOption](../../../asposecells.api/pivottablerefreshoption/)
+
+### getReserveMissingPivotItemType() {#getreservemissingpivotitemtype}
+
+Represents how to reserve missing pivot items. See ReserveMissingPivotItemType
+
+```python
+def getReserveMissingPivotItemType(self) -> int
+```
+
+**Returns:** int
+
+### setRefreshCharts(bool) {#setrefreshcharts}
+
+Indicates whether refreshing charts are based on this pivot table.
+
+```python
+def setRefreshCharts(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRefreshData(bool) {#setrefreshdata}
+
+Indicates whether refreshing data source of the pivottable.
+
+```python
+def setRefreshData(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRefreshOption(PivotTableRefreshOption) {#setrefreshoption}
+
+Sets options for refreshing data source to pivot cache.
+
+```python
+def setRefreshOption(self, value : PivotTableRefreshOption) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PivotTableRefreshOption |  |
+
+**Returns:** None
+
+### setReserveMissingPivotItemType(int) {#setreservemissingpivotitemtype}
+
+Represents how to reserve missing pivot items. See ReserveMissingPivotItemType
+
+```python
+def setReserveMissingPivotItemType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

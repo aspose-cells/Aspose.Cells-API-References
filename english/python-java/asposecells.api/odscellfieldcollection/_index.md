@@ -2,89 +2,97 @@
 title: "OdsCellFieldCollection Class"
 linktitle: "OdsCellFieldCollection"
 articleTitle: "OdsCellFieldCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the fields of ODS."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OdsCellFieldCollection class. Represents the fields of ODS."
 type: docs
-weight: 3950
-url: /python-java/asposecells.api/odscellfieldcollection/
+weight: 4420
+url: "/python-java/asposecells.api/odscellfieldcollection/"
+keywords: "OdsCellFieldCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## OdsCellFieldCollection class
 
 Represents the fields of ODS.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | OdsCellField | Gets the field by the index. |
-| [Item (int, int)](#itemintint) | OdsCellField | Gets the field by row and column index. |
+```python
+class OdsCellFieldCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a field. |
-| [updateFieldsValue](#updatefieldsvalue) | Update fields value to the cells. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, str) | Adds a field. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the field by the index. |
+| [get](#get_1)(int, int) | Gets the field by row and column index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [updateFieldsValue](#updatefieldsvalue)() | Update fields value to the cells. |
 
-### OdsCellFieldCollection.Count property {#count}
-
-**Type:** int
-
-### OdsCellFieldCollection.Item (int) property {#itemint}
-
-Gets the field by the index.
-
-**Type:** OdsCellField
-
-### OdsCellFieldCollection.Item (int, int) property {#itemintint}
-
-Gets the field by row and column index.
-
-**Type:** OdsCellField
-
-### add(row, column, fieldType, format) (1 of 2) {#add}
+### add(int, int, int, str) {#add}
 
 Adds a field.
+
+```python
+def add(self, row : int, column : int, fieldType : int, format : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The row index. |
 | column | int | The column index. |
-| fieldType | int | A OdsCellFieldType value. The type of the field. |
-| format | String | The number format of the field. |
+| fieldType | int | OdsCellFieldType. The type of the field. |
+| format | str | The number format of the field. |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets the field by the index.
+
+```python
+def get(self, index : int) -> OdsCellField
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** [OdsCellField](../../../asposecells.api/odscellfield/)
+
+### get(int, int) {#get_1}
+
+Gets the field by row and column index.
+
+```python
+def get(self, row : int, column : int) -> OdsCellField
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | The row index. |
+| column | int | The column index. |
+
+**Returns:** [OdsCellField](../../../asposecells.api/odscellfield/)
 
 ### updateFieldsValue() {#updatefieldsvalue}
 
 Update fields value to the cells.
 
-### clear() {#clear}
+```python
+def updateFieldsValue(self) -> None
+```
 
-### removeAt(index) {#removeat}
+**Returns:** None
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

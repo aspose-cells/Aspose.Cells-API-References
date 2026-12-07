@@ -2,71 +2,67 @@
 title: "ConnectionParameterCollection Class"
 linktitle: "ConnectionParameterCollection"
 articleTitle: "ConnectionParameterCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Specifies the ConnectionParameter collection"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ConnectionParameterCollection class. Specifies the ConnectionParameter collection"
 type: docs
-weight: 1160
-url: /python-java/asposecells.api/connectionparametercollection/
+weight: 1230
+url: "/python-java/asposecells.api/connectionparametercollection/"
+keywords: "ConnectionParameterCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ConnectionParameterCollection class
 
-Specifies the ConnectionParameter collection
+Specifies the [ConnectionParameter](../connectionparameter/) collection
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ConnectionParameter | Gets the ConnectionParameter element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | ConnectionParameter | Gets the ConnectionParameter element with the specified name. |
+```python
+class ConnectionParameterCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the ConnectionParameter element at the specified index. |
+| [get](#get_1)(str) | Gets the ConnectionParameter element with the specified name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ConnectionParameterCollection.Count property {#count}
-
-**Type:** int
-
-### ConnectionParameterCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the ConnectionParameter element at the specified index.
 
-**Type:** ConnectionParameter
+```python
+def get(self, index : int) -> ConnectionParameter
+```
 
-### ConnectionParameterCollection.Item (java.lang.String) property {#itemjavalangstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
 
 Gets the ConnectionParameter element with the specified name.
 
-**Type:** ConnectionParameter
+```python
+def get(self, connParamName : str) -> ConnectionParameter
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| connParamName | str | connection parameter name |
 
-### removeAt(index) {#removeat}
+**Returns:** The element with the specified name.
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

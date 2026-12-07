@@ -2,140 +2,103 @@
 title: "SvgSaveOptions Class"
 linktitle: "SvgSaveOptions"
 articleTitle: "SvgSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents Svg save options."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SvgSaveOptions class. Represents Svg save options. For advanced usage, please use WorkbookRender or SheetRender."
 type: docs
-weight: 6480
-url: /python-java/asposecells.api/svgsaveoptions/
+weight: 7130
+url: "/python-java/asposecells.api/svgsaveoptions/"
+keywords: "SvgSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SvgSaveOptions class
 
-Represents Svg save options. For advanced usage, please use WorkbookRender or SheetRender .
+Represents Svg save options. For advanced usage, please use [WorkbookRender](../workbookrender/) or [SheetRender](../sheetrender/).
+
+```python
+class SvgSaveOptions : ImageSaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SvgSaveOptions](#constructor) | Creates the options for saving svg file. NOTE: This class is now obsolete. Instead, please use ImageSaveOptions class. T |
-| [SvgSaveOptions](#constructor) | Creates the options for saving svg file. NOTE: This constructor is now obsolete. Instead, please use SvgSaveOptions() co |
+| [SvgSaveOptions](#constructor)() | Initializes a new instance of the SvgSaveOptions class. |
+| [SvgSaveOptions](#constructor_1)(int) | Initializes a new instance of the SvgSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [SheetIndex](#sheetindex) | int | Gets and sets which worksheet should be exported. If the value is -1, the active worksheet will be exported. NOTE: This  |
-| [ImageOrPrintOptions](#imageorprintoptions) | ImageOrPrintOptions | Additional image creation options. For advanced usage, please use WorkbookRender or SheetRender . |
-| [StreamProvider](#streamprovider) | IStreamProvider | Gets or sets the IStreamProvider for exporting objects. If saving as Tiff, this property is ignored. Otherwise, if more  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getImageOrPrintOptions](../../asposecells.api/imagesaveoptions/#getimageorprintoptions)() | Additional image creation options. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSheetIndex](#getsheetindex)() | :deprecated: Use ImageSaveOptions.ImageOrPrintOptions.SheetSet instead. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getStreamProvider](../../asposecells.api/imagesaveoptions/#getstreamprovider)() | Gets the IStreamProvider for exporting objects. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSheetIndex](#setsheetindex)(int) | :deprecated: Use ImageSaveOptions.ImageOrPrintOptions.SheetSet instead. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setStreamProvider](../../asposecells.api/imagesaveoptions/#setstreamprovider)(IStreamProvider) | Sets the IStreamProvider for exporting objects. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-### SvgSaveOptions() (1 of 2) {#constructor}
+### SvgSaveOptions() {#constructor}
 
-Creates the options for saving svg file. NOTE: This class is now obsolete. Instead, please use ImageSaveOptions class. This property will be removed 12 months later since March 2023. Aspose apologizes for any inconvenience you may have experienced.
+Initializes a new instance of the SvgSaveOptions class.
 
----
+### SvgSaveOptions(int) {#constructor_1}
 
-### SvgSaveOptions(saveFormat) (2 of 2) {#constructor-1}
-
-Creates the options for saving svg file. NOTE: This constructor is now obsolete. Instead, please use SvgSaveOptions() constructor. This property will be removed 12 months later since August 2022. Aspose apologizes for any inconvenience you may have experienced.
+Initializes a new instance of the SvgSaveOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The file format. It must be svg. |
+| value | int |  |
 
-### SvgSaveOptions.SheetIndex property {#sheetindex}
+### getSheetIndex() {#getsheetindex}
 
-Gets and sets which worksheet should be exported. If the value is -1, the active worksheet will be exported. NOTE: This class is now obsolete. Instead, please use ImageSaveOptions class. This property will be removed 12 months later since March 2023. Aspose apologizes for any inconvenience you may have experienced.
+:deprecated: Use ImageSaveOptions.ImageOrPrintOptions.SheetSet instead.
 
-**Type:** int
+```python
+def getSheetIndex(self) -> int
+```
 
-### SvgSaveOptions.ImageOrPrintOptions property {#imageorprintoptions}
+**Returns:** int
 
-Additional image creation options. For advanced usage, please use WorkbookRender or SheetRender .
+### setSheetIndex(int) {#setsheetindex}
 
-**Type:** ImageOrPrintOptions
+:deprecated: Use ImageSaveOptions.ImageOrPrintOptions.SheetSet instead.
 
-### SvgSaveOptions.StreamProvider property {#streamprovider}
+```python
+def setSheetIndex(self, value : int) -> None
+```
 
-Gets or sets the IStreamProvider for exporting objects. If saving as Tiff, this property is ignored. Otherwise, if more than one image should be saving, we will write other images by this. For advanced usage, please use WorkbookRender or SheetRender .
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** IStreamProvider
+**Returns:** None
 
-### SvgSaveOptions.SaveFormat property {#saveformat}
+### See Also
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+* class [ImageSaveOptions](../imagesaveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Type:** int
-
-### SvgSaveOptions.ClearData property {#cleardata}
-
-Make the workbook empty after saving the file.
-
-**Type:** boolean
-
-### SvgSaveOptions.CachedFileFolder property {#cachedfilefolder}
-
-The cached file folder is used to store some large data.
-
-**Type:** String
-
-### SvgSaveOptions.ValidateMergedAreas property {#validatemergedareas}
-
-Indicates whether validate merged cells before saving the file. The default value is false.
-
-**Type:** boolean
-
-### SvgSaveOptions.MergeAreas property {#mergeareas}
-
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
-
-**Type:** boolean
-
-### SvgSaveOptions.CreateDirectory property {#createdirectory}
-
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
-
-**Type:** boolean
-
-### SvgSaveOptions.SortNames property {#sortnames}
-
-Indicates whether sorting defined names before saving file.
-
-**Type:** boolean
-
-### SvgSaveOptions.SortExternalNames property {#sortexternalnames}
-
-Indicates whether sorting external defined names before saving file.
-
-**Type:** boolean
-
-### SvgSaveOptions.RefreshChartCache property {#refreshchartcache}
-
-Indicates whether refreshing chart cache data
-
-**Type:** boolean
-
-### SvgSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-**Type:** boolean
-
-### SvgSaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### SvgSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean

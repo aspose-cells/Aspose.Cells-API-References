@@ -2,93 +2,120 @@
 title: "CalculationData Class"
 linktitle: "CalculationData"
 articleTitle: "CalculationData"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the required data when calculating one function, such as function name, parameters, ...etc."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CalculationData class. Represents the required data when calculating one function, such as function name, parameters, ...etc."
 type: docs
-weight: 490
-url: /python-java/asposecells.api/calculationdata/
+weight: 550
+url: "/python-java/asposecells.api/calculationdata/"
+keywords: "CalculationData, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CalculationData class
 
 Represents the required data when calculating one function, such as function name, parameters, ...etc.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [CalculatedValue](#calculatedvalue) | Object | Gets or sets the calculated value for this function. User should set this property in his custom calculation engine for  |
-| [Workbook](#workbook) | Workbook | Gets the Workbook object where the function is in. |
-| [Worksheet](#worksheet) | Worksheet | Gets the Worksheet object where the function is in. |
-| [CellRow](#cellrow) | int | Gets the row index of the cell where the function is in. |
-| [CellColumn](#cellcolumn) | int | Gets the column index of the cell where the function is in. |
-| [Cell](#cell) | Cell | Gets the Cell object where the function is in. When calculating a formula without setting it to a cell, such as by Works |
-| [FunctionName](#functionname) | String | Gets the function name to be calculated. |
-| [ParamCount](#paramcount) | int | Gets the count of parameters |
+```python
+class CalculationData
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getParamValue](#getparamvalue) | Gets the represented value object of the parameter at given index.
+| [getCalculatedValue](#getcalculatedvalue)() | Gets the calculated value for this function. |
+| [getCell](#getcell)() | Gets the Cell object where the function is. |
+| [getCellColumn](#getcellcolumn)() | Gets the column index of the cell where the function is. |
+| [getCellRow](#getcellrow)() | Gets the row index of the cell where the function is. |
+| [getFunctionName](#getfunctionname)() | Gets the function name to be calculated. |
+| [getParamCount](#getparamcount)() | Gets the count of parameters |
+| [getParamText](#getparamtext)(int) | Gets the literal text of the parameter at the given index. |
+| [getParamValue](#getparamvalue)(int) | Gets the represented value object of the parameter at a given index. |
+| [getParamValueInArrayMode](#getparamvalueinarraymode)(int, int, int) | Gets the value(s) of the parameter at a given index. If the parameter is some kind of expression that needs to be calculated, then it will be calculated in array mode. |
+| [getWorkbook](#getworkbook)() | Gets the Workbook object where the function is. |
+| [getWorksheet](#getworksheet)() | Gets the Worksheet object where the function is. |
+| [setCalculatedValue](#setcalculatedvalue)(Any) | Sets the calculated value for this function. |
 
-For one parameter: If it is plain value, then return |
-| [getParamValueInArrayMode](#getparamvalueinarraymode) | Gets the value(s) of the parameter at given index. If the parameter is some kind of expression that needs to be calculat |
-| [getParamText](#getparamtext) | Gets the literal text of the parameter at given index. |
+### getCalculatedValue() {#getcalculatedvalue}
 
-### CalculationData.CalculatedValue property {#calculatedvalue}
+Gets the calculated value for this function.
 
-Gets or sets the calculated value for this function. User should set this property in his custom calculation engine for those functions the engine supports, and the set value will be returned when getting this property later. The set value may be of possible types of Cell.Value , or array of such kind of values, or a Range, Name, ReferredArea. Getting this property before setting value to it will make the function be calculated by the default calculation engine of Aspose.Cells and then the calculated value will be returned(generally it should be #NAME? for user-defined functions).
+```python
+def getCalculatedValue(self) -> Any
+```
 
-**Type:** Object
+**Returns:** Any
 
-### CalculationData.Workbook property {#workbook}
+### getCell() {#getcell}
 
-Gets the Workbook object where the function is in.
+Gets the Cell object where the function is.
 
-**Type:** Workbook
+```python
+def getCell(self) -> Cell
+```
 
-### CalculationData.Worksheet property {#worksheet}
+**Returns:** [Cell](../../../asposecells.api/cell/)
 
-Gets the Worksheet object where the function is in.
+### getCellColumn() {#getcellcolumn}
 
-**Type:** Worksheet
+Gets the column index of the cell where the function is.
 
-### CalculationData.CellRow property {#cellrow}
+```python
+def getCellColumn(self) -> int
+```
 
-Gets the row index of the cell where the function is in.
+**Returns:** int
 
-**Type:** int
+### getCellRow() {#getcellrow}
 
-### CalculationData.CellColumn property {#cellcolumn}
+Gets the row index of the cell where the function is.
 
-Gets the column index of the cell where the function is in.
+```python
+def getCellRow(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### CalculationData.Cell property {#cell}
-
-Gets the Cell object where the function is in. When calculating a formula without setting it to a cell, such as by Worksheet.calculateFormula(java.lang.String, com.aspose.cells.CalculationOptions) , the formula will be calculated just like it has been set to cell A1, so both CellRow and CellColumn are 0. However, cell A1 in the worksheet may has not been instantiated. So for such kind of situation this property will be null.
-
-**Type:** Cell
-
-### CalculationData.FunctionName property {#functionname}
+### getFunctionName() {#getfunctionname}
 
 Gets the function name to be calculated.
 
-**Type:** String
+```python
+def getFunctionName(self) -> str
+```
 
-### CalculationData.ParamCount property {#paramcount}
+**Returns:** str
+
+### getParamCount() {#getparamcount}
 
 Gets the count of parameters
 
-**Type:** int
+```python
+def getParamCount(self) -> int
+```
 
-### getParamValue(index) {#getparamvalue}
+**Returns:** int
 
-Gets the represented value object of the parameter at given index.
+### getParamText(int) {#getparamtext}
 
-For one parameter: If it is plain value, then returns the plain value itself; If it is reference, then returns ReferredArea object; If it references to dataset(s) with multiple values, then returns array of objects; If it is some kind of expression that needs to be calculated, then it will be calculated in value mode and generally a single value will be returned according to current cell base. For example, if one parameter of D2's formula is A:A+B:B, then A2+B2 will be calculated and returned. However, if this parameter has been specified as array mode (by Workbook.updateCustomFunctionDefinition(com.aspose.cells.CustomFunctionDefinition) or FormulaParseOptions.CustomFunctionDefinition ), then an array(object[][]) will be returned whose items are A1+B1,A2+B2,....
+Gets the literal text of the parameter at the given index.
+
+```python
+def getParamText(self, index : int) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | index of the parameter(0 based) |
+
+**Returns:** literal text of the parameter
+
+### getParamValue(int) {#getparamvalue}
+
+Gets the represented value object of the parameter at a given index.
+
+```python
+def getParamValue(self, index : int) -> Any
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -96,26 +123,58 @@ For one parameter: If it is plain value, then returns the plain value itself; If
 
 **Returns:** The calculated value of the parameter.
 
-### getParamValueInArrayMode(index, maxRowCount, maxColumnCount) {#getparamvalueinarraymode}
+### getParamValueInArrayMode(int, int, int) {#getparamvalueinarraymode}
 
-Gets the value(s) of the parameter at given index. If the parameter is some kind of expression that needs to be calculated, then it will be calculated in array mode.
+Gets the value(s) of the parameter at a given index. If the parameter is some kind of expression that needs to be calculated, then it will be calculated in array mode.
 
-For an expression that needs to be calculated, taking A:A+B:B as an example: In value mode it will be calculated to a single value according to current cell base. But in array mode, all values of A1+B1,A2+B2,A3+B3,... will be calculated and used to construct the returned array. And for such kind of situation, it is better to specify the limit for the row/column count (such as according to Cells.MaxDataRow and Cells.MaxDataColumn ), otherwise the returned large array may increase memory cost with large amount of useless data.
+```python
+def getParamValueInArrayMode(self, index : int, maxRowCount : int, maxColumnCount : int) -> list[list[Any]]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The index of the parameter(0 based) |
-| maxRowCount | int | The row count limit for the returned array. If it is non-positive or greater than the actual row count, then actual row count will be used. |
-| maxColumnCount | int | The column count limit for the returned array. If it is non-positive or greater than the actual row count, then actual column count will be used. |
+| maxRowCount | int | The row count limit for the returned array. |
+| maxColumnCount | int | The column count limit for the returned array. |
 
 **Returns:** An array which contains all items represented by the specified parameter.
 
-### getParamText(index) {#getparamtext}
+### getWorkbook() {#getworkbook}
 
-Gets the literal text of the parameter at given index.
+Gets the Workbook object where the function is.
+
+```python
+def getWorkbook(self) -> Workbook
+```
+
+**Returns:** [Workbook](../../../asposecells.api/workbook/)
+
+### getWorksheet() {#getworksheet}
+
+Gets the Worksheet object where the function is.
+
+```python
+def getWorksheet(self) -> Worksheet
+```
+
+**Returns:** [Worksheet](../../../asposecells.api/worksheet/)
+
+### setCalculatedValue(Any) {#setcalculatedvalue}
+
+Sets the calculated value for this function.
+
+```python
+def setCalculatedValue(self, value : Any) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | index of the parameter(0 based) |
+| value | Any |  |
 
-**Returns:** literal text of the parameter
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

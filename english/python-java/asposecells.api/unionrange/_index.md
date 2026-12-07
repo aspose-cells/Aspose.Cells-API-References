@@ -2,267 +2,410 @@
 title: "UnionRange Class"
 linktitle: "UnionRange"
 articleTitle: "UnionRange"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents union range."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.UnionRange class. Represents union range."
 type: docs
-weight: 7190
-url: /python-java/asposecells.api/unionrange/
+weight: 7840
+url: "/python-java/asposecells.api/unionrange/"
+keywords: "UnionRange, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## UnionRange class
 
 Represents union range.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [FirstRow](#firstrow) | int | Gets the index of the first row of the range. Only effects when it only contains one range. |
-| [FirstColumn](#firstcolumn) | int | Gets the index of the first column of the range. Only effects when it only contains one range. |
-| [RowCount](#rowcount) | int | Gets the count of rows in the range. Only effects when it only contains one range. |
-| [ColumnCount](#columncount) | int | Gets the count of rows in the range. Only effects when it only contains one range. |
-| [Value](#value) | Object | Gets and sets the values of the range. |
-| [Name](#name) | String | Gets or sets the name of the range. Named range is supported. For example, range.Name = "Sheet1!MyRange"; |
-| [RefersTo](#refersto) | String | Gets the range's refers to. |
-| [HasRange](#hasrange) | boolean | Indicates whether this has range. |
-| [Hyperlinks](#hyperlinks) | Hyperlink[] | Gets all hyperlink in the range. |
-| [CellCount](#cellcount) | int | Gets all cell count in the range. |
-| [RangeCount](#rangecount) | int | Gets the count of the ranges. |
-| [Ranges](#ranges) | Range[] | Gets all union ranges. |
+```python
+class UnionRange
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [merge](#merge) | Combines a range of cells into a single cell.
+| [applyStyle](#applystyle)(Style, StyleFlag) | Applies formats for a whole range. |
+| [copy](#copy)(UnionRange, PasteOptions) | Copying the range with paste special options. |
+| [getCellCount](#getcellcount)() | Gets all cell count in the range. |
+| [getColumnCount](#getcolumncount)() | Gets the count of rows in the range. |
+| [getFirstColumn](#getfirstcolumn)() | Gets the index of the first column of the range. |
+| [getFirstRow](#getfirstrow)() | Gets the index of the first row of the range. |
+| [getHyperlinks](#gethyperlinks)() | Gets all hyperlink in the range. |
+| [getName](#getname)() | Gets the name of the range. |
+| [getRangeCount](#getrangecount)() | Gets the count of the ranges. |
+| [getRanges](#getranges)() | Gets all union ranges. |
+| [getRefersTo](#getrefersto)() | Gets the range's refers to. |
+| [getRowCount](#getrowcount)() | Gets the count of rows in the range. |
+| [getValue](#getvalue)() | Gets the values of the range. |
+| [hasRange](#hasrange)() | Indicates whether this has range. |
+| [intersect](#intersect)(str) | Intersects another range. |
+| [intersect](#intersect_1)(UnionRange) | Intersects another range. |
+| [intersect](#intersect_2)(list[Range]) | Intersects another range. |
+| [iterator](#iterator)() | Gets the enumerator for cells in this Range. |
+| [merge](#merge)() | Combines a range of cells into a single cell. |
+| [putValue](#putvalue)(str, bool, bool) | Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset. |
+| [setName](#setname)(str) | Sets the name of the range. |
+| [setOutlineBorders](#setoutlineborders)(list[int], list[Color]) | Sets out line borders around a range of cells. |
+| [setOutlineBorders](#setoutlineborders_1)(int, Color) | Sets the outline borders around a range of cells with same border style and color. |
+| [setStyle](#setstyle)(Style) | Sets the style of the range. |
+| [setValue](#setvalue)(Any) | Sets the values of the range. |
+| [unMerge](#unmerge)() | Unmerges merged cells of this range. |
+| [union](#union)(str) | Union another range. |
+| [union](#union_1)(UnionRange) | Union another range. |
+| [union](#union_2)(list[Range]) | Union the ranges. |
 
-Reference the merged cell via the address of the upper-left cell in the r |
-| [unMerge](#unmerge) | Unmerges merged cells of this range. |
-| [putValue](#putvalue) | Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will |
-| [setStyle](#setstyle) | Sets the style of the range. |
-| [applyStyle](#applystyle) | Applies formats for a whole range.
-
-Each cell in this range will contains a Style object. So this is a memory-consuming  |
-| [copy](#copy) | Copying the range with paste special options. |
-| [iterator](#iterator) | Gets the enumerator for cells in this Range.
-
-When traversing elements by the returned Enumerator, the cells collection  |
-| [setOutlineBorders](#setoutlineborders) | Sets out line borders around a range of cells.
-
-Both the length of borderStyles and borderStyles must be 4. The order of |
-| [intersect](#intersect) | Intersects another range.
-
-If the two union ranges are not intersected, returns null. |
-| [union](#union) | Union another range. |
-
-### UnionRange.FirstRow property {#firstrow}
-
-Gets the index of the first row of the range. Only effects when it only contains one range.
-
-**Type:** int
-
-### UnionRange.FirstColumn property {#firstcolumn}
-
-Gets the index of the first column of the range. Only effects when it only contains one range.
-
-**Type:** int
-
-### UnionRange.RowCount property {#rowcount}
-
-Gets the count of rows in the range. Only effects when it only contains one range.
-
-**Type:** int
-
-### UnionRange.ColumnCount property {#columncount}
-
-Gets the count of rows in the range. Only effects when it only contains one range.
-
-**Type:** int
-
-### UnionRange.Value property {#value}
-
-Gets and sets the values of the range.
-
-**Type:** Object
-
-### UnionRange.Name property {#name}
-
-Gets or sets the name of the range. Named range is supported. For example, range.Name = "Sheet1!MyRange";
-
-**Type:** String
-
-### UnionRange.RefersTo property {#refersto}
-
-Gets the range's refers to.
-
-**Type:** String
-
-### UnionRange.HasRange property {#hasrange}
-
-Indicates whether this has range.
-
-**Type:** boolean
-
-### UnionRange.Hyperlinks property {#hyperlinks}
-
-Gets all hyperlink in the range.
-
-**Type:** Hyperlink[]
-
-### UnionRange.CellCount property {#cellcount}
-
-Gets all cell count in the range.
-
-**Type:** int
-
-### UnionRange.RangeCount property {#rangecount}
-
-Gets the count of the ranges.
-
-**Type:** int
-
-### UnionRange.Ranges property {#ranges}
-
-Gets all union ranges.
-
-**Type:** Range[]
-
-### merge() {#merge}
-
-Combines a range of cells into a single cell.
-
-Reference the merged cell via the address of the upper-left cell in the range.
-
-### unMerge() {#unmerge}
-
-Unmerges merged cells of this range.
-
-### putValue(stringValue, isConverted, setStyle) {#putvalue}
-
-Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stringValue | String | Input value |
-| isConverted | boolean | True: converted to other data type if appropriate. |
-| setStyle | boolean | True: set the number format to cell's style when converting to other data type |
-
-### setStyle(style) {#setstyle}
-
-Sets the style of the range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The Style object. |
-
-### applyStyle(style, flag) {#applystyle}
+### applyStyle(Style, StyleFlag) {#applystyle}
 
 Applies formats for a whole range.
 
-Each cell in this range will contains a Style object. So this is a memory-consuming method. Please use it carefully.
+```python
+def applyStyle(self, style : Style, flag : StyleFlag) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | style | Style | The style object which will be applied. |
 | flag | StyleFlag | Flags which indicates applied formatting properties. |
 
-### copy(range, options) {#copy}
+**Returns:** None
+
+### copy(UnionRange, PasteOptions) {#copy}
 
 Copying the range with paste special options.
+
+```python
+def copy(self, range : UnionRange, options : PasteOptions) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | range | UnionRange | The source range. |
 | options | PasteOptions | The paste special options. |
 
+**Returns:** None
+
+### getCellCount() {#getcellcount}
+
+Gets all cell count in the range.
+
+```python
+def getCellCount(self) -> int
+```
+
+**Returns:** int
+
+### getColumnCount() {#getcolumncount}
+
+Gets the count of rows in the range.
+
+```python
+def getColumnCount(self) -> int
+```
+
+**Returns:** int
+
+### getFirstColumn() {#getfirstcolumn}
+
+Gets the index of the first column of the range.
+
+```python
+def getFirstColumn(self) -> int
+```
+
+**Returns:** int
+
+### getFirstRow() {#getfirstrow}
+
+Gets the index of the first row of the range.
+
+```python
+def getFirstRow(self) -> int
+```
+
+**Returns:** int
+
+### getHyperlinks() {#gethyperlinks}
+
+Gets all hyperlink in the range.
+
+```python
+def getHyperlinks(self) -> list[Hyperlink]
+```
+
+**Returns:** list[Hyperlink]
+
+### getName() {#getname}
+
+Gets the name of the range.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getRangeCount() {#getrangecount}
+
+Gets the count of the ranges.
+
+```python
+def getRangeCount(self) -> int
+```
+
+**Returns:** int
+
+### getRanges() {#getranges}
+
+Gets all union ranges.
+
+```python
+def getRanges(self) -> list[Range]
+```
+
+**Returns:** list[Range]
+
+### getRefersTo() {#getrefersto}
+
+Gets the range's refers to.
+
+```python
+def getRefersTo(self) -> str
+```
+
+**Returns:** str
+
+### getRowCount() {#getrowcount}
+
+Gets the count of rows in the range.
+
+```python
+def getRowCount(self) -> int
+```
+
+**Returns:** int
+
+### getValue() {#getvalue}
+
+Gets the values of the range.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### hasRange() {#hasrange}
+
+Indicates whether this has range.
+
+```python
+def hasRange(self) -> bool
+```
+
+**Returns:** bool
+
+### intersect(str) {#intersect}
+
+Intersects another range.
+
+```python
+def intersect(self, range : str) -> UnionRange
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | str | The range. |
+
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
+
+### intersect(UnionRange) {#intersect_1}
+
+Intersects another range.
+
+```python
+def intersect(self, unionRange : UnionRange) -> UnionRange
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| unionRange | UnionRange | The range. |
+
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
+
+### intersect(list[Range]) {#intersect_2}
+
+Intersects another range.
+
+```python
+def intersect(self, ranges : list[Range]) -> UnionRange
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ranges | list[Range] | The range. |
+
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
+
 ### iterator() {#iterator}
 
 Gets the enumerator for cells in this Range.
 
-When traversing elements by the returned Enumerator, the cells collection should not be modified(such as operations that will cause new Cell/Row be instantiated or existing Cell/Row be deleted). Otherwise the enumerator may not be able to traverse all cells correctly(some elements may be traversed repeatedly or skipped).
+```python
+def iterator(self) -> Iterator
+```
 
-**Returns:** The cells enumerator
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
 
-### setOutlineBorders(borderStyles, borderColors) (1 of 2) {#setoutlineborders}
+### merge() {#merge}
+
+Combines a range of cells into a single cell.
+
+```python
+def merge(self) -> None
+```
+
+**Returns:** None
+
+### putValue(str, bool, bool) {#putvalue}
+
+Puts a value into the range, if appropriate the value will be converted to other data type and cell's number format will be reset.
+
+```python
+def putValue(self, stringValue : str, isConverted : bool, setStyle : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stringValue | str | Input value |
+| isConverted | bool | True: converted to other data type if appropriate. |
+| setStyle | bool | True: set the number format to cell's style when converting to other data type |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the range.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOutlineBorders(list[int], list[Color]) {#setoutlineborders}
 
 Sets out line borders around a range of cells.
 
-Both the length of borderStyles and borderStyles must be 4. The order of borderStyles and borderStyles must be top,bottom,left,right
+```python
+def setOutlineBorders(self, borderStyles : list[int], borderColors : list[Color]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| borderStyles | Number Array | Border styles. |
-| borderColors | Color[] | Border colors. |
+| borderStyles | list[int] | CellBorderType. Border styles. |
+| borderColors | list[Color] | Border colors. |
 
----
+**Returns:** None
 
-### setOutlineBorders(borderStyle, borderColor) (2 of 2) {#setoutlineborders-1}
+### setOutlineBorders(int, Color) {#setoutlineborders_1}
 
 Sets the outline borders around a range of cells with same border style and color.
 
+```python
+def setOutlineBorders(self, borderStyle : int, borderColor : Color) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| borderStyle | int | A CellBorderType value. Border style. |
+| borderStyle | int | CellBorderType. Border style. |
 | borderColor | Color | Border color. |
 
-### intersect(range) (1 of 3) {#intersect}
+**Returns:** None
 
-Intersects another range.
+### setStyle(Style) {#setstyle}
 
-If the two union ranges are not intersected, returns null.
+Sets the style of the range.
+
+```python
+def setStyle(self, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| range | String | The range. |
+| style | Style | The Style object. |
 
----
+**Returns:** None
 
-### intersect(unionRange) (2 of 3) {#intersect-1}
+### setValue(Any) {#setvalue}
 
-Intersects another range.
+Sets the values of the range.
 
-If the two union ranges are not intersected, returns null.
+```python
+def setValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### unMerge() {#unmerge}
+
+Unmerges merged cells of this range.
+
+```python
+def unMerge(self) -> None
+```
+
+**Returns:** None
+
+### union(str) {#union}
+
+Union another range.
+
+```python
+def union(self, range : str) -> UnionRange
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | str | The range. |
+
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
+
+### union(UnionRange) {#union_1}
+
+Union another range.
+
+```python
+def union(self, unionRange : UnionRange) -> UnionRange
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | unionRange | UnionRange | The range. |
 
----
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
 
-### intersect(ranges) (3 of 3) {#intersect-2}
-
-Intersects another range.
-
-If the two union ranges are not intersected, returns null.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| ranges | Range[] | The range. |
-
-### union(range) (1 of 3) {#union}
-
-Union another range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| range | String | The range. |
-
----
-
-### union(unionRange) (2 of 3) {#union-1}
-
-Union another range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| unionRange | UnionRange | The range. |
-
----
-
-### union(ranges) (3 of 3) {#union-2}
+### union(list[Range]) {#union_2}
 
 Union the ranges.
 
+```python
+def union(self, ranges : list[Range]) -> UnionRange
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| ranges | Range[] | The ranges. |
+| ranges | list[Range] | The ranges. |
+
+**Returns:** [UnionRange](../../../asposecells.api/unionrange/)
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

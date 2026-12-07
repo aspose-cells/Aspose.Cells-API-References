@@ -2,69 +2,92 @@
 title: "ThreadInterruptMonitor Class"
 linktitle: "ThreadInterruptMonitor"
 articleTitle: "ThreadInterruptMonitor"
-second_title: "Aspose.Cells for Python via Java"
-description: "Simple implementation of AbstractInterruptMonitor by starting another thread to require the interruption after sleeping user specified limit."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ThreadInterruptMonitor class. Simple implementation of AbstractInterruptMonitor by starting another thread to require the interruption after ..."
 type: docs
-weight: 6870
-url: /python-java/asposecells.api/threadinterruptmonitor/
+weight: 7560
+url: "/python-java/asposecells.api/threadinterruptmonitor/"
+keywords: "ThreadInterruptMonitor, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ThreadInterruptMonitor class
 
-Simple implementation of AbstractInterruptMonitor by starting another thread to require the interruption after sleeping user specified limit.
+Simple implementation of [AbstractInterruptMonitor](../abstractinterruptmonitor/) by starting another thread to require the interruption after sleeping user specified limit.
+
+```python
+class ThreadInterruptMonitor : AbstractInterruptMonitor
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ThreadInterruptMonitor](#constructor) | Constructs one interruption monitor. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsInterruptionRequested](#isinterruptionrequested) | boolean | This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than u |
-| [TerminateWithoutException](#terminatewithoutexception) | boolean | See TerminateWithoutException . This property is specified by user when constructing this monitor instance. |
+| [ThreadInterruptMonitor](#constructor)(bool) | Initializes a new instance of the ThreadInterruptMonitor class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [startMonitor](#startmonitor) | Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is call |
-| [finishMonitor](#finishmonitor) | Finishes the monitor for one procedure.
+| [finishMonitor](#finishmonitor)() | Finishes the monitor for one procedure. |
+| [getTerminateWithoutException](#getterminatewithoutexception)() | See AbstractInterruptMonitor.getTerminateWithoutException(). This property is specified by user when constructing this monitor instance. |
+| [isInterruptionRequested](#isinterruptionrequested)() | This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than user specified limit. |
+| [startMonitor](#startmonitor)(int) | Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is called, so the procedure which needs to be monitored should be started just after this call. |
 
-Calling this method after the monitored procedure can release the monitor threa |
+### ThreadInterruptMonitor(bool) {#constructor}
 
-### ThreadInterruptMonitor(terminateWithoutException) {#constructor}
-
-Constructs one interruption monitor.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| terminateWithoutException | boolean | TerminateWithoutException |
-
-### ThreadInterruptMonitor.IsInterruptionRequested property {#isinterruptionrequested}
-
-This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than user specified limit.
-
-**Type:** boolean
-
-### ThreadInterruptMonitor.TerminateWithoutException property {#terminatewithoutexception}
-
-See TerminateWithoutException . This property is specified by user when constructing this monitor instance.
-
-**Type:** boolean
-
-### startMonitor(msLimit) {#startmonitor}
-
-Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is called, so the procedure which needs to be monitored should be started just after this call.
+Initializes a new instance of the ThreadInterruptMonitor class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| msLimit | int | time limit(ms) to require the interruption. |
+| value | bool |  |
 
 ### finishMonitor() {#finishmonitor}
 
 Finishes the monitor for one procedure.
 
-Calling this method after the monitored procedure can release the monitor thread earlier, especially when there is no interruption for it(the time cost of that procedure is less than the specified time limit).
+```python
+def finishMonitor(self) -> None
+```
+
+**Returns:** None
+
+### getTerminateWithoutException() {#getterminatewithoutexception}
+
+See AbstractInterruptMonitor.getTerminateWithoutException(). This property is specified by user when constructing this monitor instance.
+
+```python
+def getTerminateWithoutException(self) -> bool
+```
+
+**Returns:** bool
+
+### isInterruptionRequested() {#isinterruptionrequested}
+
+This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than user specified limit.
+
+```python
+def isInterruptionRequested(self) -> bool
+```
+
+**Returns:** bool
+
+### startMonitor(int) {#startmonitor}
+
+Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is called, so the procedure which needs to be monitored should be started just after this call.
+
+```python
+def startMonitor(self, msLimit : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| msLimit | int | time limit(ms) to require the interruption. |
+
+**Returns:** None
+
+### See Also
+
+* class [AbstractInterruptMonitor](../abstractinterruptmonitor/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

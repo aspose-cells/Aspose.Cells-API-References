@@ -2,64 +2,52 @@
 title: "QueryTableCollection Class"
 linktitle: "QueryTableCollection"
 articleTitle: "QueryTableCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "A collection of QueryTableCollection objects that represent QueryTable collection information."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.QueryTableCollection class. A collection of QueryTableCollection objects that represent QueryTable collection information."
 type: docs
-weight: 5230
-url: /python-java/asposecells.api/querytablecollection/
+weight: 5780
+url: "/python-java/asposecells.api/querytablecollection/"
+keywords: "QueryTableCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## QueryTableCollection class
 
-A collection of QueryTableCollection objects that represent QueryTable collection information.
+A collection of QueryTableCollection objects that represent [QueryTable](../querytable/) collection information.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | QueryTable | Gets the querytable by the specific index. |
+```python
+class QueryTableCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the querytable by the specific index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### QueryTableCollection.Count property {#count}
-
-**Type:** int
-
-### QueryTableCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the querytable by the specific index.
 
-**Type:** QueryTable
+```python
+def get(self, index : int) -> QueryTable
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### removeAt(index) {#removeat}
+**Returns:** The querytable
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

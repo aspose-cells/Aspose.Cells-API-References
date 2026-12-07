@@ -2,54 +2,64 @@
 title: "EquationMathematicalOperatorType Enum"
 linktitle: "EquationMathematicalOperatorType"
 articleTitle: "EquationMathematicalOperatorType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.EquationMathematicalOperatorType enum. Mathematical Operators Type"
 type: docs
-weight: 2030
-url: /python-java/asposecells.api/equationmathematicaloperatortype/
+weight: 2230
+url: "/python-java/asposecells.api/equationmathematicaloperatortype/"
+product_version: "26.11"
 ---
-
 ## EquationMathematicalOperatorType enumeration
 
-Utility class containing constants. Mathematical Operators Type
+Mathematical Operators Type
 
-## Values
+```python
+enum EquationMathematicalOperatorType
+```
 
-| Name | Description |
-| --- | --- |
-| UNKNOWN | Use unknown type when not found in existing type. |
-| FOR_ALL | "∀" Unicode:\u2200 |
-| COMPLEMENT | "∁" Unicode:\u2201 |
-| PARTIAL_DIFFERENTIAL | "∂" Unicode:\u2202 |
-| EXISTS | "∃" Unicode:\u2203 |
-| NOT_EXISTS | "∄" Unicode:\u2204 |
-| EMPTY_SET | "∅" Unicode:\u2205 |
-| INCREMENT | "∆" Unicode:\u2206 |
-| NABLA | "∇" Unicode:\u2207 |
-| ELEMENT_OF | "∈" Unicode:\u2208 |
-| NOT_AN_ELEMENT_OF | "∉" Unicode:\u2209 |
-| SMALL_ELEMENT_OF | "∊" Unicode:\u220a |
-| CONTAIN | "∋" Unicode:\u220b |
-| NOT_CONTAIN | "∌" Unicode:\u220c |
-| SMALL_CONTAIN | "∍" Unicode:\u220d |
-| END_OF_PROOF | "∎" Unicode:\u220e |
-| NARY_PRODUCT | "∏" Unicode:\u220f |
-| NARY_COPRODUCT | "∐" Unicode:\u2210 |
-| NARY_SUMMATION | "∑" Unicode:\u2211 |
-| LOGICAL_AND | "∧" Unicode:\u2227 |
-| LOGICAL_OR | "∨" Unicode:\u2228 |
-| INTERSECTION | "∩" Unicode:\u2229 |
-| UNION | "∪" Unicode:\u222a |
-| INTEGRAL | "∫" Unicode:\u222b |
-| DOUBLE_INTEGRAL | "∬" Unicode:\u222c |
-| TRIPLE_INTEGRAL | "∭" Unicode:\u222d |
-| CONTOUR_INTEGRAL | "∮" Unicode:\u222e |
-| SURFACE_INTEGRAL | "∯" Unicode:\u222f |
-| VOLUME_INTEGRAL | "∰" Unicode:\u2230 |
-| CLOCKWISE | "∱" Unicode:\u2231 |
-| CLOCKWISE_CONTOUR_INTEGRAL | "∲" Unicode:\u2232 |
-| ANTICLOCKWISE_CONTOUR_INTEGRAL | "∳" Unicode:\u2233 |
-| NARY_LOGICAL_AND | "⋀" Unicode:\u22c0 |
-| NARY_LOGICAL_OR | "⋁" Unicode:\u22c1 |
-| NARY_INTERSECTION | "⋂" Unicode:\u22c2 |
-| NARY_UNION | "⋃" Unicode:\u22c3 |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| UNKNOWN |  | Use unknown type when not found in existing type. |
+| FOR_ALL |  | "鈭€" Unicode:∀ |
+| COMPLEMENT |  | "鈭? Unicode:∁ |
+| PARTIAL_DIFFERENTIAL |  | "鈭? Unicode:∂ |
+| EXISTS |  | "鈭? Unicode:∃ |
+| NOT_EXISTS |  | "鈭? Unicode:∄ |
+| EMPTY_SET |  | "鈭? Unicode:∅ |
+| INCREMENT |  | "鈭? Unicode:∆ |
+| NABLA |  | "鈭? Unicode:∇ |
+| ELEMENT_OF |  | "鈭? Unicode:∈ |
+| NOT_AN_ELEMENT_OF |  | "鈭? Unicode:∉ |
+| SMALL_ELEMENT_OF |  | "鈭? Unicode:∊ |
+| CONTAIN |  | "鈭? Unicode:∋ |
+| NOT_CONTAIN |  | "鈭? Unicode:∌ |
+| SMALL_CONTAIN |  | "鈭? Unicode:∍ |
+| END_OF_PROOF |  | "鈭? Unicode:∎ |
+| NARY_PRODUCT |  | "鈭? Unicode:∏ |
+| NARY_COPRODUCT |  | "鈭? Unicode:∐ |
+| NARY_SUMMATION |  | "鈭? Unicode:∑ |
+| LOGICAL_AND |  | "鈭? Unicode:∧ |
+| LOGICAL_OR |  | "鈭? Unicode:∨ |
+| INTERSECTION |  | "鈭? Unicode:∩ |
+| UNION |  | "鈭? Unicode:∪ |
+| INTEGRAL |  | "鈭? Unicode:∫ |
+| DOUBLE_INTEGRAL |  | "鈭? Unicode:∬ |
+| TRIPLE_INTEGRAL |  | "鈭? Unicode:∭ |
+| CONTOUR_INTEGRAL |  | "鈭? Unicode:∮ |
+| SURFACE_INTEGRAL |  | "鈭? Unicode:∯ |
+| VOLUME_INTEGRAL |  | "鈭? Unicode:∰ |
+| CLOCKWISE |  | "鈭? Unicode:∱ |
+| CLOCKWISE_CONTOUR_INTEGRAL |  | "鈭? Unicode:∲ |
+| ANTICLOCKWISE_CONTOUR_INTEGRAL |  | "鈭? Unicode:∳ |
+| NARY_LOGICAL_AND |  | "鈰€" Unicode:⋀ |
+| NARY_LOGICAL_OR |  | "鈰? Unicode:⋁ |
+| NARY_INTERSECTION |  | "鈰? Unicode:⋂ |
+| NARY_UNION |  | "鈰? Unicode:⋃ |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

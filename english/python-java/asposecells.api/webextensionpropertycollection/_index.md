@@ -2,102 +2,108 @@
 title: "WebExtensionPropertyCollection Class"
 linktitle: "WebExtensionPropertyCollection"
 articleTitle: "WebExtensionPropertyCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of web extension properties."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebExtensionPropertyCollection class. Represents the list of web extension properties."
 type: docs
-weight: 7450
-url: /python-java/asposecells.api/webextensionpropertycollection/
+weight: 8120
+url: "/python-java/asposecells.api/webextensionpropertycollection/"
+keywords: "WebExtensionPropertyCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebExtensionPropertyCollection class
 
 Represents the list of web extension properties.
+
+```python
+class WebExtensionPropertyCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [WebExtensionPropertyCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | WebExtensionProperty | Gets the property of web extension by the index. |
-| [Item (java.lang.String)](#itemjavalangstring) | WebExtensionProperty | Gets the property of web extension. |
+| [WebExtensionPropertyCollection](#constructor)() | Initializes a new instance of the WebExtensionPropertyCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds web extension property. |
-| [removeAt](#removeat) | Remove the property by the name. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, str) | Adds web extension property. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the property of web extension by the index. |
+| [get](#get_1)(str) | Gets the property of web extension. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(str) | Remove the property by the name. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### WebExtensionPropertyCollection() {#constructor}
 
-### WebExtensionPropertyCollection.Count property {#count}
+Initializes a new instance of the WebExtensionPropertyCollection class.
 
-**Type:** int
-
-### WebExtensionPropertyCollection.Item (int) property {#itemint}
-
-Gets the property of web extension by the index.
-
-**Type:** WebExtensionProperty
-
-### WebExtensionPropertyCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the property of web extension.
-
-**Type:** WebExtensionProperty
-
-### add(name, value) (1 of 2) {#add}
+### add(str, str) {#add}
 
 Adds web extension property.
 
+```python
+def add(self, name : str, value : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of property. |
-| value | String | The value of property. |
+| name | str | The name of property. |
+| value | str | The value of property. |
 
 **Returns:** The index of added property.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets the property of web extension by the index.
 
-Reserved for internal use.
-
-### removeAt(name) (1 of 2) {#removeat}
-
-Remove the property by the name.
+```python
+def get(self, index : int) -> WebExtensionProperty
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the property. |
+| index | int | The index. |
 
----
+**Returns:** The property of web extension.
 
-### removeAt(index) (2 of 2) {#removeat-1}
+### get(str) {#get_1}
 
-### clear() {#clear}
+Gets the property of web extension.
 
-### iterator() {#iterator}
+```python
+def get(self, name : str) -> WebExtensionProperty
+```
 
-### get(index) {#get}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of property. |
 
-Reserved for internal use.
+**Returns:** The property of web extension.
 
-### contains(value) {#contains}
+### removeAt(str) {#removeat}
 
-Reserved for internal use.
+Remove the property by the name.
 
-### indexOf(value) {#indexof}
+```python
+def removeAt(self, name : str) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the property. |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

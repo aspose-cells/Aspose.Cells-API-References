@@ -2,62 +2,130 @@
 title: "ChartCollection Class"
 linktitle: "ChartCollection"
 articleTitle: "ChartCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Chart objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ChartCollection class. Encapsulates a collection of Chart objects."
 type: docs
-weight: 740
-url: /python-java/asposecells.api/chartcollection/
+weight: 800
+url: "/python-java/asposecells.api/chartcollection/"
+keywords: "ChartCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ChartCollection class
 
-Encapsulates a collection of Chart objects.
+Encapsulates a collection of [Chart](../chart/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Chart | Gets the Chart element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | Chart | Gets the chart by the name. The default chart name is null. So you have to explicitly set the name of the chart. |
+```python
+class ChartCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [addFloatingChart](#addfloatingchart) | Adds a chart to the collection. |
-| [add](#add) | Adds a chart to the collection. |
-| [remove](#remove) | Remove the specific chart. |
-| [removeAt](#removeat) | Remove a chart at the specific index. |
-| [clear](#clear) | Clear all charts. |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, int, int) | Adds a chart to the collection. |
+| [add](#add_1)(int, str, int, int, int, int) | :deprecated: Use ChartCollection.Add(ChartType, string, bool ,int , int, int, int ) instead. |
+| [add](#add_2)(list[int], str, bool, int, int, int, int) | Adds a chart with preset template. |
+| [add](#add_3)(int, str, bool, int, int, int, int) | Adds a chart to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addFloatingChart](#addfloatingchart)(int, int, int, int, int) | Adds a chart to the collection. |
+| [clear](#clear)() | Clear all charts. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Chart element at the specified index. |
+| [get](#get_1)(str) | Gets the chart by the name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](#remove)(Chart) | Remove the specific chart. |
+| [removeAt](#removeat)(int) | Remove a chart at the specific index. |
 
-### ChartCollection.Count property {#count}
-
-**Type:** int
-
-### ChartCollection.Item (int) property {#itemint}
-
-Gets the Chart element at the specified index.
-
-**Type:** Chart
-
-### ChartCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the chart by the name. The default chart name is null. So you have to explicitly set the name of the chart.
-
-**Type:** Chart
-
-### addFloatingChart(type, left, top, width, height) {#addfloatingchart}
+### add(int, int, int, int, int) {#add}
 
 Adds a chart to the collection.
 
+```python
+def add(self, type : int, topRow : int, leftColumn : int, bottomRow : int, rightColumn : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A ChartType value. Chart type |
+| type | int | ChartType. Chart type |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| bottomRow | int | Lower right row index |
+| rightColumn | int | Lower right column index |
+
+**Returns:** Chart object index.
+
+### add(int, str, int, int, int, int) {#add_1}
+
+:deprecated: Use ChartCollection.Add(ChartType, string, bool ,int , int, int, int ) instead.
+
+```python
+def add(self, type : int, dataRange : str, topRow : int, leftColumn : int, rightRow : int, bottomColumn : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int |  |
+| dataRange | str |  |
+| topRow | int |  |
+| leftColumn | int |  |
+| rightRow | int |  |
+| bottomColumn | int |  |
+
+**Returns:** int
+
+### add(list[int], str, bool, int, int, int, int) {#add_2}
+
+Adds a chart with preset template.
+
+```python
+def add(self, data : list[int], dataRange : str, isVertical : bool, topRow : int, leftColumn : int, rightRow : int, bottomColumn : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| data | list[int] | The data of chart template file(.crtx). |
+| dataRange | str | Specifies the data range of the chart |
+| isVertical | bool | Specifies whether to plot the series from a range of cell values by row or by column. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| rightRow | int | Lower right row index |
+| bottomColumn | int | Lower right column index |
+
+**Returns:** Chart object index.
+
+### add(int, str, bool, int, int, int, int) {#add_3}
+
+Adds a chart to the collection.
+
+```python
+def add(self, type : int, dataRange : str, isVertical : bool, topRow : int, leftColumn : int, rightRow : int, bottomColumn : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | ChartType. Chart type |
+| dataRange | str | Specifies the data range of the chart |
+| isVertical | bool | Specifies whether to plot the series from a range of cell values by row or by column. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| rightRow | int | Lower right row index |
+| bottomColumn | int | Lower right column index |
+
+**Returns:** Chart object index.
+
+### addFloatingChart(int, int, int, int, int) {#addfloatingchart}
+
+Adds a chart to the collection.
+
+```python
+def addFloatingChart(self, type : int, left : int, top : int, width : int, height : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | ChartType. Chart type |
 | left | int | The x offset to corner |
 | top | int | The y offset to corner |
 | width | int | The chart width |
@@ -65,111 +133,75 @@ Adds a chart to the collection.
 
 **Returns:** Chart object index.
 
-### add(type, topRow, leftColumn, bottomRow, rightColumn) (1 of 5) {#add}
+### clear() {#clear}
 
-Adds a chart to the collection.
+Clear all charts.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ChartType value. Chart type |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| lowerRightRow |  | Lower right row index |
-| lowerRightColumn |  | Lower right column index |
+```python
+def clear(self) -> None
+```
 
-**Returns:** Chart object index.
+**Returns:** None
 
----
+### get(int) {#get}
 
-### add(type, dataRange, topRow, leftColumn, rightRow, bottomColumn) (2 of 5) {#add-1}
+Gets the Chart element at the specified index.
 
-Adds a chart to the collection.
-
-NOTE: This member is now obsolete. Instead, please use add(int, java.lang.String, boolean, int, int, int, int) property. This property will be removed 12 months later since May 2022. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def get(self, index : int) -> Chart
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A ChartType value. Chart type |
-| dataRange | String | Specifies the data range of the chart |
-| topRow | int | Upper left row index. |
-| leftColumn | int | Upper left column index. |
-| rightRow | int | Lower right row index |
-| bottomColumn | int | Lower right column index |
+| index | int | The zero based index of the element. |
 
-**Returns:** Chart object index.
+**Returns:** The element at the specified index.
 
----
+### get(str) {#get_1}
 
-### add(data, dataRange, isVertical, topRow, leftColumn, rightRow, bottomColumn) (3 of 5) {#add-2}
+Gets the chart by the name.
 
-Adds a chart with preset template.
+```python
+def get(self, name : str) -> Chart
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| data | byte[] | The data of chart template file(.crtx). |
-| dataRange | String | Specifies the data range of the chart |
-| isVertical | boolean | Specifies whether to plot the series from a range of cell values by row or by column. |
-| topRow | int | Upper left row index. |
-| leftColumn | int | Upper left column index. |
-| rightRow | int | Lower right row index |
-| bottomColumn | int | Lower right column index |
+| name | str | The chart name. |
 
-**Returns:** Chart object index.
+**Returns:** The chart.
 
----
-
-### add(type, dataRange, isVertical, topRow, leftColumn, rightRow, bottomColumn) (4 of 5) {#add-3}
-
-Adds a chart to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ChartType value. Chart type |
-| dataRange | String | Specifies the data range of the chart |
-| isVertical | boolean | Specifies whether to plot the series from a range of cell values by row or by column. |
-| topRow | int | Upper left row index. |
-| leftColumn | int | Upper left column index. |
-| rightRow | int | Lower right row index |
-| bottomColumn | int | Lower right column index |
-
-**Returns:** Chart object index.
-
----
-
-### add(value) (5 of 5) {#add-4}
-
-Reserved for internal use.
-
-### remove(chart) {#remove}
+### remove(Chart) {#remove}
 
 Remove the specific chart.
+
+```python
+def remove(self, chart : Chart) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | chart | Chart |  |
 
-### removeAt(index) {#removeat}
+**Returns:** None
+
+### removeAt(int) {#removeat}
 
 Remove a chart at the specific index.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The chart index. |
 
-### clear() {#clear}
+**Returns:** None
 
-Clear all charts.
+### See Also
 
-### iterator() {#iterator}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

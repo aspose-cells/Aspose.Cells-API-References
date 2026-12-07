@@ -2,39 +2,133 @@
 title: "PaneCollection Class"
 linktitle: "PaneCollection"
 articleTitle: "PaneCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all Pane objects shown in the specified window."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PaneCollection class. Represents all Pane objects shown in the specified window."
 type: docs
-weight: 4210
-url: /python-java/asposecells.api/panecollection/
+weight: 4690
+url: "/python-java/asposecells.api/panecollection/"
+keywords: "PaneCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PaneCollection class
 
 Represents all Pane objects shown in the specified window.
 
-## Properties
+```python
+class PaneCollection
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getAcitvePaneType](#getacitvepanetype)() | :deprecated: Use PaneCollection.ActivePaneType property instead. |
+| [getActivePaneType](#getactivepanetype)() | Gets the active pane. See RectangleAlignmentType |
+| [getFirstVisibleColumnOfRightPane](#getfirstvisiblecolumnofrightpane)() | Gets the first visible column of the right pane. |
+| [getFirstVisibleRowOfBottomPane](#getfirstvisiblerowofbottompane)() | Gets the first visible row of the bottom pane. |
+| [setAcitvePaneType](#setacitvepanetype)(int) | :deprecated: Use PaneCollection.ActivePaneType property instead. |
+| [setActivePaneType](#setactivepanetype)(int) | Sets the active pane. See RectangleAlignmentType |
+| [setFirstVisibleColumnOfRightPane](#setfirstvisiblecolumnofrightpane)(int) | Sets the first visible column of the right pane. |
+| [setFirstVisibleRowOfBottomPane](#setfirstvisiblerowofbottompane)(int) | Sets the first visible row of the bottom pane. |
+
+### getAcitvePaneType() {#getacitvepanetype}
+
+:deprecated: Use PaneCollection.ActivePaneType property instead.
+
+```python
+def getAcitvePaneType(self) -> int
+```
+
+**Returns:** int
+
+### getActivePaneType() {#getactivepanetype}
+
+Gets the active pane. See RectangleAlignmentType
+
+```python
+def getActivePaneType(self) -> int
+```
+
+**Returns:** int
+
+### getFirstVisibleColumnOfRightPane() {#getfirstvisiblecolumnofrightpane}
+
+Gets the first visible column of the right pane.
+
+```python
+def getFirstVisibleColumnOfRightPane(self) -> int
+```
+
+**Returns:** int
+
+### getFirstVisibleRowOfBottomPane() {#getfirstvisiblerowofbottompane}
+
+Gets the first visible row of the bottom pane.
+
+```python
+def getFirstVisibleRowOfBottomPane(self) -> int
+```
+
+**Returns:** int
+
+### setAcitvePaneType(int) {#setacitvepanetype}
+
+:deprecated: Use PaneCollection.ActivePaneType property instead.
+
+```python
+def setAcitvePaneType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [FirstVisibleRowOfBottomPane](#firstvisiblerowofbottompane) | int | Gets and sets the first visible row of the bottom pane. |
-| [FirstVisibleColumnOfRightPane](#firstvisiblecolumnofrightpane) | int | Gets and sets the first visible column of the right pane. |
-| [AcitvePaneType](#acitvepanetype) | int | Gets and sets the active pane. The value of the property is RectangleAlignmentType integer constant. |
+| value | int |  |
 
-### PaneCollection.FirstVisibleRowOfBottomPane property {#firstvisiblerowofbottompane}
+**Returns:** None
 
-Gets and sets the first visible row of the bottom pane.
+### setActivePaneType(int) {#setactivepanetype}
 
-**Type:** int
+Sets the active pane. See RectangleAlignmentType
 
-### PaneCollection.FirstVisibleColumnOfRightPane property {#firstvisiblecolumnofrightpane}
+```python
+def setActivePaneType(self, value : int) -> None
+```
 
-Gets and sets the first visible column of the right pane.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### PaneCollection.AcitvePaneType property {#acitvepanetype}
+### setFirstVisibleColumnOfRightPane(int) {#setfirstvisiblecolumnofrightpane}
 
-Gets and sets the active pane. The value of the property is RectangleAlignmentType integer constant.
+Sets the first visible column of the right pane.
 
-**Type:** int
+```python
+def setFirstVisibleColumnOfRightPane(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setFirstVisibleRowOfBottomPane(int) {#setfirstvisiblerowofbottompane}
+
+Sets the first visible row of the bottom pane.
+
+```python
+def setFirstVisibleRowOfBottomPane(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

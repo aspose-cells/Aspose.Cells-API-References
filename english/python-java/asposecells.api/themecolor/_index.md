@@ -2,45 +2,96 @@
 title: "ThemeColor Class"
 linktitle: "ThemeColor"
 articleTitle: "ThemeColor"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a theme color."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ThemeColor class. Represents a theme color."
 type: docs
-weight: 6850
-url: /python-java/asposecells.api/themecolor/
+weight: 7500
+url: "/python-java/asposecells.api/themecolor/"
+keywords: "ThemeColor, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ThemeColor class
 
 Represents a theme color.
+
+```python
+class ThemeColor
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ThemeColor](#constructor) |  |
+| [ThemeColor](#constructor)(int, float) | Initializes a new instance of the ThemeColor class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ColorType](#colortype) | int | Gets and sets the theme type. The value of the property is ThemeColorType integer constant. |
-| [Tint](#tint) | float | Gets and sets the tint value. The tint value is stored as a double from -1.0 .. 1.0, where -1.0 means 100% darken and 1. |
+| Name | Description |
+| --- | --- |
+| [getColorType](#getcolortype)() | Gets the theme type. See ThemeColorType |
+| [getTint](#gettint)() | Gets the tint value. |
+| [setColorType](#setcolortype)(int) | Sets the theme type. See ThemeColorType |
+| [setTint](#settint)(float) | Sets the tint value. |
 
-### ThemeColor(type, tint) {#constructor}
+### ThemeColor(int, float) {#constructor}
+
+Initializes a new instance of the ThemeColor class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A ThemeColorType value. The theme type. |
-| tint | float | The tint value. |
+| value | int |  |
+| value2 | float |  |
 
-### ThemeColor.ColorType property {#colortype}
+### getColorType() {#getcolortype}
 
-Gets and sets the theme type. The value of the property is ThemeColorType integer constant.
+Gets the theme type. See ThemeColorType
 
-**Type:** int
+```python
+def getColorType(self) -> int
+```
 
-### ThemeColor.Tint property {#tint}
+**Returns:** int
 
-Gets and sets the tint value. The tint value is stored as a double from -1.0 .. 1.0, where -1.0 means 100% darken and 1.0 means 100% lighten. Also, 0.0 means no change.
+### getTint() {#gettint}
 
-**Type:** float
+Gets the tint value.
+
+```python
+def getTint(self) -> float
+```
+
+**Returns:** float
+
+### setColorType(int) {#setcolortype}
+
+Sets the theme type. See ThemeColorType
+
+```python
+def setColorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTint(float) {#settint}
+
+Sets the tint value.
+
+```python
+def setTint(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

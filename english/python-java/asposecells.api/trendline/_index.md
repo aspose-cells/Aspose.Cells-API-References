@@ -2,271 +2,365 @@
 title: "Trendline Class"
 linktitle: "Trendline"
 articleTitle: "Trendline"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a trendline in a chart."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Trendline class. Represents a trendline in a chart."
 type: docs
-weight: 7110
-url: /python-java/asposecells.api/trendline/
+weight: 7760
+url: "/python-java/asposecells.api/trendline/"
+keywords: "Trendline, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Trendline class
 
 Represents a trendline in a chart.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsNameAuto](#isnameauto) | boolean | Returns if Microsoft Excel automatically determines the name of the trendline. |
-| [Type](#type) | int | Returns the trendline type. The value of the property is TrendlineType integer constant. |
-| [Name](#name) | String | Returns the name of the trendline. |
-| [Order](#order) | int | Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be |
-| [Period](#period) | int | Returns or sets the period for the moving-average trendline. This value should be between 2 and 255. And it must be less |
-| [Forward](#forward) | float | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of pe |
-| [Backward](#backward) | float | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends backward. The number of p |
-| [DisplayEquation](#displayequation) | boolean | Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value).  |
-| [DisplayRSquared](#displayrsquared) | boolean | Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). S |
-| [Intercept](#intercept) | float | Returns or sets the point where the trendline crosses the value axis. |
-| [DataLabels](#datalabels) | DataLabels | Represents the DataLabels object for the specified series. |
-| [LegendEntry](#legendentry) | LegendEntry | Gets the legend entry according to this trendline |
-| [CompoundType](#compoundtype) | int | Specifies the compound line type The value of the property is MsoLineStyle integer constant. |
-| [DashType](#dashtype) | int | Specifies the dash line type The value of the property is MsoLineDashStyle integer constant. |
-| [CapType](#captype) | int | Specifies the ending caps. The value of the property is LineCapType integer constant. |
-| [JoinType](#jointype) | int | Specifies the joining caps. The value of the property is LineJoinType integer constant. |
-| [BeginType](#begintype) | int | Specifies an arrowhead for the begin of a line. The value of the property is MsoArrowheadStyle integer constant. |
-| [EndType](#endtype) | int | Specifies an arrowhead for the end of a line. The value of the property is MsoArrowheadStyle integer constant. |
-| [BeginArrowLength](#beginarrowlength) | int | Specifies the length of the arrowhead for the begin of a line. The value of the property is MsoArrowheadLength integer c |
-| [EndArrowLength](#endarrowlength) | int | Specifies the length of the arrowhead for the end of a line. The value of the property is MsoArrowheadLength integer con |
-| [BeginArrowWidth](#beginarrowwidth) | int | Specifies the width of the arrowhead for the begin of a line. The value of the property is MsoArrowheadWidth integer con |
-| [EndArrowWidth](#endarrowwidth) | int | Specifies the width of the arrowhead for the end of a line. The value of the property is MsoArrowheadWidth integer const |
-| [ThemeColor](#themecolor) | ThemeColor | Gets and sets the theme color. If the foreground color is not a theme color, NULL will be returned. |
-| [Color](#color) | Color | Represents the com.aspose.cells.Color of the line. |
-| [Transparency](#transparency) | float | Returns or sets the degree of transparency of the line as a value from 0.0 (opaque) through 1.0 (clear). |
-| [Style](#style) | int | Represents the style of the line. The value of the property is LineType integer constant. |
-| [Weight](#weight) | int | Gets or sets the WeightType of the line. The value of the property is WeightType integer constant. |
-| [WeightPt](#weightpt) | float | Gets or sets the weight of the line in unit of points. |
-| [WeightPx](#weightpx) | float | Gets or sets the weight of the line in unit of pixels. |
-| [FormattingType](#formattingtype) | int | Gets or sets format type. The value of the property is ChartLineFormattingType integer constant. |
-| [IsAutomaticColor](#isautomaticcolor) | boolean | Indicates whether the color of line is automatic assigned. |
-| [IsVisible](#isvisible) | boolean | Represents whether the line is visible. |
-| [IsAuto](#isauto) | boolean | Indicates whether this line style is auto assigned. |
-| [GradientFill](#gradientfill) | GradientFill | Represents gradient fill. |
+```python
+class Trendline : Line
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [isInterceptAuto](#isinterceptauto) | Indicates whether Microsoft Workbook automatically determines the intercept of the trendline. |
-| [setInterceptAuto](#setinterceptauto) | Sets whether Microsoft Workbook automatically determines the intercept of the trendline. |
+| [getBackward](#getbackward)() | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends backward. The number of periods must be greater than or equal to zero. If the chart type is column ,the number of periods must be between 0 and 0.5 |
+| [getBeginArrowLength](../../asposecells.api/line/#getbeginarrowlength)() | Specifies the length of the arrowhead for the begin of a line. See MsoArrowheadLength |
+| [getBeginArrowWidth](../../asposecells.api/line/#getbeginarrowwidth)() | Specifies the width of the arrowhead for the begin of a line. See MsoArrowheadWidth |
+| [getBeginType](../../asposecells.api/line/#getbegintype)() | Specifies an arrowhead for the begin of a line. See MsoArrowheadStyle |
+| [getCapType](../../asposecells.api/line/#getcaptype)() | Specifies the ending caps. See LineCapType |
+| [getColor](../../asposecells.api/line/#getcolor)() | Represents the Color of the line. |
+| [getCompoundType](../../asposecells.api/line/#getcompoundtype)() | Specifies the compound line type See MsoLineStyle |
+| [getDashType](../../asposecells.api/line/#getdashtype)() | Specifies the dash line type See MsoLineDashStyle |
+| [getDataLabels](#getdatalabels)() | Represents the DataLabels object for the specified series. |
+| [getDisplayEquation](#getdisplayequation)() | Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value). Setting this property to True automatically turns on data labels. |
+| [getDisplayRSquared](#getdisplayrsquared)() | Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). Setting this property to True automatically turns on data labels. |
+| [getEndArrowLength](../../asposecells.api/line/#getendarrowlength)() | Specifies the length of the arrowhead for the end of a line. See MsoArrowheadLength |
+| [getEndArrowWidth](../../asposecells.api/line/#getendarrowwidth)() | Specifies the width of the arrowhead for the end of a line. See MsoArrowheadWidth |
+| [getEndType](../../asposecells.api/line/#getendtype)() | Specifies an arrowhead for the end of a line. See MsoArrowheadStyle |
+| [getFormattingType](../../asposecells.api/line/#getformattingtype)() | Gets format type. See ChartLineFormattingType |
+| [getForward](#getforward)() | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of periods must be greater than or equal to zero. |
+| [getGradientFill](../../asposecells.api/line/#getgradientfill)() | Represents gradient fill. |
+| [getIntercept](#getintercept)() | Returns or sets the point where the trendline crosses the value axis. |
+| [getJoinType](../../asposecells.api/line/#getjointype)() | Specifies the joining caps. See LineJoinType |
+| [getLegendEntry](#getlegendentry)() | Gets the legend entry according to this trendline |
+| [getName](#getname)() | Returns the name of the trendline. |
+| [getOrder](#getorder)() | Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be between 2 and 6. |
+| [getPeriod](#getperiod)() | Returns or sets the period for the moving-average trendline. |
+| [getStyle](../../asposecells.api/line/#getstyle)() | Represents the style of the line. See LineType |
+| [getThemeColor](../../asposecells.api/line/#getthemecolor)() | Gets the theme color. |
+| [getTransparency](../../asposecells.api/line/#gettransparency)() | Returns or sets the degree of transparency of the line as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getType](#gettype)() | Returns the trendline type. See TrendlineType |
+| [getWeight](../../asposecells.api/line/#getweight)() | Gets the WeightType of the line. See WeightType |
+| [getWeightPt](../../asposecells.api/line/#getweightpt)() | Gets the weight of the line in unit of points. |
+| [getWeightPx](../../asposecells.api/line/#getweightpx)() | Gets the weight of the line in unit of pixels. |
+| [isAuto](../../asposecells.api/line/#isauto)() | Indicates whether this line style is auto assigned. |
+| [isAutomaticColor](../../asposecells.api/line/#isautomaticcolor)() | Indicates whether the color of line is automatic assigned. |
+| [isInterceptAuto](#isinterceptauto)() | Indicates whether Microsoft Workbook automatically determines the intercept of the trendline. |
+| [isNameAuto](#isnameauto)() | Returns if Microsoft Excel automatically determines the name of the trendline. |
+| [isVisible](../../asposecells.api/line/#isvisible)() | Represents whether the line is visible. |
+| [setAuto](../../asposecells.api/line/#setauto)(bool) | Indicates whether this line style is auto assigned. |
+| [setBackward](#setbackward)(float) | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends backward. The number of periods must be greater than or equal to zero. If the chart type is column ,the number of periods must be between 0 and 0.5 |
+| [setBeginArrowLength](../../asposecells.api/line/#setbeginarrowlength)(int) | Specifies the length of the arrowhead for the begin of a line. See MsoArrowheadLength |
+| [setBeginArrowWidth](../../asposecells.api/line/#setbeginarrowwidth)(int) | Specifies the width of the arrowhead for the begin of a line. See MsoArrowheadWidth |
+| [setBeginType](../../asposecells.api/line/#setbegintype)(int) | Specifies an arrowhead for the begin of a line. See MsoArrowheadStyle |
+| [setCapType](../../asposecells.api/line/#setcaptype)(int) | Specifies the ending caps. See LineCapType |
+| [setColor](../../asposecells.api/line/#setcolor)(Color) | Represents the Color of the line. |
+| [setCompoundType](../../asposecells.api/line/#setcompoundtype)(int) | Specifies the compound line type See MsoLineStyle |
+| [setDashType](../../asposecells.api/line/#setdashtype)(int) | Specifies the dash line type See MsoLineDashStyle |
+| [setDisplayEquation](#setdisplayequation)(bool) | Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value). Setting this property to True automatically turns on data labels. |
+| [setDisplayRSquared](#setdisplayrsquared)(bool) | Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). Setting this property to True automatically turns on data labels. |
+| [setEndArrowLength](../../asposecells.api/line/#setendarrowlength)(int) | Specifies the length of the arrowhead for the end of a line. See MsoArrowheadLength |
+| [setEndArrowWidth](../../asposecells.api/line/#setendarrowwidth)(int) | Specifies the width of the arrowhead for the end of a line. See MsoArrowheadWidth |
+| [setEndType](../../asposecells.api/line/#setendtype)(int) | Specifies an arrowhead for the end of a line. See MsoArrowheadStyle |
+| [setFormattingType](../../asposecells.api/line/#setformattingtype)(int) | Sets format type. See ChartLineFormattingType |
+| [setForward](#setforward)(float) | Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of periods must be greater than or equal to zero. |
+| [setIntercept](#setintercept)(float) | Returns or sets the point where the trendline crosses the value axis. |
+| [setInterceptAuto](#setinterceptauto)(bool) | Sets whether Microsoft Workbook automatically determines the intercept of the trendline. |
+| [setJoinType](../../asposecells.api/line/#setjointype)(int) | Specifies the joining caps. See LineJoinType |
+| [setName](#setname)(str) | Returns the name of the trendline. |
+| [setNameAuto](#setnameauto)(bool) | Returns if Microsoft Excel automatically determines the name of the trendline. |
+| [setOrder](#setorder)(int) | Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be between 2 and 6. |
+| [setPeriod](#setperiod)(int) | Returns or sets the period for the moving-average trendline. |
+| [setStyle](../../asposecells.api/line/#setstyle)(int) | Represents the style of the line. See LineType |
+| [setThemeColor](../../asposecells.api/line/#setthemecolor)(ThemeColor) | Sets the theme color. |
+| [setTransparency](../../asposecells.api/line/#settransparency)(float) | Returns or sets the degree of transparency of the line as a value from 0.0 (opaque) through 1.0 (clear). |
+| [setVisible](../../asposecells.api/line/#setvisible)(bool) | Represents whether the line is visible. |
+| [setWeight](../../asposecells.api/line/#setweight)(int) | Sets the WeightType of the line. See WeightType |
+| [setWeightPt](../../asposecells.api/line/#setweightpt)(float) | Sets the weight of the line in unit of points. |
+| [setWeightPx](../../asposecells.api/line/#setweightpx)(float) | Sets the weight of the line in unit of pixels. |
 
-### Trendline.IsNameAuto property {#isnameauto}
-
-Returns if Microsoft Excel automatically determines the name of the trendline.
-
-**Type:** boolean
-
-### Trendline.Type property {#type}
-
-Returns the trendline type. The value of the property is TrendlineType integer constant.
-
-**Type:** int
-
-### Trendline.Name property {#name}
-
-Returns the name of the trendline.
-
-**Type:** String
-
-### Trendline.Order property {#order}
-
-Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be between 2 and 6.
-
-**Type:** int
-
-### Trendline.Period property {#period}
-
-Returns or sets the period for the moving-average trendline. This value should be between 2 and 255. And it must be less than the number of the chart points in the series
-
-**Type:** int
-
-### Trendline.Forward property {#forward}
-
-Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of periods must be greater than or equal to zero.
-
-**Type:** float
-
-### Trendline.Backward property {#backward}
+### getBackward() {#getbackward}
 
 Returns or sets the number of periods (or units on a scatter chart) that the trendline extends backward. The number of periods must be greater than or equal to zero. If the chart type is column ,the number of periods must be between 0 and 0.5
 
-**Type:** float
+```python
+def getBackward(self) -> float
+```
 
-### Trendline.DisplayEquation property {#displayequation}
+**Returns:** float
 
-Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value). Setting this property to True automatically turns on data labels.
-
-**Type:** boolean
-
-### Trendline.DisplayRSquared property {#displayrsquared}
-
-Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). Setting this property to True automatically turns on data labels.
-
-**Type:** boolean
-
-### Trendline.Intercept property {#intercept}
-
-Returns or sets the point where the trendline crosses the value axis.
-
-**Type:** float
-
-### Trendline.DataLabels property {#datalabels}
+### getDataLabels() {#getdatalabels}
 
 Represents the DataLabels object for the specified series.
 
-**Type:** DataLabels
+```python
+def getDataLabels(self) -> DataLabels
+```
 
-### Trendline.LegendEntry property {#legendentry}
+**Returns:** [DataLabels](../../../asposecells.api/datalabels/)
+
+### getDisplayEquation() {#getdisplayequation}
+
+Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value). Setting this property to True automatically turns on data labels.
+
+```python
+def getDisplayEquation(self) -> bool
+```
+
+**Returns:** bool
+
+### getDisplayRSquared() {#getdisplayrsquared}
+
+Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). Setting this property to True automatically turns on data labels.
+
+```python
+def getDisplayRSquared(self) -> bool
+```
+
+**Returns:** bool
+
+### getForward() {#getforward}
+
+Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of periods must be greater than or equal to zero.
+
+```python
+def getForward(self) -> float
+```
+
+**Returns:** float
+
+### getIntercept() {#getintercept}
+
+Returns or sets the point where the trendline crosses the value axis.
+
+```python
+def getIntercept(self) -> float
+```
+
+**Returns:** float
+
+### getLegendEntry() {#getlegendentry}
 
 Gets the legend entry according to this trendline
 
-**Type:** LegendEntry
+```python
+def getLegendEntry(self) -> LegendEntry
+```
 
-### Trendline.CompoundType property {#compoundtype}
+**Returns:** [LegendEntry](../../../asposecells.api/legendentry/)
 
-Specifies the compound line type The value of the property is MsoLineStyle integer constant.
+### getName() {#getname}
 
-**Type:** int
+Returns the name of the trendline.
 
-### Trendline.DashType property {#dashtype}
+```python
+def getName(self) -> str
+```
 
-Specifies the dash line type The value of the property is MsoLineDashStyle integer constant.
+**Returns:** str
 
-**Type:** int
+### getOrder() {#getorder}
 
-### Trendline.CapType property {#captype}
+Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be between 2 and 6.
 
-Specifies the ending caps. The value of the property is LineCapType integer constant.
+```python
+def getOrder(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### Trendline.JoinType property {#jointype}
+### getPeriod() {#getperiod}
 
-Specifies the joining caps. The value of the property is LineJoinType integer constant.
+Returns or sets the period for the moving-average trendline.
 
-**Type:** int
+```python
+def getPeriod(self) -> int
+```
 
-### Trendline.BeginType property {#begintype}
+**Returns:** int
 
-Specifies an arrowhead for the begin of a line. The value of the property is MsoArrowheadStyle integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Returns the trendline type. See TrendlineType
 
-### Trendline.EndType property {#endtype}
+```python
+def getType(self) -> int
+```
 
-Specifies an arrowhead for the end of a line. The value of the property is MsoArrowheadStyle integer constant.
-
-**Type:** int
-
-### Trendline.BeginArrowLength property {#beginarrowlength}
-
-Specifies the length of the arrowhead for the begin of a line. The value of the property is MsoArrowheadLength integer constant.
-
-**Type:** int
-
-### Trendline.EndArrowLength property {#endarrowlength}
-
-Specifies the length of the arrowhead for the end of a line. The value of the property is MsoArrowheadLength integer constant.
-
-**Type:** int
-
-### Trendline.BeginArrowWidth property {#beginarrowwidth}
-
-Specifies the width of the arrowhead for the begin of a line. The value of the property is MsoArrowheadWidth integer constant.
-
-**Type:** int
-
-### Trendline.EndArrowWidth property {#endarrowwidth}
-
-Specifies the width of the arrowhead for the end of a line. The value of the property is MsoArrowheadWidth integer constant.
-
-**Type:** int
-
-### Trendline.ThemeColor property {#themecolor}
-
-Gets and sets the theme color. If the foreground color is not a theme color, NULL will be returned.
-
-**Type:** ThemeColor
-
-### Trendline.Color property {#color}
-
-Represents the com.aspose.cells.Color of the line.
-
-**Type:** Color
-
-### Trendline.Transparency property {#transparency}
-
-Returns or sets the degree of transparency of the line as a value from 0.0 (opaque) through 1.0 (clear).
-
-**Type:** float
-
-### Trendline.Style property {#style}
-
-Represents the style of the line. The value of the property is LineType integer constant.
-
-**Type:** int
-
-### Trendline.Weight property {#weight}
-
-Gets or sets the WeightType of the line. The value of the property is WeightType integer constant.
-
-**Type:** int
-
-### Trendline.WeightPt property {#weightpt}
-
-Gets or sets the weight of the line in unit of points.
-
-**Type:** float
-
-### Trendline.WeightPx property {#weightpx}
-
-Gets or sets the weight of the line in unit of pixels.
-
-**Type:** float
-
-### Trendline.FormattingType property {#formattingtype}
-
-Gets or sets format type. The value of the property is ChartLineFormattingType integer constant.
-
-**Type:** int
-
-### Trendline.IsAutomaticColor property {#isautomaticcolor}
-
-Indicates whether the color of line is automatic assigned.
-
-**Type:** boolean
-
-### Trendline.IsVisible property {#isvisible}
-
-Represents whether the line is visible.
-
-**Type:** boolean
-
-### Trendline.IsAuto property {#isauto}
-
-Indicates whether this line style is auto assigned.
-
-**Type:** boolean
-
-### Trendline.GradientFill property {#gradientfill}
-
-Represents gradient fill.
-
-**Type:** GradientFill
+**Returns:** int
 
 ### isInterceptAuto() {#isinterceptauto}
 
 Indicates whether Microsoft Workbook automatically determines the intercept of the trendline.
 
-### setInterceptAuto(isInterceptAuto) {#setinterceptauto}
+```python
+def isInterceptAuto(self) -> bool
+```
+
+**Returns:** bool
+
+### isNameAuto() {#isnameauto}
+
+Returns if Microsoft Excel automatically determines the name of the trendline.
+
+```python
+def isNameAuto(self) -> bool
+```
+
+**Returns:** bool
+
+### setBackward(float) {#setbackward}
+
+Returns or sets the number of periods (or units on a scatter chart) that the trendline extends backward. The number of periods must be greater than or equal to zero. If the chart type is column ,the number of periods must be between 0 and 0.5
+
+```python
+def setBackward(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setDisplayEquation(bool) {#setdisplayequation}
+
+Represents if the equation for the trendline is displayed on the chart (in the same data label as the R-squared value). Setting this property to True automatically turns on data labels.
+
+```python
+def setDisplayEquation(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDisplayRSquared(bool) {#setdisplayrsquared}
+
+Represents if the R-squared value of the trendline is displayed on the chart (in the same data label as the equation). Setting this property to True automatically turns on data labels.
+
+```python
+def setDisplayRSquared(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setForward(float) {#setforward}
+
+Returns or sets the number of periods (or units on a scatter chart) that the trendline extends forward. The number of periods must be greater than or equal to zero.
+
+```python
+def setForward(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setIntercept(float) {#setintercept}
+
+Returns or sets the point where the trendline crosses the value axis.
+
+```python
+def setIntercept(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setInterceptAuto(bool) {#setinterceptauto}
 
 Sets whether Microsoft Workbook automatically determines the intercept of the trendline.
+
+```python
+def setInterceptAuto(self, isInterceptAuto : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| isInterceptAuto | bool |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Returns the name of the trendline.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNameAuto(bool) {#setnameauto}
+
+Returns if Microsoft Excel automatically determines the name of the trendline.
+
+```python
+def setNameAuto(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setOrder(int) {#setorder}
+
+Returns or sets the trendline order (an integer greater than 1) when the trendline type is Polynomial. The order must be between 2 and 6.
+
+```python
+def setOrder(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPeriod(int) {#setperiod}
+
+Returns or sets the period for the moving-average trendline.
+
+```python
+def setPeriod(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [Line](../line/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,274 +2,278 @@
 title: "XmlLoadOptions Class"
 linktitle: "XmlLoadOptions"
 articleTitle: "XmlLoadOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of loading xml."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.XmlLoadOptions class. Represents the options of loading xml."
 type: docs
-weight: 7670
-url: /python-java/asposecells.api/xmlloadoptions/
+weight: 8340
+url: "/python-java/asposecells.api/xmlloadoptions/"
+keywords: "XmlLoadOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## XmlLoadOptions class
 
 Represents the options of loading xml.
+
+```python
+class XmlLoadOptions : LoadOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [XmlLoadOptions](#constructor) | Represents the options of loading xml file. |
-| [XmlLoadOptions](#constructor) | Represents the options of loading xml file. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [StartCell](#startcell) | String | Gets and sets the start cell. Only works when the file is not speadsheetML or mapping xml to Excel. |
-| [IsXmlMap](#isxmlmap) | boolean | Indicates whether mapping xml to Excel. The default value is false. |
-| [ContainsMultipleWorksheets](#containsmultipleworksheets) | boolean | Indicates whether importing xml as multiple worksheets. |
-| [ConvertNumericOrDate](#convertnumericordate) | boolean | Indicates whether converting the value in xml file to numeric or date. |
-| [NumberFormat](#numberformat) | String | Gets and sets the format of numeric value. |
-| [DateFormat](#dateformat) | String | Gets and sets the format of date value. |
-| [IgnoreRootAttributes](#ignorerootattributes) | boolean | Indicates whether ignore attributes of the root element. |
-| [LoadFormat](#loadformat) | int | Gets the load format. The value of the property is LoadFormat integer constant. |
-| [Password](#password) | String | Gets and set the password of the workbook. |
-| [ParsingFormulaOnOpen](#parsingformulaonopen) | boolean | Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file becau |
-| [ParsingPivotCachedRecords](#parsingpivotcachedrecords) | boolean | Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel |
-| [LanguageCode](#languagecode) | int | Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value |
-| [Region](#region) | int | Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the propert |
-| [Locale](#locale) | Locale | Gets and sets the Locale used for workbook at the time the file was loaded. |
-| [DefaultStyleSettings](#defaultstylesettings) | DefaultStyleSettings | Gets the default style settings for initializing styles of the workbook |
-| [StandardFont](#standardfont) | String | Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This pr |
-| [StandardFontSize](#standardfontsize) | float | Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This p |
-| [InterruptMonitor](#interruptmonitor) | AbstractInterruptMonitor | Gets and sets the interrupt monitor. |
-| [IgnoreNotPrinted](#ignorenotprinted) | boolean | Ignore the data which are not printed if directly printing the file Only for xlsx file. |
-| [CheckDataValid](#checkdatavalid) | boolean | Check whether data is valid in the template file. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputt |
-| [KeepUnparsedData](#keepunparseddata) | boolean | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For sce |
-| [LoadFilter](#loadfilter) | LoadFilter | The filter to denote how to load data. |
-| [LightCellsDataHandler](#lightcellsdatahandler) | LightCellsDataHandler | The data handler for processing cells data when reading template file. |
-| [MemorySetting](#memorysetting) | int | Gets or sets the memory usage options. The value of the property is MemorySetting integer constant. |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [AutoFitterOptions](#autofitteroptions) | AutoFitterOptions | Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now. |
-| [AutoFilter](#autofilter) | boolean | Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the correspondin |
-| [FontConfigs](#fontconfigs) | IndividualFontConfigs | Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
-| [IgnoreUselessShapes](#ignoreuselessshapes) | boolean | Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identica |
-| [PreservePaddingSpacesInFormula](#preservepaddingspacesinformula) | boolean | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting |
+| [XmlLoadOptions](#constructor)() | Initializes a new instance of the XmlLoadOptions class. |
+| [XmlLoadOptions](#constructor_1)(int) | Initializes a new instance of the XmlLoadOptions class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setPaperSize](#setpapersize) | Sets the default print paper size from default printer's setting.
+| [containsMultipleWorksheets](#containsmultipleworksheets)() | Indicates whether importing xml as multiple worksheets. |
+| [getAutoFilter](../../asposecells.api/loadoptions/#getautofilter)() | Indicates whether auto filtering the data when loading the files. |
+| [getAutoFitterOptions](../../asposecells.api/loadoptions/#getautofitteroptions)() | Gets the auto fitter options |
+| [getCheckDataValid](../../asposecells.api/loadoptions/#getcheckdatavalid)() | Check whether data is valid in the template file. |
+| [getCheckExcelRestriction](../../asposecells.api/loadoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [getConvertNumericOrDate](#getconvertnumericordate)() | Indicates whether converting the value in xml file to numeric or date. |
+| [getDateFormat](#getdateformat)() | Gets the format of date value. |
+| [getDefaultStyleSettings](../../asposecells.api/loadoptions/#getdefaultstylesettings)() | Gets the default style settings for initializing styles of the workbook |
+| [getFontConfigs](../../asposecells.api/loadoptions/#getfontconfigs)() | Gets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [getIgnoreNotPrinted](../../asposecells.api/loadoptions/#getignorenotprinted)() | Ignore the data which are not printed if directly printing the file |
+| [getIgnoreRootAttributes](#getignorerootattributes)() | Indicates whether ignore attributes of the root element. |
+| [getIgnoreUselessShapes](../../asposecells.api/loadoptions/#getignoreuselessshapes)() | Indicates whether ignoring useless shapes. |
+| [getInterruptMonitor](../../asposecells.api/loadoptions/#getinterruptmonitor)() | Gets the interrupt monitor. |
+| [getKeepUnparsedData](../../asposecells.api/loadoptions/#getkeepunparseddata)() | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [getLanguageCode](../../asposecells.api/loadoptions/#getlanguagecode)() | Gets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [getLightCellsDataHandler](../../asposecells.api/loadoptions/#getlightcellsdatahandler)() | The data handler for processing cells data when reading template file. |
+| [getLoadFilter](../../asposecells.api/loadoptions/#getloadfilter)() | The filter to denote how to load data. |
+| [getLoadFormat](../../asposecells.api/loadoptions/#getloadformat)() | Gets the load format. See LoadFormat |
+| [getLocale](../../asposecells.api/loadoptions/#getlocale)() | Gets the regional settings used for the Workbook that will be loaded. |
+| [getMemorySetting](../../asposecells.api/loadoptions/#getmemorysetting)() | Gets the memory mode for loaded workbook. See MemorySetting |
+| [getNumberFormat](#getnumberformat)() | Gets the format of numeric value. |
+| [getParsingFormulaOnOpen](../../asposecells.api/loadoptions/#getparsingformulaonopen)() | Indicates whether parsing the formula when reading the file. |
+| [getParsingPivotCachedRecords](../../asposecells.api/loadoptions/#getparsingpivotcachedrecords)() | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [getPassword](../../asposecells.api/loadoptions/#getpassword)() | Gets the password of the workbook. |
+| [getPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#getpreservepaddingspacesinformula)() | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [getRegion](../../asposecells.api/loadoptions/#getregion)() | Gets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [getStandardFont](../../asposecells.api/loadoptions/#getstandardfont)() | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [getStandardFontSize](../../asposecells.api/loadoptions/#getstandardfontsize)() | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [getStartCell](#getstartcell)() | Gets the start cell. |
+| [getWarningCallback](../../asposecells.api/loadoptions/#getwarningcallback)() | Gets warning callback. |
+| [isXmlMap](#isxmlmap)() | Indicates whether mapping xml to Excel. The default value is false. |
+| [setAutoFilter](../../asposecells.api/loadoptions/#setautofilter)(bool) | Indicates whether auto filtering the data when loading the files. |
+| [setAutoFitterOptions](../../asposecells.api/loadoptions/#setautofitteroptions)(AutoFitterOptions) | Sets the auto fitter options |
+| [setCheckDataValid](../../asposecells.api/loadoptions/#setcheckdatavalid)(bool) | Check whether data is valid in the template file. |
+| [setCheckExcelRestriction](../../asposecells.api/loadoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [setContainsMultipleWorksheets](#setcontainsmultipleworksheets)(bool) | Indicates whether importing xml as multiple worksheets. |
+| [setConvertNumericOrDate](#setconvertnumericordate)(bool) | Indicates whether converting the value in xml file to numeric or date. |
+| [setDateFormat](#setdateformat)(str) | Sets the format of date value. |
+| [setFontConfigs](../../asposecells.api/loadoptions/#setfontconfigs)(IndividualFontConfigs) | Sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [setIgnoreNotPrinted](../../asposecells.api/loadoptions/#setignorenotprinted)(bool) | Ignore the data which are not printed if directly printing the file |
+| [setIgnoreRootAttributes](#setignorerootattributes)(bool) | Indicates whether ignore attributes of the root element. |
+| [setIgnoreUselessShapes](../../asposecells.api/loadoptions/#setignoreuselessshapes)(bool) | Indicates whether ignoring useless shapes. |
+| [setInterruptMonitor](../../asposecells.api/loadoptions/#setinterruptmonitor)(AbstractInterruptMonitor) | Sets the interrupt monitor. |
+| [setKeepUnparsedData](../../asposecells.api/loadoptions/#setkeepunparseddata)(bool) | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [setLanguageCode](../../asposecells.api/loadoptions/#setlanguagecode)(int) | Sets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [setLightCellsDataHandler](../../asposecells.api/loadoptions/#setlightcellsdatahandler)(LightCellsDataHandler) | The data handler for processing cells data when reading template file. |
+| [setLoadFilter](../../asposecells.api/loadoptions/#setloadfilter)(LoadFilter) | The filter to denote how to load data. |
+| [setLocale](../../asposecells.api/loadoptions/#setlocale)(Locale) | Sets the regional settings used for the Workbook that will be loaded. |
+| [setMemorySetting](../../asposecells.api/loadoptions/#setmemorysetting)(int) | Sets the memory mode for loaded workbook. See MemorySetting |
+| [setNumberFormat](#setnumberformat)(str) | Sets the format of numeric value. |
+| [setPaperSize](../../asposecells.api/loadoptions/#setpapersize)(int) | Sets the default print paper size from default printer's setting. |
+| [setParsingFormulaOnOpen](../../asposecells.api/loadoptions/#setparsingformulaonopen)(bool) | Indicates whether parsing the formula when reading the file. |
+| [setParsingPivotCachedRecords](../../asposecells.api/loadoptions/#setparsingpivotcachedrecords)(bool) | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [setPassword](../../asposecells.api/loadoptions/#setpassword)(str) | Sets the password of the workbook. |
+| [setPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#setpreservepaddingspacesinformula)(bool) | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [setRegion](../../asposecells.api/loadoptions/#setregion)(int) | Sets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [setStandardFont](../../asposecells.api/loadoptions/#setstandardfont)(str) | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [setStandardFontSize](../../asposecells.api/loadoptions/#setstandardfontsize)(float) | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [setStartCell](#setstartcell)(str) | Sets the start cell. |
+| [setWarningCallback](../../asposecells.api/loadoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
+| [setXmlMap](#setxmlmap)(bool) | Indicates whether mapping xml to Excel. The default value is false. |
 
-If there is no setting about paper size,MS Excel will |
+### XmlLoadOptions() {#constructor}
 
-### XmlLoadOptions() (1 of 2) {#constructor}
+Initializes a new instance of the XmlLoadOptions class.
 
-Represents the options of loading xml file.
+### XmlLoadOptions(int) {#constructor_1}
 
----
-
-### XmlLoadOptions(type) (2 of 2) {#constructor-1}
-
-Represents the options of loading xml file.
+Initializes a new instance of the XmlLoadOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A LoadFormat value. The load format type. |
+| value | int |  |
 
-### XmlLoadOptions.StartCell property {#startcell}
-
-Gets and sets the start cell. Only works when the file is not speadsheetML or mapping xml to Excel.
-
-**Type:** String
-
-### XmlLoadOptions.IsXmlMap property {#isxmlmap}
-
-Indicates whether mapping xml to Excel. The default value is false.
-
-**Type:** boolean
-
-### XmlLoadOptions.ContainsMultipleWorksheets property {#containsmultipleworksheets}
+### containsMultipleWorksheets() {#containsmultipleworksheets}
 
 Indicates whether importing xml as multiple worksheets.
 
-**Type:** boolean
+```python
+def containsMultipleWorksheets(self) -> bool
+```
 
-### XmlLoadOptions.ConvertNumericOrDate property {#convertnumericordate}
+**Returns:** bool
+
+### getConvertNumericOrDate() {#getconvertnumericordate}
 
 Indicates whether converting the value in xml file to numeric or date.
 
-**Type:** boolean
+```python
+def getConvertNumericOrDate(self) -> bool
+```
 
-### XmlLoadOptions.NumberFormat property {#numberformat}
+**Returns:** bool
 
-Gets and sets the format of numeric value.
+### getDateFormat() {#getdateformat}
 
-**Type:** String
+Gets the format of date value.
 
-### XmlLoadOptions.DateFormat property {#dateformat}
+```python
+def getDateFormat(self) -> str
+```
 
-Gets and sets the format of date value.
+**Returns:** str
 
-**Type:** String
-
-### XmlLoadOptions.IgnoreRootAttributes property {#ignorerootattributes}
+### getIgnoreRootAttributes() {#getignorerootattributes}
 
 Indicates whether ignore attributes of the root element.
 
-**Type:** boolean
+```python
+def getIgnoreRootAttributes(self) -> bool
+```
 
-### XmlLoadOptions.LoadFormat property {#loadformat}
+**Returns:** bool
 
-Gets the load format. The value of the property is LoadFormat integer constant.
+### getNumberFormat() {#getnumberformat}
 
-**Type:** int
+Gets the format of numeric value.
 
-### XmlLoadOptions.Password property {#password}
+```python
+def getNumberFormat(self) -> str
+```
 
-Gets and set the password of the workbook.
+**Returns:** str
 
-**Type:** String
+### getStartCell() {#getstartcell}
 
-### XmlLoadOptions.ParsingFormulaOnOpen property {#parsingformulaonopen}
+Gets the start cell.
 
-Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file because the formulas in the files are stored with a string formula.
+```python
+def getStartCell(self) -> str
+```
 
-**Type:** boolean
+**Returns:** str
 
-### XmlLoadOptions.ParsingPivotCachedRecords property {#parsingpivotcachedrecords}
+### isXmlMap() {#isxmlmap}
 
-Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel Xlsx, Xltx, Xltm , Xlsm and xlsb file
+Indicates whether mapping xml to Excel. The default value is false.
 
-**Type:** boolean
+```python
+def isXmlMap(self) -> bool
+```
 
-### XmlLoadOptions.LanguageCode property {#languagecode}
+**Returns:** bool
 
-Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value of the property is CountryCode integer constant.
+### setContainsMultipleWorksheets(bool) {#setcontainsmultipleworksheets}
 
-**Type:** int
+Indicates whether importing xml as multiple worksheets.
 
-### XmlLoadOptions.Region property {#region}
-
-Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the property is CountryCode integer constant. If you do not want to use the region saved in the file, please reset it after reading the file.
-
-**Type:** int
-
-### XmlLoadOptions.Locale property {#locale}
-
-Gets and sets the Locale used for workbook at the time the file was loaded.
-
-**Type:** Locale
-
-### XmlLoadOptions.DefaultStyleSettings property {#defaultstylesettings}
-
-Gets the default style settings for initializing styles of the workbook
-
-**Type:** DefaultStyleSettings
-
-### XmlLoadOptions.StandardFont property {#standardfont}
-
-Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** String
-
-### XmlLoadOptions.StandardFontSize property {#standardfontsize}
-
-Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** float
-
-### XmlLoadOptions.InterruptMonitor property {#interruptmonitor}
-
-Gets and sets the interrupt monitor.
-
-**Type:** AbstractInterruptMonitor
-
-### XmlLoadOptions.IgnoreNotPrinted property {#ignorenotprinted}
-
-Ignore the data which are not printed if directly printing the file Only for xlsx file.
-
-**Type:** boolean
-
-### XmlLoadOptions.CheckDataValid property {#checkdatavalid}
-
-Check whether data is valid in the template file.
-
-**Type:** boolean
-
-### XmlLoadOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file.
-
-**Type:** boolean
-
-### XmlLoadOptions.KeepUnparsedData property {#keepunparseddata}
-
-Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For scenarios that user only needs to read some contents from template file and does not need to save the workbook back, set this property as false may improve performance, especially when using it together with some kind of LoadFilter,
-
-**Type:** boolean
-
-### XmlLoadOptions.LoadFilter property {#loadfilter}
-
-The filter to denote how to load data.
-
-**Type:** LoadFilter
-
-### XmlLoadOptions.LightCellsDataHandler property {#lightcellsdatahandler}
-
-The data handler for processing cells data when reading template file.
-
-**Type:** LightCellsDataHandler
-
-### XmlLoadOptions.MemorySetting property {#memorysetting}
-
-Gets or sets the memory usage options. The value of the property is MemorySetting integer constant.
-
-**Type:** int
-
-### XmlLoadOptions.WarningCallback property {#warningcallback}
-
-Gets or sets warning callback.
-
-**Type:** IWarningCallback
-
-### XmlLoadOptions.AutoFitterOptions property {#autofitteroptions}
-
-Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now.
-
-**Type:** AutoFitterOptions
-
-### XmlLoadOptions.AutoFilter property {#autofilter}
-
-Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the corresponding rows is not hidden in the file. Now only works for SpreadSheetML file.
-
-**Type:** boolean
-
-### XmlLoadOptions.FontConfigs property {#fontconfigs}
-
-Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load.
-
-**Type:** IndividualFontConfigs
-
-### XmlLoadOptions.IgnoreUselessShapes property {#ignoreuselessshapes}
-
-Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identical shapes which are useless in some files, we can ingore them when loading files.
-
-**Type:** boolean
-
-### XmlLoadOptions.PreservePaddingSpacesInFormula property {#preservepaddingspacesinformula}
-
-Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. After loading workbook from template file with this option, FormulaSettings.PreservePaddingSpaces will be set to the same value with this property.
-
-**Type:** boolean
-
-### setPaperSize(type) {#setpapersize}
-
-Sets the default print paper size from default printer's setting.
-
-If there is no setting about paper size,MS Excel will use default printer's setting.
+```python
+def setContainsMultipleWorksheets(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A PaperSizeType value. The default paper size. |
+| value | bool |  |
+
+**Returns:** None
+
+### setConvertNumericOrDate(bool) {#setconvertnumericordate}
+
+Indicates whether converting the value in xml file to numeric or date.
+
+```python
+def setConvertNumericOrDate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDateFormat(str) {#setdateformat}
+
+Sets the format of date value.
+
+```python
+def setDateFormat(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setIgnoreRootAttributes(bool) {#setignorerootattributes}
+
+Indicates whether ignore attributes of the root element.
+
+```python
+def setIgnoreRootAttributes(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setNumberFormat(str) {#setnumberformat}
+
+Sets the format of numeric value.
+
+```python
+def setNumberFormat(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setStartCell(str) {#setstartcell}
+
+Sets the start cell.
+
+```python
+def setStartCell(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setXmlMap(bool) {#setxmlmap}
+
+Indicates whether mapping xml to Excel. The default value is false.
+
+```python
+def setXmlMap(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [LoadOptions](../loadoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,32 +2,63 @@
 title: "PivotDiscreteGroupSettings Class"
 linktitle: "PivotDiscreteGroupSettings"
 articleTitle: "PivotDiscreteGroupSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Rrepsents the discrete group of pivot field"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotDiscreteGroupSettings class. Rrepsents the discrete group of pivot field"
 type: docs
-weight: 4550
-url: /python-java/asposecells.api/pivotdiscretegroupsettings/
+weight: 5050
+url: "/python-java/asposecells.api/pivotdiscretegroupsettings/"
+keywords: "PivotDiscreteGroupSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotDiscreteGroupSettings class
 
 Rrepsents the discrete group of pivot field
 
-## Properties
+```python
+class PivotDiscreteGroupSettings : PivotFieldGroupSettings
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the group type. The value of the property is PivotFieldGroupType integer constant. |
-| [Items](#items) | CustomPiovtFieldGroupItem[] | Gets the discrete items. |
+## Methods
 
-### PivotDiscreteGroupSettings.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getDiscreteItems](#getdiscreteitems)() | Gets the discrete items. |
+| [getItems](#getitems)() | :deprecated: Use PivotField.GroupBy(DiscreteGroupItem[], bool) method instead. |
+| [getType](#gettype)() | Gets the group type. See PivotFieldGroupType |
 
-Gets the group type. The value of the property is PivotFieldGroupType integer constant.
-
-**Type:** int
-
-### PivotDiscreteGroupSettings.Items property {#items}
+### getDiscreteItems() {#getdiscreteitems}
 
 Gets the discrete items.
 
-**Type:** CustomPiovtFieldGroupItem[]
+```python
+def getDiscreteItems(self) -> list[DiscreteGroupItem]
+```
+
+**Returns:** list[DiscreteGroupItem]
+
+### getItems() {#getitems}
+
+:deprecated: Use PivotField.GroupBy(DiscreteGroupItem[], bool) method instead.
+
+```python
+def getItems(self) -> list[CustomPiovtFieldGroupItem]
+```
+
+**Returns:** list[CustomPiovtFieldGroupItem]
+
+### getType() {#gettype}
+
+Gets the group type. See PivotFieldGroupType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [PivotFieldGroupSettings](../pivotfieldgroupsettings/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

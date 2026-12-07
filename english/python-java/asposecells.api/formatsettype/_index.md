@@ -2,22 +2,32 @@
 title: "FormatSetType Enum"
 linktitle: "FormatSetType"
 articleTitle: "FormatSetType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FormatSetType enum. Fill format set type."
 type: docs
-weight: 2580
-url: /python-java/asposecells.api/formatsettype/
+weight: 2810
+url: "/python-java/asposecells.api/formatsettype/"
+product_version: "26.11"
 ---
-
 ## FormatSetType enumeration
 
-Utility class containing constants. Fill format set type.
+Fill format set type.
 
-## Values
+```python
+enum FormatSetType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | No Fill format. |
-| IS_GRADIENT_SET | Gradient fill format. |
-| IS_TEXTURE_SET | Texture fill format. |
-| IS_PATTERN_SET | Pattern fill format. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | No Fill format. |
+| IS_GRADIENT_SET |  | Gradient fill format. |
+| IS_TEXTURE_SET |  | Texture fill format. |
+| IS_PATTERN_SET |  | Pattern fill format. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

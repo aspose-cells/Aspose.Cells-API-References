@@ -2,22 +2,32 @@
 title: "LineJoinType Enum"
 linktitle: "LineJoinType"
 articleTitle: "LineJoinType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LineJoinType enum. Represents the join styles of a line."
 type: docs
-weight: 3360
-url: /python-java/asposecells.api/linejointype/
+weight: 3740
+url: "/python-java/asposecells.api/linejointype/"
+product_version: "26.11"
 ---
-
 ## LineJoinType enumeration
 
-Utility class containing constants. Represents the join styles of a line.
+Represents the join styles of a line.
 
-## Values
+```python
+enum LineJoinType
+```
 
-| Name | Description |
-| --- | --- |
-| ROUND | Round joint |
-| BEVEL | Bevel joint |
-| MITER | Miter joint |
-| NONE | None joint |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| ROUND |  | Round joint |
+| BEVEL |  | Bevel joint |
+| MITER |  | Miter joint |
+| NONE |  | None joint |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

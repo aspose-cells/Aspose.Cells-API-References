@@ -2,60 +2,76 @@
 title: "RevisionCellMove Class"
 linktitle: "RevisionCellMove"
 articleTitle: "RevisionCellMove"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record on a cell(s) that moved."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionCellMove class. Represents a revision record on a cell(s) that moved."
 type: docs
-weight: 5470
-url: /python-java/asposecells.api/revisioncellmove/
+weight: 6020
+url: "/python-java/asposecells.api/revisioncellmove/"
+keywords: "RevisionCellMove, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionCellMove class
 
 Represents a revision record on a cell(s) that moved.
 
-## Properties
+```python
+class RevisionCellMove : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of revision. The value of the property is RevisionType integer constant. |
-| [SourceArea](#sourcearea) | CellArea | Gets the source area. |
-| [DestinationArea](#destinationarea) | CellArea | Gets the destination area. |
-| [SourceWorksheet](#sourceworksheet) | Worksheet | Gets the source worksheet. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionCellMove.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getDestinationArea](#getdestinationarea)() | Gets the destination area. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getSourceArea](#getsourcearea)() | Gets the source area. |
+| [getSourceWorksheet](#getsourceworksheet)() | Gets the source worksheet. |
+| [getType](#gettype)() | Represents the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Represents the type of revision. The value of the property is RevisionType integer constant.
-
-**Type:** int
-
-### RevisionCellMove.SourceArea property {#sourcearea}
-
-Gets the source area.
-
-**Type:** CellArea
-
-### RevisionCellMove.DestinationArea property {#destinationarea}
+### getDestinationArea() {#getdestinationarea}
 
 Gets the destination area.
 
-**Type:** CellArea
+```python
+def getDestinationArea(self) -> CellArea
+```
 
-### RevisionCellMove.SourceWorksheet property {#sourceworksheet}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getSourceArea() {#getsourcearea}
+
+Gets the source area.
+
+```python
+def getSourceArea(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getSourceWorksheet() {#getsourceworksheet}
 
 Gets the source worksheet.
 
-**Type:** Worksheet
+```python
+def getSourceWorksheet(self) -> Worksheet
+```
 
-### RevisionCellMove.Worksheet property {#worksheet}
+**Returns:** [Worksheet](../../../asposecells.api/worksheet/)
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Represents the type of revision. See RevisionType
 
-### RevisionCellMove.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

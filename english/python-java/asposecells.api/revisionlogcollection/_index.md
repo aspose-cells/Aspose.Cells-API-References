@@ -2,80 +2,93 @@
 title: "RevisionLogCollection Class"
 linktitle: "RevisionLogCollection"
 articleTitle: "RevisionLogCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all revision logs."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionLogCollection class. Represents all revision logs."
 type: docs
-weight: 5560
-url: /python-java/asposecells.api/revisionlogcollection/
+weight: 6110
+url: "/python-java/asposecells.api/revisionlogcollection/"
+keywords: "RevisionLogCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionLogCollection class
 
 Represents all revision logs.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [DaysPreservingHistory](#dayspreservinghistory) | int | Gets and sets the number of days the spreadsheet application will keep the change history for this workbook. |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | RevisionLog | Gets RevisionLog by index. |
+```python
+class RevisionLogCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [highlightChanges](#highlightchanges) | Highlights changes of shared workbook. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets RevisionLog by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getDaysPreservingHistory](#getdayspreservinghistory)() | Gets the number of days the spreadsheet application will keep the change history for this workbook. |
+| [highlightChanges](#highlightchanges)(HighlightChangesOptions) | Highlights changes of shared workbook. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setDaysPreservingHistory](#setdayspreservinghistory)(int) | Sets the number of days the spreadsheet application will keep the change history for this workbook. |
 
-### RevisionLogCollection.DaysPreservingHistory property {#dayspreservinghistory}
-
-Gets and sets the number of days the spreadsheet application will keep the change history for this workbook.
-
-**Type:** int
-
-### RevisionLogCollection.Count property {#count}
-
-**Type:** int
-
-### RevisionLogCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets RevisionLog by index.
 
-**Type:** RevisionLog
+```python
+def get(self, index : int) -> RevisionLog
+```
 
-### highlightChanges(options) {#highlightchanges}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** Returns RevisionLog object.
+
+### getDaysPreservingHistory() {#getdayspreservinghistory}
+
+Gets the number of days the spreadsheet application will keep the change history for this workbook.
+
+```python
+def getDaysPreservingHistory(self) -> int
+```
+
+**Returns:** int
+
+### highlightChanges(HighlightChangesOptions) {#highlightchanges}
 
 Highlights changes of shared workbook.
+
+```python
+def highlightChanges(self, options : HighlightChangesOptions) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | options | HighlightChangesOptions | Set the options for filtering which changes should be tracked. |
 
-### clear() {#clear}
+**Returns:** None
 
-### removeAt(index) {#removeat}
+### setDaysPreservingHistory(int) {#setdayspreservinghistory}
 
-### iterator() {#iterator}
+Sets the number of days the spreadsheet application will keep the change history for this workbook.
 
-### get(index) {#get}
+```python
+def setDaysPreservingHistory(self, value : int) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### contains(value) {#contains}
+**Returns:** None
 
-Reserved for internal use.
+### See Also
 
-### add(value) {#add}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -2,60 +2,81 @@
 title: "SystemTimeInterruptMonitor Class"
 linktitle: "SystemTimeInterruptMonitor"
 articleTitle: "SystemTimeInterruptMonitor"
-second_title: "Aspose.Cells for Python via Java"
-description: "Simple implementation of AbstractInterruptMonitor by checking and comparing current system time with user specified limit."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SystemTimeInterruptMonitor class. Simple implementation of AbstractInterruptMonitor by checking and comparing current system time with user s..."
 type: docs
-weight: 6500
-url: /python-java/asposecells.api/systemtimeinterruptmonitor/
+weight: 7140
+url: "/python-java/asposecells.api/systemtimeinterruptmonitor/"
+keywords: "SystemTimeInterruptMonitor, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SystemTimeInterruptMonitor class
 
-Simple implementation of AbstractInterruptMonitor by checking and comparing current system time with user specified limit.
+Simple implementation of [AbstractInterruptMonitor](../abstractinterruptmonitor/) by checking and comparing current system time with user specified limit.
+
+```python
+class SystemTimeInterruptMonitor : AbstractInterruptMonitor
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SystemTimeInterruptMonitor](#constructor) | Constructs one interruption monitor. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsInterruptionRequested](#isinterruptionrequested) | boolean | This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than u |
-| [TerminateWithoutException](#terminatewithoutexception) | boolean | See TerminateWithoutException . This property is specified by user when constructing this monitor instance. |
+| [SystemTimeInterruptMonitor](#constructor)(bool) | Initializes a new instance of the SystemTimeInterruptMonitor class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [startMonitor](#startmonitor) | Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is call |
+| [getTerminateWithoutException](#getterminatewithoutexception)() | See AbstractInterruptMonitor.getTerminateWithoutException(). This property is specified by user when constructing this monitor instance. |
+| [isInterruptionRequested](#isinterruptionrequested)() | This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than user specified limit. |
+| [startMonitor](#startmonitor)(int) | Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is called, so the procedure which needs to be monitored should be started just after this call. |
 
-### SystemTimeInterruptMonitor(terminateWithoutException) {#constructor}
+### SystemTimeInterruptMonitor(bool) {#constructor}
 
-Constructs one interruption monitor.
+Initializes a new instance of the SystemTimeInterruptMonitor class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| terminateWithoutException | boolean | TerminateWithoutException |
+| value | bool |  |
 
-### SystemTimeInterruptMonitor.IsInterruptionRequested property {#isinterruptionrequested}
+### getTerminateWithoutException() {#getterminatewithoutexception}
+
+See AbstractInterruptMonitor.getTerminateWithoutException(). This property is specified by user when constructing this monitor instance.
+
+```python
+def getTerminateWithoutException(self) -> bool
+```
+
+**Returns:** bool
+
+### isInterruptionRequested() {#isinterruptionrequested}
 
 This implementation just checks whether the time cost(from the time when starting this monitor to now) is greater than user specified limit.
 
-**Type:** boolean
+```python
+def isInterruptionRequested(self) -> bool
+```
 
-### SystemTimeInterruptMonitor.TerminateWithoutException property {#terminatewithoutexception}
+**Returns:** bool
 
-See TerminateWithoutException . This property is specified by user when constructing this monitor instance.
-
-**Type:** boolean
-
-### startMonitor(msLimit) {#startmonitor}
+### startMonitor(int) {#startmonitor}
 
 Starts the monitor with the specified time limit. The start time to calculate time cost is just when this method is called, so the procedure which needs to be monitored should be started just after this call.
+
+```python
+def startMonitor(self, msLimit : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | msLimit | int | time limit(ms) to require the interruption. |
+
+**Returns:** None
+
+### See Also
+
+* class [AbstractInterruptMonitor](../abstractinterruptmonitor/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

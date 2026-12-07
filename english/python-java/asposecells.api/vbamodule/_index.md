@@ -2,44 +2,103 @@
 title: "VbaModule Class"
 linktitle: "VbaModule"
 articleTitle: "VbaModule"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the module in VBA project."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.VbaModule class. Represents the module in VBA project."
 type: docs
-weight: 7270
-url: /python-java/asposecells.api/vbamodule/
+weight: 7920
+url: "/python-java/asposecells.api/vbamodule/"
+keywords: "VbaModule, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## VbaModule class
 
 Represents the module in VBA project.
 
-## Properties
+```python
+class VbaModule
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getBinaryCodes](#getbinarycodes)() | Gets the binary codes of module. |
+| [getCodes](#getcodes)() | Gets the codes of module. |
+| [getName](#getname)() | Gets the name of Module. |
+| [getType](#gettype)() | Gets the type of module. See VbaModuleType |
+| [setCodes](#setcodes)(str) | Sets the codes of module. |
+| [setName](#setname)(str) | Sets the name of Module. |
+
+### getBinaryCodes() {#getbinarycodes}
+
+Gets the binary codes of module.
+
+```python
+def getBinaryCodes(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getCodes() {#getcodes}
+
+Gets the codes of module.
+
+```python
+def getCodes(self) -> str
+```
+
+**Returns:** str
+
+### getName() {#getname}
+
+Gets the name of Module.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the type of module. See VbaModuleType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setCodes(str) {#setcodes}
+
+Sets the codes of module.
+
+```python
+def setCodes(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Name](#name) | String | Gets and sets the name of Module. |
-| [Type](#type) | int | Gets the type of module. The value of the property is VbaModuleType integer constant. |
-| [BinaryCodes](#binarycodes) | byte[] |  |
-| [Codes](#codes) | String | Gets and sets the codes of module. |
+| value | str |  |
 
-### VbaModule.Name property {#name}
+**Returns:** None
 
-Gets and sets the name of Module.
+### setName(str) {#setname}
 
-**Type:** String
+Sets the name of Module.
 
-### VbaModule.Type property {#type}
+```python
+def setName(self, value : str) -> None
+```
 
-Gets the type of module. The value of the property is VbaModuleType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** int
+**Returns:** None
 
-### VbaModule.BinaryCodes property {#binarycodes}
+### See Also
 
-**Type:** byte[]
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### VbaModule.Codes property {#codes}
-
-Gets and sets the codes of module.
-
-**Type:** String

@@ -2,44 +2,133 @@
 title: "CustomProperty Class"
 linktitle: "CustomProperty"
 articleTitle: "CustomProperty"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents identifier information."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CustomProperty class. Represents a custom property which store name and value pairs of arbitrary user-defined data for worksheet."
 type: docs
-weight: 1440
-url: /python-java/asposecells.api/customproperty/
+weight: 1530
+url: "/python-java/asposecells.api/customproperty/"
+keywords: "CustomProperty, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CustomProperty class
 
-Represents identifier information.
+Represents a custom property which store name and value pairs of arbitrary user-defined data for worksheet.
 
-## Properties
+```python
+class CustomProperty
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Name](#name) | String | Returns or sets the name of the object. |
-| [StringValue](#stringvalue) | String | Returns or sets the value of the custom property. NOTE: This member is now obsolete. Instead, please use CustomProperty. |
-| [Value](#value) | String | Returns or sets the value of the custom property. |
-| [BinaryValue](#binaryvalue) | byte[] |  |
+## Methods
 
-### CustomProperty.Name property {#name}
+| Name | Description |
+| --- | --- |
+| [getBinaryValue](#getbinaryvalue)() | Gets the binary value of the custom property. |
+| [getName](#getname)() | Returns or sets the name of the object. |
+| [getStringValue](#getstringvalue)() | :deprecated: Use CustomProperty.Value property instead. |
+| [getValue](#getvalue)() | Returns or sets the value of the custom property. |
+| [setBinaryValue](#setbinaryvalue)(list[int]) | Sets the binary value of the custom property. |
+| [setName](#setname)(str) | Returns or sets the name of the object. |
+| [setStringValue](#setstringvalue)(str) | :deprecated: Use CustomProperty.Value property instead. |
+| [setValue](#setvalue)(str) | Returns or sets the value of the custom property. |
+
+### getBinaryValue() {#getbinaryvalue}
+
+Gets the binary value of the custom property.
+
+```python
+def getBinaryValue(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getName() {#getname}
 
 Returns or sets the name of the object.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### CustomProperty.StringValue property {#stringvalue}
+**Returns:** str
 
-Returns or sets the value of the custom property. NOTE: This member is now obsolete. Instead, please use CustomProperty.Value property. This property will be removed 12 months later since June 2010. Aspose apologizes for any inconvenience you may have experienced.
+### getStringValue() {#getstringvalue}
 
-**Type:** String
+:deprecated: Use CustomProperty.Value property instead.
 
-### CustomProperty.Value property {#value}
+```python
+def getStringValue(self) -> str
+```
+
+**Returns:** str
+
+### getValue() {#getvalue}
 
 Returns or sets the value of the custom property.
 
-**Type:** String
+```python
+def getValue(self) -> str
+```
 
-### CustomProperty.BinaryValue property {#binaryvalue}
+**Returns:** str
 
-**Type:** byte[]
+### setBinaryValue(list[int]) {#setbinaryvalue}
+
+Sets the binary value of the custom property.
+
+```python
+def setBinaryValue(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Returns or sets the name of the object.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setStringValue(str) {#setstringvalue}
+
+:deprecated: Use CustomProperty.Value property instead.
+
+```python
+def setStringValue(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setValue(str) {#setvalue}
+
+Returns or sets the value of the custom property.
+
+```python
+def setValue(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

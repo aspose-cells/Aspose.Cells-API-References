@@ -2,47 +2,97 @@
 title: "CustomFilter Class"
 linktitle: "CustomFilter"
 articleTitle: "CustomFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the custom filter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CustomFilter class. Represents the custom filter."
 type: docs
-weight: 1390
-url: /python-java/asposecells.api/customfilter/
+weight: 1470
+url: "/python-java/asposecells.api/customfilter/"
+keywords: "CustomFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CustomFilter class
 
 Represents the custom filter.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [FilterOperatorType](#filteroperatortype) | int | Gets and sets the filter operator type. The value of the property is FilterOperatorType integer constant. |
-| [Criteria](#criteria) | Object | Gets and sets the criteria. |
+```python
+class CustomFilter
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setCriteria](#setcriteria) | Sets the filter criteria. |
+| [getCriteria](#getcriteria)() | Gets the criteria. |
+| [getFilterOperatorType](#getfilteroperatortype)() | Gets the filter operator type. See FilterOperatorType |
+| [setCriteria](#setcriteria)(Any) | Sets the criteria. |
+| [setCriteria](#setcriteria_1)(int, Any) | Sets the filter criteria. |
+| [setFilterOperatorType](#setfilteroperatortype)(int) | Sets the filter operator type. See FilterOperatorType |
 
-### CustomFilter.FilterOperatorType property {#filteroperatortype}
+### getCriteria() {#getcriteria}
 
-Gets and sets the filter operator type. The value of the property is FilterOperatorType integer constant.
+Gets the criteria.
 
-**Type:** int
+```python
+def getCriteria(self) -> Any
+```
 
-### CustomFilter.Criteria property {#criteria}
+**Returns:** Any
 
-Gets and sets the criteria.
+### getFilterOperatorType() {#getfilteroperatortype}
 
-**Type:** Object
+Gets the filter operator type. See FilterOperatorType
 
-### setCriteria(filterOperator, criteria) {#setcriteria}
+```python
+def getFilterOperatorType(self) -> int
+```
 
-Sets the filter criteria.
+**Returns:** int
+
+### setCriteria(Any) {#setcriteria}
+
+Sets the criteria.
+
+```python
+def setCriteria(self, value : Any) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filterOperator | int | A FilterOperatorType value. filter operator type |
-| criteria | Object | filter criteria value |
+| value | Any |  |
+
+**Returns:** None
+
+### setCriteria(int, Any) {#setcriteria_1}
+
+Sets the filter criteria.
+
+```python
+def setCriteria(self, filterOperator : int, criteria : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filterOperator | int | FilterOperatorType. filter operator type |
+| criteria | Any | filter criteria value |
+
+**Returns:** None
+
+### setFilterOperatorType(int) {#setfilteroperatortype}
+
+Sets the filter operator type. See FilterOperatorType
+
+```python
+def setFilterOperatorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

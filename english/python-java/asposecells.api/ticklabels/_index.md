@@ -2,123 +2,374 @@
 title: "TickLabels Class"
 linktitle: "TickLabels"
 articleTitle: "TickLabels"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the tick-mark labels associated with tick marks on a chart axis."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TickLabels class. Represents the tick-mark labels associated with tick marks on a chart axis."
 type: docs
-weight: 6960
-url: /python-java/asposecells.api/ticklabels/
+weight: 7610
+url: "/python-java/asposecells.api/ticklabels/"
+keywords: "TickLabels, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TickLabels class
 
 Represents the tick-mark labels associated with tick marks on a chart axis.
 
-## Properties
+```python
+class TickLabels
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Font](#font) | Font | Returns a Font object that represents the font of the specified TickLabels object. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
-| [RotationAngle](#rotationangle) | int | Represents text rotation angle in clockwise. 0: Not rotated. 255: Top to Bottom. -90: Downward. 90: Upward. |
-| [IsAutomaticRotation](#isautomaticrotation) | boolean | Indicates whether the rotation angle is automatic |
-| [NumberFormat](#numberformat) | String | Represents the format string for the TickLabels object. The formatting string is same as a custom format string setting  |
-| [Number](#number) | int | Represents the format number for the TickLabels object. |
-| [NumberFormatLinked](#numberformatlinked) | boolean | True if the number format is linked to the cells (so that the number format changes in the labels when it changes in the |
-| [DisplayNumberFormat](#displaynumberformat) | String | Gets and sets the display number format of tick labels. |
-| [Offset](#offset) | int | Gets and sets the distance between the axis labels and the axis line. The default distance is 100 percent, which represe |
-| [TextDirection](#textdirection) | int | Represents text reading order. The value of the property is TextDirectionType integer constant. NOTE: This member is now |
-| [ReadingOrder](#readingorder) | int | Represents text reading order. The value of the property is TextDirectionType integer constant. |
-| [DirectionType](#directiontype) | int | Gets and sets the direction of text. The value of the property is ChartTextDirectionType integer constant. |
-| [TickLabelItems](#ticklabelitems) | TickLabelItem[] | Gets the display tick labels of the axis. Only available after calling Chart.calculate() method. |
-| [AlignmentType](#alignmenttype) | int | Gets and sets the text alignment for the tick labels on the axis. The value of the property is TickLabelAlignmentType in |
+## Methods
 
-### TickLabels.Font property {#font}
+| Name | Description |
+| --- | --- |
+| [getAlignmentType](#getalignmenttype)() | Gets the text alignment for the tick labels on the axis. See TickLabelAlignmentType |
+| [getAutoScaleFont](#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackgroundMode](#getbackgroundmode)() | Gets the display mode of the background See BackgroundMode |
+| [getDirectionType](#getdirectiontype)() | Gets the direction of text. See ChartTextDirectionType |
+| [getDisplayNumberFormat](#getdisplaynumberformat)() | Gets the display number format of tick labels. |
+| [getFont](#getfont)() | Returns a TickLabels.getFont() object that represents the font of the specified TickLabels object. |
+| [getNumber](#getnumber)() | Represents the format number for the TickLabels object. |
+| [getNumberFormat](#getnumberformat)() | Represents the format string for the TickLabels object. |
+| [getNumberFormatLinked](#getnumberformatlinked)() | True if the number format is linked to the cells (so that the number format changes in the labels when it changes in the cells). |
+| [getOffset](#getoffset)() | Gets the distance of labels from the category axis. This applies only to the category (x) axis. |
+| [getReadingOrder](#getreadingorder)() | Represents text reading order. See TextDirectionType |
+| [getRotationAngle](#getrotationangle)() | Represents the text rotation angle clockwise. |
+| [getTextDirection](#gettextdirection)() | :deprecated: Use TickLabels.ReadingOrder property instead. |
+| [getTickLabelItems](#getticklabelitems)() | Gets the display tick labels of the axis. |
+| [isAutomaticRotation](#isautomaticrotation)() | Indicates whether the rotation angle is automatic |
+| [setAlignmentType](#setalignmenttype)(int) | Sets the text alignment for the tick labels on the axis. See TickLabelAlignmentType |
+| [setAutoScaleFont](#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setAutomaticRotation](#setautomaticrotation)(bool) | Indicates whether the rotation angle is automatic |
+| [setBackgroundMode](#setbackgroundmode)(int) | Sets the display mode of the background See BackgroundMode |
+| [setDirectionType](#setdirectiontype)(int) | Sets the direction of text. See ChartTextDirectionType |
+| [setNumber](#setnumber)(int) | Represents the format number for the TickLabels object. |
+| [setNumberFormat](#setnumberformat)(str) | Represents the format string for the TickLabels object. |
+| [setNumberFormatLinked](#setnumberformatlinked)(bool) | True if the number format is linked to the cells (so that the number format changes in the labels when it changes in the cells). |
+| [setOffset](#setoffset)(int) | Sets the distance of labels from the category axis. This applies only to the category (x) axis. |
+| [setReadingOrder](#setreadingorder)(int) | Represents text reading order. See TextDirectionType |
+| [setRotationAngle](#setrotationangle)(int) | Represents the text rotation angle clockwise. |
+| [setTextDirection](#settextdirection)(int) | :deprecated: Use TickLabels.ReadingOrder property instead. |
 
-Returns a Font object that represents the font of the specified TickLabels object.
+### getAlignmentType() {#getalignmenttype}
 
-**Type:** Font
+Gets the text alignment for the tick labels on the axis. See TickLabelAlignmentType
 
-### TickLabels.AutoScaleFont property {#autoscalefont}
+```python
+def getAlignmentType(self) -> int
+```
+
+**Returns:** int
+
+### getAutoScaleFont() {#getautoscalefont}
 
 True if the text in the object changes font size when the object size changes. The default value is True.
 
-**Type:** boolean
+```python
+def getAutoScaleFont(self) -> bool
+```
 
-### TickLabels.BackgroundMode property {#backgroundmode}
+**Returns:** bool
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
+### getBackgroundMode() {#getbackgroundmode}
 
-**Type:** int
+Gets the display mode of the background See BackgroundMode
 
-### TickLabels.RotationAngle property {#rotationangle}
+```python
+def getBackgroundMode(self) -> int
+```
 
-Represents text rotation angle in clockwise. 0: Not rotated. 255: Top to Bottom. -90: Downward. 90: Upward.
+**Returns:** int
 
-**Type:** int
+### getDirectionType() {#getdirectiontype}
 
-### TickLabels.IsAutomaticRotation property {#isautomaticrotation}
+Gets the direction of text. See ChartTextDirectionType
 
-Indicates whether the rotation angle is automatic
+```python
+def getDirectionType(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### TickLabels.NumberFormat property {#numberformat}
+### getDisplayNumberFormat() {#getdisplaynumberformat}
 
-Represents the format string for the TickLabels object. The formatting string is same as a custom format string setting to a cell. For example, "$0".
+Gets the display number format of tick labels.
 
-**Type:** String
+```python
+def getDisplayNumberFormat(self) -> str
+```
 
-### TickLabels.Number property {#number}
+**Returns:** str
+
+### getFont() {#getfont}
+
+Returns a TickLabels.getFont() object that represents the font of the specified TickLabels object.
+
+```python
+def getFont(self) -> Font
+```
+
+**Returns:** [Font](../../../asposecells.api/font/)
+
+### getNumber() {#getnumber}
 
 Represents the format number for the TickLabels object.
 
-**Type:** int
+```python
+def getNumber(self) -> int
+```
 
-### TickLabels.NumberFormatLinked property {#numberformatlinked}
+**Returns:** int
+
+### getNumberFormat() {#getnumberformat}
+
+Represents the format string for the TickLabels object.
+
+```python
+def getNumberFormat(self) -> str
+```
+
+**Returns:** str
+
+### getNumberFormatLinked() {#getnumberformatlinked}
 
 True if the number format is linked to the cells (so that the number format changes in the labels when it changes in the cells).
 
-**Type:** boolean
+```python
+def getNumberFormatLinked(self) -> bool
+```
 
-### TickLabels.DisplayNumberFormat property {#displaynumberformat}
+**Returns:** bool
 
-Gets and sets the display number format of tick labels.
+### getOffset() {#getoffset}
 
-**Type:** String
+Gets the distance of labels from the category axis. This applies only to the category (x) axis.
 
-### TickLabels.Offset property {#offset}
+```python
+def getOffset(self) -> int
+```
 
-Gets and sets the distance between the axis labels and the axis line. The default distance is 100 percent, which represents the default spacing between the axis labels and the axis line. The value can be an integer percentage from 0 through 1000, relative to the axis label’s font size.
+**Returns:** int
 
-**Type:** int
+### getReadingOrder() {#getreadingorder}
 
-### TickLabels.TextDirection property {#textdirection}
+Represents text reading order. See TextDirectionType
 
-Represents text reading order. The value of the property is TextDirectionType integer constant. NOTE: This member is now obsolete. Instead, please use TickLabels.ReadingOrder property. This property will be removed 12 months later since March 2020. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getReadingOrder(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### TickLabels.ReadingOrder property {#readingorder}
+### getRotationAngle() {#getrotationangle}
 
-Represents text reading order. The value of the property is TextDirectionType integer constant.
+Represents the text rotation angle clockwise.
 
-**Type:** int
+```python
+def getRotationAngle(self) -> int
+```
 
-### TickLabels.DirectionType property {#directiontype}
+**Returns:** int
 
-Gets and sets the direction of text. The value of the property is ChartTextDirectionType integer constant.
+### getTextDirection() {#gettextdirection}
 
-**Type:** int
+:deprecated: Use TickLabels.ReadingOrder property instead.
 
-### TickLabels.TickLabelItems property {#ticklabelitems}
+```python
+def getTextDirection(self) -> int
+```
 
-Gets the display tick labels of the axis. Only available after calling Chart.calculate() method.
+**Returns:** int
 
-**Type:** TickLabelItem[]
+### getTickLabelItems() {#getticklabelitems}
 
-### TickLabels.AlignmentType property {#alignmenttype}
+Gets the display tick labels of the axis.
 
-Gets and sets the text alignment for the tick labels on the axis. The value of the property is TickLabelAlignmentType integer constant.
+```python
+def getTickLabelItems(self) -> list[TickLabelItem]
+```
 
-**Type:** int
+**Returns:** list[TickLabelItem]
+
+### isAutomaticRotation() {#isautomaticrotation}
+
+Indicates whether the rotation angle is automatic
+
+```python
+def isAutomaticRotation(self) -> bool
+```
+
+**Returns:** bool
+
+### setAlignmentType(int) {#setalignmenttype}
+
+Sets the text alignment for the tick labels on the axis. See TickLabelAlignmentType
+
+```python
+def setAlignmentType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setAutoScaleFont(bool) {#setautoscalefont}
+
+True if the text in the object changes font size when the object size changes. The default value is True.
+
+```python
+def setAutoScaleFont(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutomaticRotation(bool) {#setautomaticrotation}
+
+Indicates whether the rotation angle is automatic
+
+```python
+def setAutomaticRotation(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setBackgroundMode(int) {#setbackgroundmode}
+
+Sets the display mode of the background See BackgroundMode
+
+```python
+def setBackgroundMode(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDirectionType(int) {#setdirectiontype}
+
+Sets the direction of text. See ChartTextDirectionType
+
+```python
+def setDirectionType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setNumber(int) {#setnumber}
+
+Represents the format number for the TickLabels object.
+
+```python
+def setNumber(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setNumberFormat(str) {#setnumberformat}
+
+Represents the format string for the TickLabels object.
+
+```python
+def setNumberFormat(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNumberFormatLinked(bool) {#setnumberformatlinked}
+
+True if the number format is linked to the cells (so that the number format changes in the labels when it changes in the cells).
+
+```python
+def setNumberFormatLinked(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setOffset(int) {#setoffset}
+
+Sets the distance of labels from the category axis. This applies only to the category (x) axis.
+
+```python
+def setOffset(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setReadingOrder(int) {#setreadingorder}
+
+Represents text reading order. See TextDirectionType
+
+```python
+def setReadingOrder(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setRotationAngle(int) {#setrotationangle}
+
+Represents the text rotation angle clockwise.
+
+```python
+def setRotationAngle(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTextDirection(int) {#settextdirection}
+
+:deprecated: Use TickLabels.ReadingOrder property instead.
+
+```python
+def setTextDirection(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

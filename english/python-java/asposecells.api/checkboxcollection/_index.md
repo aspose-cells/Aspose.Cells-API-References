@@ -2,79 +2,70 @@
 title: "CheckBoxCollection Class"
 linktitle: "CheckBoxCollection"
 articleTitle: "CheckBoxCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a collection of CheckBox objects in a worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CheckBoxCollection class. Represents a collection of CheckBox objects in a worksheet."
 type: docs
-weight: 910
-url: /python-java/asposecells.api/checkboxcollection/
+weight: 970
+url: "/python-java/asposecells.api/checkboxcollection/"
+keywords: "CheckBoxCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CheckBoxCollection class
 
-Represents a collection of CheckBox objects in a worksheet.
+Represents a collection of [CheckBox](../checkbox/) objects in a worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | CheckBox | Gets the CheckBox element at the specified index. |
+```python
+class CheckBoxCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a checkBox to the collection. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, int) | Adds a checkBox to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the CheckBox element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### CheckBoxCollection.Count property {#count}
-
-**Type:** int
-
-### CheckBoxCollection.Item (int) property {#itemint}
-
-Gets the CheckBox element at the specified index.
-
-**Type:** CheckBox
-
-### add(topRow, leftColumn, height, width) (1 of 2) {#add}
+### add(int, int, int, int) {#add}
 
 Adds a checkBox to the collection.
 
+```python
+def add(self, topRow : int, leftColumn : int, height : int, width : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
 | height | int | Height of checkBox, in unit of pixel. |
 | width | int | Width of checkBox, in unit of pixel. |
 
 **Returns:** CheckBox object index.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets the CheckBox element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> CheckBox
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
 
-### removeAt(index) {#removeat}
+**Returns:** The element at the specified index.
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

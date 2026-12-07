@@ -2,383 +2,591 @@
 title: "PdfSaveOptions Class"
 linktitle: "PdfSaveOptions"
 articleTitle: "PdfSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options for saving pdf file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PdfSaveOptions class. Represents the options for saving pdf file."
 type: docs
-weight: 4360
-url: /python-java/asposecells.api/pdfsaveoptions/
+weight: 4850
+url: "/python-java/asposecells.api/pdfsaveoptions/"
+keywords: "PdfSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PdfSaveOptions class
 
 Represents the options for saving pdf file.
+
+```python
+class PdfSaveOptions : PaginatedSaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PdfSaveOptions](#constructor) | Creates the options for saving pdf file. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [EmbedStandardWindowsFonts](#embedstandardwindowsfonts) | boolean | True to embed true type fonts. Affects only ASCII characters 32-127. Fonts for character codes greater than 127 are alwa |
-| [Bookmark](#bookmark) | PdfBookmarkEntry | Gets and sets the PdfBookmarkEntry object. |
-| [Compliance](#compliance) | int | Gets or sets the PDF standards compliance level for output documents. The value of the property is PdfCompliance integer |
-| [SecurityOptions](#securityoptions) | PdfSecurityOptions | Set this options, when security is need in xls2pdf result. |
-| [ImageType](#imagetype) | ImageFormat | Represents the image type when converting the chart and shape . NOTE: This member is now obsolete. Instead, Chart and Sh |
-| [CalculateFormula](#calculateformula) | boolean | Indicates whether to calculate formulas before saving pdf file. The default value is false. |
-| [PdfCompression](#pdfcompression) | int | Indicate the compression algorithm The value of the property is PdfCompressionCore integer constant. |
-| [CreatedTime](#createdtime) | DateTime | Gets and sets the time of generating the pdf document. if it is not be set, it will be the time of generating the pdf. |
-| [Producer](#producer) | String | Gets and sets producer of generated pdf document. If the value is null, or a valid LICENSE is not set, string Aspose.Cel |
-| [OptimizationType](#optimizationtype) | int | Gets and sets pdf optimization type. The value of the property is PdfOptimizationType integer constant. Default value is |
-| [CustomPropertiesExport](#custompropertiesexport) | int | Gets or sets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is Non |
-| [ExportDocumentStructure](#exportdocumentstructure) | boolean | Indicates whether to export document structure. |
-| [DisplayDocTitle](#displaydoctitle) | boolean | Indicates whether the window's title bar should display the document title. If false, the title bar should instead displ |
-| [FontEncoding](#fontencoding) | int | Gets or sets embedded font encoding in pdf. The value of the property is PdfFontEncoding integer constant. Default value |
-| [Watermark](#watermark) | RenderingWatermark | Gets or sets watermark to output. |
-| [EmbedAttachments](#embedattachments) | boolean | Indicates whether to embed attachment for Ole objects in Excel. Default value is false. The value must be false when PDF |
-| [ZoomBehavior](#zoombehavior) | int | The value of the property is PdfZoomBehavior integer constant. |
-| [ZoomFactor](#zoomfactor) | int |  |
-| [DefaultFont](#defaultfont) | String | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckWorkbookDefaultFont](#checkworkbookdefaultfont) | boolean | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckFontCompatibility](#checkfontcompatibility) | boolean | Indicates whether to check font compatibility for every character in text. The default value is true. Disable this prope |
-| [IsFontSubstitutionCharGranularity](#isfontsubstitutionchargranularity) | boolean | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is fa |
-| [OnePagePerSheet](#onepagepersheet) | boolean | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetu |
-| [AllColumnsInOnePagePerSheet](#allcolumnsinonepagepersheet) | boolean | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The wid |
-| [IgnoreError](#ignoreerror) | boolean | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
-| [OutputBlankPageWhenNothingToPrint](#outputblankpagewhennothingtoprint) | boolean | Indicates whether to output a blank page when there is nothing to print. Default is true. |
-| [PageIndex](#pageindex) | int | Gets or sets the 0-based index of the first page to save. Default is 0. |
-| [PageCount](#pagecount) | int | Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered.. |
-| [PrintingPageType](#printingpagetype) | int | Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in |
-| [GridlineType](#gridlinetype) | int | Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type. |
-| [GridlineColor](#gridlinecolor) | Color |  |
-| [TextCrossType](#textcrosstype) | int | Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossT |
-| [DefaultEditLanguage](#defaulteditlanguage) | int | Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/re |
-| [SheetSet](#sheetset) | SheetSet | Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible . |
-| [DrawObjectEventHandler](#drawobjecteventhandler) | DrawObjectEventHandler | Implements this interface to get DrawObject and Bound when rendering. |
-| [PageSavingCallback](#pagesavingcallback) | IPageSavingCallback | Control/Indicate progress of page saving process. |
-| [EmfRenderSetting](#emfrendersetting) | int | Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identi |
-| [CustomRenderSettings](#customrendersettings) | CustomRenderSettings |  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| [PdfSaveOptions](#constructor)() | Initializes a new instance of the PdfSaveOptions class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setImageResample](#setimageresample) | Sets desired PPI(pixels per inch) of resample images and jpeg quality. All images will be converted to JPEG with the spe |
+| [getAllColumnsInOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#getallcolumnsinonepagepersheet)() | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [getBookmark](#getbookmark)() | Gets the PdfBookmarkEntry object. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCalculateFormula](#getcalculateformula)() | Indicates whether to calculate formulas before saving pdf file. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getCheckFontCompatibility](../../asposecells.api/paginatedsaveoptions/#getcheckfontcompatibility)() | Indicates whether to check font compatibility for every character in text. |
+| [getCheckWorkbookDefaultFont](../../asposecells.api/paginatedsaveoptions/#getcheckworkbookdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCompliance](#getcompliance)() | Gets the PDF standards compliance level for output documents. See PdfCompliance |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getCreatedTime](#getcreatedtime)() | Gets the time of generating the pdf document. |
+| [getCustomPropertiesExport](#getcustompropertiesexport)() | Gets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is None. See PdfCustomPropertiesExport |
+| [getCustomRenderSettings](../../asposecells.api/paginatedsaveoptions/#getcustomrendersettings)() | Gets custom settings during rendering. |
+| [getDefaultEditLanguage](../../asposecells.api/paginatedsaveoptions/#getdefaulteditlanguage)() | Gets default edit language. See DefaultEditLanguage |
+| [getDefaultFont](../../asposecells.api/paginatedsaveoptions/#getdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [getDisplayDocTitle](#getdisplaydoctitle)() | Indicates whether the window's title bar should display the document title. |
+| [getDrawObjectEventHandler](../../asposecells.api/paginatedsaveoptions/#getdrawobjecteventhandler)() | Implements this interface to get DrawObject and Bound when rendering. |
+| [getEmbedAttachments](#getembedattachments)() | Indicates whether to embed attachment for Ole objects in Excel. |
+| [getEmbedStandardWindowsFonts](#getembedstandardwindowsfonts)() | True to embed true type fonts. Affects only ASCII characters 32-127. Fonts for character codes greater than 127 are always embedded. Fonts are always embedded for PDF/A-1a, PDF/A-1b standard. Default is true. |
+| [getEmfRenderSetting](../../asposecells.api/paginatedsaveoptions/#getemfrendersetting)() | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getExportDocumentStructure](#getexportdocumentstructure)() | Indicates whether to export document structure. |
+| [getFontEncoding](#getfontencoding)() | Gets embedded font encoding in pdf. See PdfFontEncoding |
+| [getGridlineColor](../../asposecells.api/paginatedsaveoptions/#getgridlinecolor)() | Gets gridline color. |
+| [getGridlineType](../../asposecells.api/paginatedsaveoptions/#getgridlinetype)() | Gets gridline type. See GridlineType |
+| [getIgnoreError](../../asposecells.api/paginatedsaveoptions/#getignoreerror)() | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [getImageType](#getimagetype)() | :deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#getonepagepersheet)() | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [getOptimizationType](#getoptimizationtype)() | Gets pdf optimization type. See PdfOptimizationType |
+| [getOutputBlankPageWhenNothingToPrint](../../asposecells.api/paginatedsaveoptions/#getoutputblankpagewhennothingtoprint)() | Indicates whether to output a blank page when there is nothing to print. |
+| [getPageCount](../../asposecells.api/paginatedsaveoptions/#getpagecount)() | Gets the number of pages to save. |
+| [getPageIndex](../../asposecells.api/paginatedsaveoptions/#getpageindex)() | Gets the 0-based index of the first page to save. |
+| [getPageSavingCallback](../../asposecells.api/paginatedsaveoptions/#getpagesavingcallback)() | Control/Indicate progress of page saving process. |
+| [getPdfCompression](#getpdfcompression)() | Indicate the compression algorithm See PdfCompressionCore |
+| [getPrintingPageType](../../asposecells.api/paginatedsaveoptions/#getprintingpagetype)() | Indicates which pages will not be printed. See PrintingPageType |
+| [getProducer](#getproducer)() | Gets producer of generated pdf document. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getRenderingBehavior](../../asposecells.api/paginatedsaveoptions/#getrenderingbehavior)() | Gets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSecurityOptions](#getsecurityoptions)() | Set these options, when security is needed in xls2pdf result. The following code sets height resolution print permisson for the output pdf. |
+| [getSheetSet](../../asposecells.api/paginatedsaveoptions/#getsheetset)() | Gets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). The following code only renders active sheet to pdf. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getTextCrossType](../../asposecells.api/paginatedsaveoptions/#gettextcrosstype)() | Gets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [getWatermark](#getwatermark)() | Gets watermark to output. The following code sets watermark in the output pdf. |
+| [getZoomBehavior](#getzoombehavior)() | Gets the initial view mode when the generated PDF document is opened. The default value is PdfZoomBehavior.NONE. See PdfZoomBehavior |
+| [getZoomFactor](#getzoomfactor)() | Gets the zoom percentage used when PdfSaveOptions.getZoomBehavior() is PdfZoomBehavior.ZOOM_FACTOR. |
+| [isFontSubstitutionCharGranularity](../../asposecells.api/paginatedsaveoptions/#isfontsubstitutionchargranularity)() | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setAllColumnsInOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#setallcolumnsinonepagepersheet)(bool) | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [setBookmark](#setbookmark)(PdfBookmarkEntry) | Sets the PdfBookmarkEntry object. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCalculateFormula](#setcalculateformula)(bool) | Indicates whether to calculate formulas before saving pdf file. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setCheckFontCompatibility](../../asposecells.api/paginatedsaveoptions/#setcheckfontcompatibility)(bool) | Indicates whether to check font compatibility for every character in text. |
+| [setCheckWorkbookDefaultFont](../../asposecells.api/paginatedsaveoptions/#setcheckworkbookdefaultfont)(bool) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCompliance](#setcompliance)(int) | Sets the PDF standards compliance level for output documents. See PdfCompliance |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setCreatedTime](#setcreatedtime)(DateTime) | Sets the time of generating the pdf document. |
+| [setCustomPropertiesExport](#setcustompropertiesexport)(int) | Sets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is None. See PdfCustomPropertiesExport |
+| [setCustomRenderSettings](../../asposecells.api/paginatedsaveoptions/#setcustomrendersettings)(CustomRenderSettings) | Sets custom settings during rendering. |
+| [setDefaultEditLanguage](../../asposecells.api/paginatedsaveoptions/#setdefaulteditlanguage)(int) | Sets default edit language. See DefaultEditLanguage |
+| [setDefaultFont](../../asposecells.api/paginatedsaveoptions/#setdefaultfont)(str) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [setDisplayDocTitle](#setdisplaydoctitle)(bool) | Indicates whether the window's title bar should display the document title. |
+| [setDrawObjectEventHandler](../../asposecells.api/paginatedsaveoptions/#setdrawobjecteventhandler)(DrawObjectEventHandler) | Implements this interface to get DrawObject and Bound when rendering. |
+| [setEmbedAttachments](#setembedattachments)(bool) | Indicates whether to embed attachment for Ole objects in Excel. |
+| [setEmbedStandardWindowsFonts](#setembedstandardwindowsfonts)(bool) | True to embed true type fonts. Affects only ASCII characters 32-127. Fonts for character codes greater than 127 are always embedded. Fonts are always embedded for PDF/A-1a, PDF/A-1b standard. Default is true. |
+| [setEmfRenderSetting](../../asposecells.api/paginatedsaveoptions/#setemfrendersetting)(int) | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setExportDocumentStructure](#setexportdocumentstructure)(bool) | Indicates whether to export document structure. |
+| [setFontEncoding](#setfontencoding)(int) | Sets embedded font encoding in pdf. See PdfFontEncoding |
+| [setFontSubstitutionCharGranularity](../../asposecells.api/paginatedsaveoptions/#setfontsubstitutionchargranularity)(bool) | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setGridlineColor](../../asposecells.api/paginatedsaveoptions/#setgridlinecolor)(Color) | Sets gridline color. |
+| [setGridlineType](../../asposecells.api/paginatedsaveoptions/#setgridlinetype)(int) | Sets gridline type. See GridlineType |
+| [setIgnoreError](../../asposecells.api/paginatedsaveoptions/#setignoreerror)(bool) | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [setImageResample](#setimageresample)(int, int) | Sets desired PPI(pixels per inch) of resample images and jpeg quality. All images will be converted to JPEG with the specified quality setting, and images that are greater than the specified PPI (pixels per inch) will be resampled. The following code sets desired PPI as 96 and jpeg quality as 80 for images in the output pdf. |
+| [setImageType](#setimagetype)(ImageFormat) | :deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#setonepagepersheet)(bool) | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [setOptimizationType](#setoptimizationtype)(int) | Sets pdf optimization type. See PdfOptimizationType |
+| [setOutputBlankPageWhenNothingToPrint](../../asposecells.api/paginatedsaveoptions/#setoutputblankpagewhennothingtoprint)(bool) | Indicates whether to output a blank page when there is nothing to print. |
+| [setPageCount](../../asposecells.api/paginatedsaveoptions/#setpagecount)(int) | Sets the number of pages to save. |
+| [setPageIndex](../../asposecells.api/paginatedsaveoptions/#setpageindex)(int) | Sets the 0-based index of the first page to save. |
+| [setPageSavingCallback](../../asposecells.api/paginatedsaveoptions/#setpagesavingcallback)(IPageSavingCallback) | Control/Indicate progress of page saving process. |
+| [setPdfCompression](#setpdfcompression)(int) | Indicate the compression algorithm See PdfCompressionCore |
+| [setPrintingPageType](../../asposecells.api/paginatedsaveoptions/#setprintingpagetype)(int) | Indicates which pages will not be printed. See PrintingPageType |
+| [setProducer](#setproducer)(str) | Sets producer of generated pdf document. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setRenderingBehavior](../../asposecells.api/paginatedsaveoptions/#setrenderingbehavior)(int) | Sets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [setSecurityOptions](#setsecurityoptions)(PdfSecurityOptions) | Set these options, when security is needed in xls2pdf result. |
+| [setSheetSet](../../asposecells.api/paginatedsaveoptions/#setsheetset)(SheetSet) | Sets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setTextCrossType](../../asposecells.api/paginatedsaveoptions/#settextcrosstype)(int) | Sets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
+| [setWatermark](#setwatermark)(RenderingWatermark) | Sets watermark to output. |
+| [setZoomBehavior](#setzoombehavior)(int) | Sets the initial view mode when the generated PDF document is opened. The default value is PdfZoomBehavior.NONE. See PdfZoomBehavior |
+| [setZoomFactor](#setzoomfactor)(int) | Sets the zoom percentage used when PdfSaveOptions.getZoomBehavior() is PdfZoomBehavior.ZOOM_FACTOR. |
 
 ### PdfSaveOptions() {#constructor}
 
-Creates the options for saving pdf file.
+Initializes a new instance of the PdfSaveOptions class.
 
-### PdfSaveOptions.EmbedStandardWindowsFonts property {#embedstandardwindowsfonts}
+### getBookmark() {#getbookmark}
+
+Gets the PdfBookmarkEntry object.
+
+```python
+def getBookmark(self) -> PdfBookmarkEntry
+```
+
+**Returns:** [PdfBookmarkEntry](../../../asposecells.api/pdfbookmarkentry/)
+
+### getCalculateFormula() {#getcalculateformula}
+
+Indicates whether to calculate formulas before saving pdf file.
+
+```python
+def getCalculateFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### getCompliance() {#getcompliance}
+
+Gets the PDF standards compliance level for output documents. See PdfCompliance
+
+```python
+def getCompliance(self) -> int
+```
+
+**Returns:** int
+
+### getCreatedTime() {#getcreatedtime}
+
+Gets the time of generating the pdf document.
+
+```python
+def getCreatedTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getCustomPropertiesExport() {#getcustompropertiesexport}
+
+Gets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is None. See PdfCustomPropertiesExport
+
+```python
+def getCustomPropertiesExport(self) -> int
+```
+
+**Returns:** int
+
+### getDisplayDocTitle() {#getdisplaydoctitle}
+
+Indicates whether the window's title bar should display the document title.
+
+```python
+def getDisplayDocTitle(self) -> bool
+```
+
+**Returns:** bool
+
+### getEmbedAttachments() {#getembedattachments}
+
+Indicates whether to embed attachment for Ole objects in Excel.
+
+```python
+def getEmbedAttachments(self) -> bool
+```
+
+**Returns:** bool
+
+### getEmbedStandardWindowsFonts() {#getembedstandardwindowsfonts}
 
 True to embed true type fonts. Affects only ASCII characters 32-127. Fonts for character codes greater than 127 are always embedded. Fonts are always embedded for PDF/A-1a, PDF/A-1b standard. Default is true.
 
-**Type:** boolean
+```python
+def getEmbedStandardWindowsFonts(self) -> bool
+```
 
-### PdfSaveOptions.Bookmark property {#bookmark}
+**Returns:** bool
 
-Gets and sets the PdfBookmarkEntry object.
-
-**Type:** PdfBookmarkEntry
-
-### PdfSaveOptions.Compliance property {#compliance}
-
-Gets or sets the PDF standards compliance level for output documents. The value of the property is PdfCompliance integer constant. Default is Pdf17.
-
-**Type:** int
-
-### PdfSaveOptions.SecurityOptions property {#securityoptions}
-
-Set this options, when security is need in xls2pdf result.
-
-**Type:** PdfSecurityOptions
-
-### PdfSaveOptions.ImageType property {#imagetype}
-
-Represents the image type when converting the chart and shape . NOTE: This member is now obsolete. Instead, Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. This property will be removed 12 months later since June 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** ImageFormat
-
-### PdfSaveOptions.CalculateFormula property {#calculateformula}
-
-Indicates whether to calculate formulas before saving pdf file. The default value is false.
-
-**Type:** boolean
-
-### PdfSaveOptions.PdfCompression property {#pdfcompression}
-
-Indicate the compression algorithm The value of the property is PdfCompressionCore integer constant.
-
-**Type:** int
-
-### PdfSaveOptions.CreatedTime property {#createdtime}
-
-Gets and sets the time of generating the pdf document. if it is not be set, it will be the time of generating the pdf.
-
-**Type:** DateTime
-
-### PdfSaveOptions.Producer property {#producer}
-
-Gets and sets producer of generated pdf document. If the value is null, or a valid LICENSE is not set, string Aspose.Cells vVERSION will be used.
-
-**Type:** String
-
-### PdfSaveOptions.OptimizationType property {#optimizationtype}
-
-Gets and sets pdf optimization type. The value of the property is PdfOptimizationType integer constant. Default value is PdfOptimizationType.STANDARD
-
-**Type:** int
-
-### PdfSaveOptions.CustomPropertiesExport property {#custompropertiesexport}
-
-Gets or sets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is None. The value of the property is PdfCustomPropertiesExport integer constant.
-
-**Type:** int
-
-### PdfSaveOptions.ExportDocumentStructure property {#exportdocumentstructure}
+### getExportDocumentStructure() {#getexportdocumentstructure}
 
 Indicates whether to export document structure.
 
-**Type:** boolean
+```python
+def getExportDocumentStructure(self) -> bool
+```
 
-### PdfSaveOptions.DisplayDocTitle property {#displaydoctitle}
+**Returns:** bool
 
-Indicates whether the window's title bar should display the document title. If false, the title bar should instead display the name of the PDF file. Default value is false.
+### getFontEncoding() {#getfontencoding}
 
-**Type:** boolean
+Gets embedded font encoding in pdf. See PdfFontEncoding
 
-### PdfSaveOptions.FontEncoding property {#fontencoding}
+```python
+def getFontEncoding(self) -> int
+```
 
-Gets or sets embedded font encoding in pdf. The value of the property is PdfFontEncoding integer constant. Default value is PdfFontEncoding.IDENTITY
+**Returns:** int
 
-**Type:** int
+### getImageType() {#getimagetype}
 
-### PdfSaveOptions.Watermark property {#watermark}
+:deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality.
 
-Gets or sets watermark to output.
+```python
+def getImageType(self) -> ImageFormat
+```
 
-**Type:** RenderingWatermark
+**Returns:** [ImageFormat](../../../asposecells.api/imageformat/)
 
-### PdfSaveOptions.EmbedAttachments property {#embedattachments}
+### getOptimizationType() {#getoptimizationtype}
 
-Indicates whether to embed attachment for Ole objects in Excel. Default value is false. The value must be false when PDF/A compliance is set or pdf encryption is enabled.
+Gets pdf optimization type. See PdfOptimizationType
 
-**Type:** boolean
+```python
+def getOptimizationType(self) -> int
+```
 
-### PdfSaveOptions.ZoomBehavior property {#zoombehavior}
+**Returns:** int
 
-The value of the property is PdfZoomBehavior integer constant.
+### getPdfCompression() {#getpdfcompression}
 
-**Type:** int
+Indicate the compression algorithm See PdfCompressionCore
 
-### PdfSaveOptions.ZoomFactor property {#zoomfactor}
+```python
+def getPdfCompression(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### PdfSaveOptions.DefaultFont property {#defaultfont}
+### getProducer() {#getproducer}
 
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
+Gets producer of generated pdf document.
 
-**Type:** String
+```python
+def getProducer(self) -> str
+```
 
-### PdfSaveOptions.CheckWorkbookDefaultFont property {#checkworkbookdefaultfont}
+**Returns:** str
 
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. Default is true.
+### getSecurityOptions() {#getsecurityoptions}
 
-**Type:** boolean
+Set these options, when security is needed in xls2pdf result. The following code sets height resolution print permisson for the output pdf.
 
-### PdfSaveOptions.CheckFontCompatibility property {#checkfontcompatibility}
+```python
+def getSecurityOptions(self) -> PdfSecurityOptions
+```
 
-Indicates whether to check font compatibility for every character in text. The default value is true. Disable this property may give better performance. But when the default or specified font of text/character cannot be used to render it, unreadable characters(such as block) maybe occur in the generated pdf. For such situation user should keep this property as true so that alternative font can be searched and used to render the text instead;
+**Returns:** [PdfSecurityOptions](../../../asposecells.api/pdfsecurityoptions/)
 
-**Type:** boolean
+### getWatermark() {#getwatermark}
 
-### PdfSaveOptions.IsFontSubstitutionCharGranularity property {#isfontsubstitutionchargranularity}
+Gets watermark to output. The following code sets watermark in the output pdf.
 
-Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is false. We will try default font of Workbook and PdfSaveOption/system for cell font first.
+```python
+def getWatermark(self) -> RenderingWatermark
+```
 
-**Type:** boolean
+**Returns:** [RenderingWatermark](../../../asposecells.api/renderingwatermark/)
 
-### PdfSaveOptions.OnePagePerSheet property {#onepagepersheet}
+### getZoomBehavior() {#getzoombehavior}
 
-If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
+Gets the initial view mode when the generated PDF document is opened. The default value is PdfZoomBehavior.NONE. See PdfZoomBehavior
 
-**Type:** boolean
+```python
+def getZoomBehavior(self) -> int
+```
 
-### PdfSaveOptions.AllColumnsInOnePagePerSheet property {#allcolumnsinonepagepersheet}
+**Returns:** int
 
-If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect.
+### getZoomFactor() {#getzoomfactor}
 
-**Type:** boolean
+Gets the zoom percentage used when PdfSaveOptions.getZoomBehavior() is PdfZoomBehavior.ZOOM_FACTOR.
 
-### PdfSaveOptions.IgnoreError property {#ignoreerror}
+```python
+def getZoomFactor(self) -> int
+```
 
-Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc.
+**Returns:** int
 
-**Type:** boolean
+### setBookmark(PdfBookmarkEntry) {#setbookmark}
 
-### PdfSaveOptions.OutputBlankPageWhenNothingToPrint property {#outputblankpagewhennothingtoprint}
+Sets the PdfBookmarkEntry object.
 
-Indicates whether to output a blank page when there is nothing to print. Default is true.
+```python
+def setBookmark(self, value : PdfBookmarkEntry) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PdfBookmarkEntry |  |
 
-### PdfSaveOptions.PageIndex property {#pageindex}
+**Returns:** None
 
-Gets or sets the 0-based index of the first page to save. Default is 0.
+### setCalculateFormula(bool) {#setcalculateformula}
 
-**Type:** int
+Indicates whether to calculate formulas before saving pdf file.
 
-### PdfSaveOptions.PageCount property {#pagecount}
+```python
+def setCalculateFormula(self, value : bool) -> None
+```
 
-Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered..
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** int
+**Returns:** None
 
-### PdfSaveOptions.PrintingPageType property {#printingpagetype}
+### setCompliance(int) {#setcompliance}
 
-Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in the sheet is sparse, there will be some pages are totally blank in the output pdf file. If you don't want these blank pages, you can use this option to omit them.
+Sets the PDF standards compliance level for output documents. See PdfCompliance
 
-**Type:** int
+```python
+def setCompliance(self, value : int) -> None
+```
 
-### PdfSaveOptions.GridlineType property {#gridlinetype}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type.
+**Returns:** None
 
-**Type:** int
+### setCreatedTime(DateTime) {#setcreatedtime}
 
-### PdfSaveOptions.GridlineColor property {#gridlinecolor}
+Sets the time of generating the pdf document.
 
-**Type:** Color
+```python
+def setCreatedTime(self, value : DateTime) -> None
+```
 
-### PdfSaveOptions.TextCrossType property {#textcrosstype}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
 
-Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossType integer constant.
+**Returns:** None
 
-**Type:** int
+### setCustomPropertiesExport(int) {#setcustompropertiesexport}
 
-### PdfSaveOptions.DefaultEditLanguage property {#defaulteditlanguage}
+Sets a value determining the way CustomDocumentPropertyCollection are exported to PDF file. Default value is None. See PdfCustomPropertiesExport
 
-Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/render different layouts for text paragraph when different edit languages is set. Default is DefaultEditLanguage.AUTO .
+```python
+def setCustomPropertiesExport(self, value : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### PdfSaveOptions.SheetSet property {#sheetset}
+**Returns:** None
 
-Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible .
+### setDisplayDocTitle(bool) {#setdisplaydoctitle}
 
-**Type:** SheetSet
+Indicates whether the window's title bar should display the document title.
 
-### PdfSaveOptions.DrawObjectEventHandler property {#drawobjecteventhandler}
+```python
+def setDisplayDocTitle(self, value : bool) -> None
+```
 
-Implements this interface to get DrawObject and Bound when rendering.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** DrawObjectEventHandler
+**Returns:** None
 
-### PdfSaveOptions.PageSavingCallback property {#pagesavingcallback}
+### setEmbedAttachments(bool) {#setembedattachments}
 
-Control/Indicate progress of page saving process.
+Indicates whether to embed attachment for Ole objects in Excel.
 
-**Type:** IPageSavingCallback
+```python
+def setEmbedAttachments(self, value : bool) -> None
+```
 
-### PdfSaveOptions.EmfRenderSetting property {#emfrendersetting}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identified as "EMF+ Dual" can contain both EMF+ records and EMF records. Either type of record can be used to render the image, only EMF+ records, or only EMF records. When EmfRenderSetting.EMF_PLUS_PREFER is set, then EMF+ records will be parsed while rendering to page, otherwise only EMF records will be parsed. Default value is EmfRenderSetting.EMF_ONLY .
+**Returns:** None
 
-**Type:** int
+### setEmbedStandardWindowsFonts(bool) {#setembedstandardwindowsfonts}
 
-### PdfSaveOptions.CustomRenderSettings property {#customrendersettings}
+True to embed true type fonts. Affects only ASCII characters 32-127. Fonts for character codes greater than 127 are always embedded. Fonts are always embedded for PDF/A-1a, PDF/A-1b standard. Default is true.
 
-**Type:** CustomRenderSettings
+```python
+def setEmbedStandardWindowsFonts(self, value : bool) -> None
+```
 
-### PdfSaveOptions.SaveFormat property {#saveformat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+**Returns:** None
 
-**Type:** int
+### setExportDocumentStructure(bool) {#setexportdocumentstructure}
 
-### PdfSaveOptions.ClearData property {#cleardata}
+Indicates whether to export document structure.
 
-Make the workbook empty after saving the file.
+```python
+def setExportDocumentStructure(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### PdfSaveOptions.CachedFileFolder property {#cachedfilefolder}
+**Returns:** None
 
-The cached file folder is used to store some large data.
+### setFontEncoding(int) {#setfontencoding}
 
-**Type:** String
+Sets embedded font encoding in pdf. See PdfFontEncoding
 
-### PdfSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+```python
+def setFontEncoding(self, value : int) -> None
+```
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** boolean
+**Returns:** None
 
-### PdfSaveOptions.MergeAreas property {#mergeareas}
+### setImageResample(int, int) {#setimageresample}
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+Sets desired PPI(pixels per inch) of resample images and jpeg quality. All images will be converted to JPEG with the specified quality setting, and images that are greater than the specified PPI (pixels per inch) will be resampled. The following code sets desired PPI as 96 and jpeg quality as 80 for images in the output pdf.
 
-**Type:** boolean
-
-### PdfSaveOptions.CreateDirectory property {#createdirectory}
-
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
-
-**Type:** boolean
-
-### PdfSaveOptions.SortNames property {#sortnames}
-
-Indicates whether sorting defined names before saving file.
-
-**Type:** boolean
-
-### PdfSaveOptions.SortExternalNames property {#sortexternalnames}
-
-Indicates whether sorting external defined names before saving file.
-
-**Type:** boolean
-
-### PdfSaveOptions.RefreshChartCache property {#refreshchartcache}
-
-Indicates whether refreshing chart cache data
-
-**Type:** boolean
-
-### PdfSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-**Type:** boolean
-
-### PdfSaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### PdfSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean
-
-### setImageResample(desiredPPI, jpegQuality) {#setimageresample}
-
-Sets desired PPI(pixels per inch) of resample images and jpeg quality. All images will be converted to JPEG with the specified quality setting, and images that are greater than the specified PPI (pixels per inch) will be resampled.
+```python
+def setImageResample(self, desiredPPI : int, jpegQuality : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | desiredPPI | int | Desired pixels per inch. 220 high quality. 150 screen quality. 96 email quality. |
 | jpegQuality | int | 0 - 100% JPEG quality. |
+
+**Returns:** None
+
+### setImageType(ImageFormat) {#setimagetype}
+
+:deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality.
+
+```python
+def setImageType(self, value : ImageFormat) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ImageFormat |  |
+
+**Returns:** None
+
+### setOptimizationType(int) {#setoptimizationtype}
+
+Sets pdf optimization type. See PdfOptimizationType
+
+```python
+def setOptimizationType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPdfCompression(int) {#setpdfcompression}
+
+Indicate the compression algorithm See PdfCompressionCore
+
+```python
+def setPdfCompression(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setProducer(str) {#setproducer}
+
+Sets producer of generated pdf document.
+
+```python
+def setProducer(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSecurityOptions(PdfSecurityOptions) {#setsecurityoptions}
+
+Set these options, when security is needed in xls2pdf result.
+
+```python
+def setSecurityOptions(self, value : PdfSecurityOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PdfSecurityOptions |  |
+
+**Returns:** None
+
+### setWatermark(RenderingWatermark) {#setwatermark}
+
+Sets watermark to output.
+
+```python
+def setWatermark(self, value : RenderingWatermark) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | RenderingWatermark |  |
+
+**Returns:** None
+
+### setZoomBehavior(int) {#setzoombehavior}
+
+Sets the initial view mode when the generated PDF document is opened. The default value is PdfZoomBehavior.NONE. See PdfZoomBehavior
+
+```python
+def setZoomBehavior(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setZoomFactor(int) {#setzoomfactor}
+
+Sets the zoom percentage used when PdfSaveOptions.getZoomBehavior() is PdfZoomBehavior.ZOOM_FACTOR.
+
+```python
+def setZoomFactor(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [PaginatedSaveOptions](../paginatedsaveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

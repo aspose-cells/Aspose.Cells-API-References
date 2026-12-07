@@ -2,22 +2,32 @@
 title: "BulletType Enum"
 linktitle: "BulletType"
 articleTitle: "BulletType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.BulletType enum. Represents the type of the bullet."
 type: docs
-weight: 440
-url: /python-java/asposecells.api/bullettype/
+weight: 500
+url: "/python-java/asposecells.api/bullettype/"
+product_version: "26.11"
 ---
-
 ## BulletType enumeration
 
-Utility class containing constants. Represents the type of the bullet.
+Represents the type of the bullet.
 
-## Values
+```python
+enum BulletType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | No bullet. |
-| CHARACTER | Character bullet. |
-| PICTURE | Image bullet. |
-| AUTO_NUMBERED | Automatic numbered bullet. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | No bullet. |
+| CHARACTER |  | Character bullet. |
+| PICTURE |  | Image bullet. |
+| AUTO_NUMBERED |  | Automatic numbered bullet. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

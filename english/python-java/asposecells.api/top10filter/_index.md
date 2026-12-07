@@ -2,44 +2,133 @@
 title: "Top10Filter Class"
 linktitle: "Top10Filter"
 articleTitle: "Top10Filter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the top 10 filter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Top10Filter class. Represents the top N (percent or number of items) to filter by."
 type: docs
-weight: 7090
-url: /python-java/asposecells.api/top10filter/
+weight: 7740
+url: "/python-java/asposecells.api/top10filter/"
+keywords: "Top10Filter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Top10Filter class
 
-Represents the top 10 filter.
+Represents the top N (percent or number of items) to filter by.
 
-## Properties
+```python
+class Top10Filter
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getCriteria](#getcriteria)() | :deprecated: Ignore this property. |
+| [getItems](#getitems)() | Gets top or bottom value to use as the filter criteria. |
+| [isPercent](#ispercent)() | Indicates whether or not to filter by percent value of the column |
+| [isTop](#istop)() | Indicates whether or not to filter by top order |
+| [setCriteria](#setcriteria)(Any) | :deprecated: Ignore this property. |
+| [setItems](#setitems)(int) | Sets top or bottom value to use as the filter criteria. |
+| [setPercent](#setpercent)(bool) | Indicates whether or not to filter by percent value of the column |
+| [setTop](#settop)(bool) | Indicates whether or not to filter by top order |
+
+### getCriteria() {#getcriteria}
+
+:deprecated: Ignore this property.
+
+```python
+def getCriteria(self) -> Any
+```
+
+**Returns:** Any
+
+### getItems() {#getitems}
+
+Gets top or bottom value to use as the filter criteria.
+
+```python
+def getItems(self) -> int
+```
+
+**Returns:** int
+
+### isPercent() {#ispercent}
+
+Indicates whether or not to filter by percent value of the column
+
+```python
+def isPercent(self) -> bool
+```
+
+**Returns:** bool
+
+### isTop() {#istop}
+
+Indicates whether or not to filter by top order
+
+```python
+def isTop(self) -> bool
+```
+
+**Returns:** bool
+
+### setCriteria(Any) {#setcriteria}
+
+:deprecated: Ignore this property.
+
+```python
+def setCriteria(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [IsTop](#istop) | boolean | Indicates whether it's top filter. |
-| [IsPercent](#ispercent) | boolean | Indicates whether the items is percent. |
-| [Items](#items) | int | Gets and sets the items of the filter. |
-| [Criteria](#criteria) | Object |  |
+| value | Any |  |
 
-### Top10Filter.IsTop property {#istop}
+**Returns:** None
 
-Indicates whether it's top filter.
+### setItems(int) {#setitems}
 
-**Type:** boolean
+Sets top or bottom value to use as the filter criteria.
 
-### Top10Filter.IsPercent property {#ispercent}
+```python
+def setItems(self, value : int) -> None
+```
 
-Indicates whether the items is percent.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** boolean
+**Returns:** None
 
-### Top10Filter.Items property {#items}
+### setPercent(bool) {#setpercent}
 
-Gets and sets the items of the filter.
+Indicates whether or not to filter by percent value of the column
 
-**Type:** int
+```python
+def setPercent(self, value : bool) -> None
+```
 
-### Top10Filter.Criteria property {#criteria}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** Object
+**Returns:** None
+
+### setTop(bool) {#settop}
+
+Indicates whether or not to filter by top order
+
+```python
+def setTop(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

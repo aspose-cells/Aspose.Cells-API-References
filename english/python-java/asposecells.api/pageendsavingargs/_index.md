@@ -2,39 +2,58 @@
 title: "PageEndSavingArgs Class"
 linktitle: "PageEndSavingArgs"
 articleTitle: "PageEndSavingArgs"
-second_title: "Aspose.Cells for Python via Java"
-description: "Info for a page ends saving process."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PageEndSavingArgs class. Info for a page ends saving process."
 type: docs
-weight: 4140
-url: /python-java/asposecells.api/pageendsavingargs/
+weight: 4620
+url: "/python-java/asposecells.api/pageendsavingargs/"
+keywords: "PageEndSavingArgs, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PageEndSavingArgs class
 
 Info for a page ends saving process.
 
-## Properties
+```python
+class PageEndSavingArgs : PageSavingArgs
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getPageCount](../../asposecells.api/pagesavingargs/#getpagecount)() | Total page count. |
+| [getPageIndex](../../asposecells.api/pagesavingargs/#getpageindex)() | Current page index, zero based. |
+| [hasMorePages](#hasmorepages)() | Gets a value indicating whether having more pages to be output. The default value is true. |
+| [setHasMorePages](#sethasmorepages)(bool) | Sets a value indicating whether having more pages to be output. The default value is true. |
+
+### hasMorePages() {#hasmorepages}
+
+Gets a value indicating whether having more pages to be output. The default value is true.
+
+```python
+def hasMorePages(self) -> bool
+```
+
+**Returns:** bool
+
+### setHasMorePages(bool) {#sethasmorepages}
+
+Sets a value indicating whether having more pages to be output. The default value is true.
+
+```python
+def setHasMorePages(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [HasMorePages](#hasmorepages) | boolean | Gets or sets a value indicating whether having more pages to be output. The default value is true. |
-| [PageIndex](#pageindex) | int | Current page index, zero based. |
-| [PageCount](#pagecount) | int | Total page count. |
+| value | bool |  |
 
-### PageEndSavingArgs.HasMorePages property {#hasmorepages}
+**Returns:** None
 
-Gets or sets a value indicating whether having more pages to be output. The default value is true.
+### See Also
 
-**Type:** boolean
+* class [PageSavingArgs](../pagesavingargs/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### PageEndSavingArgs.PageIndex property {#pageindex}
-
-Current page index, zero based.
-
-**Type:** int
-
-### PageEndSavingArgs.PageCount property {#pagecount}
-
-Total page count.
-
-**Type:** int

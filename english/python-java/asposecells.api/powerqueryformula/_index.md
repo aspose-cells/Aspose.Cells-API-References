@@ -2,56 +2,125 @@
 title: "PowerQueryFormula Class"
 linktitle: "PowerQueryFormula"
 articleTitle: "PowerQueryFormula"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the definition of power query formula."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormula class. Represents the definition of power query formula."
 type: docs
-weight: 4960
-url: /python-java/asposecells.api/powerqueryformula/
+weight: 5510
+url: "/python-java/asposecells.api/powerqueryformula/"
+keywords: "PowerQueryFormula, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormula class
 
 Represents the definition of power query formula.
 
-## Properties
+```python
+class PowerQueryFormula
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | The value of the property is PowerQueryFormulaType integer constant. |
-| [GroupName](#groupname) | String |  |
-| [FormulaDefinition](#formuladefinition) | String | Gets the definition of the power query formula. |
-| [Name](#name) | String | Gets and sets the name of the power query formula. |
-| [Description](#description) | String |  |
-| [PowerQueryFormulaItems](#powerqueryformulaitems) | PowerQueryFormulaItemCollection | Gets all items of power query formula. |
+## Methods
 
-### PowerQueryFormula.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getDescription](#getdescription)() | Gets the description of the power query formula. |
+| [getFormulaDefinition](#getformuladefinition)() | Gets the definition of the power query formula. |
+| [getGroupName](#getgroupname)() | Gets the name of group which contains this power query formula. |
+| [getName](#getname)() | Gets the name of the power query formula. |
+| [getPowerQueryFormulaItems](#getpowerqueryformulaitems)() | Gets all items of power query formula. |
+| [getType](#gettype)() | Gets the type of this power query formula. See PowerQueryFormulaType |
+| [setDescription](#setdescription)(str) | Sets the description of the power query formula. |
+| [setName](#setname)(str) | Sets the name of the power query formula. |
 
-The value of the property is PowerQueryFormulaType integer constant.
+### getDescription() {#getdescription}
 
-**Type:** int
+Gets the description of the power query formula.
 
-### PowerQueryFormula.GroupName property {#groupname}
+```python
+def getDescription(self) -> str
+```
 
-**Type:** String
+**Returns:** str
 
-### PowerQueryFormula.FormulaDefinition property {#formuladefinition}
+### getFormulaDefinition() {#getformuladefinition}
 
 Gets the definition of the power query formula.
 
-**Type:** String
+```python
+def getFormulaDefinition(self) -> str
+```
 
-### PowerQueryFormula.Name property {#name}
+**Returns:** str
 
-Gets and sets the name of the power query formula.
+### getGroupName() {#getgroupname}
 
-**Type:** String
+Gets the name of group which contains this power query formula.
 
-### PowerQueryFormula.Description property {#description}
+```python
+def getGroupName(self) -> str
+```
 
-**Type:** String
+**Returns:** str
 
-### PowerQueryFormula.PowerQueryFormulaItems property {#powerqueryformulaitems}
+### getName() {#getname}
+
+Gets the name of the power query formula.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getPowerQueryFormulaItems() {#getpowerqueryformulaitems}
 
 Gets all items of power query formula.
 
-**Type:** PowerQueryFormulaItemCollection
+```python
+def getPowerQueryFormulaItems(self) -> PowerQueryFormulaItemCollection
+```
+
+**Returns:** [PowerQueryFormulaItemCollection](../../../asposecells.api/powerqueryformulaitemcollection/)
+
+### getType() {#gettype}
+
+Gets the type of this power query formula. See PowerQueryFormulaType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setDescription(str) {#setdescription}
+
+Sets the description of the power query formula.
+
+```python
+def setDescription(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the power query formula.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

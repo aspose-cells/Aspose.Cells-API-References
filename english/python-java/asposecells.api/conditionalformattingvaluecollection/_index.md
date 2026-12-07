@@ -2,77 +2,68 @@
 title: "ConditionalFormattingValueCollection Class"
 linktitle: "ConditionalFormattingValueCollection"
 articleTitle: "ConditionalFormattingValueCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Describes a collection of CFValueObject."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ConditionalFormattingValueCollection class. Describes a collection of CFValueObject. Use only for icon sets."
 type: docs
-weight: 1140
-url: /python-java/asposecells.api/conditionalformattingvaluecollection/
+weight: 1200
+url: "/python-java/asposecells.api/conditionalformattingvaluecollection/"
+keywords: "ConditionalFormattingValueCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ConditionalFormattingValueCollection class
 
 Describes a collection of CFValueObject. Use only for icon sets.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ConditionalFormattingValue | Get the CFValueObject element at the specified index. |
+```python
+class ConditionalFormattingValueCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds ConditionalFormattingValue object. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, str) | Adds ConditionalFormattingValue object. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Get the CFValueObject element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ConditionalFormattingValueCollection.Count property {#count}
-
-**Type:** int
-
-### ConditionalFormattingValueCollection.Item (int) property {#itemint}
-
-Get the CFValueObject element at the specified index.
-
-**Type:** ConditionalFormattingValue
-
-### add(type, value) (1 of 2) {#add}
+### add(int, str) {#add}
 
 Adds ConditionalFormattingValue object.
 
+```python
+def add(self, type : int, value : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A FormatConditionValueType value. The value type. |
-| value | String | The value. |
+| type | int | FormatConditionValueType. The value type. |
+| value | str | The value. |
 
 **Returns:** Returns the index of new object in the list.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Get the CFValueObject element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> ConditionalFormattingValue
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
 
-### removeAt(index) {#removeat}
+**Returns:** The element at the specified index.
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

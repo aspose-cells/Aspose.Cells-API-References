@@ -2,68 +2,95 @@
 title: "PowerQueryFormulaParameter Class"
 linktitle: "PowerQueryFormulaParameter"
 articleTitle: "PowerQueryFormulaParameter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the parameter of power query formula."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormulaParameter class. Represents the parameter of power query formula."
 type: docs
-weight: 5020
-url: /python-java/asposecells.api/powerqueryformulaparameter/
+weight: 5570
+url: "/python-java/asposecells.api/powerqueryformulaparameter/"
+keywords: "PowerQueryFormulaParameter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormulaParameter class
 
 Represents the parameter of power query formula.
 
-## Properties
+```python
+class PowerQueryFormulaParameter : PowerQueryFormula
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | The value of the property is PowerQueryFormulaType integer constant. |
-| [Value](#value) | String | Gets the value of parameter. |
-| [ParameterDefinition](#parameterdefinition) | String | Gets the definition of the parameter. |
-| [FormulaDefinition](#formuladefinition) | String |  |
-| [GroupName](#groupname) | String |  |
-| [Name](#name) | String | Gets and sets the name of the power query formula. |
-| [Description](#description) | String |  |
-| [PowerQueryFormulaItems](#powerqueryformulaitems) | PowerQueryFormulaItemCollection | Gets all items of power query formula. |
+## Methods
 
-### PowerQueryFormulaParameter.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getDescription](../../asposecells.api/powerqueryformula/#getdescription)() | Gets the description of the power query formula. |
+| [getFormulaDefinition](#getformuladefinition)() | Gets the definition of the parameter. |
+| [getGroupName](../../asposecells.api/powerqueryformula/#getgroupname)() | Gets the name of group which contains this power query formula. |
+| [getName](../../asposecells.api/powerqueryformula/#getname)() | Gets the name of the power query formula. |
+| [getParameterDefinition](#getparameterdefinition)() | :deprecated: Use PowerQueryFormulaParameter.FormulaDefinition property, instead. |
+| [getPowerQueryFormulaItems](../../asposecells.api/powerqueryformula/#getpowerqueryformulaitems)() | Gets all items of power query formula. |
+| [getType](#gettype)() | Gets the type of power query formula. See PowerQueryFormulaType |
+| [getValue](#getvalue)() | Gets the value of parameter. |
+| [setDescription](../../asposecells.api/powerqueryformula/#setdescription)(str) | Sets the description of the power query formula. |
+| [setName](../../asposecells.api/powerqueryformula/#setname)(str) | Sets the name of the power query formula. |
+| [setValue](#setvalue)(str) | Gets the value of parameter. |
 
-The value of the property is PowerQueryFormulaType integer constant.
-
-**Type:** int
-
-### PowerQueryFormulaParameter.Value property {#value}
-
-Gets the value of parameter.
-
-**Type:** String
-
-### PowerQueryFormulaParameter.ParameterDefinition property {#parameterdefinition}
+### getFormulaDefinition() {#getformuladefinition}
 
 Gets the definition of the parameter.
 
-**Type:** String
+```python
+def getFormulaDefinition(self) -> str
+```
 
-### PowerQueryFormulaParameter.FormulaDefinition property {#formuladefinition}
+**Returns:** str
 
-**Type:** String
+### getParameterDefinition() {#getparameterdefinition}
 
-### PowerQueryFormulaParameter.GroupName property {#groupname}
+:deprecated: Use PowerQueryFormulaParameter.FormulaDefinition property, instead.
 
-**Type:** String
+```python
+def getParameterDefinition(self) -> str
+```
 
-### PowerQueryFormulaParameter.Name property {#name}
+**Returns:** str
 
-Gets and sets the name of the power query formula.
+### getType() {#gettype}
 
-**Type:** String
+Gets the type of power query formula. See PowerQueryFormulaType
 
-### PowerQueryFormulaParameter.Description property {#description}
+```python
+def getType(self) -> int
+```
 
-**Type:** String
+**Returns:** int
 
-### PowerQueryFormulaParameter.PowerQueryFormulaItems property {#powerqueryformulaitems}
+### getValue() {#getvalue}
 
-Gets all items of power query formula.
+Gets the value of parameter.
 
-**Type:** PowerQueryFormulaItemCollection
+```python
+def getValue(self) -> str
+```
+
+**Returns:** str
+
+### setValue(str) {#setvalue}
+
+Gets the value of parameter.
+
+```python
+def setValue(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* class [PowerQueryFormula](../powerqueryformula/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

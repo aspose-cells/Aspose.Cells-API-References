@@ -2,120 +2,202 @@
 title: "FontConfigs Class"
 linktitle: "FontConfigs"
 articleTitle: "FontConfigs"
-second_title: "Aspose.Cells for Python via Java"
-description: "Specifies font settings"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FontConfigs class. Specifies font settings"
 type: docs
-weight: 2440
-url: /python-java/asposecells.api/fontconfigs/
+weight: 2670
+url: "/python-java/asposecells.api/fontconfigs/"
+keywords: "FontConfigs, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FontConfigs class
 
 Specifies font settings
+
+```python
+class FontConfigs
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [FontConfigs](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [DefaultFontName](#defaultfontname) | String | Gets or sets the default font name. |
+| [FontConfigs](#constructor)() | Initializes a new instance of the FontConfigs class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [isFontAvailable](#isfontavailable) | Indicate whether the font is available. |
-| [getFontFileDataInfo](#getfontfiledatainfo) |  |
-| [setFontSubstitutes](#setfontsubstitutes) | Font substitute names for given original font name. |
-| [getFontSubstitutes](#getfontsubstitutes) | Returns array containing font substitute names to be used if original font is not presented. |
-| [setFontFolder](#setfontfolder) | Sets the fonts folder |
-| [setFontFolders](#setfontfolders) | Sets the fonts folders |
-| [setFontSources](#setfontsources) | Sets the fonts sources. |
-| [setFontExclusiveSources](#setfontexclusivesources) | Sets the fonts exclusive sources. Only fonts in the sources will be used.
-
-System.setProperty("Aspose.Cells.FontDirExc", |
-| [getFontSources](#getfontsources) | Gets a copy of the array that contains the list of sources |
+| [getDefaultFontName](#getdefaultfontname)() | Gets the default font name. |
+| [getFontFileDataInfo](#getfontfiledatainfo)(str, bool, bool, bool) | Get data information of font file data. |
+| [getFontSources](#getfontsources)() | Gets a copy of the array that contains the list of sources |
+| [getFontSubstitutes](#getfontsubstitutes)(str) | Returns an array containing font substitute names to be used if original font is not present. |
+| [isFontAvailable](#isfontavailable)(str) | Indicate whether the font is available. |
+| [setDefaultFontName](#setdefaultfontname)(str) | Sets the default font name. |
+| [setFontExclusiveSources](#setfontexclusivesources)(list[FontSourceBase]) | Sets the fonts exclusive sources. Only fonts in the sources will be used. |
+| [setFontFolder](#setfontfolder)(str, bool) | Sets the fonts folder |
+| [setFontFolders](#setfontfolders)(list[str], bool) | Sets the fonts folder |
+| [setFontSources](#setfontsources)(list[FontSourceBase]) | Sets the font sources. |
+| [setFontSubstitutes](#setfontsubstitutes)(str, list[str]) | Font substitute names for given original font name. |
 
 ### FontConfigs() {#constructor}
 
-### FontConfigs.DefaultFontName property {#defaultfontname}
+Initializes a new instance of the FontConfigs class.
 
-Gets or sets the default font name.
+### getDefaultFontName() {#getdefaultfontname}
 
-**Type:** String
+Gets the default font name.
 
-### isFontAvailable(fontName) {#isfontavailable}
+```python
+def getDefaultFontName(self) -> str
+```
 
-Indicate whether the font is available.
+**Returns:** str
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fontName | String | font name |
+### getFontFileDataInfo(str, bool, bool, bool) {#getfontfiledatainfo}
 
-**Returns:** true if font is available, otherwise false.
+Get data information of font file data.
 
-### getFontFileDataInfo(fontName, isBold, isItalic, isExactStyle) {#getfontfiledatainfo}
-
-### setFontSubstitutes(originalFontName, substituteFontNames) {#setfontsubstitutes}
-
-Font substitute names for given original font name.
+```python
+def getFontFileDataInfo(self, fontName : str, isBold : bool, isItalic : bool, isExactStyle : bool) -> FontFileDataInfo
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| originalFontName | String | Original font name. |
-| substituteFontNames | String[] | List of font substitute names to be used if original font is not presented. |
+| fontName | str | font name |
+| isBold | bool | the font style is bold or not |
+| isItalic | bool | the font style is italic or not |
+| isExactStyle | bool | whether to match the given bold/italic style exactly |
 
-### getFontSubstitutes(originalFontName) {#getfontsubstitutes}
-
-Returns array containing font substitute names to be used if original font is not presented.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| originalFontName | String | originalFontName |
-
-**Returns:** An array containing font substitute names to be used if original font is not presented.
-
-### setFontFolder(fontFolder, recursive) {#setfontfolder}
-
-Sets the fonts folder
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fontFolder | String | The folder that contains TrueType fonts. |
-| recursive | boolean | Determines whether or not to scan subfolders. |
-
-### setFontFolders(fontFolders, recursive) {#setfontfolders}
-
-Sets the fonts folders
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fontFolders | String[] | The folders that contains TrueType fonts. |
-| recursive | boolean | Determines whether or not to scan subfolders. |
-
-### setFontSources(sources) {#setfontsources}
-
-Sets the fonts sources.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sources | FontSourceBase[] | An array of sources that contain TrueType fonts. |
-
-### setFontExclusiveSources(exclusiveSources) {#setfontexclusivesources}
-
-Sets the fonts exclusive sources. Only fonts in the sources will be used.
-
-System.setProperty("Aspose.Cells.FontDirExc", "fontExclusiveFolder") will be ignored if this is set.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| exclusiveSources | FontSourceBase[] | An array of sources that contain TrueType fonts. |
+**Returns:** Data infomation of font file data.
 
 ### getFontSources() {#getfontsources}
 
 Gets a copy of the array that contains the list of sources
+
+```python
+def getFontSources(self) -> list[FontSourceBase]
+```
+
+**Returns:** list[FontSourceBase]
+
+### getFontSubstitutes(str) {#getfontsubstitutes}
+
+Returns an array containing font substitute names to be used if original font is not present.
+
+```python
+def getFontSubstitutes(self, originalFontName : str) -> list[str]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| originalFontName | str | originalFontName |
+
+**Returns:** An array containing font substitute names to be used if original font is not presented.
+
+### isFontAvailable(str) {#isfontavailable}
+
+Indicate whether the font is available.
+
+```python
+def isFontAvailable(self, fontName : str) -> bool
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontName | str | font name |
+
+**Returns:** true if font is available, otherwise false.
+
+### setDefaultFontName(str) {#setdefaultfontname}
+
+Sets the default font name.
+
+```python
+def setDefaultFontName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setFontExclusiveSources(list[FontSourceBase]) {#setfontexclusivesources}
+
+Sets the fonts exclusive sources. Only fonts in the sources will be used.
+
+```python
+def setFontExclusiveSources(self, exclusiveSources : list[FontSourceBase]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| exclusiveSources | list[FontSourceBase] | An array of sources that contain TrueType fonts. |
+
+**Returns:** None
+
+### setFontFolder(str, bool) {#setfontfolder}
+
+Sets the fonts folder
+
+```python
+def setFontFolder(self, fontFolder : str, recursive : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontFolder | str | The folder that contains TrueType fonts. |
+| recursive | bool | Determines whether or not to scan subfolders. |
+
+**Returns:** None
+
+### setFontFolders(list[str], bool) {#setfontfolders}
+
+Sets the fonts folder
+
+```python
+def setFontFolders(self, fontFolders : list[str], recursive : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fontFolders | list[str] | The folders that contains TrueType fonts. |
+| recursive | bool | Determines whether or not to scan subfolders. |
+
+**Returns:** None
+
+### setFontSources(list[FontSourceBase]) {#setfontsources}
+
+Sets the font sources.
+
+```python
+def setFontSources(self, sources : list[FontSourceBase]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sources | list[FontSourceBase] | An array of sources that contain TrueType fonts. |
+
+**Returns:** None
+
+### setFontSubstitutes(str, list[str]) {#setfontsubstitutes}
+
+Font substitute names for given original font name.
+
+```python
+def setFontSubstitutes(self, originalFontName : str, substituteFontNames : list[str]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| originalFontName | str | Original font name. |
+| substituteFontNames | list[str] | List of font substitute names to be used if original font is not presented. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

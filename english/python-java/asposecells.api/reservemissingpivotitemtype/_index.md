@@ -2,21 +2,31 @@
 title: "ReserveMissingPivotItemType Enum"
 linktitle: "ReserveMissingPivotItemType"
 articleTitle: "ReserveMissingPivotItemType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ReserveMissingPivotItemType enum. Represents how to keep the missing pivot items."
 type: docs
-weight: 5400
-url: /python-java/asposecells.api/reservemissingpivotitemtype/
+weight: 5950
+url: "/python-java/asposecells.api/reservemissingpivotitemtype/"
+product_version: "26.11"
 ---
-
 ## ReserveMissingPivotItemType enumeration
 
-Utility class containing constants. Represents how to keep the missing pivot items.
+Represents how to keep the missing pivot items.
 
-## Values
+```python
+enum ReserveMissingPivotItemType
+```
 
-| Name | Description |
-| --- | --- |
-| DEFAULT | Removes old missint pivot items and reserves visible items which the current data source does not contain as missing items. |
-| ALL | Reserves all missing items. |
-| NONE | Removes all missing pivot items. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DEFAULT |  | Removes old missing pivot items and reserves deleted items of new data source as missing items. |
+| ALL |  | Reserves all missing items. |
+| NONE |  | Removes all missing pivot items. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

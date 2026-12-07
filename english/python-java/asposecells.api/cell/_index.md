@@ -2,445 +2,1523 @@
 title: "Cell Class"
 linktitle: "Cell"
 articleTitle: "Cell"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents a single Workbook cell."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Cell class. Encapsulates the object that represents a single Workbook cell."
 type: docs
-weight: 530
-url: /python-java/asposecells.api/cell/
+weight: 590
+url: "/python-java/asposecells.api/cell/"
+keywords: "Cell, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Cell class
 
-Encapsulates the object that represents a single Workbook cell.
+Encapsulates the object that represents a single [Workbook](../workbook/) cell.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Worksheet](#worksheet) | Worksheet | Gets the parent worksheet. |
-| [DateTimeValue](#datetimevalue) | DateTime | Gets the DateTime value contained in the cell. |
-| [Row](#row) | int | Gets row number (zero based) of the cell. |
-| [Column](#column) | int | Gets column number (zero based) of the cell. |
-| [IsFormula](#isformula) | boolean | Represents if the specified cell contains formula. |
-| [HasCustomFunction](#hascustomfunction) | boolean |  |
-| [Type](#type) | int | Represents cell value type. The value of the property is CellValueType integer constant. |
-| [Name](#name) | String | Gets the name of the cell. A cell name includes its column letter and row number. For example, the name of a cell in row |
-| [IsErrorValue](#iserrorvalue) | boolean | Checks if the value of this cell is an error. Also applies to formula cell to check whether the calculated result is an  |
-| [IsNumericValue](#isnumericvalue) | boolean | Indicates whether the value of this cell is numeric(int, double and datetime) Also applies to formula cell to check the  |
-| [StringValue](#stringvalue) | String | Gets the string value contained in the cell. If the type of this cell is string, then return the string value itself. Fo |
-| [StringValueWithoutFormat](#stringvaluewithoutformat) | String | Gets cell's value as string without any format. NOTE: This method is now obsolete. Instead, User should get the value ob |
-| [NumberCategoryType](#numbercategorytype) | int | Represents the category type of this cell's number formatting. The value of the property is NumberCategoryType integer c |
-| [DisplayStringValue](#displaystringvalue) | String | Gets the formatted string value of this cell by cell's display style. |
-| [IntValue](#intvalue) | int | Gets the integer value contained in the cell. |
-| [DoubleValue](#doublevalue) | float | Gets the double value contained in the cell. |
-| [FloatValue](#floatvalue) | float | Gets the float value contained in the cell. |
-| [BoolValue](#boolvalue) | boolean | Gets the boolean value contained in the cell. |
-| [HasCustomStyle](#hascustomstyle) | boolean | Indicates whether this cell has custom style settings(different from the default one inherited from corresponding row, c |
-| [SharedStyleIndex](#sharedstyleindex) | int | Gets cell's shared style index in the style pool. |
-| [Formula](#formula) | String | Gets or sets a formula of the Cell . A formula string always begins with an equal sign (=). And please always use comma( |
-| [FormulaLocal](#formulalocal) | String | Get the locale formatted formula of the cell. |
-| [R1C1Formula](#r1c1formula) | String | Gets or sets a R1C1 formula of the Cell . |
-| [ContainsExternalLink](#containsexternallink) | boolean | Indicates whether this cell contains an external link. Only applies when the cell is a formula cell. |
-| [IsArrayHeader](#isarrayheader) | boolean | Indicates the cell's formula is an array formula and it is the first cell of the array. |
-| [IsDynamicArrayFormula](#isdynamicarrayformula) | boolean | Indicates whether the cell's formula is dynamic array formula(true) or legacy array formula(false). |
-| [IsArrayFormula](#isarrayformula) | boolean | Indicates whether the cell formula is an array formula. |
-| [IsInArray](#isinarray) | boolean | Indicates whether the cell formula is an array formula. NOTE: This class is now obsolete. Instead, please use Cell.IsArr |
-| [IsSharedFormula](#issharedformula) | boolean | Indicates whether the cell formula is part of shared formula. |
-| [IsTableFormula](#istableformula) | boolean | Indicates whether this cell is part of table formula. |
-| [IsInTable](#isintable) | boolean | Indicates whether this cell is part of table formula. NOTE: This class is now obsolete. Instead, please use Cell.IsTable |
-| [Value](#value) | Object | Gets/sets the value contained in this cell. Possible type: null, Boolean, DateTime, Double, Integer String. For int valu |
-| [IsStyleSet](#isstyleset) | boolean | Indicates if the cell's style is set. If return false, it means this cell has a default cell format. |
-| [IsMerged](#ismerged) | boolean | Checks if a cell is part of a merged range or not. |
-| [Comment](#comment) | Comment | Gets the comment of this cell. If there is no comment applies to the cell, returns null. |
-| [HtmlString](#htmlstring) | String | Gets and sets the html string which contains data and some formats in this cell. |
-| [IsCheckBoxStyle](#ischeckboxstyle) | boolean |  |
-| [EmbeddedImage](#embeddedimage) | byte[] | Gets and sets the embeddedn image in the cell. |
+```python
+class Cell
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getArrayRange](#getarrayrange) | Gets the array range if the cell's formula is an array formula.
-
-Only applies when the cell's formula is an array formul |
-| [setDynamicArrayFormula](#setdynamicarrayformula) | Sets dynamic array formula and make the formula spill into neighboring cells if possible.
-
-the returned range may be not |
-| [setTableFormula](#settableformula) | Create two-variable data table for given range starting from this cell. |
-| [removeArrayFormula](#removearrayformula) | Remove array formula. |
-| [copy](#copy) | Copies data from a source cell. |
-| [characters](#characters) | Returns a Characters object that represents a range of characters within the cell text.
-
-This method only works on cell  |
-| [replace](#replace) | Replace text of the cell with options. |
-| [insertText](#inserttext) | Insert some characters to the cell. If the cell is rich formatted, this method could keep the original formatting. |
-| [isRichText](#isrichtext) | Indicates whether the string value of this cell is a rich formatted text. |
-| [getCharacters](#getcharacters) | Returns all Characters objects that represents a range of characters within the cell text. |
-| [setCharacters](#setcharacters) | Sets rich text format of the cell. |
-| [getMergedRange](#getmergedrange) | Returns a Range object which represents a merged range. |
-| [getHtmlString](#gethtmlstring) | Gets the html string which contains data and some formats in this cell. |
-| [toString](#tostring) | Returns a string represents the current Cell object. |
-| [toJson](#tojson) | Convert Cell to JSON struct data. |
-| [equals](#equals) | Checks whether this object refers to the same cell with another. |
-| [hashCode](#hashcode) | Serves as a hash function for a particular type. |
-| [getConditionalFormattingResult](#getconditionalformattingresult) | Get the result of the conditional formatting.
-
-Returns null if no conditional formatting is applied to this cell, |
-| [getValidation](#getvalidation) | Gets the validation applied to this cell. |
-| [getValidationValue](#getvalidationvalue) | Gets the value of validation which applied to this cell. |
-| [getTable](#gettable) | Gets the table which contains this cell. |
-| [getRichValue](#getrichvalue) |  |
-| [calculate](#calculate) | Calculates the formula of the cell. |
-| [putValue](#putvalue) | Puts a boolean value into the cell. |
-| [getStringValue](#getstringvalue) | Gets the string value by specific formatted strategy. |
-| [getWidthOfValue](#getwidthofvalue) | Gets the width of the value in unit of pixels. |
-| [getHeightOfValue](#getheightofvalue) | Gets the height of the value in unit of pixels. |
-| [getDisplayStyle](#getdisplaystyle) | Gets the display style of the cell. If this cell is also affected by other settings such as conditional formatting, list |
-| [getFormatConditions](#getformatconditions) | Gets format conditions which applies to this cell. |
-| [getStyle](#getstyle) | Gets the cell style.
-
-To change the style of the cell, please call Cell.SetStyle() method after modifying the returned s |
-| [setStyle](#setstyle) | Sets the cell style.
-
-If the border settings are changed, the border of adjust cells will be updated too. |
-| [setFormula](#setformula) | Set the formula and the value(calculated result) of the formula. |
-| [getFormula](#getformula) | Get the formula of this cell. |
-| [setArrayFormula](#setarrayformula) | Sets an array formula to a range of cells.
-
-NOTE: This class is now obsolete. Instead, please use Cell.SetArrayFormula(s |
-| [setSharedFormula](#setsharedformula) | Sets a formula to a range of cells.
-
-NOTE: This class is now obsolete. Instead, please use Cell.SetSharedFormula(string, |
-| [getPrecedents](#getprecedents) | Gets all references appearing in this cell's formula.
-
-Returns null if this is not a formula cell. All references appear |
-| [getDependents](#getdependents) | Get all cells whose formula references to this cell directly.
-
-If one reference containing this cell appears in one cell |
-| [getPrecedentsInCalculation](#getprecedentsincalculation) | Gets all precedents(reference to cells in current workbook) used by this cell's formula while calculating it.
-
-This meth |
-| [getDependentsInCalculation](#getdependentsincalculation) | Gets all cells whose calculated result depends on this cell.
-
-To use this method, please make sure the workbook has been |
-| [getLeafs](#getleafs) | Get all cells which reference to this cell directly and need to be updated when this cell is modified.
-
-NOTE: This class |
-
-### Cell.Worksheet property {#worksheet}
-
-Gets the parent worksheet.
-
-**Type:** Worksheet
-
-### Cell.DateTimeValue property {#datetimevalue}
-
-Gets the DateTime value contained in the cell.
-
-**Type:** DateTime
-
-### Cell.Row property {#row}
-
-Gets row number (zero based) of the cell.
-
-**Type:** int
-
-### Cell.Column property {#column}
-
-Gets column number (zero based) of the cell.
-
-**Type:** int
-
-### Cell.IsFormula property {#isformula}
-
-Represents if the specified cell contains formula.
-
-**Type:** boolean
-
-### Cell.HasCustomFunction property {#hascustomfunction}
-
-**Type:** boolean
-
-### Cell.Type property {#type}
-
-Represents cell value type. The value of the property is CellValueType integer constant.
-
-**Type:** int
-
-### Cell.Name property {#name}
-
-Gets the name of the cell. A cell name includes its column letter and row number. For example, the name of a cell in row 0 and column 0 is A1.
-
-**Type:** String
-
-### Cell.IsErrorValue property {#iserrorvalue}
-
-Checks if the value of this cell is an error. Also applies to formula cell to check whether the calculated result is an error.
-
-**Type:** boolean
-
-### Cell.IsNumericValue property {#isnumericvalue}
-
-Indicates whether the value of this cell is numeric(int, double and datetime) Also applies to formula cell to check the calculated result
-
-**Type:** boolean
-
-### Cell.StringValue property {#stringvalue}
-
-Gets the string value contained in the cell. If the type of this cell is string, then return the string value itself. For other cell types, the formatted string value (formatted with the specified style of this cell) will be returned. The formatted cell value is same with what you can get from excel when copying a cell as text(such as copying cell to text editor or exporting to csv).
-
-**Type:** String
-
-### Cell.StringValueWithoutFormat property {#stringvaluewithoutformat}
-
-Gets cell's value as string without any format. NOTE: This method is now obsolete. Instead, User should get the value object and format it according to the value type and the specific requirement. This property will be removed 12 months later since December 2020. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** String
-
-### Cell.NumberCategoryType property {#numbercategorytype}
-
-Represents the category type of this cell's number formatting. The value of the property is NumberCategoryType integer constant. When cell's formatting pattern is combined with conditional formatting patterns, then the returned type is corresponding to the part which is used for current value of this cell. For example, if the formatting pattern for this cell is "#,##0;(#,##0);"-";@", then when cell's value is numeric and not 0, the returned type is NumberCategoryType.NUMBER ; When cell's value is 0 or not numeric value, the returned type is NumberCategoryType.TEXT .
-
-**Type:** int
-
-### Cell.DisplayStringValue property {#displaystringvalue}
-
-Gets the formatted string value of this cell by cell's display style.
-
-**Type:** String
-
-### Cell.IntValue property {#intvalue}
-
-Gets the integer value contained in the cell.
-
-**Type:** int
-
-### Cell.DoubleValue property {#doublevalue}
-
-Gets the double value contained in the cell.
-
-**Type:** float
-
-### Cell.FloatValue property {#floatvalue}
-
-Gets the float value contained in the cell.
-
-**Type:** float
-
-### Cell.BoolValue property {#boolvalue}
-
-Gets the boolean value contained in the cell.
-
-**Type:** boolean
-
-### Cell.HasCustomStyle property {#hascustomstyle}
-
-Indicates whether this cell has custom style settings(different from the default one inherited from corresponding row, column, or workbook).
-
-**Type:** boolean
-
-### Cell.SharedStyleIndex property {#sharedstyleindex}
-
-Gets cell's shared style index in the style pool.
-
-**Type:** int
-
-### Cell.Formula property {#formula}
-
-Gets or sets a formula of the Cell . A formula string always begins with an equal sign (=). And please always use comma(,) as parameters delimiter, such as "=SUM(A1, E1, H2)".
-
-**Type:** String
-
-### Cell.FormulaLocal property {#formulalocal}
-
-Get the locale formatted formula of the cell.
-
-**Type:** String
-
-### Cell.R1C1Formula property {#r1c1formula}
-
-Gets or sets a R1C1 formula of the Cell .
-
-**Type:** String
-
-### Cell.ContainsExternalLink property {#containsexternallink}
+| [calculate](#calculate)(CalculationOptions) | Calculates the formula of the cell. |
+| [characters](#characters)(int, int) | Returns a Characters object that represents a range of characters within the cell text. |
+| [containsExternalLink](#containsexternallink)() | Indicates whether this cell contains an external link. Only applies when the cell is a formula cell. |
+| [copy](#copy)(Cell) | Copies data from a source cell. |
+| [equals](#equals)(Any) | Checks whether this object refers to the same cell with another. |
+| [equals](#equals_1)(Cell) | Checks whether this object refers to the same cell with another cell object. |
+| [getArrayRange](#getarrayrange)() | Gets the array range if the cell's formula is an array formula. |
+| [getBoolValue](#getboolvalue)() | Gets the boolean value contained in the cell. |
+| [getCharacters](#getcharacters)() | Returns all Characters objects that represents a range of characters within the cell text. |
+| [getCharacters](#getcharacters_1)(bool) | Returns all Characters objects that represents a range of characters within the cell text. |
+| [getColumn](#getcolumn)() | Gets column number (zero based) of the cell. |
+| [getComment](#getcomment)() | Gets the comment of this cell. |
+| [getConditionalFormattingResult](#getconditionalformattingresult)() | Get the result of the conditional formatting. |
+| [getDateTimeValue](#getdatetimevalue)() | Gets the DateTime value contained in the cell. |
+| [getDependents](#getdependents)(bool) | Get all cells whose formula references to this cell directly. |
+| [getDependentsInCalculation](#getdependentsincalculation)(bool) | Gets all cells whose calculated result depends on this cell. |
+| [getDisplayStringValue](#getdisplaystringvalue)() | Gets the formatted string value of this cell by cell's display style. |
+| [getDisplayStyle](#getdisplaystyle)() | Gets the display style of this cell. |
+| [getDisplayStyle](#getdisplaystyle_1)(bool) | Gets the display style of this cell. |
+| [getDisplayStyle](#getdisplaystyle_2)(int) | Gets the display style of this cell. |
+| [getDoubleValue](#getdoublevalue)() | Gets the double value contained in the cell. |
+| [getEmbeddedImage](#getembeddedimage)() | Gets the embedded image in the cell. |
+| [getFloatValue](#getfloatvalue)() | Gets the float value contained in the cell. |
+| [getFormatConditions](#getformatconditions)() | Gets format conditions which applies to this cell. |
+| [getFormula](#getformula)() | Gets a formula of the Cell. |
+| [getFormula](#getformula_1)(bool, bool) | Get the formula of this cell. |
+| [getFormulaLocal](#getformulalocal)() | Get the locale formatted formula of the cell. |
+| [getHeightOfValue](#getheightofvalue)() | Gets the height of the value in unit of pixels. |
+| [getHtmlString](#gethtmlstring)() | Gets the html string which contains data and some formats in this cell. |
+| [getHtmlString](#gethtmlstring_1)(bool) | Gets the html string which contains data and some formats in this cell. |
+| [getIntValue](#getintvalue)() | Gets the integer value contained in the cell. |
+| [getLeafs](#getleafs)() | :deprecated: Use GetDependentsInCalculation(bool) instead. |
+| [getLeafs](#getleafs_1)(bool) | :deprecated: Use GetDependentsInCalculation(bool) instead. |
+| [getMergedRange](#getmergedrange)() | Returns a Range object which represents a merged range. |
+| [getName](#getname)() | Gets the name of the cell. |
+| [getNumberCategoryType](#getnumbercategorytype)() | Represents the category type of this cell's number formatting. See NumberCategoryType |
+| [getPicture](#getpicture)() | Gets a Picture instance to represent the embedded image in this cell or null if there is no embedded image for this cell. |
+| [getPrecedents](#getprecedents)() | Gets all references appearing in this cell's formula. |
+| [getPrecedentsInCalculation](#getprecedentsincalculation)() | Gets all precedents(reference to cells in current workbook) used by this cell's formula while calculating it. |
+| [getR1C1Formula](#getr1c1formula)() | Gets a R1C1 formula of the Cell. |
+| [getRichValue](#getrichvalue)() | Gets rich value of the cell. |
+| [getRow](#getrow)() | Gets row number (zero based) of the cell. |
+| [getSharedStyleIndex](#getsharedstyleindex)() | Gets cell's shared style index in the style pool. |
+| [getStringValue](#getstringvalue)(int) | Gets the string value by specific formatted strategy. |
+| [getStringValue](#getstringvalue_1)() | Gets the string value contained in the cell. If the type of this cell is string, then return the string value itself. For other cell types, the formatted string value (formatted with the specified style of this cell) will be returned. The formatted cell value is same with what you can get from excel when copying a cell as text(such as copying cell to text editor or exporting to csv). |
+| [getStringValueWithoutFormat](#getstringvaluewithoutformat)() | :deprecated: Use GetStringValue(CellValueFormatStrategy) with CellValueFormatStrategy.None instead. |
+| [getStyle](#getstyle)() | Gets the cell style. |
+| [getStyle](#getstyle_1)(bool) | If checkBorders is true, check whether other cells' borders will effect the style of this cell. |
+| [getTable](#gettable)() | Gets the table which contains this cell. |
+| [getType](#gettype)() | Represents cell value type. See CellValueType |
+| [getValidation](#getvalidation)() | Gets the validation applied to this cell. |
+| [getValidationValue](#getvalidationvalue)() | Gets the value of validation which applied to this cell. |
+| [getValue](#getvalue)() | Gets the value contained in this cell. |
+| [getWidthOfValue](#getwidthofvalue)() | Gets the width of the value in unit of pixels. |
+| [getWorksheet](#getworksheet)() | Gets the parent worksheet. |
+| [hasCustomFunction](#hascustomfunction)() | Checks whether there is custom function(unsupported function) in this cell's formula. |
+| [hasCustomStyle](#hascustomstyle)() | Indicates whether this cell has custom style settings(different from the default one inherited from corresponding row, column, or workbook). |
+| [hashCode](#hashcode)() | Serves as a hash function for a particular type. |
+| [insertText](#inserttext)(int, str) | Insert some characters to the cell. If the cell is rich formatted, this method could keep the original formatting. |
+| [isArrayFormula](#isarrayformula)() | Indicates whether the cell formula is an array formula. |
+| [isArrayHeader](#isarrayheader)() | Indicates the cell's formula is an array formula and it is the first cell of the array. |
+| [isCheckBoxStyle](#ischeckboxstyle)() | Indicates whether setting this cell as a check box. |
+| [isDynamicArrayFormula](#isdynamicarrayformula)() | Indicates whether the cell's formula is dynamic array formula(true) or legacy array formula(false). |
+| [isErrorValue](#iserrorvalue)() | Checks if the value of this cell is an error. |
+| [isFormula](#isformula)() | Represents if the specified cell contains formula. |
+| [isInArray](#isinarray)() | :deprecated: Use IsArrayFormula instead. |
+| [isInTable](#isintable)() | :deprecated: Use IsTableFormula instead. |
+| [isMerged](#ismerged)() | Checks if a cell is part of a merged range or not. |
+| [isNumericValue](#isnumericvalue)() | Indicates whether the value of this cell is numeric(int, double and datetime) |
+| [isRichText](#isrichtext)() | Indicates whether the string value of this cell is a rich formatted text. |
+| [isSharedFormula](#issharedformula)() | Indicates whether the cell formula is part of shared formula. |
+| [isStyleSet](#isstyleset)() | Indicates if the cell's style is set. If return false, it means this cell has a default cell format. |
+| [isTableFormula](#istableformula)() | Indicates whether this cell is part of table formula. |
+| [putValue](#putvalue)(bool) | Puts a boolean value into the cell. |
+| [putValue](#putvalue_1)(int) | Puts an integer value into the cell. |
+| [putValue](#putvalue_2)(float) | Puts a double value into the cell. |
+| [putValue](#putvalue_3)(str, bool, bool) | Puts a value into the cell, if appropriate the value will be converted to other data type and cell's number format will be reset. |
+| [putValue](#putvalue_4)(str, bool) | Puts a string value into the cell and converts the value to other data type if appropriate. |
+| [putValue](#putvalue_5)(str) | Puts a string value into the cell. |
+| [putValue](#putvalue_6)(DateTime) | Puts a DateTime value into the cell. |
+| [putValue](#putvalue_7)(Any) | Puts an object value into the cell. |
+| [removeArrayFormula](#removearrayformula)(bool) | Remove array formula. |
+| [replace](#replace)(str, str, ReplaceOptions) | Replace text of the cell with options. |
+| [setArrayFormula](#setarrayformula)(str, int, int, bool, bool) | :deprecated: Use FormulaParseOptions for more options instead. |
+| [setArrayFormula](#setarrayformula_1)(str, int, int) | Sets an array formula(legacy array formula entered via CTRL+SHIFT+ENTER in MS Excel) to a range of cells. |
+| [setArrayFormula](#setarrayformula_2)(str, int, int, FormulaParseOptions) | Sets an array formula to a range of cells. |
+| [setArrayFormula](#setarrayformula_3)(str, int, int, FormulaParseOptions, list[list[Any]]) | Sets an array formula to a range of cells. |
+| [setCharacters](#setcharacters)(list[FontSetting]) | Sets rich text format of the cell. |
+| [setCheckBoxStyle](#setcheckboxstyle)(bool) | Indicates whether setting this cell as a check box. |
+| [setDynamicArrayFormula](#setdynamicarrayformula)(str, FormulaParseOptions, bool) | Sets dynamic array formula and make the formula spill into neighboring cells if possible. |
+| [setDynamicArrayFormula](#setdynamicarrayformula_1)(str, FormulaParseOptions, list[list[Any]], bool, bool) | Sets dynamic array formula and make the formula spill into neighboring cells if possible. |
+| [setDynamicArrayFormula](#setdynamicarrayformula_2)(str, FormulaParseOptions, list[list[Any]], bool, bool, CalculationOptions) | Sets dynamic array formula and make the formula spill into neighboring cells if possible. |
+| [setEmbeddedImage](#setembeddedimage)(list[int]) | Sets the embedded image in the cell. |
+| [setFormula](#setformula)(str) | Sets a formula of the Cell. |
+| [setFormula](#setformula_1)(str, Any) | Set the formula and the value(calculated result) of the formula. |
+| [setFormula](#setformula_2)(str, FormulaParseOptions) | Set the formula and the value(calculated result) of the formula. |
+| [setFormula](#setformula_3)(str, bool, bool, Any) | :deprecated: Use FormulaParseOptions for more options instead. |
+| [setFormula](#setformula_4)(str, FormulaParseOptions, Any) | Set the formula and the value(calculated result) of the formula. |
+| [setFormulaLocal](#setformulalocal)(str) | Get the locale formatted formula of the cell. |
+| [setHtmlString](#sethtmlstring)(str) | Sets the html string which contains data and some formats in this cell. |
+| [setR1C1Formula](#setr1c1formula)(str) | Sets a R1C1 formula of the Cell. |
+| [setSharedFormula](#setsharedformula)(str, int, int, bool, bool) | :deprecated: Use FormulaParseOptions for more options instead. |
+| [setSharedFormula](#setsharedformula_1)(str, int, int) | Sets shared formulas to a range of cells. |
+| [setSharedFormula](#setsharedformula_2)(str, int, int, FormulaParseOptions) | Sets shared formulas to a range of cells. |
+| [setSharedFormula](#setsharedformula_3)(str, int, int, FormulaParseOptions, list[list[Any]]) | Sets shared formulas to a range of cells. |
+| [setStyle](#setstyle)(Style) | Sets the cell style. |
+| [setStyle](#setstyle_1)(Style, bool) | Apply the changed property of style to the cell. |
+| [setStyle](#setstyle_2)(Style, StyleFlag) | Apply the cell style based on flags. |
+| [setTableFormula](#settableformula)(int, int, str, str, list[list[Any]]) | Create two-variable data table for given range starting from this cell. |
+| [setTableFormula](#settableformula_1)(int, int, str, bool, list[list[Any]]) | Create one-variable data table for given range starting from this cell. |
+| [setTableFormula](#settableformula_2)(int, int, int, int, int, int, list[list[Any]]) | Create two-variable data table for given range starting from this cell. |
+| [setTableFormula](#settableformula_3)(int, int, int, int, bool, list[list[Any]]) | Create one-variable data table for given range starting from this cell. |
+| [setValue](#setvalue)(Any) | Sets the value contained in this cell. |
+| [toJson](#tojson)() | Convert Cell to JSON struct data. |
+| [toString](#tostring)() | Returns a string represents the current Cell object. |
+
+### calculate(CalculationOptions) {#calculate}
+
+Calculates the formula of the cell.
+
+```python
+def calculate(self, options : CalculationOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | CalculationOptions | Options for calculation |
+
+**Returns:** None
+
+### characters(int, int) {#characters}
+
+Returns a Characters object that represents a range of characters within the cell text.
+
+```python
+def characters(self, startIndex : int, length : int) -> FontSetting
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| startIndex | int | The index of the start of the character. |
+| length | int | The number of characters. |
+
+**Returns:** Characters object.
+
+### containsExternalLink() {#containsexternallink}
 
 Indicates whether this cell contains an external link. Only applies when the cell is a formula cell.
 
-**Type:** boolean
+```python
+def containsExternalLink(self) -> bool
+```
 
-### Cell.IsArrayHeader property {#isarrayheader}
+**Returns:** bool
 
-Indicates the cell's formula is an array formula and it is the first cell of the array.
+### copy(Cell) {#copy}
 
-**Type:** boolean
+Copies data from a source cell.
 
-### Cell.IsDynamicArrayFormula property {#isdynamicarrayformula}
+```python
+def copy(self, cell : Cell) -> None
+```
 
-Indicates whether the cell's formula is dynamic array formula(true) or legacy array formula(false).
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cell | Cell | Source Cell object. |
 
-**Type:** boolean
+**Returns:** None
 
-### Cell.IsArrayFormula property {#isarrayformula}
+### equals(Any) {#equals}
 
-Indicates whether the cell formula is an array formula.
+Checks whether this object refers to the same cell with another.
 
-**Type:** boolean
+```python
+def equals(self, obj : Any) -> bool
+```
 
-### Cell.IsInArray property {#isinarray}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Any | another object |
 
-Indicates whether the cell formula is an array formula. NOTE: This class is now obsolete. Instead, please use Cell.IsArrayFormula to check whether the cell formula is an array formula. This property will be removed 12 months later since May 2018. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** true if two objects refers to the same cell.
 
-**Type:** boolean
+### equals(Cell) {#equals_1}
 
-### Cell.IsSharedFormula property {#issharedformula}
+Checks whether this object refers to the same cell with another cell object.
 
-Indicates whether the cell formula is part of shared formula.
+```python
+def equals(self, cell : Cell) -> bool
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cell | Cell | another cell object |
 
-### Cell.IsTableFormula property {#istableformula}
-
-Indicates whether this cell is part of table formula.
-
-**Type:** boolean
-
-### Cell.IsInTable property {#isintable}
-
-Indicates whether this cell is part of table formula. NOTE: This class is now obsolete. Instead, please use Cell.IsTableFormula to check whether the cell formula is part of table formula. This property will be removed 12 months later since May 2018. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### Cell.Value property {#value}
-
-Gets/sets the value contained in this cell. Possible type: null, Boolean, DateTime, Double, Integer String. For int value, it may be returned as an Integer object or a Double object. And there is no guarantee that the returned value will be kept as the same type of object always.
-
-**Type:** Object
-
-### Cell.IsStyleSet property {#isstyleset}
-
-Indicates if the cell's style is set. If return false, it means this cell has a default cell format.
-
-**Type:** boolean
-
-### Cell.IsMerged property {#ismerged}
-
-Checks if a cell is part of a merged range or not.
-
-**Type:** boolean
-
-### Cell.Comment property {#comment}
-
-Gets the comment of this cell. If there is no comment applies to the cell, returns null.
-
-**Type:** Comment
-
-### Cell.HtmlString property {#htmlstring}
-
-Gets and sets the html string which contains data and some formats in this cell.
-
-**Type:** String
-
-### Cell.IsCheckBoxStyle property {#ischeckboxstyle}
-
-**Type:** boolean
-
-### Cell.EmbeddedImage property {#embeddedimage}
-
-Gets and sets the embeddedn image in the cell.
-
-**Type:** byte[]
+**Returns:** true if two cell objects refers to the same cell.
 
 ### getArrayRange() {#getarrayrange}
 
 Gets the array range if the cell's formula is an array formula.
 
-Only applies when the cell's formula is an array formula
+```python
+def getArrayRange(self) -> CellArea
+```
 
-**Returns:** The array range.
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-### setDynamicArrayFormula(arrayFormula, options, calculateValue) (1 of 3) {#setdynamicarrayformula}
+### getBoolValue() {#getboolvalue}
 
-Sets dynamic array formula and make the formula spill into neighboring cells if possible.
+Gets the boolean value contained in the cell.
 
-the returned range may be not same with the actual one that this dynamic array formula spills into. If there are non-empty cells in the range, the formula will be set for current cell only and marked as "#SPILL!". But for such kind of situation we still return the whole range that this formula should spill into.
+```python
+def getBoolValue(self) -> bool
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | the formula expression |
-| options | FormulaParseOptions | options to parse formula. "Parse" option will be ignored and the formula will always be parsed immediately |
-| calculateValue | boolean | whether calculate this dynamic array formula for those cells in the spilled range. |
+**Returns:** bool
 
-**Returns:** the range that the formula should spill into.
+### getCharacters() {#getcharacters}
 
----
+Returns all Characters objects that represents a range of characters within the cell text.
 
-### setDynamicArrayFormula(arrayFormula, options, values, calculateRange, calculateValue) (2 of 3) {#setdynamicarrayformula-1}
+```python
+def getCharacters(self) -> list[FontSetting]
+```
 
-Sets dynamic array formula and make the formula spill into neighboring cells if possible.
+**Returns:** list[FontSetting]
 
-the returned range may be not same with the actual one that this dynamic array formula spills into. If there are non-empty cells in the range, the formula will be set for current cell only and marked as "#SPILL!". But for such kind of situation we still return the whole range that this formula should spill into.
+### getCharacters(bool) {#getcharacters_1}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | the formula expression |
-| options | FormulaParseOptions | options to parse formula. "Parse" option will be ignored and the formula will always be parsed immediately |
-| values | Object[][] | values(calculated results) for those cells with given dynamic array formula |
-| calculateRange | boolean | Whether calculate the spilled range for this dynamic array formula. If the "values" parameter is not null and this flag is false, then the spilled range's height will be values.Length and width will be values[0].Length. |
-| calculateValue | boolean | whether calculate this dynamic array formula for those cells in the spilled range when "values" is null or corresponding item in "values" for one cell is null. |
+Returns all Characters objects that represents a range of characters within the cell text.
 
-**Returns:** the range that the formula should spill into.
-
----
-
-### setDynamicArrayFormula(arrayFormula, options, values, calculateRange, calculateValue, copts) (3 of 3) {#setdynamicarrayformula-2}
-
-Sets dynamic array formula and make the formula spill into neighboring cells if possible.
-
-the returned range may be not same with the actual one that this dynamic array formula spills into. If there are non-empty cells in the range, the formula will be set for current cell only and marked as "#SPILL!". But for such kind of situation we still return the whole range that this formula should spill into.
+```python
+def getCharacters(self, flag : bool) -> list[FontSetting]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| arrayFormula | String | the formula expression |
-| options | FormulaParseOptions | options to parse formula. "Parse" option will be ignored and the formula will always be parsed immediately |
-| values | Object[][] | values(calculated results) for those cells with given dynamic array formula |
-| calculateRange | boolean | Whether calculate the spilled range for this dynamic array formula. If the "values" parameter is not null and this flag is false, then the spilled range's height will be values.Length and width will be values[0].Length. |
-| calculateValue | boolean | whether calculate this dynamic array formula for those cells in the spilled range when "values" is null or corresponding item in "values" for one cell is null. |
-| copts | CalculationOptions | The options for calculating formula. Commonly, for performance consideration, the CalculationOptions.Recursive property should be false. |
+| flag | bool | Indicates whether applying table style to the cell if the cell is in the table. |
+
+**Returns:** All Characters objects
+
+### getColumn() {#getcolumn}
+
+Gets column number (zero based) of the cell.
+
+```python
+def getColumn(self) -> int
+```
+
+**Returns:** int
+
+### getComment() {#getcomment}
+
+Gets the comment of this cell.
+
+```python
+def getComment(self) -> Comment
+```
+
+**Returns:** [Comment](../../../asposecells.api/comment/)
+
+### getConditionalFormattingResult() {#getconditionalformattingresult}
+
+Get the result of the conditional formatting.
+
+```python
+def getConditionalFormattingResult(self) -> ConditionalFormattingResult
+```
+
+**Returns:** [ConditionalFormattingResult](../../../asposecells.api/conditionalformattingresult/)
+
+### getDateTimeValue() {#getdatetimevalue}
+
+Gets the DateTime value contained in the cell.
+
+```python
+def getDateTimeValue(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getDependents(bool) {#getdependents}
+
+Get all cells whose formula references to this cell directly.
+
+```python
+def getDependents(self, isAll : bool) -> list[Cell]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| isAll | bool | Indicates whether check formulas in other worksheets |
+
+**Returns:** list[Cell]
+
+### getDependentsInCalculation(bool) {#getdependentsincalculation}
+
+Gets all cells whose calculated result depends on this cell.
+
+```python
+def getDependentsInCalculation(self, recursive : bool) -> Iterator
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| recursive | bool | Whether returns those dependents which do not reference to this cell directly |
+
+**Returns:** Enumerator to enumerate all dependents(Cell objects)
+
+### getDisplayStringValue() {#getdisplaystringvalue}
+
+Gets the formatted string value of this cell by cell's display style.
+
+```python
+def getDisplayStringValue(self) -> str
+```
+
+**Returns:** str
+
+### getDisplayStyle() {#getdisplaystyle}
+
+Gets the display style of this cell.
+
+```python
+def getDisplayStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### getDisplayStyle(bool) {#getdisplaystyle_1}
+
+Gets the display style of this cell.
+
+```python
+def getDisplayStyle(self, includeMergedBorders : bool) -> Style
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| includeMergedBorders | bool | Indicates whether checking borders of merged cells. |
+
+**Returns:** display style of this cell
+
+### getDisplayStyle(int) {#getdisplaystyle_2}
+
+Gets the display style of this cell.
+
+```python
+def getDisplayStyle(self, adjacentBorders : int) -> Style
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| adjacentBorders | int | BorderType. |
+
+**Returns:** display style of this cell
+
+### getDoubleValue() {#getdoublevalue}
+
+Gets the double value contained in the cell.
+
+```python
+def getDoubleValue(self) -> float
+```
+
+**Returns:** float
+
+### getEmbeddedImage() {#getembeddedimage}
+
+Gets the embedded image in the cell.
+
+```python
+def getEmbeddedImage(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getFloatValue() {#getfloatvalue}
+
+Gets the float value contained in the cell.
+
+```python
+def getFloatValue(self) -> float
+```
+
+**Returns:** float
+
+### getFormatConditions() {#getformatconditions}
+
+Gets format conditions which applies to this cell.
+
+```python
+def getFormatConditions(self) -> list[FormatConditionCollection]
+```
+
+**Returns:** list[FormatConditionCollection]
+
+### getFormula() {#getformula}
+
+Gets a formula of the Cell.
+
+```python
+def getFormula(self) -> str
+```
+
+**Returns:** str
+
+### getFormula(bool, bool) {#getformula_1}
+
+Get the formula of this cell.
+
+```python
+def getFormula(self, isR1C1 : bool, isLocal : bool) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| isR1C1 | bool | Whether the formula needs to be formatted as R1C1. |
+| isLocal | bool | Whether the formula needs to be formatted by locale. |
+
+**Returns:** the formula of this cell.
+
+### getFormulaLocal() {#getformulalocal}
+
+Get the locale formatted formula of the cell.
+
+```python
+def getFormulaLocal(self) -> str
+```
+
+**Returns:** str
+
+### getHeightOfValue() {#getheightofvalue}
+
+Gets the height of the value in unit of pixels.
+
+```python
+def getHeightOfValue(self) -> int
+```
+
+**Returns:** int
+
+### getHtmlString() {#gethtmlstring}
+
+Gets the html string which contains data and some formats in this cell.
+
+```python
+def getHtmlString(self) -> str
+```
+
+**Returns:** str
+
+### getHtmlString(bool) {#gethtmlstring_1}
+
+Gets the html string which contains data and some formats in this cell.
+
+```python
+def getHtmlString(self, html5 : bool) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| html5 | bool | Indicates whether the value is compatible for html5 |
+
+**Returns:** str
+
+### getIntValue() {#getintvalue}
+
+Gets the integer value contained in the cell.
+
+```python
+def getIntValue(self) -> int
+```
+
+**Returns:** int
+
+### getLeafs() {#getleafs}
+
+:deprecated: Use GetDependentsInCalculation(bool) instead.
+
+```python
+def getLeafs(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### getLeafs(bool) {#getleafs_1}
+
+:deprecated: Use GetDependentsInCalculation(bool) instead.
+
+```python
+def getLeafs(self, recursive : bool) -> Iterator
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| recursive | bool |  |
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### getMergedRange() {#getmergedrange}
+
+Returns a Range object which represents a merged range.
+
+```python
+def getMergedRange(self) -> Range
+```
+
+**Returns:** [Range](../../../asposecells.api/range/)
+
+### getName() {#getname}
+
+Gets the name of the cell.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getNumberCategoryType() {#getnumbercategorytype}
+
+Represents the category type of this cell's number formatting. See NumberCategoryType
+
+```python
+def getNumberCategoryType(self) -> int
+```
+
+**Returns:** int
+
+### getPicture() {#getpicture}
+
+Gets a Picture instance to represent the embedded image in this cell or null if there is no embedded image for this cell.
+
+```python
+def getPicture(self) -> Picture
+```
+
+**Returns:** [Picture](../../../asposecells.api/picture/)
+
+### getPrecedents() {#getprecedents}
+
+Gets all references appearing in this cell's formula.
+
+```python
+def getPrecedents(self) -> ReferredAreaCollection
+```
+
+**Returns:** [ReferredAreaCollection](../../../asposecells.api/referredareacollection/)
+
+### getPrecedentsInCalculation() {#getprecedentsincalculation}
+
+Gets all precedents(reference to cells in current workbook) used by this cell's formula while calculating it.
+
+```python
+def getPrecedentsInCalculation(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### getR1C1Formula() {#getr1c1formula}
+
+Gets a R1C1 formula of the Cell.
+
+```python
+def getR1C1Formula(self) -> str
+```
+
+**Returns:** str
+
+### getRichValue() {#getrichvalue}
+
+Gets rich value of the cell.
+
+```python
+def getRichValue(self) -> CellRichValue
+```
+
+**Returns:** [CellRichValue](../../../asposecells.api/cellrichvalue/)
+
+### getRow() {#getrow}
+
+Gets row number (zero based) of the cell.
+
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### getSharedStyleIndex() {#getsharedstyleindex}
+
+Gets cell's shared style index in the style pool.
+
+```python
+def getSharedStyleIndex(self) -> int
+```
+
+**Returns:** int
+
+### getStringValue(int) {#getstringvalue}
+
+Gets the string value by specific formatted strategy.
+
+```python
+def getStringValue(self, formatStrategy : int) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formatStrategy | int | CellValueFormatStrategy. The formatted strategy. |
+
+**Returns:** str
+
+### getStringValue() {#getstringvalue_1}
+
+Gets the string value contained in the cell. If the type of this cell is string, then return the string value itself. For other cell types, the formatted string value (formatted with the specified style of this cell) will be returned. The formatted cell value is same with what you can get from excel when copying a cell as text(such as copying cell to text editor or exporting to csv).
+
+```python
+def getStringValue(self) -> str
+```
+
+**Returns:** str
+
+### getStringValueWithoutFormat() {#getstringvaluewithoutformat}
+
+:deprecated: Use GetStringValue(CellValueFormatStrategy) with CellValueFormatStrategy.None instead.
+
+```python
+def getStringValueWithoutFormat(self) -> str
+```
+
+**Returns:** str
+
+### getStyle() {#getstyle}
+
+Gets the cell style.
+
+```python
+def getStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### getStyle(bool) {#getstyle_1}
+
+If checkBorders is true, check whether other cells' borders will effect the style of this cell.
+
+```python
+def getStyle(self, checkBorders : bool) -> Style
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| checkBorders | bool | Check other cells' borders |
+
+**Returns:** Style object.
+
+### getTable() {#gettable}
+
+Gets the table which contains this cell.
+
+```python
+def getTable(self) -> ListObject
+```
+
+**Returns:** [ListObject](../../../asposecells.api/listobject/)
+
+### getType() {#gettype}
+
+Represents cell value type. See CellValueType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getValidation() {#getvalidation}
+
+Gets the validation applied to this cell.
+
+```python
+def getValidation(self) -> Validation
+```
+
+**Returns:** [Validation](../../../asposecells.api/validation/)
+
+### getValidationValue() {#getvalidationvalue}
+
+Gets the value of validation which applied to this cell.
+
+```python
+def getValidationValue(self) -> bool
+```
+
+**Returns:** bool
+
+### getValue() {#getvalue}
+
+Gets the value contained in this cell.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getWidthOfValue() {#getwidthofvalue}
+
+Gets the width of the value in unit of pixels.
+
+```python
+def getWidthOfValue(self) -> int
+```
+
+**Returns:** int
+
+### getWorksheet() {#getworksheet}
+
+Gets the parent worksheet.
+
+```python
+def getWorksheet(self) -> Worksheet
+```
+
+**Returns:** [Worksheet](../../../asposecells.api/worksheet/)
+
+### hasCustomFunction() {#hascustomfunction}
+
+Checks whether there is custom function(unsupported function) in this cell's formula.
+
+```python
+def hasCustomFunction(self) -> bool
+```
+
+**Returns:** bool
+
+### hasCustomStyle() {#hascustomstyle}
+
+Indicates whether this cell has custom style settings(different from the default one inherited from corresponding row, column, or workbook).
+
+```python
+def hasCustomStyle(self) -> bool
+```
+
+**Returns:** bool
+
+### hashCode() {#hashcode}
+
+Serves as a hash function for a particular type.
+
+```python
+def hashCode(self) -> int
+```
+
+**Returns:** int
+
+### insertText(int, str) {#inserttext}
+
+Insert some characters to the cell. If the cell is rich formatted, this method could keep the original formatting.
+
+```python
+def insertText(self, index : int, text : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+| text | str | Inserted text. |
+
+**Returns:** None
+
+### isArrayFormula() {#isarrayformula}
+
+Indicates whether the cell formula is an array formula.
+
+```python
+def isArrayFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### isArrayHeader() {#isarrayheader}
+
+Indicates the cell's formula is an array formula and it is the first cell of the array.
+
+```python
+def isArrayHeader(self) -> bool
+```
+
+**Returns:** bool
+
+### isCheckBoxStyle() {#ischeckboxstyle}
+
+Indicates whether setting this cell as a check box.
+
+```python
+def isCheckBoxStyle(self) -> bool
+```
+
+**Returns:** bool
+
+### isDynamicArrayFormula() {#isdynamicarrayformula}
+
+Indicates whether the cell's formula is dynamic array formula(true) or legacy array formula(false).
+
+```python
+def isDynamicArrayFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### isErrorValue() {#iserrorvalue}
+
+Checks if the value of this cell is an error.
+
+```python
+def isErrorValue(self) -> bool
+```
+
+**Returns:** bool
+
+### isFormula() {#isformula}
+
+Represents if the specified cell contains formula.
+
+```python
+def isFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### isInArray() {#isinarray}
+
+:deprecated: Use IsArrayFormula instead.
+
+```python
+def isInArray(self) -> bool
+```
+
+**Returns:** bool
+
+### isInTable() {#isintable}
+
+:deprecated: Use IsTableFormula instead.
+
+```python
+def isInTable(self) -> bool
+```
+
+**Returns:** bool
+
+### isMerged() {#ismerged}
+
+Checks if a cell is part of a merged range or not.
+
+```python
+def isMerged(self) -> bool
+```
+
+**Returns:** bool
+
+### isNumericValue() {#isnumericvalue}
+
+Indicates whether the value of this cell is numeric(int, double and datetime)
+
+```python
+def isNumericValue(self) -> bool
+```
+
+**Returns:** bool
+
+### isRichText() {#isrichtext}
+
+Indicates whether the string value of this cell is a rich formatted text.
+
+```python
+def isRichText(self) -> bool
+```
+
+**Returns:** bool
+
+### isSharedFormula() {#issharedformula}
+
+Indicates whether the cell formula is part of shared formula.
+
+```python
+def isSharedFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### isStyleSet() {#isstyleset}
+
+Indicates if the cell's style is set. If return false, it means this cell has a default cell format.
+
+```python
+def isStyleSet(self) -> bool
+```
+
+**Returns:** bool
+
+### isTableFormula() {#istableformula}
+
+Indicates whether this cell is part of table formula.
+
+```python
+def isTableFormula(self) -> bool
+```
+
+**Returns:** bool
+
+### putValue(bool) {#putvalue}
+
+Puts a boolean value into the cell.
+
+```python
+def putValue(self, boolValue : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| boolValue | bool |  |
+
+**Returns:** None
+
+### putValue(int) {#putvalue_1}
+
+Puts an integer value into the cell.
+
+```python
+def putValue(self, intValue : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| intValue | int | Input value |
+
+**Returns:** None
+
+### putValue(float) {#putvalue_2}
+
+Puts a double value into the cell.
+
+```python
+def putValue(self, doubleValue : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| doubleValue | float | Input value |
+
+**Returns:** None
+
+### putValue(str, bool, bool) {#putvalue_3}
+
+Puts a value into the cell, if appropriate the value will be converted to other data type and cell's number format will be reset.
+
+```python
+def putValue(self, stringValue : str, isConverted : bool, setStyle : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stringValue | str | Input value |
+| isConverted | bool | True: converted to other data type if appropriate. |
+| setStyle | bool | True: set the number format to cell's style when converting to other data type |
+
+**Returns:** None
+
+### putValue(str, bool) {#putvalue_4}
+
+Puts a string value into the cell and converts the value to other data type if appropriate.
+
+```python
+def putValue(self, stringValue : str, isConverted : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stringValue | str | Input value |
+| isConverted | bool | True: converted to other data type if appropriate. |
+
+**Returns:** None
+
+### putValue(str) {#putvalue_5}
+
+Puts a string value into the cell.
+
+```python
+def putValue(self, stringValue : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stringValue | str | Input value |
+
+**Returns:** None
+
+### putValue(DateTime) {#putvalue_6}
+
+Puts a DateTime value into the cell.
+
+```python
+def putValue(self, dateTime : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| dateTime | DateTime | Input value |
+
+**Returns:** None
+
+### putValue(Any) {#putvalue_7}
+
+Puts an object value into the cell.
+
+```python
+def putValue(self, objectValue : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| objectValue | Any | input value |
+
+**Returns:** None
+
+### removeArrayFormula(bool) {#removearrayformula}
+
+Remove array formula.
+
+```python
+def removeArrayFormula(self, leaveNormalFormula : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| leaveNormalFormula | bool | True represents converting the array formula to normal formula. |
+
+**Returns:** None
+
+### replace(str, str, ReplaceOptions) {#replace}
+
+Replace text of the cell with options.
+
+```python
+def replace(self, placeHolder : str, newValue : str, options : ReplaceOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| placeHolder | str | Cell placeholder |
+| newValue | str | String value to replace |
+| options | ReplaceOptions | The replace options |
+
+**Returns:** None
+
+### setArrayFormula(str, int, int, bool, bool) {#setarrayformula}
+
+:deprecated: Use FormulaParseOptions for more options instead.
+
+```python
+def setArrayFormula(self, arrayFormula : str, rowNumber : int, columnNumber : int, isR1C1 : bool, isLocal : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str |  |
+| rowNumber | int |  |
+| columnNumber | int |  |
+| isR1C1 | bool |  |
+| isLocal | bool |  |
+
+**Returns:** None
+
+### setArrayFormula(str, int, int) {#setarrayformula_1}
+
+Sets an array formula(legacy array formula entered via CTRL+SHIFT+ENTER in MS Excel) to a range of cells.
+
+```python
+def setArrayFormula(self, arrayFormula : str, rowNumber : int, columnNumber : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | Array formula. |
+| rowNumber | int | Number of rows to populate result of the array formula. |
+| columnNumber | int | Number of columns to populate result of the array formula. |
+
+**Returns:** None
+
+### setArrayFormula(str, int, int, FormulaParseOptions) {#setarrayformula_2}
+
+Sets an array formula to a range of cells.
+
+```python
+def setArrayFormula(self, arrayFormula : str, rowNumber : int, columnNumber : int, options : FormulaParseOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | Array formula. |
+| rowNumber | int | Number of rows to populate result of the array formula. |
+| columnNumber | int | Number of columns to populate result of the array formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+
+**Returns:** None
+
+### setArrayFormula(str, int, int, FormulaParseOptions, list[list[Any]]) {#setarrayformula_3}
+
+Sets an array formula to a range of cells.
+
+```python
+def setArrayFormula(self, arrayFormula : str, rowNumber : int, columnNumber : int, options : FormulaParseOptions, values : list[list[Any]]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | Array formula. |
+| rowNumber | int | Number of rows to populate result of the array formula. |
+| columnNumber | int | Number of columns to populate result of the array formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+| values | list[list[Any]] | values for those cells with given array formula |
+
+**Returns:** None
+
+### setCharacters(list[FontSetting]) {#setcharacters}
+
+Sets rich text format of the cell.
+
+```python
+def setCharacters(self, characters : list[FontSetting]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| characters | list[FontSetting] | All Characters objects. |
+
+**Returns:** None
+
+### setCheckBoxStyle(bool) {#setcheckboxstyle}
+
+Indicates whether setting this cell as a check box.
+
+```python
+def setCheckBoxStyle(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDynamicArrayFormula(str, FormulaParseOptions, bool) {#setdynamicarrayformula}
+
+Sets dynamic array formula and make the formula spill into neighboring cells if possible.
+
+```python
+def setDynamicArrayFormula(self, arrayFormula : str, options : FormulaParseOptions, calculateValue : bool) -> CellArea
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | the formula expression |
+| options | FormulaParseOptions | options to parse formula. |
+| calculateValue | bool | whether calculate this dynamic array formula for those cells in the spilled range. |
 
 **Returns:** the range that the formula should spill into.
 
-### setTableFormula(rowNumber, columnNumber, rowInputCell, columnInputCell, values) (1 of 4) {#settableformula}
+### setDynamicArrayFormula(str, FormulaParseOptions, list[list[Any]], bool, bool) {#setdynamicarrayformula_1}
+
+Sets dynamic array formula and make the formula spill into neighboring cells if possible.
+
+```python
+def setDynamicArrayFormula(self, arrayFormula : str, options : FormulaParseOptions, values : list[list[Any]], calculateRange : bool, calculateValue : bool) -> CellArea
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | the formula expression |
+| options | FormulaParseOptions | options to parse formula. |
+| values | list[list[Any]] | values(calculated results) for those cells with given dynamic array formula |
+| calculateRange | bool |  |
+| calculateValue | bool |  |
+
+**Returns:** the range that the formula should spill into.
+
+### setDynamicArrayFormula(str, FormulaParseOptions, list[list[Any]], bool, bool, CalculationOptions) {#setdynamicarrayformula_2}
+
+Sets dynamic array formula and make the formula spill into neighboring cells if possible.
+
+```python
+def setDynamicArrayFormula(self, arrayFormula : str, options : FormulaParseOptions, values : list[list[Any]], calculateRange : bool, calculateValue : bool, copts : CalculationOptions) -> CellArea
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| arrayFormula | str | the formula expression |
+| options | FormulaParseOptions | options to parse formula. |
+| values | list[list[Any]] | values(calculated results) for those cells with given dynamic array formula |
+| calculateRange | bool |  |
+| calculateValue | bool |  |
+| copts | CalculationOptions | The options for calculating formula. |
+
+**Returns:** the range that the formula should spill into.
+
+### setEmbeddedImage(list[int]) {#setembeddedimage}
+
+Sets the embedded image in the cell.
+
+```python
+def setEmbeddedImage(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setFormula(str) {#setformula}
+
+Sets a formula of the Cell.
+
+```python
+def setFormula(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setFormula(str, Any) {#setformula_1}
+
+Set the formula and the value(calculated result) of the formula.
+
+```python
+def setFormula(self, formula : str, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str | The formula. |
+| value | Any | The value(calculated result) of the formula. |
+
+**Returns:** None
+
+### setFormula(str, FormulaParseOptions) {#setformula_2}
+
+Set the formula and the value(calculated result) of the formula.
+
+```python
+def setFormula(self, formula : str, options : FormulaParseOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str | The formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+
+**Returns:** None
+
+### setFormula(str, bool, bool, Any) {#setformula_3}
+
+:deprecated: Use FormulaParseOptions for more options instead.
+
+```python
+def setFormula(self, formula : str, isR1C1 : bool, isLocal : bool, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str |  |
+| isR1C1 | bool |  |
+| isLocal | bool |  |
+| value | Any |  |
+
+**Returns:** None
+
+### setFormula(str, FormulaParseOptions, Any) {#setformula_4}
+
+Set the formula and the value(calculated result) of the formula.
+
+```python
+def setFormula(self, formula : str, options : FormulaParseOptions, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| formula | str | The formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+| value | Any | The value(calculated result) of the formula. |
+
+**Returns:** None
+
+### setFormulaLocal(str) {#setformulalocal}
+
+Get the locale formatted formula of the cell.
+
+```python
+def setFormulaLocal(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setHtmlString(str) {#sethtmlstring}
+
+Sets the html string which contains data and some formats in this cell.
+
+```python
+def setHtmlString(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setR1C1Formula(str) {#setr1c1formula}
+
+Sets a R1C1 formula of the Cell.
+
+```python
+def setR1C1Formula(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSharedFormula(str, int, int, bool, bool) {#setsharedformula}
+
+:deprecated: Use FormulaParseOptions for more options instead.
+
+```python
+def setSharedFormula(self, sharedFormula : str, rowNumber : int, columnNumber : int, isR1C1 : bool, isLocal : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sharedFormula | str |  |
+| rowNumber | int |  |
+| columnNumber | int |  |
+| isR1C1 | bool |  |
+| isLocal | bool |  |
+
+**Returns:** None
+
+### setSharedFormula(str, int, int) {#setsharedformula_1}
+
+Sets shared formulas to a range of cells.
+
+```python
+def setSharedFormula(self, sharedFormula : str, rowNumber : int, columnNumber : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sharedFormula | str | Shared formula. |
+| rowNumber | int | Number of rows to populate the formula. |
+| columnNumber | int | Number of columns to populate the formula. |
+
+**Returns:** None
+
+### setSharedFormula(str, int, int, FormulaParseOptions) {#setsharedformula_2}
+
+Sets shared formulas to a range of cells.
+
+```python
+def setSharedFormula(self, sharedFormula : str, rowNumber : int, columnNumber : int, options : FormulaParseOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sharedFormula | str | Shared formula. |
+| rowNumber | int | Number of rows to populate the formula. |
+| columnNumber | int | Number of columns to populate the formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+
+**Returns:** None
+
+### setSharedFormula(str, int, int, FormulaParseOptions, list[list[Any]]) {#setsharedformula_3}
+
+Sets shared formulas to a range of cells.
+
+```python
+def setSharedFormula(self, sharedFormula : str, rowNumber : int, columnNumber : int, options : FormulaParseOptions, values : list[list[Any]]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sharedFormula | str | Shared formula. |
+| rowNumber | int | Number of rows to populate the formula. |
+| columnNumber | int | Number of columns to populate the formula. |
+| options | FormulaParseOptions | Options for parsing the formula. |
+| values | list[list[Any]] | values for those cells with given shared formula |
+
+**Returns:** None
+
+### setStyle(Style) {#setstyle}
+
+Sets the cell style.
+
+```python
+def setStyle(self, style : Style) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The cell style. |
+
+**Returns:** None
+
+### setStyle(Style, bool) {#setstyle_1}
+
+Apply the changed property of style to the cell.
+
+```python
+def setStyle(self, style : Style, explicitFlag : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The cell style. |
+| explicitFlag | bool | True, only overwriting formatting which is explicitly set. |
+
+**Returns:** None
+
+### setStyle(Style, StyleFlag) {#setstyle_2}
+
+Apply the cell style based on flags.
+
+```python
+def setStyle(self, style : Style, flag : StyleFlag) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The cell style. |
+| flag | StyleFlag | The style flag. |
+
+**Returns:** None
+
+### setTableFormula(int, int, str, str, list[list[Any]]) {#settableformula}
 
 Create two-variable data table for given range starting from this cell.
+
+```python
+def setTableFormula(self, rowNumber : int, columnNumber : int, rowInputCell : str, columnInputCell : str, values : list[list[Any]]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rowNumber | int | Number of rows to populate the formula. |
 | columnNumber | int | Number of columns to populate the formula. |
-| rowInputCell | String | the row input cell |
-| columnInputCell | String | the column input cell |
-| values | Object[][] | values for cells in table formula range |
+| rowInputCell | str | the row input cell |
+| columnInputCell | str | the column input cell |
+| values | list[list[Any]] | values for cells in table formula range |
 
----
+**Returns:** None
 
-### setTableFormula(rowNumber, columnNumber, inputCell, isRowInput, values) (2 of 4) {#settableformula-1}
+### setTableFormula(int, int, str, bool, list[list[Any]]) {#settableformula_1}
 
 Create one-variable data table for given range starting from this cell.
 
+```python
+def setTableFormula(self, rowNumber : int, columnNumber : int, inputCell : str, isRowInput : bool, values : list[list[Any]]) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | rowNumber | int | Number of rows to populate the formula. |
 | columnNumber | int | Number of columns to populate the formula. |
-| inputCell | String | the input cell |
-| isRowInput | boolean | Indicates whether the input cell is a row input cell(true) or a column input cell(false). |
-| values | Object[][] | values for cells in table formula range |
+| inputCell | str | the input cell |
+| isRowInput | bool | Indicates whether the input cell is a row input cell(true) or a column input cell(false). |
+| values | list[list[Any]] | values for cells in table formula range |
 
----
+**Returns:** None
 
-### setTableFormula(rowNumber, columnNumber, rowIndexOfRowInputCell, columnIndexOfRowInputCell, rowIndexOfColumnInputCell, columnIndexOfColumnInputCell, values) (3 of 4) {#settableformula-2}
+### setTableFormula(int, int, int, int, int, int, list[list[Any]]) {#settableformula_2}
 
 Create two-variable data table for given range starting from this cell.
+
+```python
+def setTableFormula(self, rowNumber : int, columnNumber : int, rowIndexOfRowInputCell : int, columnIndexOfRowInputCell : int, rowIndexOfColumnInputCell : int, columnIndexOfColumnInputCell : int, values : list[list[Any]]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -450,13 +1528,17 @@ Create two-variable data table for given range starting from this cell.
 | columnIndexOfRowInputCell | int | column index of the row input cell |
 | rowIndexOfColumnInputCell | int | row index of the column input cell |
 | columnIndexOfColumnInputCell | int | column index of the column input cell |
-| values | Object[][] | values for cells in table formula range |
+| values | list[list[Any]] | values for cells in table formula range |
 
----
+**Returns:** None
 
-### setTableFormula(rowNumber, columnNumber, rowIndexOfInputCell, columnIndexOfInputCell, isRowInput, values) (4 of 4) {#settableformula-3}
+### setTableFormula(int, int, int, int, bool, list[list[Any]]) {#settableformula_3}
 
 Create one-variable data table for given range starting from this cell.
+
+```python
+def setTableFormula(self, rowNumber : int, columnNumber : int, rowIndexOfInputCell : int, columnIndexOfInputCell : int, isRowInput : bool, values : list[list[Any]]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -464,585 +1546,47 @@ Create one-variable data table for given range starting from this cell.
 | columnNumber | int | Number of columns to populate the formula. |
 | rowIndexOfInputCell | int | row index of the input cell |
 | columnIndexOfInputCell | int | column index of the input cell |
-| isRowInput | boolean | Indicates whether the input cell is a row input cell(true) or a column input cell(false). |
-| values | Object[][] | values for cells in table formula range |
+| isRowInput | bool | Indicates whether the input cell is a row input cell(true) or a column input cell(false). |
+| values | list[list[Any]] | values for cells in table formula range |
 
-### removeArrayFormula(leaveNormalFormula) {#removearrayformula}
+**Returns:** None
 
-Remove array formula.
+### setValue(Any) {#setvalue}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| leaveNormalFormula | boolean | True represents converting the array formula to normal formula. |
-
-### copy(cell) {#copy}
-
-Copies data from a source cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cell | Cell | Source Cell object. |
-
-### characters(startIndex, length) {#characters}
-
-Returns a Characters object that represents a range of characters within the cell text.
-
-This method only works on cell with string value.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| startIndex | int | The index of the start of the character. |
-| length | int | The number of characters. |
-
-**Returns:** Characters object.
-
-**Example:**
+Sets the value contained in this cell.
 
 ```python
-excel = Workbook()
-excel.getWorksheets().get(0).getCells().get("A1").putValue("Helloworld")
-excel.getWorksheets().get(0).getCells().get("A1").characters(5, 5).getFont().setBold(True)
-excel.getWorksheets().get(0).getCells().get("A1").characters(5, 5).getFont().setColor(Color.getBlue())
+def setValue(self, value : Any) -> None
 ```
 
-### replace(placeHolder, newValue, options) {#replace}
-
-Replace text of the cell with options.
-
 | Parameter | Type | Description |
 | --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValue | String | String value to replace |
-| options | ReplaceOptions | The replace options |
+| value | Any |  |
 
-### insertText(index, text) {#inserttext}
-
-Insert some characters to the cell. If the cell is rich formatted, this method could keep the original formatting.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The index. |
-| text | String | Inserted text. |
-
-### isRichText() {#isrichtext}
-
-Indicates whether the string value of this cell is a rich formatted text.
-
-### getCharacters() (1 of 2) {#getcharacters}
-
-Returns all Characters objects that represents a range of characters within the cell text.
-
-**Returns:** All Characters objects
-
----
-
-### getCharacters(flag) (2 of 2) {#getcharacters-1}
-
-Returns all Characters objects that represents a range of characters within the cell text.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| flag | boolean | Indicates whether applying table style to the cell if the cell is in the table. |
-
-**Returns:** All Characters objects
-
-### setCharacters(characters) {#setcharacters}
-
-Sets rich text format of the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| characters | FontSetting[] | All Characters objects. |
-
-### getMergedRange() {#getmergedrange}
-
-Returns a Range object which represents a merged range.
-
-**Returns:** Range object. Null if this cell is not merged.
-
-### getHtmlString(html5) {#gethtmlstring}
-
-Gets the html string which contains data and some formats in this cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| html5 | boolean | Indicates whether the value is compatible for html5 |
-
-### toString() {#tostring}
-
-Returns a string represents the current Cell object.
+**Returns:** None
 
 ### toJson() {#tojson}
 
 Convert Cell to JSON struct data.
 
-### equals(obj) (1 of 2) {#equals}
-
-Checks whether this object refers to the same cell with another.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | another object |
-
-**Returns:** true if two objects refers to the same cell.
-
----
-
-### equals(cell) (2 of 2) {#equals-1}
-
-Checks whether this object refers to the same cell with another cell object.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cell | Cell | another cell object |
-
-**Returns:** true if two cell objects refers to the same cell.
-
-### hashCode() {#hashcode}
-
-Serves as a hash function for a particular type.
-
-**Returns:** A hash code for current Cell object.
-
-### getConditionalFormattingResult() {#getconditionalformattingresult}
-
-Get the result of the conditional formatting.
-
-Returns null if no conditional formatting is applied to this cell,
-
-### getValidation() {#getvalidation}
-
-Gets the validation applied to this cell.
-
-### getValidationValue() {#getvalidationvalue}
-
-Gets the value of validation which applied to this cell.
-
-### getTable() {#gettable}
-
-Gets the table which contains this cell.
-
-### getRichValue() {#getrichvalue}
-
-### calculate(options) {#calculate}
-
-Calculates the formula of the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| options | CalculationOptions | Options for calculation |
-
-### putValue(boolValue) (1 of 8) {#putvalue}
-
-Puts a boolean value into the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| boolValue | boolean |  |
-
----
-
-### putValue(intValue) (2 of 8) {#putvalue-1}
-
-Puts an integer value into the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| intValue | int | Input value |
-
----
-
-### putValue(doubleValue) (3 of 8) {#putvalue-2}
-
-Puts a double value into the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| doubleValue | float | Input value |
-
----
-
-### putValue(stringValue, isConverted, setStyle) (4 of 8) {#putvalue-3}
-
-Puts a value into the cell, if appropriate the value will be converted to other data type and cell's number format will be reset.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stringValue | String | Input value |
-| isConverted | boolean | True: converted to other data type if appropriate. |
-| setStyle | boolean | True: set the number format to cell's style when converting to other data type |
-
----
-
-### putValue(stringValue, isConverted) (5 of 8) {#putvalue-4}
-
-Puts a string value into the cell and converts the value to other data type if appropriate.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stringValue | String | Input value |
-| isConverted | boolean | True: converted to other data type if appropriate. |
-
----
-
-### putValue(stringValue) (6 of 8) {#putvalue-5}
-
-Puts a string value into the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stringValue | String | Input value |
-
----
-
-### putValue(dateTime) (7 of 8) {#putvalue-6}
-
-Puts a DateTime value into the cell.
-
-Setting a DateTime value for a cell dose not means the cell will be formatted as date time automatically. DateTime value was maintained as numeric value in the data model of both ms excel and Aspose.Cells. Whether the numeric value will be taken as the numeric value itself or date time depends on the number format applied on this cell. If this cell has not been formatted as date time, it will be displayed as a numeric value even though what you input is DateTime.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| dateTime | DateTime | Input value |
-
----
-
-### putValue(objectValue) (8 of 8) {#putvalue-7}
-
-Puts an object value into the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| objectValue | Object | input value |
-
-### getStringValue(formatStrategy) {#getstringvalue}
-
-Gets the string value by specific formatted strategy.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formatStrategy | int | A CellValueFormatStrategy value. The formatted strategy. |
-
-### getWidthOfValue() {#getwidthofvalue}
-
-Gets the width of the value in unit of pixels.
-
-### getHeightOfValue() {#getheightofvalue}
-
-Gets the height of the value in unit of pixels.
-
-### getDisplayStyle() (1 of 3) {#getdisplaystyle}
-
-Gets the display style of the cell. If this cell is also affected by other settings such as conditional formatting, list objects, etc., then the display style may be different from cell.GetStyle().
-
----
-
-### getDisplayStyle(includeMergedBorders) (2 of 3) {#getdisplaystyle-1}
-
-Gets the display style of the cell. If the cell is conditional formatted, the display style is not same as the cell.GetStyle().
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| includeMergedBorders | boolean | Indicates whether checking borders of the merged cells. |
-
----
-
-### getDisplayStyle(adjacentBorders) (3 of 3) {#getdisplaystyle-2}
-
-### getFormatConditions() {#getformatconditions}
-
-Gets format conditions which applies to this cell.
-
-**Returns:** Returns FormatConditionCollection object
-
-### getStyle() (1 of 2) {#getstyle}
-
-Gets the cell style.
-
-To change the style of the cell, please call Cell.SetStyle() method after modifying the returned style object. This method is same with getStyle(boolean) with true value for the parameter.
-
-**Returns:** Style object.
-
----
-
-### getStyle(checkBorders) (2 of 2) {#getstyle-1}
-
-If checkBorders is true, check whether other cells' borders will effect the style of this cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| checkBorders | boolean | Check other cells' borders |
-
-**Returns:** Style object.
-
-### setStyle(style) (1 of 3) {#setstyle}
-
-Sets the cell style.
-
-If the border settings are changed, the border of adjust cells will be updated too.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The cell style. |
-
----
-
-### setStyle(style, explicitFlag) (2 of 3) {#setstyle-1}
-
-Apply the changed property of style to the cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The cell style. |
-| explicitFlag | boolean | True, only overwriting formatting which is explicitly set. |
-
----
-
-### setStyle(style, flag) (3 of 3) {#setstyle-2}
-
-Apply the cell style based on flags.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The cell style. |
-| flag | StyleFlag | The style flag. |
-
-### setFormula(formula, value) (1 of 4) {#setformula}
-
-Set the formula and the value(calculated result) of the formula.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The formula. |
-| value | Object | The value(calculated result) of the formula. |
-
----
-
-### setFormula(formula, options) (2 of 4) {#setformula-1}
-
----
-
-### setFormula(formula, isR1C1, isLocal, value) (3 of 4) {#setformula-2}
-
-Set the formula and the value of the formula.
-
-NOTE: This class is now obsolete. Instead, please use Cell.SetFormula(string,FormulaParseOptions,object). This property will be removed 12 months later since December 2019. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The formula. |
-| isR1C1 | boolean | Whether the formula is R1C1 formula. |
-| isLocal | boolean | Whether the formula is locale formatted. |
-| value | Object | The value of the formula. |
-
----
-
-### setFormula(formula, options, value) (4 of 4) {#setformula-3}
-
-Set the formula and the value(calculated result) of the formula.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The formula. |
-| options | FormulaParseOptions | Options for parsing the formula. |
-| value | Object | The value(calculated result) of the formula. |
-
-### getFormula(isR1C1, isLocal) {#getformula}
-
-Get the formula of this cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
-
-**Returns:** the formula of this cell.
-
-### setArrayFormula(arrayFormula, rowNumber, columnNumber, isR1C1, isLocal) (1 of 4) {#setarrayformula}
-
-Sets an array formula to a range of cells.
-
-NOTE: This class is now obsolete. Instead, please use Cell.SetArrayFormula(string,int,int,FormulaParseOptions). This property will be removed 12 months later since December 2019. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | Array formula. |
-| rowNumber | int | Number of rows to populate result of the array formula. |
-| columnNumber | int | Number of columns to populate result of the array formula. |
-| isR1C1 | boolean | whether the formula is R1C1 formula |
-| isLocal | boolean | whether the formula is locale formatted |
-
----
-
-### setArrayFormula(arrayFormula, rowNumber, columnNumber) (2 of 4) {#setarrayformula-1}
-
-Sets an array formula(legacy array formula entered via CTRL+SHIFT+ENTER in ms excel) to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | Array formula. |
-| rowNumber | int | Number of rows to populate result of the array formula. |
-| columnNumber | int | Number of columns to populate result of the array formula. |
-
----
-
-### setArrayFormula(arrayFormula, rowNumber, columnNumber, options) (3 of 4) {#setarrayformula-2}
-
-Sets an array formula to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | Array formula. |
-| rowNumber | int | Number of rows to populate result of the array formula. |
-| columnNumber | int | Number of columns to populate result of the array formula. |
-| options | FormulaParseOptions | Options for parsing the formula. |
-
----
-
-### setArrayFormula(arrayFormula, rowNumber, columnNumber, options, values) (4 of 4) {#setarrayformula-3}
-
-Sets an array formula to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| arrayFormula | String | Array formula. |
-| rowNumber | int | Number of rows to populate result of the array formula. |
-| columnNumber | int | Number of columns to populate result of the array formula. |
-| options | FormulaParseOptions | Options for parsing the formula. |
-| values | Object[][] | values for those cells with given array formula |
-
-### setSharedFormula(sharedFormula, rowNumber, columnNumber, isR1C1, isLocal) (1 of 4) {#setsharedformula}
-
-Sets a formula to a range of cells.
-
-NOTE: This class is now obsolete. Instead, please use Cell.SetSharedFormula(string,int,int,FormulaParseOptions). This property will be removed 12 months later since December 2019. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sharedFormula | String | Shared formula. |
-| rowNumber | int | Number of rows to populate the formula. |
-| columnNumber | int | Number of columns to populate the formula. |
-| isR1C1 | boolean | whether the formula is R1C1 formula |
-| isLocal | boolean | whether the formula is locale formatted |
-
----
-
-### setSharedFormula(sharedFormula, rowNumber, columnNumber) (2 of 4) {#setsharedformula-1}
-
-Sets shared formulas to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sharedFormula | String | Shared formula. |
-| rowNumber | int | Number of rows to populate the formula. |
-| columnNumber | int | Number of columns to populate the formula. |
-
----
-
-### setSharedFormula(sharedFormula, rowNumber, columnNumber, options) (3 of 4) {#setsharedformula-2}
-
-Sets shared formulas to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sharedFormula | String | Shared formula. |
-| rowNumber | int | Number of rows to populate the formula. |
-| columnNumber | int | Number of columns to populate the formula. |
-| options | FormulaParseOptions | Options for parsing the formula. |
-
----
-
-### setSharedFormula(sharedFormula, rowNumber, columnNumber, options, values) (4 of 4) {#setsharedformula-3}
-
-Sets shared formulas to a range of cells.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sharedFormula | String | Shared formula. |
-| rowNumber | int | Number of rows to populate the formula. |
-| columnNumber | int | Number of columns to populate the formula. |
-| options | FormulaParseOptions | Options for parsing the formula. |
-| values | Object[][] | values for those cells with given shared formula |
-
-### getPrecedents() {#getprecedents}
-
-Gets all references appearing in this cell's formula.
-
-Returns null if this is not a formula cell. All references appearing in this cell's formula will be returned no matter they are referenced or not while calculating. For example, although cell A2 in formula "=IF(TRUE,A1,A2)" is not used while calculating, it is still taken as the formula's precedents. To get those references which influence the calculation only, please use getPrecedentsInCalculation() .
-
-**Returns:** Collection of all references appearing in this cell's formula.
-
-**Example:**
-
 ```python
-workbook = Workbook()
-cells = workbook.getWorksheets().get(0).getCells()
-cells.get("A1").setFormula("= B1 + SUM(B1:B10) + [Book2.xlsx]Chart!B2")
-areas = cells.get("A1").getPrecedents()
-for i in range(0, areas.getCount()):
-    area = areas.get(i)
-    stringBuilder = ""
-    if area.isExternalLink():
-        stringBuilder += "["
-        stringBuilder += str(area.getExternalFileName())
-        stringBuilder += "]"
-    stringBuilder += str(area.getSheetName())
-    stringBuilder += "!"
-    stringBuilder += str(CellsHelper.cellIndexToName(area.getStartRow(), area.getStartColumn()))
-    if area.isArea():
-        stringBuilder += ":"
-        stringBuilder += str(CellsHelper.cellIndexToName(area.getEndRow(), area.getEndColumn()))
-workbook.save("Book1.xlsx")
+def toJson(self) -> str
 ```
 
-### getDependents(isAll) {#getdependents}
+**Returns:** str
 
-Get all cells whose formula references to this cell directly.
+### toString() {#tostring}
 
-If one reference containing this cell appears in one cell's formula, that cell will be taken as the dependent of this cell, no matter the reference or this cell is used or not while calculating. For example, although cell A2 in formula "=IF(TRUE,A1,A2)" is not used while calculating, this formula is still be taken as A2's dependent. To get those formulas whose calculated results depend on this cell, please use getDependentsInCalculation(boolean) . When tracing dependents for one cell, all formulas in the workbook or worksheet will be analized and checked. So it is a time consumed process. If user need to trace dependents for lots of cells, using this method will cause poor performance. For performance consideration, user should use getDependentsInCalculation(boolean) instead. Or, user may gather precedents map of all cells by getPrecedents() firstly, and then build the dependents map according to the precedents map.
+Returns a string represents the current Cell object.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| isAll | boolean | Indicates whether check formulas in other worksheets |
+```python
+def toString(self) -> str
+```
 
-### getPrecedentsInCalculation() {#getprecedentsincalculation}
+**Returns:** str
 
-Gets all precedents(reference to cells in current workbook) used by this cell's formula while calculating it.
+### See Also
 
-This method can only work with the situation that FormulaSettings.EnableCalculationChain is true for the workbook and the workbook has been fully calculated. If this cell is not a formula or it does not reference to any other cells, null will be returned.
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Returns:** Enumerator to enumerate all references(ReferredArea)
-
-### getDependentsInCalculation(recursive) {#getdependentsincalculation}
-
-Gets all cells whose calculated result depends on this cell.
-
-To use this method, please make sure the workbook has been set with true value for FormulaSettings.EnableCalculationChain and has been fully calculated with this setting. If there is no formula reference to this cell, null will be returned.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| recursive | boolean | Whether returns those dependents which do not reference to this cell directly but reference to other leafs of this cell |
-
-**Returns:** Enumerator to enumerate all dependents(Cell objects)
-
-### getLeafs() (1 of 2) {#getleafs}
-
-Get all cells which reference to this cell directly and need to be updated when this cell is modified.
-
-NOTE: This class is now obsolete. Instead, please use Cell.GetDependentsInCalculation(bool) to get all dependents in calculation chain. This property will be removed 12 months later since May 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** Enumerator to enumerate all dependents(Cell)
-
----
-
-### getLeafs(recursive) (2 of 2) {#getleafs-1}
-
-Get all cells which will be updated when this cell is modified.
-
-NOTE: This class is now obsolete. Instead, please use Cell.GetDependentsInCalculation(bool) to get all dependents in calculation chain. This property will be removed 12 months later since May 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| recursive | boolean | Whether returns those leafs that do not reference to this cell directly but reference to other leafs of this cell |
-
-**Returns:** Enumerator to enumerate all dependents(Cell)

@@ -2,145 +2,178 @@
 title: "OdsSaveOptions Class"
 linktitle: "OdsSaveOptions"
 articleTitle: "OdsSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of saving ods file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OdsSaveOptions class. Represents the options of saving ods file."
 type: docs
-weight: 4030
-url: /python-java/asposecells.api/odssaveoptions/
+weight: 4500
+url: "/python-java/asposecells.api/odssaveoptions/"
+keywords: "OdsSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## OdsSaveOptions class
 
 Represents the options of saving ods file.
+
+```python
+class OdsSaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [OdsSaveOptions](#constructor) | Creates the options of saving ods file. |
-| [OdsSaveOptions](#constructor) | Creates the options of saving ods file. |
+| [OdsSaveOptions](#constructor)() | Initializes a new instance of the OdsSaveOptions class. |
+| [OdsSaveOptions](#constructor_1)(int) | Initializes a new instance of the OdsSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [GeneratorType](#generatortype) | int | Gets and sets the generator of the ods file. The value of the property is OdsGeneratorType integer constant. |
-| [IsStrictSchema11](#isstrictschema11) | boolean | Indicates whether the ods file should be saved as ODF format version 1.1. Default is false. NOTE: This member is now obs |
-| [OdfStrictVersion](#odfstrictversion) | int | Gets and sets the ODF version. The value of the property is OpenDocumentFormatVersionType integer constant. |
-| [IgnorePivotTables](#ignorepivottables) | boolean |  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getGeneratorType](#getgeneratortype)() | Gets the generator of the ods file. See OdsGeneratorType |
+| [getIgnorePivotTables](#getignorepivottables)() | Indicates whether saving pivot tables. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getOdfStrictVersion](#getodfstrictversion)() | Gets the ODF version. See OpenDocumentFormatVersionType |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [isStrictSchema11](#isstrictschema11)() | :deprecated: Use OdsSaveOptions.OdfStrictVersion property instead. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setGeneratorType](#setgeneratortype)(int) | Sets the generator of the ods file. See OdsGeneratorType |
+| [setIgnorePivotTables](#setignorepivottables)(bool) | Indicates whether saving pivot tables. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setOdfStrictVersion](#setodfstrictversion)(int) | Sets the ODF version. See OpenDocumentFormatVersionType |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setStrictSchema11](#setstrictschema11)(bool) | :deprecated: Use OdsSaveOptions.OdfStrictVersion property instead. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-### OdsSaveOptions() (1 of 2) {#constructor}
+### OdsSaveOptions() {#constructor}
 
-Creates the options of saving ods file.
+Initializes a new instance of the OdsSaveOptions class.
 
----
+### OdsSaveOptions(int) {#constructor_1}
 
-### OdsSaveOptions(saveFormat) (2 of 2) {#constructor-1}
-
-Creates the options of saving ods file.
+Initializes a new instance of the OdsSaveOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The file format. It should be SaveFormat.ODS , SaveFormat.OTS , SaveFormat.FODS or SaveFormat.SXC , otherwise the saved format will be set as SaveFormat.ODS automatically. |
+| value | int |  |
 
-### OdsSaveOptions.GeneratorType property {#generatortype}
+### getGeneratorType() {#getgeneratortype}
 
-Gets and sets the generator of the ods file. The value of the property is OdsGeneratorType integer constant.
+Gets the generator of the ods file. See OdsGeneratorType
 
-**Type:** int
+```python
+def getGeneratorType(self) -> int
+```
 
-### OdsSaveOptions.IsStrictSchema11 property {#isstrictschema11}
+**Returns:** int
 
-Indicates whether the ods file should be saved as ODF format version 1.1. Default is false. NOTE: This member is now obsolete. Instead, please use OdsSaveOptions.OdfStrictVersion property. This method will be removed 12 months later since February 2024. Aspose apologizes for any inconvenience you may have experienced.
+### getIgnorePivotTables() {#getignorepivottables}
 
-**Type:** boolean
+Indicates whether saving pivot tables.
 
-### OdsSaveOptions.OdfStrictVersion property {#odfstrictversion}
+```python
+def getIgnorePivotTables(self) -> bool
+```
 
-Gets and sets the ODF version. The value of the property is OpenDocumentFormatVersionType integer constant.
+**Returns:** bool
 
-**Type:** int
+### getOdfStrictVersion() {#getodfstrictversion}
 
-### OdsSaveOptions.IgnorePivotTables property {#ignorepivottables}
+Gets the ODF version. See OpenDocumentFormatVersionType
 
-**Type:** boolean
+```python
+def getOdfStrictVersion(self) -> int
+```
 
-### OdsSaveOptions.SaveFormat property {#saveformat}
+**Returns:** int
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+### isStrictSchema11() {#isstrictschema11}
 
-**Type:** int
+:deprecated: Use OdsSaveOptions.OdfStrictVersion property instead.
 
-### OdsSaveOptions.ClearData property {#cleardata}
+```python
+def isStrictSchema11(self) -> bool
+```
 
-Make the workbook empty after saving the file.
+**Returns:** bool
 
-**Type:** boolean
+### setGeneratorType(int) {#setgeneratortype}
 
-### OdsSaveOptions.CachedFileFolder property {#cachedfilefolder}
+Sets the generator of the ods file. See OdsGeneratorType
 
-The cached file folder is used to store some large data.
+```python
+def setGeneratorType(self, value : int) -> None
+```
 
-**Type:** String
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### OdsSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+**Returns:** None
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+### setIgnorePivotTables(bool) {#setignorepivottables}
 
-**Type:** boolean
+Indicates whether saving pivot tables.
 
-### OdsSaveOptions.MergeAreas property {#mergeareas}
+```python
+def setIgnorePivotTables(self, value : bool) -> None
+```
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### OdsSaveOptions.CreateDirectory property {#createdirectory}
+### setOdfStrictVersion(int) {#setodfstrictversion}
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+Sets the ODF version. See OpenDocumentFormatVersionType
 
-**Type:** boolean
+```python
+def setOdfStrictVersion(self, value : int) -> None
+```
 
-### OdsSaveOptions.SortNames property {#sortnames}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Indicates whether sorting defined names before saving file.
+**Returns:** None
 
-**Type:** boolean
+### setStrictSchema11(bool) {#setstrictschema11}
 
-### OdsSaveOptions.SortExternalNames property {#sortexternalnames}
+:deprecated: Use OdsSaveOptions.OdfStrictVersion property instead.
 
-Indicates whether sorting external defined names before saving file.
+```python
+def setStrictSchema11(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### OdsSaveOptions.RefreshChartCache property {#refreshchartcache}
+**Returns:** None
 
-Indicates whether refreshing chart cache data
+### See Also
 
-**Type:** boolean
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### OdsSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-**Type:** boolean
-
-### OdsSaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### OdsSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean

@@ -2,67 +2,69 @@
 title: "License Class"
 linktitle: "License"
 articleTitle: "License"
-second_title: "Aspose.Cells for Python via Java"
-description: "Provides methods to license the component."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.License class. Provides methods to license the component."
 type: docs
-weight: 3290
-url: /python-java/asposecells.api/license/
+weight: 3650
+url: "/python-java/asposecells.api/license/"
+keywords: "License, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## License class
 
 Provides methods to license the component.
+
+```python
+class License
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [License](#constructor) | Initializes a new instance of this class. |
+| [License](#constructor)() | Initializes a new instance of the License class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setLicense](#setlicense) | Licenses the component.
-
-Tries to find the license in the following locations: 1. Explicit path. 2. The current working  |
+| [setLicense](#setlicense)(str) | Licenses the component. |
+| [setLicense](#setlicense_1)(InputStream) | Licenses the component. |
 
 ### License() {#constructor}
 
-Initializes a new instance of this class.
+Initializes a new instance of the License class.
 
-### setLicense(licenseName) (1 of 2) {#setlicense}
-
-Licenses the component.
-
-Tries to find the license in the following locations: 1. Explicit path. 2. The current working directory of the java application. 3. The folder that contains the Aspose component JAR file. 4. The folder that contains the client's calling JAR file.
-
----
-
-### setLicense(byte_array) (2 of 2) {#setlicense-1}
+### setLicense(str) {#setlicense}
 
 Licenses the component.
 
-Use this method to load a license from a byte array.
+```python
+def setLicense(self, licenseName : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| byte_array | bytes | The byte array |
+| licenseName | str |  |
 
-**Example:**
+**Returns:** None
+
+### setLicense(InputStream) {#setlicense_1}
+
+Licenses the component.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-lic = License()
-with open('Aspose.Cells.lic', 'rb') as f:
-    lic.setLicense(f.read())
-
-wb = Workbook()
-wb.save("wb.xlsx")
-
-jpype.shutdownJVM()
+def setLicense(self, stream : java.io.InputStream) -> None
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | A stream that contains the license. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,39 +2,62 @@
 title: "VerticalPageBreak Class"
 linktitle: "VerticalPageBreak"
 articleTitle: "VerticalPageBreak"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents a vertical page break."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.VerticalPageBreak class. Encapsulates the object that represents a vertical page break."
 type: docs
-weight: 7340
-url: /python-java/asposecells.api/verticalpagebreak/
+weight: 7990
+url: "/python-java/asposecells.api/verticalpagebreak/"
+keywords: "VerticalPageBreak, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## VerticalPageBreak class
 
 Encapsulates the object that represents a vertical page break.
 
-## Properties
+```python
+class VerticalPageBreak
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [StartRow](#startrow) | int | Gets the start row index of the vertical page break. |
-| [EndRow](#endrow) | int | Gets the end row index of the vertical page break. |
-| [Column](#column) | int | Gets the column index of the vertical page break. |
+## Methods
 
-### VerticalPageBreak.StartRow property {#startrow}
+| Name | Description |
+| --- | --- |
+| [getColumn](#getcolumn)() | Gets the column index of the vertical page break. |
+| [getEndRow](#getendrow)() | Gets the end row index of the vertical page break. |
+| [getStartRow](#getstartrow)() | Gets the start row index of the vertical page break. |
 
-Gets the start row index of the vertical page break.
-
-**Type:** int
-
-### VerticalPageBreak.EndRow property {#endrow}
-
-Gets the end row index of the vertical page break.
-
-**Type:** int
-
-### VerticalPageBreak.Column property {#column}
+### getColumn() {#getcolumn}
 
 Gets the column index of the vertical page break.
 
-**Type:** int
+```python
+def getColumn(self) -> int
+```
+
+**Returns:** int
+
+### getEndRow() {#getendrow}
+
+Gets the end row index of the vertical page break.
+
+```python
+def getEndRow(self) -> int
+```
+
+**Returns:** int
+
+### getStartRow() {#getstartrow}
+
+Gets the start row index of the vertical page break.
+
+```python
+def getStartRow(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

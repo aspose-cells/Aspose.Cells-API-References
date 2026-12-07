@@ -2,53 +2,47 @@
 title: "ProtectedRangeCollection Class"
 linktitle: "ProtectedRangeCollection"
 articleTitle: "ProtectedRangeCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of ProtectedRange objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ProtectedRangeCollection class. Encapsulates a collection of ProtectedRange objects."
 type: docs
-weight: 5180
-url: /python-java/asposecells.api/protectedrangecollection/
+weight: 5730
+url: "/python-java/asposecells.api/protectedrangecollection/"
+keywords: "ProtectedRangeCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ProtectedRangeCollection class
 
-Encapsulates a collection of ProtectedRange objects.
+Encapsulates a collection of [ProtectedRange](../protectedrange/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ProtectedRange | Gets the ProtectedRange element at the specified index. |
+```python
+class ProtectedRangeCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a ProtectedRange item to the collection. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, int, int, int, int) | Adds a ProtectedRange item to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the ProtectedRange element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ProtectedRangeCollection.Count property {#count}
-
-**Type:** int
-
-### ProtectedRangeCollection.Item (int) property {#itemint}
-
-Gets the ProtectedRange element at the specified index.
-
-**Type:** ProtectedRange
-
-### add(name, startRow, startColumn, endRow, endColumn) (1 of 2) {#add}
+### add(str, int, int, int, int) {#add}
 
 Adds a ProtectedRange item to the collection.
 
+```python
+def add(self, name : str, startRow : int, startColumn : int, endRow : int, endColumn : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | Range title. This is used as a descriptor, not as a named range definition. |
+| name | str | Range title. This is used as a descriptor, not as a named range definition. |
 | startRow | int | Start row index of the range. |
 | startColumn | int | Start column index of the range. |
 | endRow | int | End row index of the range. |
@@ -56,26 +50,23 @@ Adds a ProtectedRange item to the collection.
 
 **Returns:** object index.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets the ProtectedRange element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> ProtectedRange
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
 
-### removeAt(index) {#removeat}
+**Returns:** The element at the specified index.
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -2,200 +2,232 @@
 title: "CommandButtonActiveXControl Class"
 linktitle: "CommandButtonActiveXControl"
 articleTitle: "CommandButtonActiveXControl"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a command button."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CommandButtonActiveXControl class. Represents a command button."
 type: docs
-weight: 1040
-url: /python-java/asposecells.api/commandbuttonactivexcontrol/
+weight: 1100
+url: "/python-java/asposecells.api/commandbuttonactivexcontrol/"
+keywords: "CommandButtonActiveXControl, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CommandButtonActiveXControl class
 
 Represents a command button.
 
-## Properties
+```python
+class CommandButtonActiveXControl : ActiveXControl
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the ActiveX control. The value of the property is ControlType integer constant. |
-| [Caption](#caption) | String | Gets and set the descriptive text that appears on a control. |
-| [PicturePosition](#pictureposition) | int | Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPictureP |
-| [Picture](#picture) | byte[] | Gets and sets the data of the picture. |
-| [Accelerator](#accelerator) | char | Gets and sets the accelerator key for the control. |
-| [TakeFocusOnClick](#takefocusonclick) | boolean | Indicates whether the control takes the focus when clicked. |
-| [IsWordWrapped](#iswordwrapped) | boolean | Indicates whether the contents of the control automatically wrap at the end of a line. |
-| [IsEnabled](#isenabled) | boolean | Indicates whether the control can receive the focus and respond to user-generated events. |
-| [IsLocked](#islocked) | boolean | Indicates whether data in the control is locked for editing. |
-| [IsTransparent](#istransparent) | boolean | Indicates whether the control is transparent. |
-| [IsAutoSize](#isautosize) | boolean | Indicates whether the control will automatically resize to display its entire contents. |
-| [IMEMode](#imemode) | int | Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of th |
-| [Font](#font) | Font | Represents the font of the control. |
-| [TextAlign](#textalign) | int | Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant. |
-| [Data](#data) | byte[] | Gets and sets the binary data of the control. |
-| [Workbook](#workbook) | Workbook | Gets the Workbook object. |
-| [Width](#width) | float | Gets and sets the width of the control in unit of points. |
-| [Height](#height) | float | Gets and sets the height of the control in unit of points. |
-| [MouseIcon](#mouseicon) | byte[] | Gets and sets a custom icon to display as the mouse pointer for the control. |
-| [MousePointer](#mousepointer) | int | Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMouse |
-| [ForeOleColor](#foreolecolor) | int | Gets and sets the ole color of the foreground. Not applies to Image control. |
-| [BackOleColor](#backolecolor) | int | Gets and sets the ole color of the background. |
-| [IsVisible](#isvisible) | boolean | Indicates whether this control is visible. |
-| [Shadow](#shadow) | boolean | Indicates whether to show a shadow. |
-| [LinkedCell](#linkedcell) | String | Gets and sets the linked cell. |
-| [ListFillRange](#listfillrange) | String | Gets and sets the list fill range. |
+## Methods
 
-### CommandButtonActiveXControl.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getAccelerator](#getaccelerator)() | Gets the accelerator key for the control. |
+| [getBackOleColor](../../asposecells.api/activexcontrolbase/#getbackolecolor)() | Gets the ole color of the background. |
+| [getCaption](#getcaption)() | Gets the descriptive text that appears on a control. |
+| [getData](../../asposecells.api/activexcontrol/#getdata)() | Gets the binary data of the control. |
+| [getFont](../../asposecells.api/activexcontrol/#getfont)() | Represents the font of the control. |
+| [getForeOleColor](../../asposecells.api/activexcontrolbase/#getforeolecolor)() | Gets the ole color of the foreground. |
+| [getHeight](../../asposecells.api/activexcontrolbase/#getheight)() | Gets the height of the control in unit of points. |
+| [getIMEMode](../../asposecells.api/activexcontrol/#getimemode)() | Gets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [getLinkedCell](../../asposecells.api/activexcontrolbase/#getlinkedcell)() | Gets the linked cell. |
+| [getListFillRange](../../asposecells.api/activexcontrolbase/#getlistfillrange)() | Gets the list fill range. |
+| [getMouseIcon](../../asposecells.api/activexcontrolbase/#getmouseicon)() | Gets a custom icon to display as the mouse pointer for the control. |
+| [getMousePointer](../../asposecells.api/activexcontrolbase/#getmousepointer)() | Gets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [getPicture](#getpicture)() | Gets the data of the picture. |
+| [getPicturePosition](#getpictureposition)() | Gets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [getShadow](../../asposecells.api/activexcontrolbase/#getshadow)() | Indicates whether to show a shadow. |
+| [getTakeFocusOnClick](#gettakefocusonclick)() | Indicates whether the control takes the focus when clicked. |
+| [getTextAlign](../../asposecells.api/activexcontrol/#gettextalign)() | Represents how to align the text used by the control. See TextAlignmentType |
+| [getType](#gettype)() | Gets the type of the ActiveX control. See ControlType |
+| [getWidth](../../asposecells.api/activexcontrolbase/#getwidth)() | Gets the width of the control in unit of points. |
+| [getWorkbook](../../asposecells.api/activexcontrolbase/#getworkbook)() | Gets the ActiveXControlBase.getWorkbook() object. |
+| [isAutoSize](../../asposecells.api/activexcontrol/#isautosize)() | Indicates whether the control will automatically resize to display its entire contents. |
+| [isEnabled](../../asposecells.api/activexcontrol/#isenabled)() | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [isLocked](../../asposecells.api/activexcontrol/#islocked)() | Indicates whether data in the control is locked for editing. |
+| [isTransparent](../../asposecells.api/activexcontrol/#istransparent)() | Indicates whether the control is transparent. |
+| [isVisible](../../asposecells.api/activexcontrolbase/#isvisible)() | Indicates whether this control is visible. |
+| [isWordWrapped](#iswordwrapped)() | Indicates whether the contents of the control automatically wrap at the end of a line. |
+| [setAccelerator](#setaccelerator)(str) | Sets the accelerator key for the control. |
+| [setAutoSize](../../asposecells.api/activexcontrol/#setautosize)(bool) | Indicates whether the control will automatically resize to display its entire contents. |
+| [setBackOleColor](../../asposecells.api/activexcontrolbase/#setbackolecolor)(int) | Sets the ole color of the background. |
+| [setCaption](#setcaption)(str) | Sets the descriptive text that appears on a control. |
+| [setEnabled](../../asposecells.api/activexcontrol/#setenabled)(bool) | Indicates whether the control can receive the focus and respond to user-generated events. |
+| [setForeOleColor](../../asposecells.api/activexcontrolbase/#setforeolecolor)(int) | Sets the ole color of the foreground. |
+| [setHeight](../../asposecells.api/activexcontrolbase/#setheight)(float) | Sets the height of the control in unit of points. |
+| [setIMEMode](../../asposecells.api/activexcontrol/#setimemode)(int) | Sets the default run-time mode of the Input Method Editor for the control as it receives focus. See InputMethodEditorMode |
+| [setLinkedCell](../../asposecells.api/activexcontrolbase/#setlinkedcell)(str) | Sets the linked cell. |
+| [setListFillRange](../../asposecells.api/activexcontrolbase/#setlistfillrange)(str) | Sets the list fill range. |
+| [setLocked](../../asposecells.api/activexcontrol/#setlocked)(bool) | Indicates whether data in the control is locked for editing. |
+| [setMouseIcon](../../asposecells.api/activexcontrolbase/#setmouseicon)(list[int]) | Sets a custom icon to display as the mouse pointer for the control. |
+| [setMousePointer](../../asposecells.api/activexcontrolbase/#setmousepointer)(int) | Sets the type of icon displayed as the mouse pointer for the control. See ControlMousePointerType |
+| [setPicture](#setpicture)(list[int]) | Sets the data of the picture. |
+| [setPicturePosition](#setpictureposition)(int) | Sets the location of the control's picture relative to its caption. See ControlPicturePositionType |
+| [setShadow](../../asposecells.api/activexcontrolbase/#setshadow)(bool) | Indicates whether to show a shadow. |
+| [setTakeFocusOnClick](#settakefocusonclick)(bool) | Indicates whether the control takes the focus when clicked. |
+| [setTextAlign](../../asposecells.api/activexcontrol/#settextalign)(int) | Represents how to align the text used by the control. See TextAlignmentType |
+| [setTransparent](../../asposecells.api/activexcontrol/#settransparent)(bool) | Indicates whether the control is transparent. |
+| [setVisible](../../asposecells.api/activexcontrolbase/#setvisible)(bool) | Indicates whether this control is visible. |
+| [setWidth](../../asposecells.api/activexcontrolbase/#setwidth)(float) | Sets the width of the control in unit of points. |
+| [setWordWrapped](#setwordwrapped)(bool) | Indicates whether the contents of the control automatically wrap at the end of a line. |
 
-Gets the type of the ActiveX control. The value of the property is ControlType integer constant.
+### getAccelerator() {#getaccelerator}
 
-**Type:** int
+Gets the accelerator key for the control.
 
-### CommandButtonActiveXControl.Caption property {#caption}
+```python
+def getAccelerator(self) -> str
+```
 
-Gets and set the descriptive text that appears on a control.
+**Returns:** str
 
-**Type:** String
+### getCaption() {#getcaption}
 
-### CommandButtonActiveXControl.PicturePosition property {#pictureposition}
+Gets the descriptive text that appears on a control.
 
-Gets and set the location of the control's picture relative to its caption. The value of the property is ControlPicturePositionType integer constant.
+```python
+def getCaption(self) -> str
+```
 
-**Type:** int
+**Returns:** str
 
-### CommandButtonActiveXControl.Picture property {#picture}
+### getPicture() {#getpicture}
 
-Gets and sets the data of the picture.
+Gets the data of the picture.
 
-**Type:** byte[]
+```python
+def getPicture(self) -> list[int]
+```
 
-### CommandButtonActiveXControl.Accelerator property {#accelerator}
+**Returns:** list[int]
 
-Gets and sets the accelerator key for the control.
+### getPicturePosition() {#getpictureposition}
 
-**Type:** char
+Gets the location of the control's picture relative to its caption. See ControlPicturePositionType
 
-### CommandButtonActiveXControl.TakeFocusOnClick property {#takefocusonclick}
+```python
+def getPicturePosition(self) -> int
+```
+
+**Returns:** int
+
+### getTakeFocusOnClick() {#gettakefocusonclick}
 
 Indicates whether the control takes the focus when clicked.
 
-**Type:** boolean
+```python
+def getTakeFocusOnClick(self) -> bool
+```
 
-### CommandButtonActiveXControl.IsWordWrapped property {#iswordwrapped}
+**Returns:** bool
+
+### getType() {#gettype}
+
+Gets the type of the ActiveX control. See ControlType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isWordWrapped() {#iswordwrapped}
 
 Indicates whether the contents of the control automatically wrap at the end of a line.
 
-**Type:** boolean
+```python
+def isWordWrapped(self) -> bool
+```
 
-### CommandButtonActiveXControl.IsEnabled property {#isenabled}
+**Returns:** bool
 
-Indicates whether the control can receive the focus and respond to user-generated events.
+### setAccelerator(str) {#setaccelerator}
 
-**Type:** boolean
+Sets the accelerator key for the control.
 
-### CommandButtonActiveXControl.IsLocked property {#islocked}
+```python
+def setAccelerator(self, value : str) -> None
+```
 
-Indicates whether data in the control is locked for editing.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-**Type:** boolean
+**Returns:** None
 
-### CommandButtonActiveXControl.IsTransparent property {#istransparent}
+### setCaption(str) {#setcaption}
 
-Indicates whether the control is transparent.
+Sets the descriptive text that appears on a control.
 
-**Type:** boolean
+```python
+def setCaption(self, value : str) -> None
+```
 
-### CommandButtonActiveXControl.IsAutoSize property {#isautosize}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-Indicates whether the control will automatically resize to display its entire contents.
+**Returns:** None
 
-**Type:** boolean
+### setPicture(list[int]) {#setpicture}
 
-### CommandButtonActiveXControl.IMEMode property {#imemode}
+Sets the data of the picture.
 
-Gets and sets the default run-time mode of the Input Method Editor for the control as it receives focus. The value of the property is InputMethodEditorMode integer constant.
+```python
+def setPicture(self, value : list[int]) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
 
-### CommandButtonActiveXControl.Font property {#font}
+**Returns:** None
 
-Represents the font of the control.
+### setPicturePosition(int) {#setpictureposition}
 
-**Type:** Font
+Sets the location of the control's picture relative to its caption. See ControlPicturePositionType
 
-### CommandButtonActiveXControl.TextAlign property {#textalign}
+```python
+def setPicturePosition(self, value : int) -> None
+```
 
-Represents how to align the text used by the control. The value of the property is TextAlignmentType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### CommandButtonActiveXControl.Data property {#data}
+### setTakeFocusOnClick(bool) {#settakefocusonclick}
 
-Gets and sets the binary data of the control.
+Indicates whether the control takes the focus when clicked.
 
-**Type:** byte[]
+```python
+def setTakeFocusOnClick(self, value : bool) -> None
+```
 
-### CommandButtonActiveXControl.Workbook property {#workbook}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Gets the Workbook object.
+**Returns:** None
 
-**Type:** Workbook
+### setWordWrapped(bool) {#setwordwrapped}
 
-### CommandButtonActiveXControl.Width property {#width}
+Indicates whether the contents of the control automatically wrap at the end of a line.
 
-Gets and sets the width of the control in unit of points.
+```python
+def setWordWrapped(self, value : bool) -> None
+```
 
-**Type:** float
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### CommandButtonActiveXControl.Height property {#height}
+**Returns:** None
 
-Gets and sets the height of the control in unit of points.
+### See Also
 
-**Type:** float
+* class [ActiveXControl](../activexcontrol/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### CommandButtonActiveXControl.MouseIcon property {#mouseicon}
-
-Gets and sets a custom icon to display as the mouse pointer for the control.
-
-**Type:** byte[]
-
-### CommandButtonActiveXControl.MousePointer property {#mousepointer}
-
-Gets and sets the type of icon displayed as the mouse pointer for the control. The value of the property is ControlMousePointerType integer constant.
-
-**Type:** int
-
-### CommandButtonActiveXControl.ForeOleColor property {#foreolecolor}
-
-Gets and sets the ole color of the foreground. Not applies to Image control.
-
-**Type:** int
-
-### CommandButtonActiveXControl.BackOleColor property {#backolecolor}
-
-Gets and sets the ole color of the background.
-
-**Type:** int
-
-### CommandButtonActiveXControl.IsVisible property {#isvisible}
-
-Indicates whether this control is visible.
-
-**Type:** boolean
-
-### CommandButtonActiveXControl.Shadow property {#shadow}
-
-Indicates whether to show a shadow.
-
-**Type:** boolean
-
-### CommandButtonActiveXControl.LinkedCell property {#linkedcell}
-
-Gets and sets the linked cell.
-
-**Type:** String
-
-### CommandButtonActiveXControl.ListFillRange property {#listfillrange}
-
-Gets and sets the list fill range.
-
-**Type:** String

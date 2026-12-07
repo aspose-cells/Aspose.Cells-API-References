@@ -2,74 +2,82 @@
 title: "PowerQueryFormulaCollection Class"
 linktitle: "PowerQueryFormulaCollection"
 articleTitle: "PowerQueryFormulaCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all power query formulas in the mashup data."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormulaCollection class. Represents all power query formulas in the mashup data."
 type: docs
-weight: 4970
-url: /python-java/asposecells.api/powerqueryformulacollection/
+weight: 5520
+url: "/python-java/asposecells.api/powerqueryformulacollection/"
+keywords: "PowerQueryFormulaCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormulaCollection class
 
 Represents all power query formulas in the mashup data.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PowerQueryFormula | Gets PowerQueryFormula by the index in the list. |
-| [Item (java.lang.String)](#itemjavalangstring) | PowerQueryFormula | Gets PowerQueryFormula by the name of the power query formula. |
+```python
+class PowerQueryFormulaCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [removeBy](#removeby) |  |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets PowerQueryFormula by the index in the list. |
+| [get](#get_1)(str) | Gets PowerQueryFormula by the name of the power query formula. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [removeBy](#removeby)(str) | Remove power query formula by name. |
 
-### PowerQueryFormulaCollection.Count property {#count}
-
-**Type:** int
-
-### PowerQueryFormulaCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets PowerQueryFormula by the index in the list.
 
-**Type:** PowerQueryFormula
+```python
+def get(self, index : int) -> PowerQueryFormula
+```
 
-### PowerQueryFormulaCollection.Item (java.lang.String) property {#itemjavalangstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** [PowerQueryFormula](../../../asposecells.api/powerqueryformula/)
+
+### get(str) {#get_1}
 
 Gets PowerQueryFormula by the name of the power query formula.
 
-**Type:** PowerQueryFormula
+```python
+def get(self, name : str) -> PowerQueryFormula
+```
 
-### removeBy(name) {#removeby}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the item. |
 
-### clear() {#clear}
+**Returns:** [PowerQueryFormula](../../../asposecells.api/powerqueryformula/)
 
-### removeAt(index) {#removeat}
+### removeBy(str) {#removeby}
 
-### iterator() {#iterator}
+Remove power query formula by name.
 
-### get(index) {#get}
+```python
+def removeBy(self, name : str) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of power query formula. |
 
-### contains(value) {#contains}
+**Returns:** None
 
-Reserved for internal use.
+### See Also
 
-### add(value) {#add}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

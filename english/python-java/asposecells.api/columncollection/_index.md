@@ -2,65 +2,72 @@
 title: "ColumnCollection Class"
 linktitle: "ColumnCollection"
 articleTitle: "ColumnCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Collection of the Column objects that represent the individual column(setting)s in a worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ColumnCollection class. Collection of the Column objects that represent the individual column(setting)s in a worksheet. The Column object onl..."
 type: docs
-weight: 1010
-url: /python-java/asposecells.api/columncollection/
+weight: 1070
+url: "/python-java/asposecells.api/columncollection/"
+keywords: "ColumnCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ColumnCollection class
 
-Collection of the Column objects that represent the individual column(setting)s in a worksheet. The Column object only represents the settings such as column width, styles, .etc. for the whole column, has nothing to do with the fact that there are non-empty cells(data) or not in corresponding column. And the "Count" of this collection only represents the count Column objects that have been instantiated in this collection, has nothing to do with the fact that there are non-empty cells(data) or not in the worksheet.
+Collection of the [Column](../column/) objects that represent the individual column(setting)s in a worksheet. The [Column](../column/) object only represents the settings such as column width, styles, .etc. for the whole column, has nothing to do with the fact that there are non-empty cells(data) or not in corresponding column. And the "Count" of this collection only represents the count [Column](../column/) objects that have been instantiated in this collection, has nothing to do with the fact that there are non-empty cells(data) or not in the worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Column | Gets a Column object by column index. The Column object of given column index will be instantiated if it does not exist  |
+```python
+class ColumnCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getByIndex](#getbyindex) | Gets the column object by the index.
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets a Column object by column index. The Column object of given column index will be instantiated if it does not exist before. |
+| [getByIndex](#getbyindex)(int) | :deprecated: Use Columns.GetColumnByIndex() method instead. |
+| [getColumnByIndex](#getcolumnbyindex)(int) | Gets the Column object by the position in the list. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-NOTE: This member is now obsolete. Instead, please use Columns.GetColumnByIndex()  |
-| [getColumnByIndex](#getcolumnbyindex) | Gets the Column object by the position in the list. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### ColumnCollection.Count property {#count}
-
-**Type:** int
-
-### ColumnCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets a Column object by column index. The Column object of given column index will be instantiated if it does not exist before.
 
-**Type:** Column
+```python
+def get(self, columnIndex : int) -> Column
+```
 
-### getByIndex(index) {#getbyindex}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| columnIndex | int |  |
 
-Gets the column object by the index.
+**Returns:** [Column](../../../asposecells.api/column/)
 
-NOTE: This member is now obsolete. Instead, please use Columns.GetColumnByIndex() method. This property will be removed 12 months later since June 2010. Aspose apologizes for any inconvenience you may have experienced.
+### getByIndex(int) {#getbyindex}
+
+:deprecated: Use Columns.GetColumnByIndex() method instead.
+
+```python
+def getByIndex(self, index : int) -> Column
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int |  |
 
-**Returns:** Returns the column object.
+**Returns:** [Column](../../../asposecells.api/column/)
 
-### getColumnByIndex(index) {#getcolumnbyindex}
+### getColumnByIndex(int) {#getcolumnbyindex}
 
 Gets the Column object by the position in the list.
+
+```python
+def getColumnByIndex(self, index : int) -> Column
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -68,24 +75,9 @@ Gets the Column object by the position in the list.
 
 **Returns:** Returns the column object.
 
-### clear() {#clear}
+### See Also
 
-### removeAt(index) {#removeat}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

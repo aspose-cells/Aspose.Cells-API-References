@@ -2,61 +2,178 @@
 title: "PivotConditionalFormat Class"
 linktitle: "PivotConditionalFormat"
 articleTitle: "PivotConditionalFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotConditionalFormat class. Represents the conditional format of pivot table."
 type: docs
-weight: 4520
-url: /python-java/asposecells.api/pivotconditionalformat/
+weight: 5000
+url: "/python-java/asposecells.api/pivotconditionalformat/"
+keywords: "PivotConditionalFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotConditionalFormat class
 
-## Properties
+Represents the conditional format of pivot table.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [PivotAreas](#pivotareas) | PivotAreaCollection |  |
-| [FormatConditions](#formatconditions) | FormatConditionCollection |  |
-| [ScopeType](#scopetype) | int | The value of the property is PivotConditionFormatScopeType integer constant. |
-| [RuleType](#ruletype) | int | The value of the property is PivotConditionFormatRuleType integer constant. |
+```python
+class PivotConditionalFormat
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getCellAreas](#getcellareas) |  |
-| [addCellArea](#addcellarea) |  |
-| [applyTo](#applyto) |  |
-| [addFieldArea](#addfieldarea) |  |
+| [addCellArea](#addcellarea)(CellArea) | Adds an area based on pivot table view. |
+| [addFieldArea](#addfieldarea)(int, str) | Adds an area of pivot field. |
+| [addFieldArea](#addfieldarea_1)(int, PivotField) | Adds an area of pivot field. |
+| [applyTo](#applyto)(int, int, int) | Applies the conditional format to range which must in data region. |
+| [getCellAreas](#getcellareas)() | Gets all cell areas where this conditional format applies to. |
+| [getFormatConditions](#getformatconditions)() | Get conditions for the pivot table conditional format . |
+| [getPivotAreas](#getpivotareas)() | Gets all pivot areas. |
+| [getRuleType](#getruletype)() | Gets rule type for the pivot table condition format . See PivotConditionFormatRuleType |
+| [getScopeType](#getscopetype)() | Gets scope type for the pivot table conditional format . See PivotConditionFormatScopeType |
+| [setRuleType](#setruletype)(int) | Sets rule type for the pivot table condition format . See PivotConditionFormatRuleType |
+| [setScopeType](#setscopetype)(int) | Sets scope type for the pivot table conditional format . See PivotConditionFormatScopeType |
 
-### PivotConditionalFormat.PivotAreas property {#pivotareas}
+### addCellArea(CellArea) {#addcellarea}
 
-**Type:** PivotAreaCollection
+Adds an area based on pivot table view.
 
-### PivotConditionalFormat.FormatConditions property {#formatconditions}
+```python
+def addCellArea(self, ca : CellArea) -> None
+```
 
-**Type:** FormatConditionCollection
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ca | CellArea | The cell area. |
 
-### PivotConditionalFormat.ScopeType property {#scopetype}
+**Returns:** None
 
-The value of the property is PivotConditionFormatScopeType integer constant.
+### addFieldArea(int, str) {#addfieldarea}
 
-**Type:** int
+Adds an area of pivot field.
 
-### PivotConditionalFormat.RuleType property {#ruletype}
+```python
+def addFieldArea(self, axisType : int, fieldName : str) -> None
+```
 
-The value of the property is PivotConditionFormatRuleType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| axisType | int | PivotFieldType. The region type. |
+| fieldName | str | The name of pivot field. |
 
-**Type:** int
+**Returns:** None
+
+### addFieldArea(int, PivotField) {#addfieldarea_1}
+
+Adds an area of pivot field.
+
+```python
+def addFieldArea(self, axisType : int, field : PivotField) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| axisType | int | PivotFieldType. The region type. |
+| field | PivotField | The pivot field. |
+
+**Returns:** None
+
+### applyTo(int, int, int) {#applyto}
+
+Applies the conditional format to range which must in data region.
+
+```python
+def applyTo(self, row : int, column : int, scope : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | The selected row. |
+| column | int | The selected column. |
+| scope | int | PivotConditionFormatScopeType. The scope |
+
+**Returns:** None
 
 ### getCellAreas() {#getcellareas}
 
-### addCellArea(ca) {#addcellarea}
+Gets all cell areas where this conditional format applies to.
 
-### applyTo(row, column, scope) {#applyto}
+```python
+def getCellAreas(self) -> list[CellArea]
+```
 
-### addFieldArea(axisType, fieldName) (1 of 2) {#addfieldarea}
+**Returns:** list[CellArea]
 
----
+### getFormatConditions() {#getformatconditions}
 
-### addFieldArea(axisType, field) (2 of 2) {#addfieldarea-1}
+Get conditions for the pivot table conditional format .
+
+```python
+def getFormatConditions(self) -> FormatConditionCollection
+```
+
+**Returns:** [FormatConditionCollection](../../../asposecells.api/formatconditioncollection/)
+
+### getPivotAreas() {#getpivotareas}
+
+Gets all pivot areas.
+
+```python
+def getPivotAreas(self) -> PivotAreaCollection
+```
+
+**Returns:** [PivotAreaCollection](../../../asposecells.api/pivotareacollection/)
+
+### getRuleType() {#getruletype}
+
+Gets rule type for the pivot table condition format . See PivotConditionFormatRuleType
+
+```python
+def getRuleType(self) -> int
+```
+
+**Returns:** int
+
+### getScopeType() {#getscopetype}
+
+Gets scope type for the pivot table conditional format . See PivotConditionFormatScopeType
+
+```python
+def getScopeType(self) -> int
+```
+
+**Returns:** int
+
+### setRuleType(int) {#setruletype}
+
+Sets rule type for the pivot table condition format . See PivotConditionFormatRuleType
+
+```python
+def setRuleType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setScopeType(int) {#setscopetype}
+
+Sets scope type for the pivot table conditional format . See PivotConditionFormatScopeType
+
+```python
+def setScopeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

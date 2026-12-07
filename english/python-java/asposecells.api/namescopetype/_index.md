@@ -2,21 +2,31 @@
 title: "NameScopeType Enum"
 linktitle: "NameScopeType"
 articleTitle: "NameScopeType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NameScopeType enum. Represents the scope type of defined names."
 type: docs
-weight: 3860
-url: /python-java/asposecells.api/namescopetype/
+weight: 4340
+url: "/python-java/asposecells.api/namescopetype/"
+product_version: "26.11"
 ---
-
 ## NameScopeType enumeration
 
-Utility class containing constants. Represents the scope type of defined names.
+Represents the scope type of defined names.
 
-## Values
+```python
+enum NameScopeType
+```
 
-| Name | Description |
-| --- | --- |
-| ALL | All defined names. |
-| WORKBOOK | The defined names in the workbook. |
-| WORKSHEET | The defined names in a worksheet or all worksheets. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| ALL |  | All defined names. |
+| WORKBOOK |  | The defined names in the workbook. |
+| WORKSHEET |  | The defined names in a worksheet or all worksheets. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

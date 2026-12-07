@@ -2,76 +2,87 @@
 title: "PivotFormatConditionCollection Class"
 linktitle: "PivotFormatConditionCollection"
 articleTitle: "PivotFormatConditionCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents PivotTable Format Conditions."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotFormatConditionCollection class. Represents PivotTable Format Conditions."
 type: docs
-weight: 4680
-url: /python-java/asposecells.api/pivotformatconditioncollection/
+weight: 5200
+url: "/python-java/asposecells.api/pivotformatconditioncollection/"
+keywords: "PivotFormatConditionCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotFormatConditionCollection class
 
-Represents PivotTable Format Conditions.
+Represents [PivotTable](../pivottable/) Format Conditions.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PivotFormatCondition | Gets the pivot FormatCondition object at the specific index. |
+```python
+class PivotFormatConditionCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a pivot FormatCondition to the collection.
+| [add](#add)() | Adds a pivot FormatCondition to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the pivot FormatCondition object at the specific index. |
+| [getCount](#getcount)() | Gets the count of conditional formats. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove a conditional formats. |
 
-not supported |
-| [removeAt](#removeat) |  |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### PivotFormatConditionCollection.Count property {#count}
-
-**Type:** int
-
-### PivotFormatConditionCollection.Item (int) property {#itemint}
-
-Gets the pivot FormatCondition object at the specific index.
-
-**Type:** PivotFormatCondition
-
-### add() (1 of 2) {#add}
+### add() {#add}
 
 Adds a pivot FormatCondition to the collection.
 
-not supported
+```python
+def add(self) -> int
+```
 
-**Returns:** pivot FormatCondition object index.
+**Returns:** int
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets the pivot FormatCondition object at the specific index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> PivotFormatCondition
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-### clear() {#clear}
+**Returns:** [PivotFormatCondition](../../../asposecells.api/pivotformatcondition/)
 
-### iterator() {#iterator}
+### getCount() {#getcount}
 
-### get(index) {#get}
+Gets the count of conditional formats.
 
-Reserved for internal use.
+```python
+def getCount(self) -> int
+```
 
-### contains(value) {#contains}
+**Returns:** int
 
-Reserved for internal use.
+### removeAt(int) {#removeat}
 
-### indexOf(value) {#indexof}
+Remove a conditional formats.
 
-Reserved for internal use.
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

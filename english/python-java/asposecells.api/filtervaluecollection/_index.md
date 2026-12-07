@@ -2,77 +2,132 @@
 title: "FilterValueCollection Class"
 linktitle: "FilterValueCollection"
 articleTitle: "FilterValueCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FilterValueCollection class. Represents the multiple filter collection."
 type: docs
-weight: 2380
-url: /python-java/asposecells.api/filtervaluecollection/
+weight: 2610
+url: "/python-java/asposecells.api/filtervaluecollection/"
+keywords: "FilterValueCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FilterValueCollection class
 
-## Properties
+Represents the multiple filter collection.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [MatchBlank](#matchblank) | boolean |  |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | FilterValue |  |
+```python
+class FilterValueCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) |  |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str) | Adds a label filter criteria. |
+| [add](#add_1)(int, int, int, int) | Adds a date filter criteria value. |
+| [add](#add_2)(int, int, int, int, int, int, int) | Adds a date time filter criteria value. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets FilterValue by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getMatchBlank](#getmatchblank)() | Indicates whether to filter by blank. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
+| [setMatchBlank](#setmatchblank)(bool) | Indicates whether to filter by blank. |
 
-### FilterValueCollection.MatchBlank property {#matchblank}
+### add(str) {#add}
 
-**Type:** boolean
+Adds a label filter criteria.
 
-### FilterValueCollection.Count property {#count}
+```python
+def add(self, filter : str) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| filter | str | The filter data. |
 
-### FilterValueCollection.Item (int) property {#itemint}
+**Returns:** None
 
-**Type:** FilterValue
+### add(int, int, int, int) {#add_1}
 
-### add(filter) (1 of 4) {#add}
+Adds a date filter criteria value.
 
----
+```python
+def add(self, type : int, year : int, month : int, day : int) -> None
+```
 
-### add(type, year, month, day) (2 of 4) {#add-1}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | DateTimeGroupingType. The type of date filter. |
+| year | int | The year. |
+| month | int | The month. |
+| day | int | The day. |
 
----
+**Returns:** None
 
-### add(type, year, month, day, hour, minute, second) (3 of 4) {#add-2}
+### add(int, int, int, int, int, int, int) {#add_2}
 
----
+Adds a date time filter criteria value.
 
-### add(value) (4 of 4) {#add-3}
+```python
+def add(self, type : int, year : int, month : int, day : int, hour : int, minute : int, second : int) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | DateTimeGroupingType. The type of date filter. |
+| year | int | The year. |
+| month | int | The month. |
+| day | int | The day. |
+| hour | int | The hour. |
+| minute | int | The minute. |
+| second | int | The second. |
 
-### clear() {#clear}
+**Returns:** None
 
-### removeAt(index) {#removeat}
+### get(int) {#get}
 
-### iterator() {#iterator}
+Gets FilterValue by index.
 
-### get(index) {#get}
+```python
+def get(self, index : int) -> FilterValue
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-### contains(value) {#contains}
+**Returns:** [FilterValue](../../../asposecells.api/filtervalue/)
 
-Reserved for internal use.
+### getMatchBlank() {#getmatchblank}
 
-### indexOf(value) {#indexof}
+Indicates whether to filter by blank.
 
-Reserved for internal use.
+```python
+def getMatchBlank(self) -> bool
+```
+
+**Returns:** bool
+
+### setMatchBlank(bool) {#setmatchblank}
+
+Indicates whether to filter by blank.
+
+```python
+def setMatchBlank(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

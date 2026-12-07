@@ -2,21 +2,31 @@
 title: "FillPictureType Enum"
 linktitle: "FillPictureType"
 articleTitle: "FillPictureType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FillPictureType enum. Represents the picture fill type."
 type: docs
-weight: 2300
-url: /python-java/asposecells.api/fillpicturetype/
+weight: 2530
+url: "/python-java/asposecells.api/fillpicturetype/"
+product_version: "26.11"
 ---
-
 ## FillPictureType enumeration
 
-Utility class containing constants. Represents the picture fill type.
+Represents the picture fill type.
 
-## Values
+```python
+enum FillPictureType
+```
 
-| Name | Description |
-| --- | --- |
-| STRETCH | Stretch |
-| STACK | Stack |
-| STACK_AND_SCALE | StackAndScale |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| STRETCH |  | Stretch |
+| STACK |  | Stack |
+| STACK_AND_SCALE |  | StackAndScale |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

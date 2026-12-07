@@ -2,49 +2,45 @@
 title: "HyperlinkCollection Class"
 linktitle: "HyperlinkCollection"
 articleTitle: "HyperlinkCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Hyperlink objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HyperlinkCollection class. Encapsulates a collection of Hyperlink objects."
 type: docs
-weight: 3020
-url: /python-java/asposecells.api/hyperlinkcollection/
+weight: 3260
+url: "/python-java/asposecells.api/hyperlinkcollection/"
+keywords: "HyperlinkCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HyperlinkCollection class
 
-Encapsulates a collection of Hyperlink objects.
+Encapsulates a collection of [Hyperlink](../hyperlink/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Hyperlink | Gets the Hyperlink element at the specified index. |
+```python
+class HyperlinkCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a hyperlink to a specified cell or a range of cells. |
-| [removeAt](#removeat) | Remove the hyperlink at the specified index in this collection. |
-| [clear](#clear) | Clears all hyperlinks. |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, int, str) | Adds a hyperlink to a specified cell or a range of cells. |
+| [add](#add_1)(str, int, int, str) | Adds a hyperlink to a specified cell or a range of cells. |
+| [add](#add_2)(str, str, str, str, str) | Adds a hyperlink to a specified cell or a range of cells. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](#clear)() | Clears all hyperlinks. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Hyperlink element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove the hyperlink at the specified index in this collection. |
 
-### HyperlinkCollection.Count property {#count}
-
-**Type:** int
-
-### HyperlinkCollection.Item (int) property {#itemint}
-
-Gets the Hyperlink element at the specified index.
-
-**Type:** Hyperlink
-
-### add(firstRow, firstColumn, totalRows, totalColumns, address) (1 of 4) {#add}
+### add(int, int, int, int, str) {#add}
 
 Adds a hyperlink to a specified cell or a range of cells.
+
+```python
+def add(self, firstRow : int, firstColumn : int, totalRows : int, totalColumns : int, address : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -52,78 +48,86 @@ Adds a hyperlink to a specified cell or a range of cells.
 | firstColumn | int | First column of the hyperlink range. |
 | totalRows | int | Number of rows in this hyperlink range. |
 | totalColumns | int | Number of columns of this hyperlink range. |
-| address | String | Address of the hyperlink. |
+| address | str | Address of the hyperlink. |
 
 **Returns:** Hyperlink object index.
 
-**Example:**
+### add(str, int, int, str) {#add_1}
+
+Adds a hyperlink to a specified cell or a range of cells.
 
 ```python
-excel = Workbook()
-worksheet = excel.getWorksheets().get(0)
-worksheet.getHyperlinks().add("A4", 1, 1, "http://www.aspose.com")
-worksheet.getHyperlinks().add("A5", 1, 1, "Book1.xls")
+def add(self, cellName : str, totalRows : int, totalColumns : int, address : str) -> int
 ```
 
----
-
-### add(cellName, totalRows, totalColumns, address) (2 of 4) {#add-1}
-
-Adds a hyperlink to a specified cell or a range of cells.
-
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | Cell name. |
+| cellName | str | Cell name. |
 | totalRows | int | Number of rows in this hyperlink range. |
 | totalColumns | int | Number of columns of this hyperlink range. |
-| address | String | Address of the hyperlink. |
+| address | str | Address of the hyperlink. |
 
 **Returns:** Hyperlink object index.
 
----
-
-### add(startCellName, endCellName, address, textToDisplay, screenTip) (3 of 4) {#add-2}
+### add(str, str, str, str, str) {#add_2}
 
 Adds a hyperlink to a specified cell or a range of cells.
 
+```python
+def add(self, startCellName : str, endCellName : str, address : str, textToDisplay : str, screenTip : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| startCellName | String | The top-left cell of the range. |
-| endCellName | String | The bottom-right cell of the range. |
-| address | String | Address of the hyperlink. |
-| textToDisplay | String | The text to be displayed for the specified hyperlink. |
-| screenTip | String | The screenTip text for the specified hyperlink. |
+| startCellName | str | The top-left cell of the range. |
+| endCellName | str | The bottom-right cell of the range. |
+| address | str | Address of the hyperlink. |
+| textToDisplay | str | The text to be displayed for the specified hyperlink. |
+| screenTip | str | The screenTip text for the specified hyperlink. |
 
 **Returns:** Hyperlink object index.
-
----
-
-### add(value) (4 of 4) {#add-3}
-
-Reserved for internal use.
-
-### removeAt(index) {#removeat}
-
-Remove the hyperlink at the specified index in this collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The zero based index of the element. |
 
 ### clear() {#clear}
 
 Clears all hyperlinks.
 
-### iterator() {#iterator}
+```python
+def clear(self) -> None
+```
 
-### get(index) {#get}
+**Returns:** None
 
-Reserved for internal use.
+### get(int) {#get}
 
-### contains(value) {#contains}
+Gets the Hyperlink element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> Hyperlink
+```
 
-### indexOf(value) {#indexof}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
 
-Reserved for internal use.
+**Returns:** The element at the specified index.
+
+### removeAt(int) {#removeat}
+
+Remove the hyperlink  at the specified index in this collection.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

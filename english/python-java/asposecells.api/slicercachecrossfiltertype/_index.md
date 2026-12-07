@@ -2,21 +2,31 @@
 title: "SlicerCacheCrossFilterType Enum"
 linktitle: "SlicerCacheCrossFilterType"
 articleTitle: "SlicerCacheCrossFilterType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SlicerCacheCrossFilterType enum. Represent the type how to show items with no data for slicer."
 type: docs
-weight: 6090
-url: /python-java/asposecells.api/slicercachecrossfiltertype/
+weight: 6680
+url: "/python-java/asposecells.api/slicercachecrossfiltertype/"
+product_version: "26.11"
 ---
-
 ## SlicerCacheCrossFilterType enumeration
 
-Utility class containing constants. Represent the type of SlicerCacheCrossFilterType
+Represent the type how to show items with no data for slicer.
 
-## Values
+```python
+enum SlicerCacheCrossFilterType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | The table style element of the slicer style for slicer items with no data is not applied to slicer items with no data, and slicer items with no data are not sorted separately in the list of slicer items in the slicer view |
-| SHOW_ITEMS_WITH_DATA_AT_TOP | The table style element of the slicer style for slicer items with no data is applied to slicer items with no data, and slicer items with no data are sorted at the bottom in the list of slicer items in the slicer view |
-| SHOW_ITEMS_WITH_NO_DATA | The table style element of the slicer style for slicer items with no data is applied to slicer items with no data, and slicer items with no data are not sorted separately in the list of slicer items in the slicer view. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Hide items with no data. |
+| SHOW_ITEMS_WITH_DATA_AT_TOP |  | Show items with data at top. |
+| SHOW_ITEMS_WITH_NO_DATA |  | Show items with no data with natural order. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

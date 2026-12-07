@@ -2,140 +2,443 @@
 title: "MsoFormatPicture Class"
 linktitle: "MsoFormatPicture"
 articleTitle: "MsoFormatPicture"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the picture format."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MsoFormatPicture class. Represents the picture format."
 type: docs
-weight: 3750
-url: /python-java/asposecells.api/msoformatpicture/
+weight: 4230
+url: "/python-java/asposecells.api/msoformatpicture/"
+keywords: "MsoFormatPicture, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## MsoFormatPicture class
 
 Represents the picture format.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [TopCropInch](#topcropinch) | float | Represents the location of the top of the crop rectangle expressed, in unit of inches. |
-| [BottomCropInch](#bottomcropinch) | float | Represents the location of the bottom of the crop rectangle expressed, in unit of inches. |
-| [LeftCropInch](#leftcropinch) | float | Represents the location of the left of the crop rectangle expressed, in unit of inches. |
-| [RightCropInch](#rightcropinch) | float | Represents the location of the right of the crop rectangle expressed, in unit of inches. |
-| [TopCrop](#topcrop) | float | Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height. |
-| [BottomCrop](#bottomcrop) | float | Represents the location of the bottom of the crop rectangle expressed, expressed as a ratio of the image's height. |
-| [LeftCrop](#leftcrop) | float | Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width. |
-| [RightCrop](#rightcrop) | float | Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width. |
-| [Transparency](#transparency) | float | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
-| [TransparentColor](#transparentcolor) | CellsColor | Gets and sets the transparent color of the picture. |
-| [Contrast](#contrast) | float | Represents the contrast modification for the picture.in unit of percentage. It is between -100% and 100%. It works same  |
-| [Brightness](#brightness) | float | Represents the brightness modification for the picture in unit of percentage. It is between -100% and 100%. It works sam |
-| [Gamma](#gamma) | float | Represents gamma of the picture. |
-| [IsBiLevel](#isbilevel) | boolean | Indicates whether this picture should display in two-color black and white. |
-| [IsGray](#isgray) | boolean | Indicates whether this picture should display in grayscale. |
+```python
+class MsoFormatPicture
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [hashCode](#hashcode) | Gets the hash code. |
-| [equals](#equals) |  |
+| [equals](#equals)(Any) |  |
+| [getBottomCrop](#getbottomcrop)() | Represents the location of the bottom of the crop rectangle expressed, expressed as a ratio of the image's height. |
+| [getBottomCropInch](#getbottomcropinch)() | Represents the location of the bottom of the crop rectangle expressed, in unit of inches. |
+| [getBrightness](#getbrightness)() | Represents the brightness modification for the picture in unit of percentage. |
+| [getContrast](#getcontrast)() | Represents the contrast modification for the picture.in unit of percentage. |
+| [getGamma](#getgamma)() | Represents gamma of the picture. |
+| [getLeftCrop](#getleftcrop)() | Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width. |
+| [getLeftCropInch](#getleftcropinch)() | Represents the location of the left of the crop rectangle expressed, in unit of inches. |
+| [getRightCrop](#getrightcrop)() | Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width. |
+| [getRightCropInch](#getrightcropinch)() | Represents the location of the right of the crop rectangle expressed, in unit of inches. |
+| [getTopCrop](#gettopcrop)() | Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height. |
+| [getTopCropInch](#gettopcropinch)() | Represents the location of the top of the crop rectangle expressed, in unit of inches. |
+| [getTransparency](#gettransparency)() | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getTransparentColor](#gettransparentcolor)() | Gets the transparent color of the picture. |
+| [hashCode](#hashcode)() | Gets the hash code. |
+| [isBiLevel](#isbilevel)() | Indicates whether this picture should display in two-color black and white. |
+| [isGray](#isgray)() | Indicates whether this picture should display in grayscale. |
+| [setBiLevel](#setbilevel)(bool) | Indicates whether this picture should display in two-color black and white. |
+| [setBottomCrop](#setbottomcrop)(float) | Represents the location of the bottom of the crop rectangle expressed, expressed as a ratio of the image's height. |
+| [setBottomCropInch](#setbottomcropinch)(float) | Represents the location of the bottom of the crop rectangle expressed, in unit of inches. |
+| [setBrightness](#setbrightness)(float) | Represents the brightness modification for the picture in unit of percentage. |
+| [setContrast](#setcontrast)(float) | Represents the contrast modification for the picture.in unit of percentage. |
+| [setGamma](#setgamma)(float) | Represents gamma of the picture. |
+| [setGray](#setgray)(bool) | Indicates whether this picture should display in grayscale. |
+| [setLeftCrop](#setleftcrop)(float) | Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width. |
+| [setLeftCropInch](#setleftcropinch)(float) | Represents the location of the left of the crop rectangle expressed, in unit of inches. |
+| [setRightCrop](#setrightcrop)(float) | Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width. |
+| [setRightCropInch](#setrightcropinch)(float) | Represents the location of the right of the crop rectangle expressed, in unit of inches. |
+| [setTopCrop](#settopcrop)(float) | Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height. |
+| [setTopCropInch](#settopcropinch)(float) | Represents the location of the top of the crop rectangle expressed, in unit of inches. |
+| [setTransparency](#settransparency)(float) | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [setTransparentColor](#settransparentcolor)(CellsColor) | Sets the transparent color of the picture. |
 
-### MsoFormatPicture.TopCropInch property {#topcropinch}
+### equals(Any) {#equals}
 
-Represents the location of the top of the crop rectangle expressed, in unit of inches.
+```python
+def equals(self, obj : Any) -> bool
+```
 
-**Type:** float
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Any |  |
 
-### MsoFormatPicture.BottomCropInch property {#bottomcropinch}
+**Returns:** bool
 
-Represents the location of the bottom of the crop rectangle expressed, in unit of inches.
-
-**Type:** float
-
-### MsoFormatPicture.LeftCropInch property {#leftcropinch}
-
-Represents the location of the left of the crop rectangle expressed, in unit of inches.
-
-**Type:** float
-
-### MsoFormatPicture.RightCropInch property {#rightcropinch}
-
-Represents the location of the right of the crop rectangle expressed, in unit of inches.
-
-**Type:** float
-
-### MsoFormatPicture.TopCrop property {#topcrop}
-
-Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height.
-
-**Type:** float
-
-### MsoFormatPicture.BottomCrop property {#bottomcrop}
+### getBottomCrop() {#getbottomcrop}
 
 Represents the location of the bottom of the crop rectangle expressed, expressed as a ratio of the image's height.
 
-**Type:** float
+```python
+def getBottomCrop(self) -> float
+```
 
-### MsoFormatPicture.LeftCrop property {#leftcrop}
+**Returns:** float
 
-Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width.
+### getBottomCropInch() {#getbottomcropinch}
 
-**Type:** float
+Represents the location of the bottom of the crop rectangle expressed, in unit of inches.
 
-### MsoFormatPicture.RightCrop property {#rightcrop}
+```python
+def getBottomCropInch(self) -> float
+```
 
-Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width.
+**Returns:** float
 
-**Type:** float
+### getBrightness() {#getbrightness}
 
-### MsoFormatPicture.Transparency property {#transparency}
+Represents the brightness modification for the picture in unit of percentage.
 
-Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+```python
+def getBrightness(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### MsoFormatPicture.TransparentColor property {#transparentcolor}
+### getContrast() {#getcontrast}
 
-Gets and sets the transparent color of the picture.
+Represents the contrast modification for the picture.in unit of percentage.
 
-**Type:** CellsColor
+```python
+def getContrast(self) -> float
+```
 
-### MsoFormatPicture.Contrast property {#contrast}
+**Returns:** float
 
-Represents the contrast modification for the picture.in unit of percentage. It is between -100% and 100%. It works same as Excel 2007 or above version.
-
-**Type:** float
-
-### MsoFormatPicture.Brightness property {#brightness}
-
-Represents the brightness modification for the picture in unit of percentage. It is between -100% and 100%. It works same as Excel 2007 or above version.
-
-**Type:** float
-
-### MsoFormatPicture.Gamma property {#gamma}
+### getGamma() {#getgamma}
 
 Represents gamma of the picture.
 
-**Type:** float
+```python
+def getGamma(self) -> float
+```
 
-### MsoFormatPicture.IsBiLevel property {#isbilevel}
+**Returns:** float
 
-Indicates whether this picture should display in two-color black and white.
+### getLeftCrop() {#getleftcrop}
 
-**Type:** boolean
+Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width.
 
-### MsoFormatPicture.IsGray property {#isgray}
+```python
+def getLeftCrop(self) -> float
+```
 
-Indicates whether this picture should display in grayscale.
+**Returns:** float
 
-**Type:** boolean
+### getLeftCropInch() {#getleftcropinch}
+
+Represents the location of the left of the crop rectangle expressed, in unit of inches.
+
+```python
+def getLeftCropInch(self) -> float
+```
+
+**Returns:** float
+
+### getRightCrop() {#getrightcrop}
+
+Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width.
+
+```python
+def getRightCrop(self) -> float
+```
+
+**Returns:** float
+
+### getRightCropInch() {#getrightcropinch}
+
+Represents the location of the right of the crop rectangle expressed, in unit of inches.
+
+```python
+def getRightCropInch(self) -> float
+```
+
+**Returns:** float
+
+### getTopCrop() {#gettopcrop}
+
+Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height.
+
+```python
+def getTopCrop(self) -> float
+```
+
+**Returns:** float
+
+### getTopCropInch() {#gettopcropinch}
+
+Represents the location of the top of the crop rectangle expressed, in unit of inches.
+
+```python
+def getTopCropInch(self) -> float
+```
+
+**Returns:** float
+
+### getTransparency() {#gettransparency}
+
+Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def getTransparency(self) -> float
+```
+
+**Returns:** float
+
+### getTransparentColor() {#gettransparentcolor}
+
+Gets the transparent color of the picture.
+
+```python
+def getTransparentColor(self) -> CellsColor
+```
+
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
 ### hashCode() {#hashcode}
 
 Gets the hash code.
 
-### equals(obj) {#equals}
+```python
+def hashCode(self) -> int
+```
+
+**Returns:** int
+
+### isBiLevel() {#isbilevel}
+
+Indicates whether this picture should display in two-color black and white.
+
+```python
+def isBiLevel(self) -> bool
+```
+
+**Returns:** bool
+
+### isGray() {#isgray}
+
+Indicates whether this picture should display in grayscale.
+
+```python
+def isGray(self) -> bool
+```
+
+**Returns:** bool
+
+### setBiLevel(bool) {#setbilevel}
+
+Indicates whether this picture should display in two-color black and white.
+
+```python
+def setBiLevel(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object |  |
+| value | bool |  |
+
+**Returns:** None
+
+### setBottomCrop(float) {#setbottomcrop}
+
+Represents the location of the bottom of the crop rectangle expressed, expressed as a ratio of the image's height.
+
+```python
+def setBottomCrop(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setBottomCropInch(float) {#setbottomcropinch}
+
+Represents the location of the bottom of the crop rectangle expressed, in unit of inches.
+
+```python
+def setBottomCropInch(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setBrightness(float) {#setbrightness}
+
+Represents the brightness modification for the picture in unit of percentage.
+
+```python
+def setBrightness(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setContrast(float) {#setcontrast}
+
+Represents the contrast modification for the picture.in unit of percentage.
+
+```python
+def setContrast(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setGamma(float) {#setgamma}
+
+Represents gamma of the picture.
+
+```python
+def setGamma(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setGray(bool) {#setgray}
+
+Indicates whether this picture should display in grayscale.
+
+```python
+def setGray(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLeftCrop(float) {#setleftcrop}
+
+Represents the location of the left of the crop rectangle expressed, expressed as a ratio of the image's width.
+
+```python
+def setLeftCrop(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setLeftCropInch(float) {#setleftcropinch}
+
+Represents the location of the left of the crop rectangle expressed, in unit of inches.
+
+```python
+def setLeftCropInch(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setRightCrop(float) {#setrightcrop}
+
+Represents the location of the right of the crop rectangle expressed, expressed as a ratio of the image's width.
+
+```python
+def setRightCrop(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setRightCropInch(float) {#setrightcropinch}
+
+Represents the location of the right of the crop rectangle expressed, in unit of inches.
+
+```python
+def setRightCropInch(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTopCrop(float) {#settopcrop}
+
+Represents the location of the top of the crop rectangle expressed, expressed as a ratio of the image's height.
+
+```python
+def setTopCrop(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTopCropInch(float) {#settopcropinch}
+
+Represents the location of the top of the crop rectangle expressed, in unit of inches.
+
+```python
+def setTopCropInch(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTransparency(float) {#settransparency}
+
+Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def setTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTransparentColor(CellsColor) {#settransparentcolor}
+
+Sets the transparent color of the picture.
+
+```python
+def setTransparentColor(self, value : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellsColor |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

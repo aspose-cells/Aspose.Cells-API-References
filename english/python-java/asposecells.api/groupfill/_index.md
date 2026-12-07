@@ -2,32 +2,32 @@
 title: "GroupFill Class"
 linktitle: "GroupFill"
 articleTitle: "GroupFill"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents this fill format should inherit the fill properties of the group."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.GroupFill class. Represents this fill format should inherit the fill properties of the group."
 type: docs
-weight: 2780
-url: /python-java/asposecells.api/groupfill/
+weight: 3010
+url: "/python-java/asposecells.api/groupfill/"
+keywords: "GroupFill, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## GroupFill class
 
 Represents this fill format should inherit the fill properties of the group.
+
+```python
+class GroupFill : Fill
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | / |
-| [hashCode](#hashcode) | Gets the hash code. |
+| [equals](../../asposecells.api/fill/#equals)(Any) | / |
+| [hashCode](../../asposecells.api/fill/#hashcode)() | Gets the hash code. |
 
-### equals(obj) {#equals}
+### See Also
 
-/
+* class [Fill](../fill/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object |  |
-
-### hashCode() {#hashcode}
-
-Gets the hash code.

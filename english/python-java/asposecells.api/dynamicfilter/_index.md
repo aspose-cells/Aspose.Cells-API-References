@@ -2,39 +2,107 @@
 title: "DynamicFilter Class"
 linktitle: "DynamicFilter"
 articleTitle: "DynamicFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the dynamic filter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DynamicFilter class. Represents the dynamic filter."
 type: docs
-weight: 1890
-url: /python-java/asposecells.api/dynamicfilter/
+weight: 2090
+url: "/python-java/asposecells.api/dynamicfilter/"
+keywords: "DynamicFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DynamicFilter class
 
 Represents the dynamic filter.
 
-## Properties
+```python
+class DynamicFilter
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getDynamicFilterType](#getdynamicfiltertype)() | Gets the type of this dynamic filter. See DynamicFilterType |
+| [getMaxValue](#getmaxvalue)() | Gets the dynamic filter max value. |
+| [getValue](#getvalue)() | Gets the dynamic filter value. |
+| [setDynamicFilterType](#setdynamicfiltertype)(int) | Sets the type of this dynamic filter. See DynamicFilterType |
+| [setMaxValue](#setmaxvalue)(Any) | Sets the dynamic filter max value. |
+| [setValue](#setvalue)(Any) | Sets the dynamic filter value. |
+
+### getDynamicFilterType() {#getdynamicfiltertype}
+
+Gets the type of this dynamic filter. See DynamicFilterType
+
+```python
+def getDynamicFilterType(self) -> int
+```
+
+**Returns:** int
+
+### getMaxValue() {#getmaxvalue}
+
+Gets the dynamic filter max value.
+
+```python
+def getMaxValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getValue() {#getvalue}
+
+Gets the dynamic filter value.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### setDynamicFilterType(int) {#setdynamicfiltertype}
+
+Sets the type of this dynamic filter. See DynamicFilterType
+
+```python
+def setDynamicFilterType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [DynamicFilterType](#dynamicfiltertype) | int | Gets and sets the dynamic filter type. The value of the property is DynamicFilterType integer constant. |
-| [Value](#value) | Object | Gets and sets the dynamic filter value. |
-| [MaxValue](#maxvalue) | Object | Gets and sets the dynamic filter max value. |
+| value | int |  |
 
-### DynamicFilter.DynamicFilterType property {#dynamicfiltertype}
+**Returns:** None
 
-Gets and sets the dynamic filter type. The value of the property is DynamicFilterType integer constant.
+### setMaxValue(Any) {#setmaxvalue}
 
-**Type:** int
+Sets the dynamic filter max value.
 
-### DynamicFilter.Value property {#value}
+```python
+def setMaxValue(self, value : Any) -> None
+```
 
-Gets and sets the dynamic filter value.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
 
-**Type:** Object
+**Returns:** None
 
-### DynamicFilter.MaxValue property {#maxvalue}
+### setValue(Any) {#setvalue}
 
-Gets and sets the dynamic filter max value.
+Sets the dynamic filter value.
 
-**Type:** Object
+```python
+def setValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

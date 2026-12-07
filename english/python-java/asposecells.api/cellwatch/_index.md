@@ -2,47 +2,117 @@
 title: "CellWatch Class"
 linktitle: "CellWatch"
 articleTitle: "CellWatch"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents Cell Watch Item in the 'watch window'."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CellWatch class. Represents Cell Watch Item in the 'watch window'."
 type: docs
-weight: 600
-url: /python-java/asposecells.api/cellwatch/
+weight: 740
+url: "/python-java/asposecells.api/cellwatch/"
+keywords: "CellWatch, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CellWatch class
 
-Represents Cell Watch Item in the 'watch window'.
+Represents [Cell](../cell/) Watch Item in the 'watch window'.
+
+```python
+class CellWatch
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [CellWatch](#constructor) |  |
+| [CellWatch](#constructor)() | Initializes a new instance of the CellWatch class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Row](#row) | int | Gets and sets the row of the cell. |
-| [Column](#column) | int | Gets and sets the column of the cell. |
-| [CellName](#cellname) | String | Gets and sets the name of the cell. |
+| Name | Description |
+| --- | --- |
+| [getCellName](#getcellname)() | Gets the name of the cell. |
+| [getColumn](#getcolumn)() | Gets the column of the cell. |
+| [getRow](#getrow)() | Gets the row of the cell. |
+| [setCellName](#setcellname)(str) | Sets the name of the cell. |
+| [setColumn](#setcolumn)(int) | Sets the column of the cell. |
+| [setRow](#setrow)(int) | Sets the row of the cell. |
 
 ### CellWatch() {#constructor}
 
-### CellWatch.Row property {#row}
+Initializes a new instance of the CellWatch class.
 
-Gets and sets the row of the cell.
+### getCellName() {#getcellname}
 
-**Type:** int
+Gets the name of the cell.
 
-### CellWatch.Column property {#column}
+```python
+def getCellName(self) -> str
+```
 
-Gets and sets the column of the cell.
+**Returns:** str
 
-**Type:** int
+### getColumn() {#getcolumn}
 
-### CellWatch.CellName property {#cellname}
+Gets the column of the cell.
 
-Gets and sets the name of the cell.
+```python
+def getColumn(self) -> int
+```
 
-**Type:** String
+**Returns:** int
+
+### getRow() {#getrow}
+
+Gets the row of the cell.
+
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### setCellName(str) {#setcellname}
+
+Sets the name of the cell.
+
+```python
+def setCellName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setColumn(int) {#setcolumn}
+
+Sets the column of the cell.
+
+```python
+def setColumn(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setRow(int) {#setrow}
+
+Sets the row of the cell.
+
+```python
+def setRow(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

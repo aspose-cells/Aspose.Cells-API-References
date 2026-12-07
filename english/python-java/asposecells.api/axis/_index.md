@@ -2,313 +2,971 @@
 title: "Axis Class"
 linktitle: "Axis"
 articleTitle: "Axis"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents an axis of chart."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Axis class. Encapsulates the object that represents an axis of a chart. From the following codes , you can learn how to set unit, maximum and..."
 type: docs
-weight: 240
-url: /python-java/asposecells.api/axis/
+weight: 300
+url: "/python-java/asposecells.api/axis/"
+keywords: "Axis, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Axis class
 
-Encapsulates the object that represents an axis of chart.
+Encapsulates the object that represents an axis of a chart. From the following codes , you can learn how to set unit, maximum and minimum value  of Axis.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Area](#area) | Area | Gets the Area . |
-| [IsAutomaticMinValue](#isautomaticminvalue) | boolean | Indicates whether the min value is automatically assigned. |
-| [MinValue](#minvalue) | Object | Represents the minimum value on the value axis. The minValue type only can be double or DateTime |
-| [IsAutomaticMaxValue](#isautomaticmaxvalue) | boolean | Indicates whether the max value is automatically assigned. |
-| [MaxValue](#maxvalue) | Object | Represents the maximum value on the value axis. The maxValue type only can be double or DateTime |
-| [IsAutomaticMajorUnit](#isautomaticmajorunit) | boolean | Indicates whether the major unit of the axis is automatically assigned. |
-| [MajorUnit](#majorunit) | float | Represents the major units for the axis. The major units must be greater than zero. |
-| [IsAutomaticMinorUnit](#isautomaticminorunit) | boolean | Indicates whether the minor unit of the axis is automatically assigned. |
-| [MinorUnit](#minorunit) | float | Represents the minor units for the axis. The minor units must be greater than zero. |
-| [AxisLine](#axisline) | Line | Gets the appearance of an Axis. |
-| [MajorTickMark](#majortickmark) | int | Represents the type of major tick mark for the specified axis. The value of the property is TickMarkType integer constan |
-| [MinorTickMark](#minortickmark) | int | Represents the type of minor tick mark for the specified axis. The value of the property is TickMarkType integer constan |
-| [TickLabelPosition](#ticklabelposition) | int | Represents the position of tick-mark labels on the specified axis. The value of the property is TickLabelPositionType in |
-| [CrossAt](#crossat) | float | Represents the point on the value axis where the category axis crosses it. The number should be a integer when it applie |
-| [CrossType](#crosstype) | int | Represents the CrossType on the specified axis where the other axis crosses. The value of the property is CrossType inte |
-| [LogBase](#logbase) | float | Represents the logarithmic base. Default value is 10.Only applies for Excel2007. |
-| [IsLogarithmic](#islogarithmic) | boolean | Represents if the value axis scale type is logarithmic or not. |
-| [IsPlotOrderReversed](#isplotorderreversed) | boolean | Represents if Microsoft Excel plots data points from last to first. |
-| [AxisBetweenCategories](#axisbetweencategories) | boolean | Represents if the value axis crosses the category axis between categories. This property applies only to category axes,  |
-| [TickLabels](#ticklabels) | TickLabels | Returns a TickLabels object that represents the tick-mark labels for the specified axis. |
-| [TickLabelSpacing](#ticklabelspacing) | int | Represents the number of categories or series between tick-mark labels. Applies only to category and series axes. The nu |
-| [IsAutoTickLabelSpacing](#isautoticklabelspacing) | boolean | Indicates whether the spacing of tick label is automatic |
-| [TickMarkSpacing](#tickmarkspacing) | int | Returns or sets the number of categories or series between tick marks. Applies only to category and series axes. The num |
-| [DisplayUnit](#displayunit) | int | Represents the unit label for the specified axis. The value of the property is DisplayUnitType integer constant. |
-| [CustUnit](#custunit) | int | Specifies a custom value for the display unit. NOTE: This property is now obsolete. Instead, please use Axis.CustomUnit  |
-| [CustomUnit](#customunit) | int | Specifies a custom value for the display unit. |
-| [CustomDisplayUnit](#customdisplayunit) | float |  |
-| [DisplayUnitLabel](#displayunitlabel) | DisplayUnitLabel | Represents a unit label on an axis in the specified chart. Unit labels are useful for charting large values— for example |
-| [IsDisplayUnitLabelShown](#isdisplayunitlabelshown) | boolean | Represents if the display unit label is shown on the specified axis. The default value is True. |
-| [Title](#title) | Title | Gets the axis' title. |
-| [CategoryType](#categorytype) | int | Represents the category axis type. The value of the property is CategoryType integer constant. |
-| [BaseUnitScale](#baseunitscale) | int | Represents the base unit scale for the category axis. The value of the property is TimeUnit integer constant. Setting th |
-| [IsBaseUnitAuto](#isbaseunitauto) | boolean | Represents whether the base unit is automatic. |
-| [MajorUnitScale](#majorunitscale) | int | Represents the major unit scale for the category axis. The value of the property is TimeUnit integer constant. |
-| [MinorUnitScale](#minorunitscale) | int | Represents the major unit scale for the category axis. The value of the property is TimeUnit integer constant. |
-| [IsVisible](#isvisible) | boolean | Represents if the axis is visible. |
-| [MajorGridLines](#majorgridlines) | Line | Represents major gridlines on a chart axis. |
-| [MinorGridLines](#minorgridlines) | Line | Represents minor gridlines on a chart axis. |
-| [HasMultiLevelLabels](#hasmultilevellabels) | boolean | Indicates whether the labels shall be shown as multi level. Only valid for category axis. |
-| [AxisLabels](#axislabels) | ArrayList | Gets the labels of the axis after call Chart.Calculate() method. NOTE: This member is now obsolete. Instead, please use  |
-| [Bins](#bins) | AxisBins | Represents bins on a chart(Histogram/Pareto) axis |
+```python
+class Axis
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getAxisTexts](#getaxistexts) | Gets the labels of the axis after call Chart.Calculate() method. |
+| [getArea](#getarea)() | Gets the Axis.getArea(). |
+| [getAxisBetweenCategories](#getaxisbetweencategories)() | Represents if the value axis crosses the category axis between categories. |
+| [getAxisLabels](#getaxislabels)() | :deprecated: Use Axis.GetAxisTexts method, instead. |
+| [getAxisLine](#getaxisline)() | Gets the appearance of an Axis. |
+| [getAxisTexts](#getaxistexts)() | Gets the labels of the axis after call Chart.Calculate() method. |
+| [getBaseUnitScale](#getbaseunitscale)() | Represents the base unit scale for the category axis. See TimeUnit |
+| [getBins](#getbins)() | Represents bins on a chart(Histogram/Pareto) axis |
+| [getCategoryType](#getcategorytype)() | Represents the type of the category axis. See CategoryType |
+| [getCrossAt](#getcrossat)() | Represents the point on the value axis where the category axis crosses it. |
+| [getCrossType](#getcrosstype)() | Represents the Axis.getCrossType() on the specified axis where the other axis crosses. See CrossType |
+| [getCustUnit](#getcustunit)() | :deprecated: Use Axis.CustomUnit property, instead. |
+| [getCustomDisplayUnit](#getcustomdisplayunit)() | Specifies a custom value for the display unit. |
+| [getCustomUnit](#getcustomunit)() | :deprecated: Use Axis.CustomDisplayUnit property, instead. |
+| [getDisplayUnit](#getdisplayunit)() | Represents the unit label for the specified axis. See DisplayUnitType |
+| [getDisplayUnitLabel](#getdisplayunitlabel)() | Represents a unit label on an axis in the specified chart. Unit labels are useful for charting large values - for example, in the millions or billions. |
+| [getLogBase](#getlogbase)() | Represents the logarithmic base. Default value is 10. |
+| [getMajorGridLines](#getmajorgridlines)() | Represents major gridlines on a chart axis. |
+| [getMajorTickMark](#getmajortickmark)() | Represents the type of major tick mark for the specified axis. See TickMarkType |
+| [getMajorUnit](#getmajorunit)() | Represents the major units for the axis. |
+| [getMajorUnitScale](#getmajorunitscale)() | Represents the major unit scale for the category axis. See TimeUnit |
+| [getMaxValue](#getmaxvalue)() | Represents the maximum value on the value axis. |
+| [getMinValue](#getminvalue)() | Represents the minimum value on the value axis. |
+| [getMinorGridLines](#getminorgridlines)() | Represents minor gridlines on a chart axis. |
+| [getMinorTickMark](#getminortickmark)() | Represents the type of minor tick mark for the specified axis. See TickMarkType |
+| [getMinorUnit](#getminorunit)() | Represents the minor units for the axis. |
+| [getMinorUnitScale](#getminorunitscale)() | Represents the major unit scale for the category axis. See TimeUnit |
+| [getTickLabelPosition](#getticklabelposition)() | Represents the position of tick-mark labels on the specified axis. See TickLabelPositionType |
+| [getTickLabelSpacing](#getticklabelspacing)() | Represents the number of categories or series between tick-mark labels. Applies only to category and series axes. |
+| [getTickLabels](#getticklabels)() | Returns a Axis.getTickLabels() object that represents the tick-mark labels for the specified axis. |
+| [getTickMarkSpacing](#gettickmarkspacing)() | Returns or sets the number of categories or series between tick marks. Applies only to category and series axes. |
+| [getTitle](#gettitle)() | Gets the title of this axis in the chart. |
+| [hasMultiLevelLabels](#hasmultilevellabels)() | Indicates whether the labels shall be shown as multi level. |
+| [isAutoTickLabelSpacing](#isautoticklabelspacing)() | Indicates whether the spacing of tick label is automatic |
+| [isAutomaticMajorUnit](#isautomaticmajorunit)() | Indicates whether the major unit of the axis is automatically assigned. |
+| [isAutomaticMaxValue](#isautomaticmaxvalue)() | Indicates whether the max value is automatically assigned. |
+| [isAutomaticMinValue](#isautomaticminvalue)() | Indicates whether the min value is automatically assigned. |
+| [isAutomaticMinorUnit](#isautomaticminorunit)() | Indicates whether the minor unit of the axis is automatically assigned. |
+| [isBaseUnitAuto](#isbaseunitauto)() | Represents whether the base unit is automatic. |
+| [isDisplayUnitLabelShown](#isdisplayunitlabelshown)() | Represents if the display unit label is shown on the specified axis. |
+| [isLogarithmic](#islogarithmic)() | Represents if the value axis scale type is logarithmic or not. |
+| [isPlotOrderReversed](#isplotorderreversed)() | Represents if Microsoft Excel plots data points from last to first. |
+| [isVisible](#isvisible)() | Represents if the axis is visible. |
+| [setAutoTickLabelSpacing](#setautoticklabelspacing)(bool) | Indicates whether the spacing of tick label is automatic |
+| [setAutomaticMajorUnit](#setautomaticmajorunit)(bool) | Indicates whether the major unit of the axis is automatically assigned. |
+| [setAutomaticMaxValue](#setautomaticmaxvalue)(bool) | Indicates whether the max value is automatically assigned. |
+| [setAutomaticMinValue](#setautomaticminvalue)(bool) | Indicates whether the min value is automatically assigned. |
+| [setAutomaticMinorUnit](#setautomaticminorunit)(bool) | Indicates whether the minor unit of the axis is automatically assigned. |
+| [setAxisBetweenCategories](#setaxisbetweencategories)(bool) | Represents if the value axis crosses the category axis between categories. |
+| [setBaseUnitAuto](#setbaseunitauto)(bool) | Represents whether the base unit is automatic. |
+| [setBaseUnitScale](#setbaseunitscale)(int) | Represents the base unit scale for the category axis. See TimeUnit |
+| [setCategoryType](#setcategorytype)(int) | Represents the type of the category axis. See CategoryType |
+| [setCrossAt](#setcrossat)(float) | Represents the point on the value axis where the category axis crosses it. |
+| [setCrossType](#setcrosstype)(int) | Represents the Axis.getCrossType() on the specified axis where the other axis crosses. See CrossType |
+| [setCustUnit](#setcustunit)(int) | :deprecated: Use Axis.CustomUnit property, instead. |
+| [setCustomDisplayUnit](#setcustomdisplayunit)(float) | Specifies a custom value for the display unit. |
+| [setCustomUnit](#setcustomunit)(int) | :deprecated: Use Axis.CustomDisplayUnit property, instead. |
+| [setDisplayUnit](#setdisplayunit)(int) | Represents the unit label for the specified axis. See DisplayUnitType |
+| [setDisplayUnitLabelShown](#setdisplayunitlabelshown)(bool) | Represents if the display unit label is shown on the specified axis. |
+| [setHasMultiLevelLabels](#sethasmultilevellabels)(bool) | Indicates whether the labels shall be shown as multi level. |
+| [setLogBase](#setlogbase)(float) | Represents the logarithmic base. Default value is 10. |
+| [setLogarithmic](#setlogarithmic)(bool) | Represents if the value axis scale type is logarithmic or not. |
+| [setMajorTickMark](#setmajortickmark)(int) | Represents the type of major tick mark for the specified axis. See TickMarkType |
+| [setMajorUnit](#setmajorunit)(float) | Represents the major units for the axis. |
+| [setMajorUnitScale](#setmajorunitscale)(int) | Represents the major unit scale for the category axis. See TimeUnit |
+| [setMaxValue](#setmaxvalue)(Any) | Represents the maximum value on the value axis. |
+| [setMinValue](#setminvalue)(Any) | Represents the minimum value on the value axis. |
+| [setMinorTickMark](#setminortickmark)(int) | Represents the type of minor tick mark for the specified axis. See TickMarkType |
+| [setMinorUnit](#setminorunit)(float) | Represents the minor units for the axis. |
+| [setMinorUnitScale](#setminorunitscale)(int) | Represents the major unit scale for the category axis. See TimeUnit |
+| [setPlotOrderReversed](#setplotorderreversed)(bool) | Represents if Microsoft Excel plots data points from last to first. |
+| [setTickLabelPosition](#setticklabelposition)(int) | Represents the position of tick-mark labels on the specified axis. See TickLabelPositionType |
+| [setTickLabelSpacing](#setticklabelspacing)(int) | Represents the number of categories or series between tick-mark labels. Applies only to category and series axes. |
+| [setTickMarkSpacing](#settickmarkspacing)(int) | Returns or sets the number of categories or series between tick marks. Applies only to category and series axes. |
+| [setVisible](#setvisible)(bool) | Represents if the axis is visible. |
 
-### Axis.Area property {#area}
+### getArea() {#getarea}
 
-Gets the Area .
+Gets the Axis.getArea().
 
-**Type:** Area
+```python
+def getArea(self) -> Area
+```
 
-### Axis.IsAutomaticMinValue property {#isautomaticminvalue}
+**Returns:** [Area](../../../asposecells.api/area/)
 
-Indicates whether the min value is automatically assigned.
+### getAxisBetweenCategories() {#getaxisbetweencategories}
 
-**Type:** boolean
+Represents if the value axis crosses the category axis between categories.
 
-### Axis.MinValue property {#minvalue}
+```python
+def getAxisBetweenCategories(self) -> bool
+```
 
-Represents the minimum value on the value axis. The minValue type only can be double or DateTime
+**Returns:** bool
 
-**Type:** Object
+### getAxisLabels() {#getaxislabels}
 
-### Axis.IsAutomaticMaxValue property {#isautomaticmaxvalue}
+:deprecated: Use Axis.GetAxisTexts method, instead.
 
-Indicates whether the max value is automatically assigned.
+```python
+def getAxisLabels(self) -> list[Any]
+```
 
-**Type:** boolean
+**Returns:** list[Any]
 
-### Axis.MaxValue property {#maxvalue}
-
-Represents the maximum value on the value axis. The maxValue type only can be double or DateTime
-
-**Type:** Object
-
-### Axis.IsAutomaticMajorUnit property {#isautomaticmajorunit}
-
-Indicates whether the major unit of the axis is automatically assigned.
-
-**Type:** boolean
-
-### Axis.MajorUnit property {#majorunit}
-
-Represents the major units for the axis. The major units must be greater than zero.
-
-**Type:** float
-
-### Axis.IsAutomaticMinorUnit property {#isautomaticminorunit}
-
-Indicates whether the minor unit of the axis is automatically assigned.
-
-**Type:** boolean
-
-### Axis.MinorUnit property {#minorunit}
-
-Represents the minor units for the axis. The minor units must be greater than zero.
-
-**Type:** float
-
-### Axis.AxisLine property {#axisline}
+### getAxisLine() {#getaxisline}
 
 Gets the appearance of an Axis.
 
-**Type:** Line
-
-### Axis.MajorTickMark property {#majortickmark}
-
-Represents the type of major tick mark for the specified axis. The value of the property is TickMarkType integer constant.
-
-**Type:** int
-
-### Axis.MinorTickMark property {#minortickmark}
-
-Represents the type of minor tick mark for the specified axis. The value of the property is TickMarkType integer constant.
-
-**Type:** int
-
-### Axis.TickLabelPosition property {#ticklabelposition}
-
-Represents the position of tick-mark labels on the specified axis. The value of the property is TickLabelPositionType integer constant.
-
-**Type:** int
-
-### Axis.CrossAt property {#crossat}
-
-Represents the point on the value axis where the category axis crosses it. The number should be a integer when it applies to category axis. And the value must be between 1 and 31999.
-
-**Type:** float
-
-### Axis.CrossType property {#crosstype}
-
-Represents the CrossType on the specified axis where the other axis crosses. The value of the property is CrossType integer constant.
-
-**Type:** int
-
-### Axis.LogBase property {#logbase}
-
-Represents the logarithmic base. Default value is 10.Only applies for Excel2007.
-
-**Type:** float
-
-### Axis.IsLogarithmic property {#islogarithmic}
-
-Represents if the value axis scale type is logarithmic or not.
-
-**Type:** boolean
-
-### Axis.IsPlotOrderReversed property {#isplotorderreversed}
-
-Represents if Microsoft Excel plots data points from last to first.
-
-**Type:** boolean
-
-### Axis.AxisBetweenCategories property {#axisbetweencategories}
-
-Represents if the value axis crosses the category axis between categories. This property applies only to category axes, and it doesn't apply to 3-D charts.
-
-**Type:** boolean
-
-### Axis.TickLabels property {#ticklabels}
-
-Returns a TickLabels object that represents the tick-mark labels for the specified axis.
-
-**Type:** TickLabels
-
-### Axis.TickLabelSpacing property {#ticklabelspacing}
-
-Represents the number of categories or series between tick-mark labels. Applies only to category and series axes. The number must be between 1 and 31999.
-
-**Type:** int
-
-### Axis.IsAutoTickLabelSpacing property {#isautoticklabelspacing}
-
-Indicates whether the spacing of tick label is automatic
-
-**Type:** boolean
-
-### Axis.TickMarkSpacing property {#tickmarkspacing}
-
-Returns or sets the number of categories or series between tick marks. Applies only to category and series axes. The number must be between 1 and 31999.
-
-**Type:** int
-
-### Axis.DisplayUnit property {#displayunit}
-
-Represents the unit label for the specified axis. The value of the property is DisplayUnitType integer constant.
-
-**Type:** int
-
-### Axis.CustUnit property {#custunit}
-
-Specifies a custom value for the display unit. NOTE: This property is now obsolete. Instead, please use Axis.CustomUnit property. This property will be removed 12 months later since January 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** int
-
-### Axis.CustomUnit property {#customunit}
-
-Specifies a custom value for the display unit.
-
-**Type:** int
-
-### Axis.CustomDisplayUnit property {#customdisplayunit}
-
-**Type:** float
-
-### Axis.DisplayUnitLabel property {#displayunitlabel}
-
-Represents a unit label on an axis in the specified chart. Unit labels are useful for charting large values— for example, in the millions or billions.
-
-**Type:** DisplayUnitLabel
-
-### Axis.IsDisplayUnitLabelShown property {#isdisplayunitlabelshown}
-
-Represents if the display unit label is shown on the specified axis. The default value is True.
-
-**Type:** boolean
-
-### Axis.Title property {#title}
-
-Gets the axis' title.
-
-**Type:** Title
-
-### Axis.CategoryType property {#categorytype}
-
-Represents the category axis type. The value of the property is CategoryType integer constant.
-
-**Type:** int
-
-### Axis.BaseUnitScale property {#baseunitscale}
-
-Represents the base unit scale for the category axis. The value of the property is TimeUnit integer constant. Setting this property only takes effect when the CategoryType property is set to TimeScale.
-
-**Type:** int
-
-### Axis.IsBaseUnitAuto property {#isbaseunitauto}
-
-Represents whether the base unit is automatic.
-
-**Type:** boolean
-
-### Axis.MajorUnitScale property {#majorunitscale}
-
-Represents the major unit scale for the category axis. The value of the property is TimeUnit integer constant.
-
-**Type:** int
-
-### Axis.MinorUnitScale property {#minorunitscale}
-
-Represents the major unit scale for the category axis. The value of the property is TimeUnit integer constant.
-
-**Type:** int
-
-### Axis.IsVisible property {#isvisible}
-
-Represents if the axis is visible.
-
-**Type:** boolean
-
-### Axis.MajorGridLines property {#majorgridlines}
-
-Represents major gridlines on a chart axis.
-
-**Type:** Line
-
-### Axis.MinorGridLines property {#minorgridlines}
-
-Represents minor gridlines on a chart axis.
-
-**Type:** Line
-
-### Axis.HasMultiLevelLabels property {#hasmultilevellabels}
-
-Indicates whether the labels shall be shown as multi level. Only valid for category axis.
-
-**Type:** boolean
-
-### Axis.AxisLabels property {#axislabels}
-
-Gets the labels of the axis after call Chart.Calculate() method. NOTE: This member is now obsolete. Instead, please use Axis.GetAxisTexts method. This property will be removed 12 months later since November 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** ArrayList
-
-### Axis.Bins property {#bins}
-
-Represents bins on a chart(Histogram/Pareto) axis
-
-**Type:** AxisBins
+```python
+def getAxisLine(self) -> Line
+```
+
+**Returns:** [Line](../../../asposecells.api/line/)
 
 ### getAxisTexts() {#getaxistexts}
 
 Gets the labels of the axis after call Chart.Calculate() method.
+
+```python
+def getAxisTexts(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getBaseUnitScale() {#getbaseunitscale}
+
+Represents the base unit scale for the category axis. See TimeUnit
+
+```python
+def getBaseUnitScale(self) -> int
+```
+
+**Returns:** int
+
+### getBins() {#getbins}
+
+Represents bins on a chart(Histogram/Pareto) axis
+
+```python
+def getBins(self) -> AxisBins
+```
+
+**Returns:** [AxisBins](../../../asposecells.api/axisbins/)
+
+### getCategoryType() {#getcategorytype}
+
+Represents the type of the category axis. See CategoryType
+
+```python
+def getCategoryType(self) -> int
+```
+
+**Returns:** int
+
+### getCrossAt() {#getcrossat}
+
+Represents the point on the value axis where the category axis crosses it.
+
+```python
+def getCrossAt(self) -> float
+```
+
+**Returns:** float
+
+### getCrossType() {#getcrosstype}
+
+Represents the Axis.getCrossType() on the specified axis where the other axis crosses. See CrossType
+
+```python
+def getCrossType(self) -> int
+```
+
+**Returns:** int
+
+### getCustUnit() {#getcustunit}
+
+:deprecated: Use Axis.CustomUnit property, instead.
+
+```python
+def getCustUnit(self) -> int
+```
+
+**Returns:** int
+
+### getCustomDisplayUnit() {#getcustomdisplayunit}
+
+Specifies a custom value for the display unit.
+
+```python
+def getCustomDisplayUnit(self) -> float
+```
+
+**Returns:** float
+
+### getCustomUnit() {#getcustomunit}
+
+:deprecated: Use Axis.CustomDisplayUnit property, instead.
+
+```python
+def getCustomUnit(self) -> int
+```
+
+**Returns:** int
+
+### getDisplayUnit() {#getdisplayunit}
+
+Represents the unit label for the specified axis. See DisplayUnitType
+
+```python
+def getDisplayUnit(self) -> int
+```
+
+**Returns:** int
+
+### getDisplayUnitLabel() {#getdisplayunitlabel}
+
+Represents a unit label on an axis in the specified chart. Unit labels are useful for charting large values - for example, in the millions or billions.
+
+```python
+def getDisplayUnitLabel(self) -> DisplayUnitLabel
+```
+
+**Returns:** [DisplayUnitLabel](../../../asposecells.api/displayunitlabel/)
+
+### getLogBase() {#getlogbase}
+
+Represents the logarithmic base. Default value is 10.
+
+```python
+def getLogBase(self) -> float
+```
+
+**Returns:** float
+
+### getMajorGridLines() {#getmajorgridlines}
+
+Represents major gridlines on a chart axis.
+
+```python
+def getMajorGridLines(self) -> Line
+```
+
+**Returns:** [Line](../../../asposecells.api/line/)
+
+### getMajorTickMark() {#getmajortickmark}
+
+Represents the type of major tick mark for the specified axis. See TickMarkType
+
+```python
+def getMajorTickMark(self) -> int
+```
+
+**Returns:** int
+
+### getMajorUnit() {#getmajorunit}
+
+Represents the major units for the axis.
+
+```python
+def getMajorUnit(self) -> float
+```
+
+**Returns:** float
+
+### getMajorUnitScale() {#getmajorunitscale}
+
+Represents the major unit scale for the category axis. See TimeUnit
+
+```python
+def getMajorUnitScale(self) -> int
+```
+
+**Returns:** int
+
+### getMaxValue() {#getmaxvalue}
+
+Represents the maximum value on the value axis.
+
+```python
+def getMaxValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getMinValue() {#getminvalue}
+
+Represents the minimum value on the value axis.
+
+```python
+def getMinValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getMinorGridLines() {#getminorgridlines}
+
+Represents minor gridlines on a chart axis.
+
+```python
+def getMinorGridLines(self) -> Line
+```
+
+**Returns:** [Line](../../../asposecells.api/line/)
+
+### getMinorTickMark() {#getminortickmark}
+
+Represents the type of minor tick mark for the specified axis. See TickMarkType
+
+```python
+def getMinorTickMark(self) -> int
+```
+
+**Returns:** int
+
+### getMinorUnit() {#getminorunit}
+
+Represents the minor units for the axis.
+
+```python
+def getMinorUnit(self) -> float
+```
+
+**Returns:** float
+
+### getMinorUnitScale() {#getminorunitscale}
+
+Represents the major unit scale for the category axis. See TimeUnit
+
+```python
+def getMinorUnitScale(self) -> int
+```
+
+**Returns:** int
+
+### getTickLabelPosition() {#getticklabelposition}
+
+Represents the position of tick-mark labels on the specified axis. See TickLabelPositionType
+
+```python
+def getTickLabelPosition(self) -> int
+```
+
+**Returns:** int
+
+### getTickLabelSpacing() {#getticklabelspacing}
+
+Represents the number of categories or series between tick-mark labels. Applies only to category and series axes.
+
+```python
+def getTickLabelSpacing(self) -> int
+```
+
+**Returns:** int
+
+### getTickLabels() {#getticklabels}
+
+Returns a Axis.getTickLabels() object that represents the tick-mark labels for the specified axis.
+
+```python
+def getTickLabels(self) -> TickLabels
+```
+
+**Returns:** [TickLabels](../../../asposecells.api/ticklabels/)
+
+### getTickMarkSpacing() {#gettickmarkspacing}
+
+Returns or sets the number of categories or series between tick marks. Applies only to category and series axes.
+
+```python
+def getTickMarkSpacing(self) -> int
+```
+
+**Returns:** int
+
+### getTitle() {#gettitle}
+
+Gets the title of this axis in the chart.
+
+```python
+def getTitle(self) -> Title
+```
+
+**Returns:** [Title](../../../asposecells.api/title/)
+
+### hasMultiLevelLabels() {#hasmultilevellabels}
+
+Indicates whether the labels shall be shown as multi level.
+
+```python
+def hasMultiLevelLabels(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutoTickLabelSpacing() {#isautoticklabelspacing}
+
+Indicates whether the spacing of tick label is automatic
+
+```python
+def isAutoTickLabelSpacing(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutomaticMajorUnit() {#isautomaticmajorunit}
+
+Indicates whether the major unit of the axis is automatically assigned.
+
+```python
+def isAutomaticMajorUnit(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutomaticMaxValue() {#isautomaticmaxvalue}
+
+Indicates whether the max value is automatically assigned.
+
+```python
+def isAutomaticMaxValue(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutomaticMinValue() {#isautomaticminvalue}
+
+Indicates whether the min value is automatically assigned.
+
+```python
+def isAutomaticMinValue(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutomaticMinorUnit() {#isautomaticminorunit}
+
+Indicates whether the minor unit of the axis is automatically assigned.
+
+```python
+def isAutomaticMinorUnit(self) -> bool
+```
+
+**Returns:** bool
+
+### isBaseUnitAuto() {#isbaseunitauto}
+
+Represents whether the base unit is automatic.
+
+```python
+def isBaseUnitAuto(self) -> bool
+```
+
+**Returns:** bool
+
+### isDisplayUnitLabelShown() {#isdisplayunitlabelshown}
+
+Represents if the display unit label is shown on the specified axis.
+
+```python
+def isDisplayUnitLabelShown(self) -> bool
+```
+
+**Returns:** bool
+
+### isLogarithmic() {#islogarithmic}
+
+Represents if the value axis scale type is logarithmic or not.
+
+```python
+def isLogarithmic(self) -> bool
+```
+
+**Returns:** bool
+
+### isPlotOrderReversed() {#isplotorderreversed}
+
+Represents if Microsoft Excel plots data points from last to first.
+
+```python
+def isPlotOrderReversed(self) -> bool
+```
+
+**Returns:** bool
+
+### isVisible() {#isvisible}
+
+Represents if the axis is visible.
+
+```python
+def isVisible(self) -> bool
+```
+
+**Returns:** bool
+
+### setAutoTickLabelSpacing(bool) {#setautoticklabelspacing}
+
+Indicates whether the spacing of tick label is automatic
+
+```python
+def setAutoTickLabelSpacing(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutomaticMajorUnit(bool) {#setautomaticmajorunit}
+
+Indicates whether the major unit of the axis is automatically assigned.
+
+```python
+def setAutomaticMajorUnit(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutomaticMaxValue(bool) {#setautomaticmaxvalue}
+
+Indicates whether the max value is automatically assigned.
+
+```python
+def setAutomaticMaxValue(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutomaticMinValue(bool) {#setautomaticminvalue}
+
+Indicates whether the min value is automatically assigned.
+
+```python
+def setAutomaticMinValue(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutomaticMinorUnit(bool) {#setautomaticminorunit}
+
+Indicates whether the minor unit of the axis is automatically assigned.
+
+```python
+def setAutomaticMinorUnit(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAxisBetweenCategories(bool) {#setaxisbetweencategories}
+
+Represents if the value axis crosses the category axis between categories.
+
+```python
+def setAxisBetweenCategories(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setBaseUnitAuto(bool) {#setbaseunitauto}
+
+Represents whether the base unit is automatic.
+
+```python
+def setBaseUnitAuto(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setBaseUnitScale(int) {#setbaseunitscale}
+
+Represents the base unit scale for the category axis. See TimeUnit
+
+```python
+def setBaseUnitScale(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCategoryType(int) {#setcategorytype}
+
+Represents the type of the category axis. See CategoryType
+
+```python
+def setCategoryType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCrossAt(float) {#setcrossat}
+
+Represents the point on the value axis where the category axis crosses it.
+
+```python
+def setCrossAt(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setCrossType(int) {#setcrosstype}
+
+Represents the Axis.getCrossType() on the specified axis where the other axis crosses. See CrossType
+
+```python
+def setCrossType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCustUnit(int) {#setcustunit}
+
+:deprecated: Use Axis.CustomUnit property, instead.
+
+```python
+def setCustUnit(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setCustomDisplayUnit(float) {#setcustomdisplayunit}
+
+Specifies a custom value for the display unit.
+
+```python
+def setCustomDisplayUnit(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setCustomUnit(int) {#setcustomunit}
+
+:deprecated: Use Axis.CustomDisplayUnit property, instead.
+
+```python
+def setCustomUnit(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDisplayUnit(int) {#setdisplayunit}
+
+Represents the unit label for the specified axis. See DisplayUnitType
+
+```python
+def setDisplayUnit(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDisplayUnitLabelShown(bool) {#setdisplayunitlabelshown}
+
+Represents if the display unit label is shown on the specified axis.
+
+```python
+def setDisplayUnitLabelShown(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasMultiLevelLabels(bool) {#sethasmultilevellabels}
+
+Indicates whether the labels shall be shown as multi level.
+
+```python
+def setHasMultiLevelLabels(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLogBase(float) {#setlogbase}
+
+Represents the logarithmic base. Default value is 10.
+
+```python
+def setLogBase(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setLogarithmic(bool) {#setlogarithmic}
+
+Represents if the value axis scale type is logarithmic or not.
+
+```python
+def setLogarithmic(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMajorTickMark(int) {#setmajortickmark}
+
+Represents the type of major tick mark for the specified axis. See TickMarkType
+
+```python
+def setMajorTickMark(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMajorUnit(float) {#setmajorunit}
+
+Represents the major units for the axis.
+
+```python
+def setMajorUnit(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setMajorUnitScale(int) {#setmajorunitscale}
+
+Represents the major unit scale for the category axis. See TimeUnit
+
+```python
+def setMajorUnitScale(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMaxValue(Any) {#setmaxvalue}
+
+Represents the maximum value on the value axis.
+
+```python
+def setMaxValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### setMinValue(Any) {#setminvalue}
+
+Represents the minimum value on the value axis.
+
+```python
+def setMinValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### setMinorTickMark(int) {#setminortickmark}
+
+Represents the type of minor tick mark for the specified axis. See TickMarkType
+
+```python
+def setMinorTickMark(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMinorUnit(float) {#setminorunit}
+
+Represents the minor units for the axis.
+
+```python
+def setMinorUnit(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setMinorUnitScale(int) {#setminorunitscale}
+
+Represents the major unit scale for the category axis. See TimeUnit
+
+```python
+def setMinorUnitScale(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPlotOrderReversed(bool) {#setplotorderreversed}
+
+Represents if Microsoft Excel plots data points from last to first.
+
+```python
+def setPlotOrderReversed(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTickLabelPosition(int) {#setticklabelposition}
+
+Represents the position of tick-mark labels on the specified axis. See TickLabelPositionType
+
+```python
+def setTickLabelPosition(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTickLabelSpacing(int) {#setticklabelspacing}
+
+Represents the number of categories or series between tick-mark labels. Applies only to category and series axes.
+
+```python
+def setTickLabelSpacing(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTickMarkSpacing(int) {#settickmarkspacing}
+
+Returns or sets the number of categories or series between tick marks. Applies only to category and series axes.
+
+```python
+def setTickMarkSpacing(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setVisible(bool) {#setvisible}
+
+Represents if the axis is visible.
+
+```python
+def setVisible(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

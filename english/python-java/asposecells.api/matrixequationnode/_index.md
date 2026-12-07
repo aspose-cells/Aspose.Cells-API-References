@@ -2,209 +2,119 @@
 title: "MatrixEquationNode Class"
 linktitle: "MatrixEquationNode"
 articleTitle: "MatrixEquationNode"
-second_title: "Aspose.Cells for Python via Java"
-description: "This class specifies the Matrix equation, consisting of one or more elements laid out in one or more rows and one or more columns."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MatrixEquationNode class. This class specifies the Matrix equation, consisting of one or more elements laid out in one or more rows and one o..."
 type: docs
-weight: 3600
-url: /python-java/asposecells.api/matrixequationnode/
+weight: 4080
+url: "/python-java/asposecells.api/matrixequationnode/"
+keywords: "MatrixEquationNode, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## MatrixEquationNode class
 
 This class specifies the Matrix equation, consisting of one or more elements laid out in one or more rows and one or more columns.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [BaseJc](#basejc) | int | This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top |
-| [IsHidePlaceholder](#ishideplaceholder) | boolean | This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appea |
-| [ParentNode](#parentnode) | EquationNode | Specifies the parent node of the current node |
-| [Type](#type) | int | Represents the type of the node. The value of the property is TextNodeType integer constant. |
-| [EquationType](#equationtype) | int | Get the equation type of the current node The value of the property is EquationNodeType integer constant. |
-| [StartIndex](#startindex) | int | Gets the start index of the characters. |
-| [Length](#length) | int | Gets the length of the characters. |
-| [Font](#font) | Font | Returns the font of this object. |
-| [TextOptions](#textoptions) | TextOptions | Returns the text options. |
+```python
+class MatrixEquationNode : EquationNode
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | Determine whether the current equation node is equal to the specified node |
-| [toLaTeX](#tolatex) |  |
-| [toMathML](#tomathml) |  |
-| [addChild](#addchild) | Insert a node of the specified type at the end of the child node list of the current node. |
-| [insertChild](#insertchild) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
-| [insertAfter](#insertafter) | Inserts the specified node after the current node. |
-| [insertBefore](#insertbefore) | Inserts the specified node before the current node. |
-| [getChild](#getchild) | Returns the node at the specified index among the children of the current node. |
-| [remove](#remove) | Removes itself from the parent. |
-| [removeChild](#removechild) | Removes the specified node from the current node's children. |
-| [removeAllChildren](#removeallchildren) | Removes all the child nodes of the current node. |
-| [setWordArtStyle](#setwordartstyle) | Sets the preset WordArt style.
+| [addChild](../../asposecells.api/equationnode/#addchild)(int) | Insert a node of the specified type at the end of the child node list of the current node. |
+| [addChild](../../asposecells.api/equationnode/#addchild)(EquationNode) | Inserts the specified node at the end of the current node's list of child nodes. |
+| [createNode](../../asposecells.api/equationnode/#createnode)(int, Workbook, EquationNode) | Create a node of the specified type. |
+| [equals](#equals)(Any) | Determine whether the current equation node is equal to the specified node |
+| [getBaseJc](#getbasejc)() | This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top, or center of a matrix function. Default, the matrix assumes center justification. See EquationVerticalJustificationType |
+| [getChild](../../asposecells.api/equationnode/#getchild)(int) | Returns the node at the specified index among the children of the current node. |
+| [getEquationType](../../asposecells.api/equationnode/#getequationtype)() | Get the equation type of the current node See EquationNodeType |
+| [getFont](../../asposecells.api/fontsetting/#getfont)() | Returns the font of this object. |
+| [getLength](../../asposecells.api/fontsetting/#getlength)() | Gets the length of the characters. |
+| [getParentNode](../../asposecells.api/equationnode/#getparentnode)() | Specifies the parent node of the current node |
+| [getStartIndex](../../asposecells.api/fontsetting/#getstartindex)() | Gets the start index of the characters. |
+| [getTextOptions](../../asposecells.api/fontsetting/#gettextoptions)() | Returns the text options. |
+| [getType](../../asposecells.api/equationnode/#gettype)() | Represents the type of the node. See TextNodeType |
+| [insertAfter](../../asposecells.api/equationnode/#insertafter)(int) | Inserts the specified node after the current node. |
+| [insertBefore](../../asposecells.api/equationnode/#insertbefore)(int) | Inserts the specified node before the current node. |
+| [insertChild](../../asposecells.api/equationnode/#insertchild)(int, int) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
+| [isHidePlaceholder](#ishideplaceholder)() | This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appear in the matrix.Default, placeholders do appear such that the locations where text can be inserted are made visible. |
+| [remove](../../asposecells.api/equationnode/#remove)() | Removes itself from the parent. |
+| [removeAllChildren](../../asposecells.api/equationnode/#removeallchildren)() | Removes all the child nodes of the current node. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(EquationNode) | Removes the specified node from the current node's children. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(int) | Removes the node at the specified index from the current node's children. |
+| [setBaseJc](#setbasejc)(int) | This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top, or center of a matrix function. Default, the matrix assumes center justification. See EquationVerticalJustificationType |
+| [setHidePlaceholder](#sethideplaceholder)(bool) | This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appear in the matrix.Default, placeholders do appear such that the locations where text can be inserted are made visible. |
+| [setParentNode](../../asposecells.api/equationnode/#setparentnode)(EquationNode) | Specifies the parent node of the current node |
+| [setWordArtStyle](../../asposecells.api/fontsetting/#setwordartstyle)(int) | Sets the preset WordArt style. |
+| [toLaTeX](../../asposecells.api/equationnode/#tolatex)() | Convert this equtation to LaTeX expression. |
+| [toMathML](../../asposecells.api/equationnode/#tomathml)() | Convert this equtation to MathML expression. |
 
-Only for the text of shape/chart. |
-
-### MatrixEquationNode.BaseJc property {#basejc}
-
-This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top, or center of a matrix function. Default, the matrix assumes center justification. The value of the property is EquationVerticalJustificationType integer constant.
-
-**Type:** int
-
-### MatrixEquationNode.IsHidePlaceholder property {#ishideplaceholder}
-
-This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appear in the matrix.Default, placeholders do appear such that the locations where text can be inserted are made visible.
-
-**Type:** boolean
-
-### MatrixEquationNode.ParentNode property {#parentnode}
-
-Specifies the parent node of the current node
-
-**Type:** EquationNode
-
-### MatrixEquationNode.Type property {#type}
-
-Represents the type of the node. The value of the property is TextNodeType integer constant.
-
-**Type:** int
-
-### MatrixEquationNode.EquationType property {#equationtype}
-
-Get the equation type of the current node The value of the property is EquationNodeType integer constant.
-
-**Type:** int
-
-### MatrixEquationNode.StartIndex property {#startindex}
-
-Gets the start index of the characters.
-
-**Type:** int
-
-### MatrixEquationNode.Length property {#length}
-
-Gets the length of the characters.
-
-**Type:** int
-
-### MatrixEquationNode.Font property {#font}
-
-Returns the font of this object.
-
-**Type:** Font
-
-### MatrixEquationNode.TextOptions property {#textoptions}
-
-Returns the text options.
-
-**Type:** TextOptions
-
-### equals(obj) {#equals}
+### equals(Any) {#equals}
 
 Determine whether the current equation node is equal to the specified node
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | The specified node |
-
-### toLaTeX() {#tolatex}
-
-### toMathML() {#tomathml}
-
-### addChild(equationType) (1 of 2) {#addchild}
-
-Insert a node of the specified type at the end of the child node list of the current node.
+```python
+def equals(self, obj : Any) -> bool
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+| obj | Any | The specified node |
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
----
+### getBaseJc() {#getbasejc}
 
-### addChild(node) (2 of 2) {#addchild-1}
+This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top, or center of a matrix function. Default, the matrix assumes center justification. See EquationVerticalJustificationType
 
-Inserts the specified node at the end of the current node's list of child nodes.
+```python
+def getBaseJc(self) -> int
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| node | EquationNode | The specified node |
+**Returns:** int
 
-### insertChild(index, equationType) {#insertchild}
+### isHidePlaceholder() {#ishideplaceholder}
 
-Inserts a node of the specified type at the specified index position in the current node's child node list.
+This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appear in the matrix.Default, placeholders do appear such that the locations where text can be inserted are made visible.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | index value |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def isHidePlaceholder(self) -> bool
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
-### insertAfter(equationType) {#insertafter}
+### setBaseJc(int) {#setbasejc}
 
-Inserts the specified node after the current node.
+This attribute specifies the justification of the matrix. Text outside of the matrix can be aligned with the bottom, top, or center of a matrix function. Default, the matrix assumes center justification. See EquationVerticalJustificationType
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
-
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
-
-### insertBefore(equationType) {#insertbefore}
-
-Inserts the specified node before the current node.
+```python
+def setBaseJc(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+| value | int |  |
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** None
 
-### getChild(index) {#getchild}
+### setHidePlaceholder(bool) {#sethideplaceholder}
 
-Returns the node at the specified index among the children of the current node.
+This attribute specifies the Hide Placeholders property on a matrix. When this property is on, placeholders do not appear in the matrix.Default, placeholders do appear such that the locations where text can be inserted are made visible.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | Index of the node |
-
-**Returns:** Returns the corresponding node if the specified node exists, otherwise returns null.
-
-### remove() {#remove}
-
-Removes itself from the parent.
-
-### removeChild(node) (1 of 2) {#removechild}
-
-Removes the specified node from the current node's children.
+```python
+def setHidePlaceholder(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| node | EquationNode | Node to be deleted. |
+| value | bool |  |
 
----
+**Returns:** None
 
-### removeChild(index) (2 of 2) {#removechild-1}
+### See Also
 
-Removes the node at the specified index from the current node's children.
+* class [EquationNode](../equationnode/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | Index of the node |
-
-### removeAllChildren() {#removeallchildren}
-
-Removes all the child nodes of the current node.
-
-### setWordArtStyle(style) {#setwordartstyle}
-
-Sets the preset WordArt style.
-
-Only for the text of shape/chart.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | int | A PresetWordArtStyle value. The preset WordArt style. |
