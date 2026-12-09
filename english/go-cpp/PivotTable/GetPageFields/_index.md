@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getpagefields/
 
 ## GetPageFields function
 
-Returns a PivotFields object that are currently shown as page fields.
+Returns a PivotFieldCollection that are currently shown as page fields.
 
 ```go
 

@@ -46,7 +46,7 @@ type SaveFormat int32
 |[Ots](./ots/) | Open Document Template Sheet(OTS) file. | 
 |[Xlt](./xlt/) | Excel 97-2003 template file. | 
 |[Xml](./xml/) | Represents a simple xml file. | 
-|[Numbers](./numbers/) | Represents a numbers file. | 
+|[Numbers](./numbers/) | Represents a numbers file since 2014 by Apple Inc. | 
 |[Markdown](./markdown/) | Represents markdown document. | 
 |[Fods](./fods/) | Represents OpenDocument Flat XML Spreadsheet (.fods) file format. | 
 |[Sxc](./sxc/) | Represents StarOffice Calc Spreadsheet (.sxc) file format. | 

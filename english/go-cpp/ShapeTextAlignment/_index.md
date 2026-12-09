@@ -41,8 +41,8 @@ type ShapeTextAlignment struct  {
 |[SetRotationAngle](./setrotationangle/) | Gets and sets the rotation of the shape. | 
 |[GetTextVerticalType](./gettextverticaltype/) | Gets and sets the text direction. | 
 |[SetTextVerticalType](./settextverticaltype/) | Gets and sets the text direction. | 
-|[IsLockedText](./islockedtext/) | Indicates whether the shape is locked when worksheet is protected. | 
-|[SetIsLockedText](./setislockedtext/) | Indicates whether the shape is locked when worksheet is protected. | 
+|[IsLockedText](./islockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. | 
+|[SetIsLockedText](./setislockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. | 
 |[GetAutoSize](./getautosize/) | Indicates if size of shape is adjusted automatically according to its content. | 
 |[SetAutoSize](./setautosize/) | Indicates if size of shape is adjusted automatically according to its content. | 
 |[GetTextShapeType](./gettextshapetype/) | Gets and set the transform type of text. | 

@@ -10,7 +10,7 @@ url: /go-cpp/pivotfield/setisrepeatitemlabels/
 
 ## SetIsRepeatItemLabels function
 
-Indicates whether to repeat labels of the field in the region.The default value is false.
+Indicates whether to repeat labels of the field in the row or column region.The default value is false.
 
 ```go
 

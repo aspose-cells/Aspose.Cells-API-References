@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getenabledatavalueediting/
 
 ## GetEnableDataValueEditing function
 
-Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.Enable cell editing in the values area
+Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.The default value is false.
 
 ```go
 

@@ -58,6 +58,8 @@ type Slicer struct  {
 |[ClearFilter](./clearfilter/) | Remove filters | 
 |[GetShowCaption](./getshowcaption/) | Indicates whether the header of the slicer is visible.The default value is true | 
 |[SetShowCaption](./setshowcaption/) | Indicates whether the header of the slicer is visible.The default value is true | 
+|[GetAllItemLabels](./getallitemlabels/) | Gets all labels of slicer items | 
+|[GetItemLabel](./getitemlabel/) | Gets all labels of slicer items | 
 |[GetNumberOfColumns](./getnumberofcolumns/) | Returns or sets the number of columns in the slicer.The default value is 1. | 
 |[SetNumberOfColumns](./setnumberofcolumns/) | Returns or sets the number of columns in the slicer.The default value is 1. | 
 |[GetColumnWidthPixel](./getcolumnwidthpixel/) | Gets or sets the width of each column in the slicer, in unit of pixels. | 

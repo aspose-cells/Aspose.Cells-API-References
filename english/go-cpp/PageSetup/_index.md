@@ -128,6 +128,7 @@ type PageSetup struct  {
 |[SetIsHFScaleWithDoc](./setishfscalewithdoc/) | Indicates whether header and footer are scaled with document scaling.Only applies for Excel 2007. | 
 |[IsHFAlignMargins](./ishfalignmargins/) | Indicates whether header and footer margins are aligned with the page margins.If this property is true, the left header and footer will be aligned with the left margin,and the right header and footer will be aligned with the right margin.This option is enabled by default. | 
 |[SetIsHFAlignMargins](./setishfalignmargins/) | Indicates whether header and footer margins are aligned with the page margins.If this property is true, the left header and footer will be aligned with the left margin,and the right header and footer will be aligned with the right margin.This option is enabled by default. | 
+|[SetHtmlHeaderFooter](./sethtmlheaderfooter/) | Sets section header/footer content with HTML rich text. | 
 |[SetHeaderPicture](./setheaderpicture/) | Sets an image in the header of a worksheet. | 
 |[SetFooterPicture](./setfooterpicture/) | Sets an image in the footer of a worksheet. | 
 |[SetPicture](./setpicture/) | Sets an image in the header/footer of a worksheet. | 

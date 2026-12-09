@@ -30,7 +30,6 @@ type PivotItemCollection struct  {
 | --- | --- |
 |[IsNull](./isnull/) | Checks whether the implementation object is nullptr. | 
 |[Get_Int](./get_int/) | Gets the PivotItem Object at the specific index. | 
-|[HideAllDetail](./hidealldetail/) | Sets whether to hide all detail of all PivotItems in a pivot field.That is collapse/expand this field. | 
 |[Get_String](./get_string/) | Gets the PivotItem by the specific name. | 
 |[SwapItem](./swapitem/) | Directly swap two items. | 
 |[GetCount](./getcount/) | Gets the number of elements contained in the instance. | 

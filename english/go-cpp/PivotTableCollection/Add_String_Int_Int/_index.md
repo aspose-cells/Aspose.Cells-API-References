@@ -10,7 +10,7 @@ url: /go-cpp/pivottablecollection/add_string_int_int/
 
 ## Add_String_Int_Int function
 
-Adds a new PivotTable at the specified worksheet row and column position with default options.
+Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options.
 
 ```go
 

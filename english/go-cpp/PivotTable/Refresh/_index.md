@@ -14,7 +14,7 @@ Refresh PivotCache from data source and calculate data and style for pivot view.
 
 ```go
 
-func (instance *PivotTable) Refresh(option *PivotTableRefreshOption)  (PivotRefreshState,  error) 
+func (instance *PivotTable) Refresh()  (PivotRefreshState,  error) 
 
 ```
 

@@ -29,12 +29,12 @@ type TextBoxOptions struct  {
 | Method | Description |
 | --- | --- |
 |[IsNull](./isnull/) | Checks whether the implementation object is nullptr. | 
-|[GetShapeTextVerticalAlignment](./getshapetextverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. | 
-|[SetShapeTextVerticalAlignment](./setshapetextverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. | 
+|[GetVerticalAlignment](./getverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. | 
+|[SetVerticalAlignment](./setverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. | 
 |[GetResizeToFitText](./getresizetofittext/) | Indicates whether to resize the shape to fit the text | 
 |[SetResizeToFitText](./setresizetofittext/) | Indicates whether to resize the shape to fit the text | 
-|[GetShapeTextDirection](./getshapetextdirection/) | Gets or sets the text display direction within a given text body.It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel | 
-|[SetShapeTextDirection](./setshapetextdirection/) | Gets or sets the text display direction within a given text body.It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel | 
+|[GetTextDirection](./gettextdirection/) | Gets or sets the text display direction within a given text body.It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel | 
+|[SetTextDirection](./settextdirection/) | Gets or sets the text display direction within a given text body.It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel | 
 |[GetLeftMarginPt](./getleftmarginpt/) | Gets and sets the left margin in unit of Points. | 
 |[SetLeftMarginPt](./setleftmarginpt/) | Gets and sets the left margin in unit of Points. | 
 |[GetRightMarginPt](./getrightmarginpt/) | Gets and sets the right margin in unit of Points. | 

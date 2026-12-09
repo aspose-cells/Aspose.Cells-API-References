@@ -29,6 +29,7 @@ type Series struct  {
 | Method | Description |
 | --- | --- |
 |[IsNull](./isnull/) | Checks whether the implementation object is nullptr. | 
+|[GetColorScale](./getcolorscale/) | Represents the Series Color for the Map Chart. | 
 |[IsFiltered](./isfiltered/) | Indicates whether the series is selected or filtered.True indicates that this series is filtered, and it will not be displayed on the chart. | 
 |[SetIsFiltered](./setisfiltered/) | Indicates whether the series is selected or filtered.True indicates that this series is filtered, and it will not be displayed on the chart. | 
 |[GetLayoutProperties](./getlayoutproperties/) | Represents the properties of layout. | 

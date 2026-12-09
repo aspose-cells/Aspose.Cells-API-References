@@ -55,12 +55,12 @@ type PivotTable struct  {
 |[AddCalculatedField_String_String](./addcalculatedfield_string_string/) | Adds a calculated field to pivot field and drag it to data area. | 
 |[GetFields](./getfields/) | Gets the specific pivot field list by the region. | 
 |[GetColumnFields](./getcolumnfields/) | Returns a PivotFields object that are currently shown as column fields. | 
-|[GetRowFields](./getrowfields/) | Returns a PivotFields object that are currently shown as row fields. | 
-|[GetPageFields](./getpagefields/) | Returns a PivotFields object that are currently shown as page fields. | 
-|[GetDataFields](./getdatafields/) | Gets a PivotField object that represents all the data fields in a PivotTable.Read-only.It would be init only when there are two or more data fields in the DataPiovtFiels.It only use to add DataPivotField to the PivotTable row/column area . Default is in row area. | 
+|[GetRowFields](./getrowfields/) | Returns a PivotFieldCollection that are currently shown as row fields. | 
+|[GetPageFields](./getpagefields/) | Returns a PivotFieldCollection that are currently shown as page fields. | 
+|[GetDataFields](./getdatafields/) | Gets a PivotFieldCollection that represents all the data fields in a PivotTable. | 
 |[GetValuesField](./getvaluesfield/) | Gets a PivotField object that represents all the data fields in a PivotTable.Read-only.It would only be created when there are two or more data fields in the Data region.Defaultly it is in row region. You can drag it to the row/column region with PivotTable.AddFieldToArea() method . | 
 |[GetBaseFields](./getbasefields/) | Returns all base pivot fields in the PivotTable. | 
-|[GetPivotFilters](./getpivotfilters/) | Returns all filters of pivot fields in the pivot table. | 
+|[GetPivotFilters](./getpivotfilters/) | Returns all filters in the pivot table. | 
 |[GetButtonArea](./getbuttonarea/) | Gets the area contains field button. | 
 |[GetTopRightArea](./gettoprightarea/) | Represents the blank area at the top-right of the PivotTable (top-left for RTL sheets). | 
 |[GetFilterArea](./getfilterarea/) | Gets the area of filter region. | 
@@ -94,8 +94,8 @@ type PivotTable struct  {
 |[SetAutofitColumnWidthOnUpdate](./setautofitcolumnwidthonupdate/) | Indicates whether to autofit column width on update | 
 |[GetAutoFormatType](./getautoformattype/) | Gets and sets the auto format type of PivotTable. | 
 |[SetAutoFormatType](./setautoformattype/) | Gets and sets the auto format type of PivotTable. | 
-|[GetMergeLabels](./getmergelabels/) | Indicates whether row or column titles that span multiple cells should be merged into a single cell. | 
-|[SetMergeLabels](./setmergelabels/) | Indicates whether row or column titles that span multiple cells should be merged into a single cell. | 
+|[GetMergeLabels](./getmergelabels/) | Gets or sets whether to merge row/column field labels that span multiple cells. | 
+|[SetMergeLabels](./setmergelabels/) | Gets or sets whether to merge row/column field labels that span multiple cells. | 
 |[GetPreserveCellFormattingOnUpdate](./getpreservecellformattingonupdate/) | Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated. | 
 |[SetPreserveCellFormattingOnUpdate](./setpreservecellformattingonupdate/) | Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated. | 
 |[GetShowDrill](./getshowdrill/) | Gets and sets whether showing expand/collapse buttons. | 
@@ -116,8 +116,8 @@ type PivotTable struct  {
 |[SetManualUpdate](./setmanualupdate/) | Indicates whether the PivotTable report is recalculated only at the user's request. | 
 |[GetAllowMultipleFiltersPerField](./getallowmultiplefiltersperfield/) | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. | 
 |[SetAllowMultipleFiltersPerField](./setallowmultiplefiltersperfield/) | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. | 
-|[GetEnableDataValueEditing](./getenabledatavalueediting/) | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.Enable cell editing in the values area | 
-|[SetEnableDataValueEditing](./setenabledatavalueediting/) | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.Enable cell editing in the values area | 
+|[GetEnableDataValueEditing](./getenabledatavalueediting/) | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.The default value is false. | 
+|[SetEnableDataValueEditing](./setenabledatavalueediting/) | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable.The default value is false. | 
 |[GetShowDataTips](./getshowdatatips/) | Indicates whether tooltips should be displayed for PivotTable data cells. | 
 |[SetShowDataTips](./setshowdatatips/) | Indicates whether tooltips should be displayed for PivotTable data cells. | 
 |[GetShowMemberPropertyTips](./getshowmemberpropertytips/) | Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips. | 
@@ -167,6 +167,7 @@ type PivotTable struct  {
 |[ChangeDataSource](./changedatasource/) | Change data source of the pivot table. | 
 |[GetSource](./getsource/) | Get the data source of this pivot table. | 
 |[GetSource_Bool](./getsource_bool/) | Get the data source of this pivot table. | 
+|[Refresh_PivotTableRefreshOption](./refresh_pivottablerefreshoption/) | Refresh PivotCache from data source and calculate data and style for pivot view. | 
 |[Refresh](./refresh/) | Refresh PivotCache from data source and calculate data and style for pivot view. | 
 |[CalculateData](./calculatedata/) | Calculates data of pivottable to cells. | 
 |[CalculateData_PivotTableCalculateOption](./calculatedata_pivottablecalculateoption/) | Calculates pivot table with options. | 
@@ -182,7 +183,7 @@ type PivotTable struct  {
 |[Format_Int_Int_Style](./format_int_int_style/) | Formats the cell in the pivottable area | 
 |[SelectArea](./selectarea/) | Select an area of pivot table view. | 
 |[ShowDetail](./showdetail/) | Show the detail of one item in the data region to a new Table. | 
-|[GetPivotFormats](./getpivotformats/) | Gets all formats applied to PivotTable. | 
+|[GetPivotFormats](./getpivotformats/) | Gets all cell formats applied to this pivot table. | 
 |[GetRepeatItemsOnEachPrintedPage](./getrepeatitemsoneachprintedpage/) | Indicates whether captions of pivot item  on the row area are repeated on each printed page for pivot fields in tabular form. | 
 |[SetRepeatItemsOnEachPrintedPage](./setrepeatitemsoneachprintedpage/) | Indicates whether captions of pivot item  on the row area are repeated on each printed page for pivot fields in tabular form. | 
 |[GetPrintTitles](./getprinttitles/) | Indicates whether the print titles for the worksheet are set basedon the PivotTable report. The default value is false. | 
@@ -208,3 +209,4 @@ type PivotTable struct  {
 |[GetCellByDisplayName](./getcellbydisplayname/) | Gets the Cell object by the display name of PivotField. | 
 |[GetDependentPivotTables](./getdependentpivottables/) | Gets all PivotTables that use this PivotTable as their data source. | 
 |[ExportViewToJson](./exportviewtojson/) | Exports pivot view as JSON. | 
+|[MoveItem](./moveitem/) | Move one item up or down. | 

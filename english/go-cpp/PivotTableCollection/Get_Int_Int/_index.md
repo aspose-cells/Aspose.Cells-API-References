@@ -10,7 +10,7 @@ url: /go-cpp/pivottablecollection/get_int_int/
 
 ## Get_Int_Int function
 
-Gets the PivotTable report by pivottable's position.
+Gets the PivotTable locates in the cell.
 
 ```go
 

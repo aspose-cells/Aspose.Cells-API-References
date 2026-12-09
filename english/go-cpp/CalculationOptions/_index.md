@@ -39,11 +39,12 @@ type CalculationOptions struct  {
 |[SetRefreshDynamicArrayFormula](./setrefreshdynamicarrayformula/) | Indicates whether dynamic array formulas should be refreshedbefore calculating formulas. | 
 |[GetCustomEngine](./getcustomengine/) | The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. | 
 |[SetCustomEngine](./setcustomengine/) | The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. | 
-|[GetCalcStackSize](./getcalcstacksize/) | The stack size for calculating cells recursively. Default value is 200. | 
-|[SetCalcStackSize](./setcalcstacksize/) | The stack size for calculating cells recursively. Default value is 200. | 
+|[GetRecursionLimit](./getrecursionlimit/) | The maximum number of cells permitted for recursive calculation.Default value is 200. | 
+|[SetRecursionLimit](./setrecursionlimit/) | The maximum number of cells permitted for recursive calculation.Default value is 200. | 
 |[GetPrecisionStrategy](./getprecisionstrategy/) | Specifies the strategy for processing precision of calculation. | 
 |[SetPrecisionStrategy](./setprecisionstrategy/) | Specifies the strategy for processing precision of calculation. | 
 |[GetLinkedDataSources](./getlinkeddatasources/) | Specifies the data sources for external links used in formulas. | 
 |[SetLinkedDataSources](./setlinkeddatasources/) | Specifies the data sources for external links used in formulas. | 
 |[GetCharacterEncoding](./getcharacterencoding/) | Specifies the encoding used for encoding/decoding characters when calculating formulas.For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment.With this property user can specify the proper encoding used for those function to get the expected result. | 
 |[SetCharacterEncoding](./setcharacterencoding/) | Specifies the encoding used for encoding/decoding characters when calculating formulas.For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment.With this property user can specify the proper encoding used for those function to get the expected result. | 
+|[Equals](./equals/) | Checks whether options defined in this instance are same with another one | 

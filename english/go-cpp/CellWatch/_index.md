@@ -23,7 +23,6 @@ type CellWatch struct  {
 
 | Method | Description |
 | --- | --- |
-|[NewCellWatch](./newcellwatch/) | Default constructor. | 
 
 ## Methods
 

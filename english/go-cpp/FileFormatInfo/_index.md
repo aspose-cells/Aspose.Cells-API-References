@@ -23,7 +23,6 @@ type FileFormatInfo struct  {
 
 | Method | Description |
 | --- | --- |
-|[NewFileFormatInfo](./newfileformatinfo/) | Default constructor. | 
 
 ## Methods
 

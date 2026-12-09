@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getmergelabels/
 
 ## GetMergeLabels function
 
-Indicates whether row or column titles that span multiple cells should be merged into a single cell.
+Gets or sets whether to merge row/column field labels that span multiple cells.
 
 ```go
 

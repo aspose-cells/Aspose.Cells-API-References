@@ -10,7 +10,7 @@ url: /go-cpp/pivotfield/showalldetails/
 
 ## ShowAllDetails function
 
-Show all details
+Show all details of each pivot item.
 
 ```go
 

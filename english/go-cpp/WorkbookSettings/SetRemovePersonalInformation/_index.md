@@ -10,7 +10,7 @@ url: /go-cpp/workbooksettings/setremovepersonalinformation/
 
 ## SetRemovePersonalInformation function
 
-True if personal information can be removed from the specified workbook.
+True if personal information can be removed from the specified workbook when the workbook is saved.
 
 ```go
 

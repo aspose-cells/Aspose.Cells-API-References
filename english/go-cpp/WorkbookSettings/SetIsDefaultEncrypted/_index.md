@@ -10,7 +10,7 @@ url: /go-cpp/workbooksettings/setisdefaultencrypted/
 
 ## SetIsDefaultEncrypted function
 
-Indicates whether encrypting the workbook with default password if Structure and Windows of the workbook are locked.
+Indicates whether encrypting the workbook with default passwordif Structure and Windows of the workbook are locked.
 
 ```go
 

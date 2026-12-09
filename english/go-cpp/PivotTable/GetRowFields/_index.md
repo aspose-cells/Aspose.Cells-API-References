@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getrowfields/
 
 ## GetRowFields function
 
-Returns a PivotFields object that are currently shown as row fields.
+Returns a PivotFieldCollection that are currently shown as row fields.
 
 ```go
 

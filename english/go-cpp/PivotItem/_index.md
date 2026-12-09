@@ -33,9 +33,7 @@ type PivotItem struct  {
 |[SetIsHidden](./setishidden/) | Gets and Sets whether the pivot item is hidden. | 
 |[GetPosition](./getposition/) | Specifying the index of this item in all the PivotItems of the field. | 
 |[SetPosition](./setposition/) | Specifying the index of this item in all the PivotItems of the field. | 
-|[GetPositionInSameParentNode](./getpositioninsameparentnode/) | Specifying the position index in the PivotItems under the same parent node. | 
-|[SetPositionInSameParentNode](./setpositioninsameparentnode/) | Specifying the position index in the PivotItems under the same parent node. | 
-|[Move](./move/) | Moves the item up or down | 
+|[Move](./move/) | Moves the item up or down in the pivot field | 
 |[IsDetailHidden](./isdetailhidden/) | Gets and sets whether the detail of this pivot item is hidden. | 
 |[SetIsDetailHidden](./setisdetailhidden/) | Gets and sets whether the detail of this pivot item is hidden. | 
 |[IsCalculatedItem](./iscalculateditem/) | Indicates whether this pivot item is a calculated formula item. | 

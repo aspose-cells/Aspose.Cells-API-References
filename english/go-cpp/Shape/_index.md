@@ -57,8 +57,8 @@ type Shape struct  {
 |[SetIsAspectRatioLocked](./setisaspectratiolocked/) | True means that aspect ratio of the shape is locked. | 
 |[GetLockedProperty](./getlockedproperty/) | Gets the value of locked property. | 
 |[SetLockedProperty](./setlockedproperty/) | Set the locked property. | 
-|[GetRotationAngle](./getrotationangle/) | Gets and sets the rotation of the shape. | 
-|[SetRotationAngle](./setrotationangle/) | Gets and sets the rotation of the shape. | 
+|[GetRotation](./getrotation/) | Gets and sets the rotation of the shape. | 
+|[SetRotation](./setrotation/) | Gets and sets the rotation of the shape. | 
 |[AddHyperlink](./addhyperlink/) | Adds a hyperlink to the shape. | 
 |[RemoveHyperlink](./removehyperlink/) | Removes the hyperlink of the shape. | 
 |[GetHyperlink](./gethyperlink/) | Gets the hyperlink of the shape. | 
@@ -72,6 +72,8 @@ type Shape struct  {
 |[IsInGroup](./isingroup/) | Indicates whether the shape is grouped. | 
 |[IsWordArt](./iswordart/) | Indicates whether this shape is a word art. | 
 |[GetTextEffect](./gettexteffect/) | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape.Applies to Shape objects that represent WordArt. | 
+|[IsLockedText](./islockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. | 
+|[SetIsLockedText](./setislockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. | 
 |[IsLocked](./islocked/) | True means the object can not be modified when the sheet is protected.Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. | 
 |[SetIsLocked](./setislocked/) | True means the object can not be modified when the sheet is protected.Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. | 
 |[IsPrintable](./isprintable/) | Indicates whether the object is printable.If False, this shape will not be printed when printing. | 
@@ -139,10 +141,10 @@ type Shape struct  {
 |[SetX](./setx/) | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. | 
 |[GetY](./gety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. | 
 |[SetY](./sety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. | 
-|[GetWidthScale](./getwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width.If the shape is not picture ,the WidthScale property only returns 100; | 
-|[SetWidthScale](./setwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width.If the shape is not picture ,the WidthScale property only returns 100; | 
-|[GetHeightScale](./getheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height.If the shape is not picture ,the HeightScale property only returns 100; | 
-|[SetHeightScale](./setheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height.If the shape is not picture ,the HeightScale property only returns 100; | 
+|[GetScaleWidth](./getscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width.If the shape is not picture ,the ScaleWidth property only returns 100; | 
+|[SetScaleWidth](./setscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width.If the shape is not picture ,the ScaleWidth property only returns 100; | 
+|[GetScaleHeight](./getscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height.If the shape is not picture ,the ScaleHeight property only returns 100; | 
+|[SetScaleHeight](./setscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height.If the shape is not picture ,the ScaleHeight property only returns 100; | 
 |[GetTopInShape](./gettopinshape/) | Represents the vertical offset of shape from the top border of the parent shape,in unit of 1/4000 of height of the parent shape. | 
 |[SetTopInShape](./settopinshape/) | Represents the vertical offset of shape from the top border of the parent shape,in unit of 1/4000 of height of the parent shape. | 
 |[GetLeftInShape](./getleftinshape/) | Represents the horizontal offset of shape from the left border of the parent shape,in unit of 1/4000 of width of the parent shape. | 
@@ -207,7 +209,6 @@ type Shape struct  {
 |[SetTextVerticalAlignment](./settextverticalalignment/) | Gets and sets the text vertical alignment type of the shape. | 
 |[GetTextDirection](./gettextdirection/) | Gets/Sets the direction of the text flow for this object. | 
 |[SetTextDirection](./settextdirection/) | Gets/Sets the direction of the text flow for this object. | 
-|[GetTextBoxOptions](./gettextboxoptions/) | Gets the text information in the shape | 
 |[GetControlData](./getcontroldata/) | Gets the data of control. | 
 |[GetActiveXControl](./getactivexcontrol/) | Gets the ActiveX control. | 
 |[RemoveActiveXControl](./removeactivexcontrol/) | Remove activeX control. | 
