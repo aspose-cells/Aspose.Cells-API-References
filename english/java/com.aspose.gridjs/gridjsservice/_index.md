@@ -20,14 +20,15 @@ Provides the basic operation apis used in controller actions.
 
 | Constructor | Description |
 | --- | --- |
-| [GridJsService(GridJsOptions options)](#GridJsService-com.aspose.gridjs.GridJsOptions-) | The default constructor for GridJsService |
+| [GridJsService(GridJsOptions options)](#GridJsService-com.aspose.gridjs.GridJsOptions-) | The constructor for GridJsService for hosts that build the options object themselves (the browser WASM host, and any non-DI server setup). |
 ## Methods
 
 | Method | Description |
 | --- | --- |
 | [addImage(String p, String uid, InputStream filestream)](#addImage-java.lang.String-java.lang.String-java.io.InputStream-) | Applies the add image from local file operation. |
 | [addImageByURL(String p, String uid, InputStream filestream, String imageurl)](#addImageByURL-java.lang.String-java.lang.String-java.io.InputStream-java.lang.String-) | Applies the add image from local file operation. |
-| [checkInCacheForCollaborative(String uid)](#checkInCacheForCollaborative-java.lang.String-) | Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only. |
+| [applySsrmOptions(SsrmOptions options)](#applySsrmOptions-com.aspose.gridjs.SsrmOptions-) | Copies GridJsOptions.Ssrm into Config.Ssrm field by field. |
+| [checkInCacheForCollaborative(String uid)](#checkInCacheForCollaborative-java.lang.String-) | Checks whether the workbook instance is in the in-memory cache. |
 | [clearAllJsonCache()](#clearAllJsonCache--) | Clears all JSON cache entries (memory and disk). |
 | [clearJsonCacheForUid(String uid)](#clearJsonCacheForUid-java.lang.String-) | Clears all JSON cache entries belonging to the specified unique id. |
 | [copyImage(String p, String uid)](#copyImage-java.lang.String-java.lang.String-) | Applies the copy image operation. |
@@ -40,7 +41,9 @@ Provides the basic operation apis used in controller actions.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getFile(String fileid)](#getFile-java.lang.String-) | Get file stream |
+| [getSSRMWorkbookAuthorizer()](#getSSRMWorkbookAuthorizer--) | Gets or sets the SSRM workbook authorizer for access control. |
 | [getSettings()](#getSettings--) | Represents the workbook settings. |
+| [getUserProvider()](#getUserProvider--) | Gets or sets the user provider for multi-user collaboration. |
 | [hashCode()](#hashCode--) |  |
 | [image(String uid, String picid)](#image-java.lang.String-java.lang.String-) | Get Stream of image. |
 | [imageUrl(String baseURL, String picid, String uid)](#imageUrl-java.lang.String-java.lang.String-java.lang.String-) | Gets the image URL. |
@@ -50,7 +53,16 @@ Provides the basic operation apis used in controller actions.
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [ole(String uid, String sheetname, int oleid, String label)](#ole-java.lang.String-java.lang.String-int-java.lang.String-) | Gets the byte array data of the embedded ole object . |
+| [purgeExpiredJsonCache()](#purgeExpiredJsonCache--) | Purges JSON cache files on disk that exceeded the disk TTL, together with orphan metadata and leftover temp files. |
+| [setSSRMWorkbookAuthorizer(ISsrmWorkbookAuthorizer value)](#setSSRMWorkbookAuthorizer-com.aspose.gridjs.ISsrmWorkbookAuthorizer-) | Gets or sets the SSRM workbook authorizer for access control. |
 | [setSettings(GridWorkbookSettings value)](#setSettings-com.aspose.gridjs.GridWorkbookSettings-) | Represents the workbook settings. |
+| [setSkipPermissionCheck(boolean v)](#setSkipPermissionCheck-boolean-) | Sets whether permission checks are skipped. |
+| [setUserProvider(CoWorkUserProvider value)](#setUserProvider-com.aspose.gridjs.CoWorkUserProvider-) | Gets or sets the user provider for multi-user collaboration. |
+| [ssrmApplyOperationsAsync(String uid, String sheetId, String opsJson)](#ssrmApplyOperationsAsync-java.lang.String-java.lang.String-java.lang.String-) | Applies a server-side row model operation batch. |
+| [ssrmBlockAsync(String uid, String sheetId, String generationId, int blockIdx)](#ssrmBlockAsync-java.lang.String-java.lang.String-java.lang.String-int-) | Reads one compressed server-side row model block. |
+| [ssrmGenerationStatus(String uid, String sheetId)](#ssrmGenerationStatus-java.lang.String-java.lang.String-) | Gets generation diagnostics for a server-side row model sheet. |
+| [ssrmInitAsync(String uid, String sheetId, String locale)](#ssrmInitAsync-java.lang.String-java.lang.String-java.lang.String-) | Initializes a server-side row model sheet. |
+| [ssrmSearchAsync(String uid, String sheetId, String generationId, String query, String lookin, String within, String searchBy, boolean isCaseSense, boolean matchWhole, int maxResults)](#ssrmSearchAsync-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-boolean-boolean-int-) | Searches the current server-side row model generation for an Excel-style query. |
 | [toString()](#toString--) |  |
 | [translateSheetAsync(String uid, String sheetName, ITextTranslator translator, String targetLanguage)](#translateSheetAsync-java.lang.String-java.lang.String-com.aspose.gridjs.ITextTranslator-java.lang.String-) | Translate all the string value to the target language in the worksheet |
 | [updateCell(String p, String uid)](#updateCell-java.lang.String-java.lang.String-) | Applies the update operation. |
@@ -63,12 +75,12 @@ public GridJsService(GridJsOptions options)
 ```
 
 
-The default constructor for GridJsService
+The constructor for GridJsService for hosts that build the options object themselves (the browser WASM host, and any non-DI server setup).
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | [GridJsOptions](../../com.aspose.gridjs/gridjsoptions) |  |
+| options | [GridJsOptions](../../com.aspose.gridjs/gridjsoptions) | The GridJs configuration options. |
 
 ### addImage(String p, String uid, InputStream filestream) {#addImage-java.lang.String-java.lang.String-java.io.InputStream-}
 ```
@@ -105,21 +117,34 @@ Applies the add image from local file operation.
 
 **Returns:**
 java.lang.String - The JSON string result
+### applySsrmOptions(SsrmOptions options) {#applySsrmOptions-com.aspose.gridjs.SsrmOptions-}
+```
+public static void applySsrmOptions(SsrmOptions options)
+```
+
+
+Copies GridJsOptions.Ssrm into Config.Ssrm field by field. Public static: test seam and external assembly (mirror of ApplyJsonCacheOptions; Config.Ssrm is never replaced, so callers holding the static instance keep working).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | [SsrmOptions](../../com.aspose.gridjs/ssrmoptions) | The SSRM options to copy from. |
+
 ### checkInCacheForCollaborative(String uid) {#checkInCacheForCollaborative-java.lang.String-}
 ```
 public boolean checkInCacheForCollaborative(String uid)
 ```
 
 
-Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only.
+Checks whether the workbook instance is in the in-memory cache. Applies to collaborative mode only.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | java.lang.String |  |
+| uid | java.lang.String | The unique id for the file cache. |
 
 **Returns:**
-boolean - 
+boolean - `true` if the workbook is in the in-memory cache; otherwise, `false`.
 ### clearAllJsonCache() {#clearAllJsonCache--}
 ```
 public void clearAllJsonCache()
@@ -275,6 +300,16 @@ Get file stream
 
 **Returns:**
 java.io.InputStream - The stream of the file
+### getSSRMWorkbookAuthorizer() {#getSSRMWorkbookAuthorizer--}
+```
+public ISsrmWorkbookAuthorizer getSSRMWorkbookAuthorizer()
+```
+
+
+Gets or sets the SSRM workbook authorizer for access control.
+
+**Returns:**
+[ISsrmWorkbookAuthorizer](../../com.aspose.gridjs/issrmworkbookauthorizer)
 ### getSettings() {#getSettings--}
 ```
 public GridWorkbookSettings getSettings()
@@ -285,6 +320,16 @@ Represents the workbook settings.
 
 **Returns:**
 [GridWorkbookSettings](../../com.aspose.gridjs/gridworkbooksettings)
+### getUserProvider() {#getUserProvider--}
+```
+public CoWorkUserProvider getUserProvider()
+```
+
+
+Gets or sets the user provider for multi-user collaboration.
+
+**Returns:**
+[CoWorkUserProvider](../../com.aspose.gridjs/coworkuserprovider)
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -409,6 +454,29 @@ Gets the byte array data of the embedded ole object .
 
 **Returns:**
 byte[] - The byte array data of the embedded ole object .
+### purgeExpiredJsonCache() {#purgeExpiredJsonCache--}
+```
+public int purgeExpiredJsonCache()
+```
+
+
+Purges JSON cache files on disk that exceeded the disk TTL, together with orphan metadata and leftover temp files. The library enforces the TTL lazily on read only, so files of workbooks that are never reopened would otherwise stay until the disk size limit evicts them; call this periodically (e.g. at startup or on a timer in the host application). Supported by the default cache implementation only.
+
+**Returns:**
+int - The number of deleted files.
+### setSSRMWorkbookAuthorizer(ISsrmWorkbookAuthorizer value) {#setSSRMWorkbookAuthorizer-com.aspose.gridjs.ISsrmWorkbookAuthorizer-}
+```
+public void setSSRMWorkbookAuthorizer(ISsrmWorkbookAuthorizer value)
+```
+
+
+Gets or sets the SSRM workbook authorizer for access control.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [ISsrmWorkbookAuthorizer](../../com.aspose.gridjs/issrmworkbookauthorizer) |  |
+
 ### setSettings(GridWorkbookSettings value) {#setSettings-com.aspose.gridjs.GridWorkbookSettings-}
 ```
 public void setSettings(GridWorkbookSettings value)
@@ -422,6 +490,124 @@ Represents the workbook settings.
 | --- | --- | --- |
 | value | [GridWorkbookSettings](../../com.aspose.gridjs/gridworkbooksettings) |  |
 
+### setSkipPermissionCheck(boolean v) {#setSkipPermissionCheck-boolean-}
+```
+public void setSkipPermissionCheck(boolean v)
+```
+
+
+Sets whether permission checks are skipped. Used when synchronizing history.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| v | boolean | `true` to skip permission checks; otherwise, `false`. |
+
+### setUserProvider(CoWorkUserProvider value) {#setUserProvider-com.aspose.gridjs.CoWorkUserProvider-}
+```
+public void setUserProvider(CoWorkUserProvider value)
+```
+
+
+Gets or sets the user provider for multi-user collaboration.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [CoWorkUserProvider](../../com.aspose.gridjs/coworkuserprovider) |  |
+
+### ssrmApplyOperationsAsync(String uid, String sheetId, String opsJson) {#ssrmApplyOperationsAsync-java.lang.String-java.lang.String-java.lang.String-}
+```
+public Future ssrmApplyOperationsAsync(String uid, String sheetId, String opsJson)
+```
+
+
+Applies a server-side row model operation batch.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook uid. |
+| sheetId | java.lang.String | The sheet id. |
+| opsJson | java.lang.String | The JSON string containing the operations to apply. |
+
+**Returns:**
+java.util.concurrent.Future - A task that represents the asynchronous apply operation and yields the resulting status.
+### ssrmBlockAsync(String uid, String sheetId, String generationId, int blockIdx) {#ssrmBlockAsync-java.lang.String-java.lang.String-java.lang.String-int-}
+```
+public Future ssrmBlockAsync(String uid, String sheetId, String generationId, int blockIdx)
+```
+
+
+Reads one compressed server-side row model block.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook uid. |
+| sheetId | java.lang.String | The sheet id. |
+| generationId | java.lang.String | The id of the generation to read from. |
+| blockIdx | int | The zero-based index of the block to read. |
+
+**Returns:**
+java.util.concurrent.Future - A task that represents the asynchronous read operation and yields the requested block result.
+### ssrmGenerationStatus(String uid, String sheetId) {#ssrmGenerationStatus-java.lang.String-java.lang.String-}
+```
+public String ssrmGenerationStatus(String uid, String sheetId)
+```
+
+
+Gets generation diagnostics for a server-side row model sheet.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook uid. |
+| sheetId | java.lang.String | The sheet id. |
+
+**Returns:**
+java.lang.String - A diagnostic JSON document describing the SSRM state of the sheet.
+### ssrmInitAsync(String uid, String sheetId, String locale) {#ssrmInitAsync-java.lang.String-java.lang.String-java.lang.String-}
+```
+public Future ssrmInitAsync(String uid, String sheetId, String locale)
+```
+
+
+Initializes a server-side row model sheet.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook uid. |
+| sheetId | java.lang.String | The sheet id. |
+| locale | java.lang.String | The locale used by the initialization. |
+
+**Returns:**
+java.util.concurrent.Future - A task that represents the asynchronous initialization operation.
+### ssrmSearchAsync(String uid, String sheetId, String generationId, String query, String lookin, String within, String searchBy, boolean isCaseSense, boolean matchWhole, int maxResults) {#ssrmSearchAsync-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-java.lang.String-boolean-boolean-int-}
+```
+public Future ssrmSearchAsync(String uid, String sheetId, String generationId, String query, String lookin, String within, String searchBy, boolean isCaseSense, boolean matchWhole, int maxResults)
+```
+
+
+Searches the current server-side row model generation for an Excel-style query.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook uid. |
+| sheetId | java.lang.String | The sheet id. |
+| generationId | java.lang.String | The id of the generation to search. |
+| query | java.lang.String | The search text. |
+| lookin | java.lang.String | Where to search, for example values or formulas. |
+| within | java.lang.String | The scope of the search, for example sheet or workbook. |
+| searchBy | java.lang.String | The search order, for example rows or columns. |
+| isCaseSense | boolean | Whether the search is case-sensitive. |
+| matchWhole | boolean | Whether only whole-cell matches are returned. |
+| maxResults | int | The maximum number of matches to return. |
+
+**Returns:**
+java.util.concurrent.Future - A task that represents the asynchronous search operation and yields the search result.
 ### toString() {#toString--}
 ```
 public String toString()
@@ -449,7 +635,7 @@ Translate all the string value to the target language in the worksheet
 | targetLanguage | java.lang.String | The target language |
 
 **Returns:**
-java.lang.String - 
+java.lang.String - The translated sheet content.
 ### updateCell(String p, String uid) {#updateCell-java.lang.String-java.lang.String-}
 ```
 public String updateCell(String p, String uid)

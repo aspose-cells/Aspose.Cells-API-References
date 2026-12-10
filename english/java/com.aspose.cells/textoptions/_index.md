@@ -30,6 +30,7 @@ Represents the text options.
 | [getKerning()](#getKerning--) | Specifies the minimum font size at which character kerning will occur for this text run. |
 | [getLanguageCode()](#getLanguageCode--) | Gets the user interface language. |
 | [getLatinName()](#getLatinName--) | Gets the latin name. |
+| [getLine()](#getLine--) | Represents the outline format of the text. |
 | [getName()](#getName--) | Gets the name of the shape. |
 | [getOutline()](#getOutline--) | Represents the outline format of the text. |
 | [getSchemeType()](#getSchemeType--) | Gets the scheme type of the font. |
@@ -38,6 +39,7 @@ Represents the text options.
 | [getSize()](#getSize--) | Gets the size of the font. |
 | [getSpacing()](#getSpacing--) | Specifies the spacing between characters within a text run. |
 | [getStrikeType()](#getStrikeType--) | Gets the strike type of the text. |
+| [getTextbox()](#getTextbox--) | Gets the text information in the shape |
 | [getThemeColor()](#getThemeColor--) | Gets the theme color. |
 | [getUnderline()](#getUnderline--) | Gets the font underline type. |
 | [getUnderlineColor()](#getUnderlineColor--) | Gets the color of underline. |
@@ -189,6 +191,10 @@ public FillFormat getFill()
 
 Represents the fill format of the text.
 
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&Outline -> Text Fill
+
 **Returns:**
 [FillFormat](../../com.aspose.cells/fillformat)
 ### getKerning() {#getKerning--}
@@ -223,6 +229,20 @@ Gets the latin name.
 
 **Returns:**
 java.lang.String
+### getLine() {#getLine--}
+```
+public LineFormat getLine()
+```
+
+
+Represents the outline format of the text.
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&Outline -> Text Outline
+
+**Returns:**
+[LineFormat](../../com.aspose.cells/lineformat)
 ### getName() {#getName--}
 ```
 public String getName()
@@ -240,6 +260,10 @@ public LineFormat getOutline()
 
 
 Represents the outline format of the text.
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextOptions.Line property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
 [LineFormat](../../com.aspose.cells/lineformat)
@@ -311,6 +335,32 @@ See [TextStrikeType](../../com.aspose.cells/textstriketype).
 
 **Returns:**
 int
+### getTextbox() {#getTextbox--}
+```
+public TextBoxOptions getTextbox()
+```
+
+
+Gets the text information in the shape
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Text Box Or Format Shape -> Text Options -> Textbox Note: This generally only takes effect when the parent object is a graphic.
+
+**Example**
+
+```
+         Shape shape = null; //get the expected shape, such as from worksheet's ShapeCollection
+         TextBoxOptions textBoxOpt = shape.getTextOptions().getTextbox();
+         textBoxOpt.setVerticalAlignment(ShapeTextVerticalAlignmentType.LEFT);
+         textBoxOpt.setTopMarginPt(0.2d);
+         textBoxOpt.setLeftMarginPt(0.2d);
+         textBoxOpt.setRightMarginPt(0.2d);
+         textBoxOpt.setBottomMarginPt(0.2d);
+```
+
+**Returns:**
+[TextBoxOptions](../../com.aspose.cells/textboxoptions)
 ### getThemeColor() {#getThemeColor--}
 ```
 public ThemeColor getThemeColor()

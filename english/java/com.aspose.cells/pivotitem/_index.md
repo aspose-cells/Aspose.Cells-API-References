@@ -76,7 +76,8 @@ Represents a item in a PivotField report.
 
 | Field | Description |
 | --- | --- |
-| [ALL_PAGE_ITEMS_INDEX](#ALL-PAGE-ITEMS-INDEX) | Select-all sentinel index of page items (0x7FFD, not a valid index) |
+| [ALL_PAGE_ITEMS_INDEX](#ALL-PAGE-ITEMS-INDEX) | Select-all sentinel index of page items (0x7FFD, not a valid index) for xls file. |
+| [PAGE_FILTER_ALL_ITEMS](#PAGE-FILTER-ALL-ITEMS) | Special marker for the page filter. |
 ## Methods
 
 | Method | Description |
@@ -118,11 +119,27 @@ Represents a item in a PivotField report.
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
 ### ALL_PAGE_ITEMS_INDEX {#ALL-PAGE-ITEMS-INDEX}
 ```
-public static final short ALL_PAGE_ITEMS_INDEX
+public static final int ALL_PAGE_ITEMS_INDEX
 ```
 
 
-Select-all sentinel index of page items (0x7FFD, not a valid index)
+Select-all sentinel index of page items (0x7FFD, not a valid index) for xls file.
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use PivotItem.PageFilterAllItems constant instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### PAGE_FILTER_ALL_ITEMS {#PAGE-FILTER-ALL-ITEMS}
+```
+public static final int PAGE_FILTER_ALL_ITEMS
+```
+
+
+Special marker for the page filter. If multi-item selection is enabled, this marker means multiple entries are selected. If multi-item selection is disabled, this marker means all entries are selected.
+
+**Remarks**
+
+Multi-item selection works since Excel 2007.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

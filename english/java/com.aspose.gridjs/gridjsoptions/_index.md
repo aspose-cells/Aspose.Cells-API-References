@@ -53,6 +53,7 @@ Represents all the load options for GridJs
 | [getSaveHtmlAsZip()](#getSaveHtmlAsZip--) | Gets whether to save html file as zip archive,the default is false. |
 | [getShowChartSheet()](#getShowChartSheet--) | Gets whether to show chart worksheet. |
 | [getSkipInvisibleShapes()](#getSkipInvisibleShapes--) | Gets whether to skip shapes that are invisble to UI ,the default value is true. |
+| [getSsrm()](#getSsrm--) | Gets the SSRM behavior configuration. |
 | [getUsePrintArea()](#getUsePrintArea--) | Gets whether to use PageSetup.PrintArea for the UI display range when the worksheet has PageSetup setting for PrintArea. |
 | [hashCode()](#hashCode--) |  |
 | [isCollaborative()](#isCollaborative--) | Gets whether to support collabrative editing,the default is false. |
@@ -83,6 +84,7 @@ Represents all the load options for GridJs
 | [setSaveHtmlAsZip(boolean value)](#setSaveHtmlAsZip-boolean-) | Sets whether to save html file as zip archive,the default is false. |
 | [setShowChartSheet(boolean value)](#setShowChartSheet-boolean-) | Sets whether to show chart worksheet. |
 | [setSkipInvisibleShapes(boolean value)](#setSkipInvisibleShapes-boolean-) | Sets whether to skip shapes that are invisble to UI ,the default value is true. |
+| [setSsrm(SsrmOptions value)](#setSsrm-com.aspose.gridjs.SsrmOptions-) | Sets the SSRM behavior configuration. |
 | [setUsePrintArea(boolean value)](#setUsePrintArea-boolean-) | Sets whether to use PageSetup.PrintArea for the UI display range when the worksheet has PageSetup setting for PrintArea. |
 | [setWasm(boolean value)](#setWasm-boolean-) | Sets whether GridJs runs inside a browser WebAssembly host instead of a server process. |
 | [toString()](#toString--) |  |
@@ -232,7 +234,7 @@ public boolean getIgnoreEmptyContent()
 ```
 
 
-Gets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this vlaue is true\\u9286?\* the default value is true .
+Gets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this value is true. the default value is true .
 
 **Returns:**
 boolean
@@ -366,6 +368,16 @@ Gets whether to skip shapes that are invisble to UI ,the default value is true.
 
 **Returns:**
 boolean
+### getSsrm() {#getSsrm--}
+```
+public SsrmOptions getSsrm()
+```
+
+
+Gets the SSRM behavior configuration. A BlockRowSize below SsrmOptions.MinBlockRowSize (200) disables SSRM. GridJsService applies these options to Config.Ssrm when it is constructed.
+
+**Returns:**
+[SsrmOptions](../../com.aspose.gridjs/ssrmoptions)
 ### getUsePrintArea() {#getUsePrintArea--}
 ```
 public boolean getUsePrintArea()
@@ -558,7 +570,7 @@ public void setIgnoreEmptyContent(boolean value)
 ```
 
 
-Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this vlaue is true\\u9286?\* the default value is true .
+Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this value is true. the default value is true .
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -733,6 +745,19 @@ Sets whether to skip shapes that are invisble to UI ,the default value is true.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | boolean |  |
+
+### setSsrm(SsrmOptions value) {#setSsrm-com.aspose.gridjs.SsrmOptions-}
+```
+public void setSsrm(SsrmOptions value)
+```
+
+
+Sets the SSRM behavior configuration. A BlockRowSize below SsrmOptions.MinBlockRowSize (200) disables SSRM. GridJsService applies these options to Config.Ssrm when it is constructed.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [SsrmOptions](../../com.aspose.gridjs/ssrmoptions) |  |
 
 ### setUsePrintArea(boolean value) {#setUsePrintArea-boolean-}
 ```

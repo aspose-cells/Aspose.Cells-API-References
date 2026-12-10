@@ -23,6 +23,7 @@ Represents all the static settings for GridJs
 | Field | Description |
 | --- | --- |
 | [RedactionUseClientGenerateId](#RedactionUseClientGenerateId) | Indicates whether use client generate id instead of actual shape id in redaction related operations |
+| [Ssrm](#Ssrm) | SSRM behavior configuration (spec \\u64024.2); the engine and storage read all settings from it. |
 ## Methods
 
 | Method | Description |
@@ -101,6 +102,14 @@ public static boolean RedactionUseClientGenerateId
 
 
 Indicates whether use client generate id instead of actual shape id in redaction related operations
+
+### Ssrm {#Ssrm}
+```
+public static SsrmOptions Ssrm
+```
+
+
+SSRM behavior configuration (spec \\u64024.2); the engine and storage read all settings from it. SSRM is disabled when BlockRowSize<=0 or IsWasm is true.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -213,7 +222,7 @@ public static boolean getIgnoreEmptyContent()
 ```
 
 
-Gets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this vlaue is true\\u9286?\* the default value is true .
+Gets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this value is true. the default value is true .
 
 **Returns:**
 boolean
@@ -554,7 +563,7 @@ public static void setIgnoreEmptyContent(boolean value)
 ```
 
 
-Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this vlaue is true\\u9286?\* the default value is true .
+Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this value is true. the default value is true .
 
 **Parameters:**
 | Parameter | Type | Description |

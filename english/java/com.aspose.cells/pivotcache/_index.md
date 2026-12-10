@@ -28,7 +28,9 @@ All data will be gathered into this cache,and the pivot table only get data from
 | --- | --- |
 | [dispose()](#dispose--) | Release all resource. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [getAutoRefresh()](#getAutoRefresh--) | Gets a value indicating whether the PivotTable refreshes automatically. |
 | [getClass()](#getClass--) |  |
+| [getDataSourceClean()](#getDataSourceClean--) | Gets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [getMissingItemsLimit()](#getMissingItemsLimit--) | Gets the number of unused items to allow before discarding unused items. |
 | [getPivotTables()](#getPivotTables--) | Gets all pivot tables with this pivot cache. |
 | [getSourceType()](#getSourceType--) | Gets the [PivotTableSourceType](../../com.aspose.cells/pivottablesourcetype). |
@@ -37,6 +39,8 @@ All data will be gathered into this cache,and the pivot table only get data from
 | [notifyAll()](#notifyAll--) |  |
 | [refresh()](#refresh--) | Refreshes data from the data source and calculates data for the view of all pivottables which data source is this pivot cache. |
 | [refresh(PivotTableRefreshOption option)](#refresh-com.aspose.cells.PivotTableRefreshOption-) | Refreshes data from the data source and calculates data for the view of all pivottables which data source is this pivot cache. |
+| [setAutoRefresh(boolean value)](#setAutoRefresh-boolean-) | Sets a value indicating whether the PivotTable refreshes automatically. |
+| [setDataSourceClean(boolean value)](#setDataSourceClean-boolean-) | Sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [setMissingItemsLimit(int value)](#setMissingItemsLimit-int-) | Sets the number of unused items to allow before discarding unused items. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -71,6 +75,20 @@ public boolean equals(Object arg0)
 
 **Returns:**
 boolean
+### getAutoRefresh() {#getAutoRefresh--}
+```
+public boolean getAutoRefresh()
+```
+
+
+Gets a value indicating whether the PivotTable refreshes automatically.
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+**Returns:**
+boolean
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -81,6 +99,20 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getDataSourceClean() {#getDataSourceClean--}
+```
+public boolean getDataSourceClean()
+```
+
+
+Gets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+**Returns:**
+boolean
 ### getMissingItemsLimit() {#getMissingItemsLimit--}
 ```
 public int getMissingItemsLimit()
@@ -172,6 +204,40 @@ It's better that you can simply call [Workbook.refreshAll()](../../com.aspose.ce
 
 **Returns:**
 int
+### setAutoRefresh(boolean value) {#setAutoRefresh-boolean-}
+```
+public void setAutoRefresh(boolean value)
+```
+
+
+Sets a value indicating whether the PivotTable refreshes automatically.
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
+
+### setDataSourceClean(boolean value) {#setDataSourceClean-boolean-}
+```
+public void setDataSourceClean(boolean value)
+```
+
+
+Sets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
+
 ### setMissingItemsLimit(int value) {#setMissingItemsLimit-int-}
 ```
 public void setMissingItemsLimit(int value)

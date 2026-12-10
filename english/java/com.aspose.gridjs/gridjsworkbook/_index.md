@@ -31,17 +31,19 @@ Represents the main entry class for GridJs
 | Method | Description |
 | --- | --- |
 | [burnRedactionFile(String excelFilePath, String uid)](#burnRedactionFile-java.lang.String-java.lang.String-) | Burns (applies) all redaction operations in the workbook by removing redaction shapes and their target shapes or clearing target cell range contents. |
-| [checkInCacheForCollaborative(String uid)](#checkInCacheForCollaborative-java.lang.String-) | Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only. |
+| [checkInCacheForCollaborative(String uid)](#checkInCacheForCollaborative-java.lang.String-) | Checks whether the workbook instance is in the in-memory cache. |
 | [clearAllJsonCache()](#clearAllJsonCache--) | \\u5a13\\u5474\\u6ace\\u93b5\\u20ac\\u93c8? |
 | [clearJsonCacheForUid(String uid)](#clearJsonCacheForUid-java.lang.String-) | \\u93cd\\u89c4\\u5d41 uid \\u5a13\\u5474\\u6ace JSON \\u7f02\\u64b3\\u74e8\\u951b\\u5822\\u6564\\u6d5c? |
 | [copyImageOrShape(String uid, String p)](#copyImageOrShape-java.lang.String-java.lang.String-) | Copys image or shape. |
+| [decodeUidFromCacheKey(String key)](#decodeUidFromCacheKey-java.lang.String-) | Decodes a cache key produced by [encodeUidForCacheKey(String)](../../com.aspose.gridjs/gridjsworkbook\#encodeUidForCacheKey-String-) back to the original workbook uid. |
 | [dispose()](#dispose--) | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
+| [encodeUidForCacheKey(String uid)](#encodeUidForCacheKey-java.lang.String-) | Encodes a workbook uid into a URL and file-system safe cache key. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [errorJson(String msg)](#errorJson-java.lang.String-) | Gets the error message string in JSON format. |
 | [exportToJson()](#exportToJson--) | Gets JSON string from memory data, the default filename in the JSON is: book1. |
 | [exportToJson(String filename)](#exportToJson-java.lang.String-) | Gets JSON string from memory data,set the output filename in the JSON. |
-| [exportToJsonStringBuilder(String filename)](#exportToJsonStringBuilder-java.lang.String-) | Gets JSON string from memory data,set the output filename in the JSON. |
-| [exportToJsonStringBuilder(String filename, String uid)](#exportToJsonStringBuilder-java.lang.String-java.lang.String-) |  |
+| [exportToJsonStringBuilder(String filename)](#exportToJsonStringBuilder-java.lang.String-) | Gets JSON string from memory data, sets the output filename in the JSON. |
+| [exportToJsonStringBuilder(String filename, String uid)](#exportToJsonStringBuilder-java.lang.String-java.lang.String-) | Gets JSON string from memory data, sets the output filename in the JSON. |
 | [getCacheDirectory()](#getCacheDirectory--) | Gets the cache directory for storing spreadsheet file. |
 | [getClass()](#getClass--) |  |
 | [getGridLoadFormat(String extension)](#getGridLoadFormat-java.lang.String-) | Gets the load format by file extension |
@@ -63,14 +65,15 @@ Represents the main entry class for GridJs
 | [importExcelFile(String uid, String fileName, String password)](#importExcelFile-java.lang.String-java.lang.String-java.lang.String-) | Imports the excel file from file path and open password. |
 | [importExcelFileFromJson(String json)](#importExcelFileFromJson-java.lang.String-) | Imports the excel file from JSON format string. |
 | [insertImage(String uid, String p, InputStream s, String imageUrl)](#insertImage-java.lang.String-java.lang.String-java.io.InputStream-java.lang.String-) | Inserts image in the worksheet from file stream or the URL,(either the file stream or the URL shall be provided) or Inserts shape ,when the p.type is one of AutoShapeType |
-| [jsonToStream(OutputStream stream, String filename)](#jsonToStream-java.io.OutputStream-java.lang.String-) | Generate JSON from the in-memory Workbook and write it to the specified stream. |
-| [jsonToStream(OutputStream stream, String filename, String uid)](#jsonToStream-java.io.OutputStream-java.lang.String-java.lang.String-) |  |
+| [jsonToStream(OutputStream stream, String filename)](#jsonToStream-java.io.OutputStream-java.lang.String-) | Retrieves the JSON string from memory data, sets the output filename in the JSON, and writes it to the stream. |
+| [jsonToStream(OutputStream stream, String filename, String uid)](#jsonToStream-java.io.OutputStream-java.lang.String-java.lang.String-) | Generate JSON from the in-memory Workbook and write it to the specified stream. |
 | [jsonToStreamByUid(OutputStream stream, String uid, String filename)](#jsonToStreamByUid-java.io.OutputStream-java.lang.String-java.lang.String-) | Retrieve the JSON string of the file from the cache using the specified unique id,set the output filename in the JSON,and write it to the stream. |
 | [lazyLoadingJson(String uid, String sheetName)](#lazyLoadingJson-java.lang.String-java.lang.String-) | Gets the JSON string of the specified sheet in the file from the cache using the specified unique id. |
 | [lazyLoadingStream(OutputStream stream, String uid, String sheetName)](#lazyLoadingStream-java.io.OutputStream-java.lang.String-java.lang.String-) | Retrieve the JSON string of the specified sheet in the file from the cache using the specified unique id, and write it to the stream. |
 | [mergeExcelFileFromJson(String uid, String json)](#mergeExcelFileFromJson-java.lang.String-java.lang.String-) | Applies a batch update to the memory data. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
+| [purgeExpiredJsonCache()](#purgeExpiredJsonCache--) | \\u6d93\\u8bf2\\u59e9\\u5a13\\u546e\\u58c2\\u5bb8\\u8336\\u79f4\\u6769\\u56e9\\ue5c6\\u9429? |
 | [redactFile(String excelFilePath, String uid, String[] arrayOfRedactionOpr)](#redactFile-java.lang.String-java.lang.String-java.lang.String---) | Performs redaction on an Excel file based on an array of JSON operations. |
 | [saveToCacheWithFileName(String uid, String filename, String password)](#saveToCacheWithFileName-java.lang.String-java.lang.String-java.lang.String-) | Saves the memory data to the cache file with the specified filename and also set the open password, the save format is baseed on the file extension of the filename . |
 | [saveToExcelFile(OutputStream stream)](#saveToExcelFile-java.io.OutputStream-) | Saves the memory data to the sream, baseed on the origin file format. |
@@ -153,15 +156,15 @@ public boolean checkInCacheForCollaborative(String uid)
 ```
 
 
-Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only.
+Checks whether the workbook instance is in the in-memory cache. Applies to collaborative mode only.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | java.lang.String |  |
+| uid | java.lang.String | The unique id for the file cache. |
 
 **Returns:**
-boolean - 
+boolean - `true` if the workbook is in the in-memory cache; otherwise, `false`.
 ### clearAllJsonCache() {#clearAllJsonCache--}
 ```
 public void clearAllJsonCache()
@@ -199,6 +202,21 @@ Copys image or shape.
 
 **Returns:**
 java.lang.String - The JSON string of the new copied image
+### decodeUidFromCacheKey(String key) {#decodeUidFromCacheKey-java.lang.String-}
+```
+public static String decodeUidFromCacheKey(String key)
+```
+
+
+Decodes a cache key produced by [encodeUidForCacheKey(String)](../../com.aspose.gridjs/gridjsworkbook\#encodeUidForCacheKey-String-) back to the original workbook uid.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| key | java.lang.String | The encoded cache key. |
+
+**Returns:**
+java.lang.String - The original workbook uid.
 ### dispose() {#dispose--}
 ```
 public void dispose()
@@ -207,6 +225,21 @@ public void dispose()
 
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
 
+### encodeUidForCacheKey(String uid) {#encodeUidForCacheKey-java.lang.String-}
+```
+public static String encodeUidForCacheKey(String uid)
+```
+
+
+Encodes a workbook uid into a URL and file-system safe cache key. The encoding is injective and reversible, use [decodeUidFromCacheKey(String)](../../com.aspose.gridjs/gridjsworkbook\#decodeUidFromCacheKey-String-) to restore the original uid.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | java.lang.String | The workbook unique id. |
+
+**Returns:**
+java.lang.String - The encoded cache key.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -268,12 +301,12 @@ public StringBuilder exportToJsonStringBuilder(String filename)
 ```
 
 
-Gets JSON string from memory data,set the output filename in the JSON.
+Gets JSON string from memory data, sets the output filename in the JSON.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filename | java.lang.String | Specifies the file name in the JSON. If set to null,the default filename is: book1.. |
+| filename | java.lang.String | Specifies the file name in the JSON. If set to null, the default filename is book1. |
 
 **Returns:**
 java.lang.StringBuilder - The JSON StringBuilder.
@@ -283,16 +316,16 @@ public StringBuilder exportToJsonStringBuilder(String filename, String uid)
 ```
 
 
-
+Gets JSON string from memory data, sets the output filename in the JSON. If a unique id is provided and caching is enabled, the JSON cache is checked and updated.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filename | java.lang.String |  |
-| uid | java.lang.String |  |
+| filename | java.lang.String | Specifies the file name in the JSON. If set to null, the default filename is book1. |
+| uid | java.lang.String | Optional unique id for JSON cache. If provided and cache is enabled, will check/Update cache. |
 
 **Returns:**
-java.lang.StringBuilder
+java.lang.StringBuilder - The JSON StringBuilder.
 ### getCacheDirectory() {#getCacheDirectory--}
 ```
 public String getCacheDirectory()
@@ -327,7 +360,7 @@ Gets the load format by file extension
 | extension | java.lang.String | The file extention ,usually start with '.' . |
 
 **Returns:**
-int - [GridLoadFormat](../../com.aspose.gridjs/gridloadformat).
+int - [GridLoadFormat](../../com.aspose.gridjs/gridloadformat). The load format that corresponds to the given file extension; [GridLoadFormat.UNKNOWN](../../com.aspose.gridjs/gridloadformat\#UNKNOWN) if the extension is not recognized.
 ### getImageStream(String uid, String picid, String cachedir) {#getImageStream-java.lang.String-java.lang.String-java.lang.String-}
 ```
 public static InputStream getImageStream(String uid, String picid, String cachedir)
@@ -341,7 +374,7 @@ Get Stream of image.
 | --- | --- | --- |
 | uid | java.lang.String | The unique id for the file cache. |
 | picid | java.lang.String | The image id. |
-| cachedir | java.lang.String |  |
+| cachedir | java.lang.String | The cache directory. |
 
 **Returns:**
 java.io.InputStream - The image stream
@@ -361,7 +394,7 @@ Gets the image URL.
 | delimiter | java.lang.String | The string delimiter. |
 
 **Returns:**
-java.lang.String - 
+java.lang.String - The URL of the image.
 ### getJsonByUid(String uid, String filename) {#getJsonByUid-java.lang.String-java.lang.String-}
 ```
 public StringBuilder getJsonByUid(String uid, String filename)
@@ -437,7 +470,7 @@ Generates a new unique id for the file cache using the given file name.
 | fileName | java.lang.String | The file name. |
 
 **Returns:**
-java.lang.String - 
+java.lang.String - The generated unique id for the file cache.
 ### getWorkbookJsonWithCache(String uid, String fileName) {#getWorkbookJsonWithCache-java.lang.String-java.lang.String-}
 ```
 public String getWorkbookJsonWithCache(String uid, String fileName)
@@ -603,13 +636,13 @@ public void jsonToStream(OutputStream stream, String filename)
 ```
 
 
-Generate JSON from the in-memory Workbook and write it to the specified stream. Optionally caches the generated JSON for faster subsequent retrieval. Key differences from JsonToStreamByUid: - This method uses the current in-memory Workbook state (wb field) - JsonToStreamByUid reloads the Workbook from .cells cache files on disk - Use this method when you want to export the current workbook state after modifications - Use JsonToStreamByUid when you need to regenerate JSON from a previously cached file state Caching behavior (when uid is provided): - Checks JSON cache before generating (L1 memory + L2 disk) - If cache miss, generates JSON from in-memory workbook - Stores generated JSON in cache for future requests
+Retrieves the JSON string from memory data, sets the output filename in the JSON, and writes it to the stream.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | java.io.OutputStream | The output stream to write JSON data to |
-| filename | java.lang.String | Specifies the file name in the JSON. If set to null,the default filename is: book1. |
+| stream | java.io.OutputStream | The stream that will be written. |
+| filename | java.lang.String | Specifies the file name in the JSON. If set to null, the default filename is book1. |
 
 ### jsonToStream(OutputStream stream, String filename, String uid) {#jsonToStream-java.io.OutputStream-java.lang.String-java.lang.String-}
 ```
@@ -617,14 +650,14 @@ public void jsonToStream(OutputStream stream, String filename, String uid)
 ```
 
 
-
+Generate JSON from the in-memory Workbook and write it to the specified stream. Optionally caches the generated JSON for faster subsequent retrieval. Key differences from JsonToStreamByUid: - This method uses the current in-memory Workbook state (wb field) - JsonToStreamByUid reloads the Workbook from .cells cache files on disk - Use this method when you want to export the current workbook state after modifications - Use JsonToStreamByUid when you need to regenerate JSON from a previously cached file state Caching behavior (when uid is provided): - Checks JSON cache before generating (L1 memory + L2 disk) - If cache miss, generates JSON from in-memory workbook - Stores generated JSON in cache for future requests
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | java.io.OutputStream |  |
-| filename | java.lang.String |  |
-| uid | java.lang.String |  |
+| stream | java.io.OutputStream | The output stream to write JSON data to |
+| filename | java.lang.String | Specifies the file name in the JSON. If set to null,the default filename is: book1. |
+| uid | java.lang.String | Optional unique identifier for JSON caching. When provided, enables cache lookup and storage. |
 
 ### jsonToStreamByUid(OutputStream stream, String uid, String filename) {#jsonToStreamByUid-java.io.OutputStream-java.lang.String-java.lang.String-}
 ```
@@ -642,7 +675,7 @@ Retrieve the JSON string of the file from the cache using the specified unique i
 | filename | java.lang.String | Specifies the file name in the JSON. If set to null,the default filename is: book1. |
 
 **Returns:**
-boolean
+boolean - `true` if the JSON was written to the stream successfully; otherwise, `false`.
 ### lazyLoadingJson(String uid, String sheetName) {#lazyLoadingJson-java.lang.String-java.lang.String-}
 ```
 public StringBuilder lazyLoadingJson(String uid, String sheetName)
@@ -704,6 +737,16 @@ public final native void notifyAll()
 
 
 
+### purgeExpiredJsonCache() {#purgeExpiredJsonCache--}
+```
+public int purgeExpiredJsonCache()
+```
+
+
+\\u6d93\\u8bf2\\u59e9\\u5a13\\u546e\\u58c2\\u5bb8\\u8336\\u79f4\\u6769\\u56e9\\ue5c6\\u9429?TTL \\u9428?JSON \\u7f02\\u64b3\\u74e8\\u93c2\\u56e6\\u6b22\\u951b\\u5c7d\\u82df\\u5a13\\u546f\\u608a\\u701b\\u3085\\u52b9\\u934f\\u51a9\\u669f\\u93b9\\ue1bb\\u7b0c\\u5a08\\u5b2c\\u6680\\u6d93\\u5b58\\u6902\\u93c2\\u56e6\\u6b22\\u9286?\* \\u6d60\\u5474\\u7caf\\u7481\\u3087\\u7d26\\u701b\\u6a3a\\u7584\\u941c\\u7248\\u656e\\u93b8\\u4f8a\\u7d31\\u9477\\ue044\\u757e\\u6d94?IGridJsJsonCache \\u7039\\u70b5\\u5e47\\u95c7\\u20ac\\u9477\\ue047\\ue511\\u7ee0\\uff04\\u608a\\u5a13\\u546f\\u608a\\u951b\\u581f\\ue11d\\u93c2\\u89c4\\u7876\\u6769\\u65bf\\u6d16 0\\u951b\\u5908\\u20ac?\*
+
+**Returns:**
+int - \\u9352\\u72bb\\u6ace\\u9428\\u52ec\\u6783\\u6d60\\u8235\\u669f
 ### redactFile(String excelFilePath, String uid, String[] arrayOfRedactionOpr) {#redactFile-java.lang.String-java.lang.String-java.lang.String---}
 ```
 public void redactFile(String excelFilePath, String uid, String[] arrayOfRedactionOpr)
@@ -950,7 +993,7 @@ Translate all the string value to the target language in the worksheet
 | targetLanguage | java.lang.String | The target language |
 
 **Returns:**
-java.lang.String - 
+java.lang.String - The translated sheet content.
 ### updateCell(String p, String uid) {#updateCell-java.lang.String-java.lang.String-}
 ```
 public String updateCell(String p, String uid)

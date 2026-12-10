@@ -246,7 +246,7 @@ public String toString()
 Creates and returns a string representation of the current exception.
 
 **Returns:**
-java.lang.String - 
+java.lang.String - A string representation of the current exception.
 ### wait() {#wait--}
 ```
 public final void wait()

@@ -115,6 +115,7 @@ Represents a field in a PivotTable report.
 | [getNumber()](#getNumber--) | Represents the built-in display format of numbers and dates. |
 | [getNumberFormat()](#getNumberFormat--) | Represents the custom display format of numbers and dates. |
 | [getOriginalItems()](#getOriginalItems--) | Get the original base items; |
+| [getPageFilterItem()](#getPageFilterItem--) | Identifies the selected entry for the page filter. |
 | [getPivotFilterByType(int type)](#getPivotFilterByType-int-) | Gets the pivot filter of the pivot field by type |
 | [getPivotFilters()](#getPivotFilters--) | Gets the pivot filters of the pivot field |
 | [getPivotItems()](#getPivotItems--) | Gets the pivot items of the pivot field |
@@ -157,6 +158,7 @@ Represents a field in a PivotTable report.
 | [isHiddenItemDetail(int index)](#isHiddenItemDetail-int-) | Indicates whether to hide the detail of the specific PivotItem.. |
 | [isIncludeNewItemsInFilter()](#isIncludeNewItemsInFilter--) | Indicates whether to include new items to the field in manual filter. |
 | [isInsertPageBreaksBetweenItems()](#isInsertPageBreaksBetweenItems--) | Indicates whether to insert page breaks after each item. |
+| [isMultipleItemSelection()](#isMultipleItemSelection--) | Indicates whether multiple items could be selected in the page field. |
 | [isMultipleItemSelectionAllowed()](#isMultipleItemSelectionAllowed--) | Indicates whether multiple items could be selected in the page field. |
 | [isRepeatItemLabels()](#isRepeatItemLabels--) | Indicates whether to repeat labels of the field in the row or column region. |
 | [isValueFields()](#isValueFields--) | Indicates whether this field represents values fields. |
@@ -177,7 +179,7 @@ Represents a field in a PivotTable report.
 | [setAutoSortField(int value)](#setAutoSortField-int-) | Represents the index of field which is auto sorted |
 | [setAutoSubtotals(boolean value)](#setAutoSubtotals-boolean-) | Indicates whether the specified field shows automatic subtotals. |
 | [setBaseIndex(int value)](#setBaseIndex-int-) | Represents the index in the source pivot fields. |
-| [setCurrentPageItem(short value)](#setCurrentPageItem-short-) | Sets the currently displayed page item for this pivot field (page field only). |
+| [setCurrentPageItem(int value)](#setCurrentPageItem-int-) | Sets the currently displayed page item for this pivot field (page field only). |
 | [setCurrentPageItemText(String value)](#setCurrentPageItemText-java.lang.String-) | Gets the display text of the current page item for this pivot field (page field only). |
 | [setDisplayName(String value)](#setDisplayName-java.lang.String-) | Represents the display name of pivot field in the pivot table view. |
 | [setDragToColumn(boolean value)](#setDragToColumn-boolean-) | Indicates whether the specified field can be dragged to the column region. |
@@ -189,11 +191,13 @@ Represents a field in a PivotTable report.
 | [setIncludeNewItemsInFilter(boolean value)](#setIncludeNewItemsInFilter-boolean-) | Indicates whether to include new items to the field in manual filter. |
 | [setInsertBlankRow(boolean value)](#setInsertBlankRow-boolean-) | Indicates whether to insert a blank line after each item. |
 | [setInsertPageBreaksBetweenItems(boolean value)](#setInsertPageBreaksBetweenItems-boolean-) | Indicates whether to insert page breaks after each item. |
+| [setMultipleItemSelection(boolean value)](#setMultipleItemSelection-boolean-) | Indicates whether multiple items could be selected in the page field. |
 | [setMultipleItemSelectionAllowed(boolean value)](#setMultipleItemSelectionAllowed-boolean-) | Indicates whether multiple items could be selected in the page field. |
 | [setName(String value)](#setName-java.lang.String-) | Represents the name of PivotField. |
 | [setNonAutoSortDefault(boolean value)](#setNonAutoSortDefault-boolean-) | Indicates whether a sort operation that will be applied to this pivot field is an autosort operation or a simple data sort. |
 | [setNumber(int value)](#setNumber-int-) | Represents the built-in display format of numbers and dates. |
 | [setNumberFormat(String value)](#setNumberFormat-java.lang.String-) | Represents the custom display format of numbers and dates. |
+| [setPageFilterItem(int value)](#setPageFilterItem-int-) | Identifies the selected entry for the page filter. |
 | [setRepeatItemLabels(boolean value)](#setRepeatItemLabels-boolean-) | Indicates whether to repeat labels of the field in the row or column region. |
 | [setShowAllItems(boolean value)](#setShowAllItems-boolean-) | Indicates whether to display all items in the PivotTable view, even if they don't contain summary data. |
 | [setShowCompact(boolean value)](#setShowCompact-boolean-) | Indicates whether to display labels of the next field in the same column on the Pivot Table view. |
@@ -210,6 +214,7 @@ Represents a field in a PivotTable report.
 | [sortBy(int sortType, int fieldSortedBy)](#sortBy-int-int-) | Sorts this pivot field. |
 | [sortBy(int sortType, int fieldSortedBy, int dataType, String cellName)](#sortBy-int-int-int-java.lang.String-) | Sorts this pivot field. |
 | [sortBy(int sortType, int fieldSortedBy, String cellName)](#sortBy-int-int-java.lang.String-) | Sorts this pivot field. |
+| [sortBy(int sortType, String fieldSortedBy, String cellName)](#sortBy-int-java.lang.String-java.lang.String-) | Sorts this pivot field. |
 | [toString()](#toString--) |  |
 | [top10AutoShow(boolean isAutoShow, boolean isTop, int count, int rankBy)](#top10AutoShow-boolean-boolean-int-int-) | Configures Top10 AutoShow settings for this pivot field. |
 | [ungroup()](#ungroup--) | Ungroup the pivot field. |
@@ -467,7 +472,7 @@ public final native Class<?> getClass()
 java.lang.Class<?>
 ### getCurrentPageItem() {#getCurrentPageItem--}
 ```
-public short getCurrentPageItem()
+public int getCurrentPageItem()
 ```
 
 
@@ -475,10 +480,10 @@ Gets the currently displayed page item for this pivot field (page field only).
 
 **Remarks**
 
-Use [PivotItem.ALL\_PAGE\_ITEMS\_INDEX](../../com.aspose.cells/pivotitem\#ALL-PAGE-ITEMS-INDEX) (0x7FFD) as the sentinel value to indicate "Select All". This is a predefined marker and is not a valid item index.
+NOTE: This property is now obsolete. Instead, please use PivotField.PageFilterItem property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
-short
+int
 ### getCurrentPageItemText() {#getCurrentPageItemText--}
 ```
 public String getCurrentPageItemText()
@@ -489,7 +494,7 @@ Gets the display text of the current page item for this pivot field (page field 
 
 **Remarks**
 
-Returns "(All)" when [getCurrentPageItem()](../../com.aspose.cells/pivotfield\#getCurrentPageItem--) equals [PivotItem.ALL\_PAGE\_ITEMS\_INDEX](../../com.aspose.cells/pivotitem\#ALL-PAGE-ITEMS-INDEX). For other values, returns the string representation of the item index.
+Only for page (filter) fields. For other values, returns the string representation of the item index.
 
 **Returns:**
 java.lang.String
@@ -735,6 +740,20 @@ Get the original base items;
 
 **Returns:**
 java.lang.String[]
+### getPageFilterItem() {#getPageFilterItem--}
+```
+public int getPageFilterItem()
+```
+
+
+Identifies the selected entry for the page filter. If equal to [PivotItem.PAGE\_FILTER\_ALL\_ITEMS](../../com.aspose.cells/pivotitem\#PAGE-FILTER-ALL-ITEMS), all items are selected.
+
+**Remarks**
+
+Only works when [isMultipleItemSelection()](../../com.aspose.cells/pivotfield\#isMultipleItemSelection--) is false If this property is set, [isMultipleItemSelection()](../../com.aspose.cells/pivotfield\#isMultipleItemSelection--) will be changed as false too.
+
+**Returns:**
+int
 ### getPivotFilterByType(int type) {#getPivotFilterByType-int-}
 ```
 public PivotFilter getPivotFilterByType(int type)
@@ -891,14 +910,19 @@ See [PivotFieldSubtotalType](../../com.aspose.cells/pivotfieldsubtotaltype).
 **Example**
 
 ```
-         //No subtotals
-         rowField.setSubtotals(PivotFieldSubtotalType.NONE);
-         //Automatic subtotals
-         //rowField.Subtotals = PivotFieldSubtotalType.Automatic;
-         //Single subtotals: Sum
-         //rowField.Subtotals = PivotFieldSubtotalType.Sum;
-         //Multipl subtotals: Sum and count numbers 
-         //rowField.Subtotals = PivotFieldSubtotalType.Sum | PivotFieldSubtotalType.Count;
+         // get
+         if (rowField.getSubtotals() != PivotFieldSubtotalType.AVERAGE)
+         {
+             // set
+             //No subtotals
+             rowField.setSubtotals(PivotFieldSubtotalType.NONE);
+             //Automatic subtotals
+             //rowField.Subtotals = PivotFieldSubtotalType.Automatic;
+             //Single subtotals: Sum
+             //rowField.Subtotals = PivotFieldSubtotalType.Sum;
+             //Multipl subtotals: Sum and count numbers
+             //rowField.Subtotals = PivotFieldSubtotalType.Sum | PivotFieldSubtotalType.Count;
+         }
 ```
 
 **Returns:**
@@ -1363,6 +1387,20 @@ Indicates whether to insert page breaks after each item. The default value is fa
 
 **Returns:**
 boolean
+### isMultipleItemSelection() {#isMultipleItemSelection--}
+```
+public boolean isMultipleItemSelection()
+```
+
+
+Indicates whether multiple items could be selected in the page field. The default value is false.
+
+**Remarks**
+
+Only for page (filter) fields.
+
+**Returns:**
+boolean
 ### isMultipleItemSelectionAllowed() {#isMultipleItemSelectionAllowed--}
 ```
 public boolean isMultipleItemSelectionAllowed()
@@ -1373,7 +1411,7 @@ Indicates whether multiple items could be selected in the page field. The defaul
 
 **Remarks**
 
-Only for page (filter) fields.
+Only for page (filter) fields. NOTE: This property is now obsolete. Instead, please use PivotField.IsMultipleItemSelection property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
 boolean
@@ -1645,9 +1683,9 @@ NOTE: This setter of this property is now obsolete. This setter of this property
 | --- | --- | --- |
 | value | int |  |
 
-### setCurrentPageItem(short value) {#setCurrentPageItem-short-}
+### setCurrentPageItem(int value) {#setCurrentPageItem-int-}
 ```
-public void setCurrentPageItem(short value)
+public void setCurrentPageItem(int value)
 ```
 
 
@@ -1655,12 +1693,12 @@ Sets the currently displayed page item for this pivot field (page field only).
 
 **Remarks**
 
-Use [PivotItem.ALL\_PAGE\_ITEMS\_INDEX](../../com.aspose.cells/pivotitem\#ALL-PAGE-ITEMS-INDEX) (0x7FFD) as the sentinel value to indicate "Select All". This is a predefined marker and is not a valid item index.
+NOTE: This property is now obsolete. Instead, please use PivotField.PageFilterItem property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | short |  |
+| value | int |  |
 
 ### setCurrentPageItemText(String value) {#setCurrentPageItemText-java.lang.String-}
 ```
@@ -1672,7 +1710,7 @@ Gets the display text of the current page item for this pivot field (page field 
 
 **Remarks**
 
-Returns "(All)" when [getCurrentPageItem()](../../com.aspose.cells/pivotfield\#getCurrentPageItem--) equals [PivotItem.ALL\_PAGE\_ITEMS\_INDEX](../../com.aspose.cells/pivotitem\#ALL-PAGE-ITEMS-INDEX). For other values, returns the string representation of the item index.
+Only for page (filter) fields. For other values, returns the string representation of the item index.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -1831,6 +1869,23 @@ Indicates whether to insert page breaks after each item. The default value is fa
 | --- | --- | --- |
 | value | boolean |  |
 
+### setMultipleItemSelection(boolean value) {#setMultipleItemSelection-boolean-}
+```
+public void setMultipleItemSelection(boolean value)
+```
+
+
+Indicates whether multiple items could be selected in the page field. The default value is false.
+
+**Remarks**
+
+Only for page (filter) fields.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
+
 ### setMultipleItemSelectionAllowed(boolean value) {#setMultipleItemSelectionAllowed-boolean-}
 ```
 public void setMultipleItemSelectionAllowed(boolean value)
@@ -1841,7 +1896,7 @@ Indicates whether multiple items could be selected in the page field. The defaul
 
 **Remarks**
 
-Only for page (filter) fields.
+Only for page (filter) fields. NOTE: This property is now obsolete. Instead, please use PivotField.IsMultipleItemSelection property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -1903,6 +1958,23 @@ Represents the custom display format of numbers and dates.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | java.lang.String |  |
+
+### setPageFilterItem(int value) {#setPageFilterItem-int-}
+```
+public void setPageFilterItem(int value)
+```
+
+
+Identifies the selected entry for the page filter. If equal to [PivotItem.PAGE\_FILTER\_ALL\_ITEMS](../../com.aspose.cells/pivotitem\#PAGE-FILTER-ALL-ITEMS), all items are selected.
+
+**Remarks**
+
+Only works when [isMultipleItemSelection()](../../com.aspose.cells/pivotfield\#isMultipleItemSelection--) is false If this property is set, [isMultipleItemSelection()](../../com.aspose.cells/pivotfield\#isMultipleItemSelection--) will be changed as false too.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
 ### setRepeatItemLabels(boolean value) {#setRepeatItemLabels-boolean-}
 ```
@@ -2149,6 +2221,21 @@ Sorts this pivot field.
 | --- | --- | --- |
 | sortType | int | [SortOrder](../../com.aspose.cells/sortorder). The type of sorting this field. |
 | fieldSortedBy | int | The index of pivot field sorted by. -1 means sorting by data labels of this field, others mean the index of data field sorted by. |
+| cellName | java.lang.String | Sort by values in the row or column. If Null, group by total of the field, else group by values in selected column or row. |
+
+### sortBy(int sortType, String fieldSortedBy, String cellName) {#sortBy-int-java.lang.String-java.lang.String-}
+```
+public void sortBy(int sortType, String fieldSortedBy, String cellName)
+```
+
+
+Sorts this pivot field.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sortType | int | [SortOrder](../../com.aspose.cells/sortorder). The type of sorting this field. |
+| fieldSortedBy | java.lang.String | The name of pivot field sorted by. null means sorting by data labels of this field, others mean the name of data field sorted by. |
 | cellName | java.lang.String | Sort by values in the row or column. If Null, group by total of the field, else group by values in selected column or row. |
 
 ### toString() {#toString--}

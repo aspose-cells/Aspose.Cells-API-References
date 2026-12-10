@@ -315,6 +315,10 @@ public Shape addCopy(Shape sourceShape, int topRow, int top, int leftColumn, int
 
 Adds and copy a shape to the worksheet.
 
+**Remarks**
+
+Table slicers can't be copied from one workbook to another if the entire table and the slicers are not slected.
+
 **Example**
 
 ```

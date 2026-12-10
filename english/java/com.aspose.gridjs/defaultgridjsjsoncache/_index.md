@@ -1,7 +1,7 @@
 ---
 title: DefaultGridJsJsonCache
 second_title: Aspose.Cells for Java API Reference
-description: u699bu6a3fue17bu9428
+description: Default JSON cache implementation with two levels an in-memory L1 cache with LRU eviction and TTL and an optional on-disk L2 cache with gzip storage TTL and a size budget.
 type: docs
 url: /java/com.aspose.gridjs/defaultgridjsjsoncache/
 ---
@@ -15,29 +15,31 @@ java.lang.Object
 public class DefaultGridJsJsonCache implements IGridJsJsonCache
 ```
 
-\\u699b\\u6a3f\\ue17b\\u9428?JSON \\u7f02\\u64b3\\u74e8\\u7039\\u70b5\\u5e47\\u951b\\u57201 \\u9350\\u546d\\u74e8 + L2 \\u7ebe\\u4f7a\\u6d0f\\u951b?
+Default JSON cache implementation with two levels: an in-memory L1 cache with LRU eviction and TTL, and an optional on-disk L2 cache with gzip storage, TTL, and a size budget.
 ## Constructors
 
 | Constructor | Description |
 | --- | --- |
-| [DefaultGridJsJsonCache(GridJsOptions options)](#DefaultGridJsJsonCache-com.aspose.gridjs.GridJsOptions-) | \\u6d63\\u8de8\\u6564 GridJsOptions \\u95b0\\u5d87\\u7586\\u9352\\u6d98\\u7f13\\u7f02\\u64b3\\u74e8\\u7039\\u70b0\\u7de5 |
-| [DefaultGridJsJsonCache()](#DefaultGridJsJsonCache--) | \\u6d63\\u8de8\\u6564\\u934f\\u3125\\u772c Config \\u95b0\\u5d87\\u7586\\u9352\\u6d98\\u7f13\\u7f02\\u64b3\\u74e8\\u7039\\u70b0\\u7de5\\u951b\\u581f\\u68e4\\u9359\\u509b\\u702f\\u95ab\\u72b2\\u56b1\\u93c1\\u5e2e\\u7d1a |
+| [DefaultGridJsJsonCache(GridJsOptions options)](#DefaultGridJsJsonCache-com.aspose.gridjs.GridJsOptions-) | Creates a cache instance configured from the given GridJsOptions. |
+| [DefaultGridJsJsonCache()](#DefaultGridJsJsonCache--) | Creates a cache instance configured from the global Config.JsonCache settings. |
 ## Methods
 
 | Method | Description |
 | --- | --- |
-| [clearAll()](#clearAll--) |  |
+| [clearAll()](#clearAll--) | Clears all in-memory entries and deletes all cached .gz data files and .meta sidecars from the disk cache directory. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getCacheKey(String uid, String fileName)](#getCacheKey-java.lang.String-java.lang.String-) |  |
+| [getCacheKey(String uid, String fileName)](#getCacheKey-java.lang.String-java.lang.String-) | Generates the cache key for a workbook JSON payload. |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
-| [invalidate(String cacheKey)](#invalidate-java.lang.String-) |  |
-| [invalidateAllForUid(String uid)](#invalidateAllForUid-java.lang.String-) |  |
+| [invalidate(String cacheKey)](#invalidate-java.lang.String-) | Invalidates a single entry from both L1 and L2. |
+| [invalidateAllForUid(String uid)](#invalidateAllForUid-java.lang.String-) | Invalidates all entries whose cache key contains the given uid. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setJson(String cacheKey, String json)](#setJson-java.lang.String-java.lang.String-) |  |
+| [purgeExpired()](#purgeExpired--) | Proactively sweep the on-disk cache: delete data files whose disk TTL has expired in 10 minutes together with their paired metadata, orphaned metadata files whose data file is missing, and leftover temporary write files. |
+| [purgeExpired(long minAgeMs)](#purgeExpired-long-) | Proactively sweep the on-disk cache: delete data files whose disk TTL has expired together with their paired metadata, orphaned metadata files whose data file is missing, and leftover temporary write files. |
+| [setJson(String cacheKey, String json)](#setJson-java.lang.String-java.lang.String-) | Writes JSON to the L1 memory cache immediately and, when disk caching is enabled, schedules an asynchronous write to the L2 disk cache. |
 | [toString()](#toString--) |  |
-| [tryGetJson(String cacheKey)](#tryGetJson-java.lang.String-) |  |
+| [tryGetJson(String cacheKey)](#tryGetJson-java.lang.String-) | Attempts to retrieve cached JSON, checking the L1 memory cache first and the L2 disk cache when disk caching is enabled. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -47,12 +49,12 @@ public DefaultGridJsJsonCache(GridJsOptions options)
 ```
 
 
-\\u6d63\\u8de8\\u6564 GridJsOptions \\u95b0\\u5d87\\u7586\\u9352\\u6d98\\u7f13\\u7f02\\u64b3\\u74e8\\u7039\\u70b0\\u7de5
+Creates a cache instance configured from the given GridJsOptions.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| options | [GridJsOptions](../../com.aspose.gridjs/gridjsoptions) |  |
+| options | [GridJsOptions](../../com.aspose.gridjs/gridjsoptions) | Options whose JsonCache settings control L1 and L2 behavior. |
 
 ### DefaultGridJsJsonCache() {#DefaultGridJsJsonCache--}
 ```
@@ -60,7 +62,7 @@ public DefaultGridJsJsonCache()
 ```
 
 
-\\u6d63\\u8de8\\u6564\\u934f\\u3125\\u772c Config \\u95b0\\u5d87\\u7586\\u9352\\u6d98\\u7f13\\u7f02\\u64b3\\u74e8\\u7039\\u70b0\\u7de5\\u951b\\u581f\\u68e4\\u9359\\u509b\\u702f\\u95ab\\u72b2\\u56b1\\u93c1\\u5e2e\\u7d1a
+Creates a cache instance configured from the global Config.JsonCache settings.
 
 ### clearAll() {#clearAll--}
 ```
@@ -68,7 +70,7 @@ public void clearAll()
 ```
 
 
-Clear all caches
+Clears all in-memory entries and deletes all cached .gz data files and .meta sidecars from the disk cache directory.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -91,16 +93,16 @@ public String getCacheKey(String uid, String fileName)
 ```
 
 
-Generate a cache key. Customers can decide whether to include the uid based on business requirements. - If only the file name matters: ignore uid and use fileName only (recommended, allows sharing cache across same file). - If distinguishing files with the same name is required: use uid (strict mode).
+Generates the cache key for a workbook JSON payload. The key always starts with "gridjs\_json\_" and includes the uid and/or file name when available, so detail and sheet-level JSON entries remain independent.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | java.lang.String |  |
-| fileName | java.lang.String |  |
+| uid | java.lang.String | Unique identifier of the workbook; may differ per load. |
+| fileName | java.lang.String | Original file name; sheet-level callers pass fileName plus "\_" plus the sheet name. |
 
 **Returns:**
-java.lang.String
+java.lang.String - The cache key, or "gridjs\_json\_default" when neither uid nor fileName is provided.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -127,12 +129,12 @@ public void invalidate(String cacheKey)
 ```
 
 
-Invalidate the specified cache entry.
+Invalidates a single entry from both L1 and L2. Pending disk writes for the key are awaited for up to five seconds so a late write cannot recreate the entry after deletion.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cacheKey | java.lang.String |  |
+| cacheKey | java.lang.String | Cache key to invalidate. |
 
 ### invalidateAllForUid(String uid) {#invalidateAllForUid-java.lang.String-}
 ```
@@ -140,12 +142,12 @@ public void invalidateAllForUid(String uid)
 ```
 
 
-Invalidate all cache entries containing the specified uid. This is useful when you don't know the exact fileName used for caching.
+Invalidates all entries whose cache key contains the given uid. Besides in-memory keys, disk-only entries are discovered through the .meta sidecar files, so this also covers workbooks that have not been reopened since a server restart.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | java.lang.String |  |
+| uid | java.lang.String | Unique identifier to match in cache keys; does nothing when empty. |
 
 ### notify() {#notify--}
 ```
@@ -163,19 +165,44 @@ public final native void notifyAll()
 
 
 
+### purgeExpired() {#purgeExpired--}
+```
+public int purgeExpired()
+```
+
+
+Proactively sweep the on-disk cache: delete data files whose disk TTL has expired in 10 minutes together with their paired metadata, orphaned metadata files whose data file is missing, and leftover temporary write files. The in-library TTL check is lazy and only happens on reads, so workbooks that have not been reopened since a restart are never cleaned up automatically; the host application can call this method periodically to fill that gap.
+
+**Returns:**
+int - Number of files deleted
+### purgeExpired(long minAgeMs) {#purgeExpired-long-}
+```
+public int purgeExpired(long minAgeMs)
+```
+
+
+Proactively sweep the on-disk cache: delete data files whose disk TTL has expired together with their paired metadata, orphaned metadata files whose data file is missing, and leftover temporary write files. The in-library TTL check is lazy and only happens on reads, so workbooks that have not been reopened since a restart are never cleaned up automatically; the host application can call this method periodically to fill that gap.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| minAgeMs | long | Skip files written recently to avoid racing with asynchronous writes (the time is for milli second) |
+
+**Returns:**
+int - Number of files deleted
 ### setJson(String cacheKey, String json) {#setJson-java.lang.String-java.lang.String-}
 ```
 public void setJson(String cacheKey, String json)
 ```
 
 
-Write JSON into cache.
+Writes JSON to the L1 memory cache immediately and, when disk caching is enabled, schedules an asynchronous write to the L2 disk cache.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cacheKey | java.lang.String |  |
-| json | java.lang.String |  |
+| cacheKey | java.lang.String | Cache key to store the JSON under. |
+| json | java.lang.String | JSON string to cache. |
 
 ### toString() {#toString--}
 ```
@@ -193,15 +220,15 @@ public String tryGetJson(String cacheKey)
 ```
 
 
-Attempt to retrieve JSON from cache.
+Attempts to retrieve cached JSON, checking the L1 memory cache first and the L2 disk cache when disk caching is enabled. Expired entries are removed, and disk hits are decompressed if needed, promoted to L1, and returned.
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cacheKey | java.lang.String |  |
+| cacheKey | java.lang.String | Cache key to look up. |
 
 **Returns:**
-java.lang.String
+java.lang.String - The cached JSON string, or null on a miss or read failure.
 ### wait() {#wait--}
 ```
 public final void wait()

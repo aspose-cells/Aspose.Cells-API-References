@@ -22,7 +22,7 @@ Represents options for calculation.
 
 | Method | Description |
 | --- | --- |
-| [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [equals(Object obj)](#equals-java.lang.Object-) | Checks whether options defined in this instance are same with another one |
 | [getCalcStackSize()](#getCalcStackSize--) | The stack size for calculating cells recursively. |
 | [getCalculationMonitor()](#getCalculationMonitor--) | The monitor for user to track the progress of formula calculation. |
 | [getCharacterEncoding()](#getCharacterEncoding--) | Specifies the encoding used for encoding/decoding characters when calculating formulas. |
@@ -31,6 +31,7 @@ Represents options for calculation.
 | [getIgnoreError()](#getIgnoreError--) | Indicates whether errors encountered while calculating formulas should be ignored. |
 | [getLinkedDataSources()](#getLinkedDataSources--) | Specifies the data sources for external links used in formulas. |
 | [getPrecisionStrategy()](#getPrecisionStrategy--) | Specifies the strategy for processing precision of calculation. |
+| [getRecursionLimit()](#getRecursionLimit--) | The maximum number of cells permitted for recursive calculation. |
 | [getRecursive()](#getRecursive--) | Indicates whether calculate the dependent cells recursively when calculating one cell and it depends on other cells. |
 | [getRefreshDynamicArrayFormula()](#getRefreshDynamicArrayFormula--) | Indicates whether dynamic array formulas should be refreshed before calculating formulas. |
 | [getUserSpecifiedRefreshDynamicArrayFormula()](#getUserSpecifiedRefreshDynamicArrayFormula--) | Indicates whether user has explicitly specified the behavior of refreshing dynamic array formulas before calculating specified formulas. |
@@ -44,6 +45,7 @@ Represents options for calculation.
 | [setIgnoreError(boolean value)](#setIgnoreError-boolean-) | Indicates whether errors encountered while calculating formulas should be ignored. |
 | [setLinkedDataSources(Workbook[] value)](#setLinkedDataSources-com.aspose.cells.Workbook---) | Specifies the data sources for external links used in formulas. |
 | [setPrecisionStrategy(int value)](#setPrecisionStrategy-int-) | Specifies the strategy for processing precision of calculation. |
+| [setRecursionLimit(int value)](#setRecursionLimit-int-) | The maximum number of cells permitted for recursive calculation. |
 | [setRecursive(boolean value)](#setRecursive-boolean-) | Indicates whether calculate the dependent cells recursively when calculating one cell and it depends on other cells. |
 | [setRefreshDynamicArrayFormula(boolean value)](#setRefreshDynamicArrayFormula-boolean-) | Indicates whether dynamic array formulas should be refreshed before calculating formulas. |
 | [toString()](#toString--) |  |
@@ -56,21 +58,21 @@ public CalculationOptions()
 ```
 
 
-### equals(Object arg0) {#equals-java.lang.Object-}
+### equals(Object obj) {#equals-java.lang.Object-}
 ```
-public boolean equals(Object arg0)
+public boolean equals(Object obj)
 ```
 
 
-
+Checks whether options defined in this instance are same with another one
 
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| arg0 | java.lang.Object |  |
+| obj | java.lang.Object |  |
 
 **Returns:**
-boolean
+boolean - 
 ### getCalcStackSize() {#getCalcStackSize--}
 ```
 public int getCalcStackSize()
@@ -81,7 +83,7 @@ The stack size for calculating cells recursively. Default value is 200.
 
 **Remarks**
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+NOTE: This member is now obsolete. Instead, please use [getRecursionLimit()](../../com.aspose.cells/calculationoptions\#getRecursionLimit--) property. This property will be removed 12 months later since December 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
 int
@@ -161,6 +163,20 @@ See [CalculationPrecisionStrategy](../../com.aspose.cells/calculationprecisionst
 
 **Returns:**
 int
+### getRecursionLimit() {#getRecursionLimit--}
+```
+public int getRecursionLimit()
+```
+
+
+The maximum number of cells permitted for recursive calculation. Default value is 200.
+
+**Remarks**
+
+When there are large amount of cells require to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. Another thing to note is that too small value may cause performance degradation for the formula calculation, and it should not be less than 2 because that will make it impossible to calculate formulas that depend on other cells. So, for complicated situation, user should determine the proper value for this property according to the actual formulas and data.
+
+**Returns:**
+int
 ### getRecursive() {#getRecursive--}
 ```
 public boolean getRecursive()
@@ -231,7 +247,7 @@ The stack size for calculating cells recursively. Default value is 200.
 
 **Remarks**
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+NOTE: This member is now obsolete. Instead, please use [getRecursionLimit()](../../com.aspose.cells/calculationoptions\#getRecursionLimit--) property. This property will be removed 12 months later since December 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -316,6 +332,23 @@ public void setPrecisionStrategy(int value)
 Specifies the strategy for processing precision of calculation.
 
 See [CalculationPrecisionStrategy](../../com.aspose.cells/calculationprecisionstrategy).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+### setRecursionLimit(int value) {#setRecursionLimit-int-}
+```
+public void setRecursionLimit(int value)
+```
+
+
+The maximum number of cells permitted for recursive calculation. Default value is 200.
+
+**Remarks**
+
+When there are large amount of cells require to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. Another thing to note is that too small value may cause performance degradation for the formula calculation, and it should not be less than 2 because that will make it impossible to calculate formulas that depend on other cells. So, for complicated situation, user should determine the proper value for this property according to the actual formulas and data.
 
 **Parameters:**
 | Parameter | Type | Description |

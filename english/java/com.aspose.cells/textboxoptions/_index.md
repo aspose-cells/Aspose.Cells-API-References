@@ -41,7 +41,9 @@ Represents the text options of the shape
 | [getRightMarginPt()](#getRightMarginPt--) | Gets the right margin in unit of Points. |
 | [getShapeTextDirection()](#getShapeTextDirection--) | Gets the text display direction within a given text body. |
 | [getShapeTextVerticalAlignment()](#getShapeTextVerticalAlignment--) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [getTextDirection()](#getTextDirection--) | Gets the text display direction within a given text body. |
 | [getTopMarginPt()](#getTopMarginPt--) | Gets the top margin in unit of Points. |
+| [getVerticalAlignment()](#getVerticalAlignment--) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [getWrapTextInShape()](#getWrapTextInShape--) | Specifies text wrapping within a shape. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -53,7 +55,9 @@ Represents the text options of the shape
 | [setRightMarginPt(double value)](#setRightMarginPt-double-) | Sets the right margin in unit of Points. |
 | [setShapeTextDirection(int value)](#setShapeTextDirection-int-) | Sets the text display direction within a given text body. |
 | [setShapeTextVerticalAlignment(int value)](#setShapeTextVerticalAlignment-int-) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [setTextDirection(int value)](#setTextDirection-int-) | Sets the text display direction within a given text body. |
 | [setTopMarginPt(double value)](#setTopMarginPt-double-) | Sets the top margin in unit of Points. |
+| [setVerticalAlignment(int value)](#setVerticalAlignment-int-) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [setWrapTextInShape(boolean value)](#setWrapTextInShape-boolean-) | Specifies text wrapping within a shape. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -174,10 +178,14 @@ Gets the text display direction within a given text body. It corresponds to "For
 
 See [TextVerticalType](../../com.aspose.cells/textverticaltype).
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Example**
 
 ```
-         shape.getTextBoxOptions().setShapeTextDirection(TextVerticalType.VERTICAL);
+         shape.getTextBoxOptions().setTextDirection(TextVerticalType.VERTICAL);
 ```
 
 **Returns:**
@@ -192,10 +200,32 @@ It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" 
 
 See [ShapeTextVerticalAlignmentType](../../com.aspose.cells/shapetextverticalalignmenttype).
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Example**
 
 ```
-         shape.getTextBoxOptions().setShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType.LEFT);
+         shape.getTextOptions().getTextbox().setVerticalAlignment(ShapeTextVerticalAlignmentType.LEFT);
+```
+
+**Returns:**
+int
+### getTextDirection() {#getTextDirection--}
+```
+public int getTextDirection()
+```
+
+
+Gets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+See [TextVerticalType](../../com.aspose.cells/textverticaltype).
+
+**Example**
+
+```
+         shape.getTextBoxOptions().setTextDirection(TextVerticalType.VERTICAL);
 ```
 
 **Returns:**
@@ -216,6 +246,24 @@ Gets the top margin in unit of Points.
 
 **Returns:**
 double
+### getVerticalAlignment() {#getVerticalAlignment--}
+```
+public int getVerticalAlignment()
+```
+
+
+It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+See [ShapeTextVerticalAlignmentType](../../com.aspose.cells/shapetextverticalalignmenttype).
+
+**Example**
+
+```
+         shape.getTextOptions().getTextbox().setVerticalAlignment(ShapeTextVerticalAlignmentType.LEFT);
+```
+
+**Returns:**
+int
 ### getWrapTextInShape() {#getWrapTextInShape--}
 ```
 public boolean getWrapTextInShape()
@@ -333,6 +381,10 @@ Sets the text display direction within a given text body. It corresponds to "For
 
 See [TextVerticalType](../../com.aspose.cells/textverticaltype).
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -347,6 +399,25 @@ public void setShapeTextVerticalAlignment(int value)
 It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
 
 See [ShapeTextVerticalAlignmentType](../../com.aspose.cells/shapetextverticalalignmenttype).
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+### setTextDirection(int value) {#setTextDirection-int-}
+```
+public void setTextDirection(int value)
+```
+
+
+Sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+See [TextVerticalType](../../com.aspose.cells/textverticaltype).
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -365,6 +436,21 @@ Sets the top margin in unit of Points.
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double |  |
+
+### setVerticalAlignment(int value) {#setVerticalAlignment-int-}
+```
+public void setVerticalAlignment(int value)
+```
+
+
+It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+See [ShapeTextVerticalAlignmentType](../../com.aspose.cells/shapetextverticalalignmenttype).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
 ### setWrapTextInShape(boolean value) {#setWrapTextInShape-boolean-}
 ```

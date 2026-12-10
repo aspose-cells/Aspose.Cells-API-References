@@ -41,6 +41,7 @@ Represents options of saving .docx file.
 | [getEmbedXlsxAsChartDataSource()](#getEmbedXlsxAsChartDataSource--) | Indicates whether embedding an xlsx file as data source of the chart. |
 | [getEmfRenderSetting()](#getEmfRenderSetting--) | Setting for rendering Emf metafile. |
 | [getEncryptDocumentProperties()](#getEncryptDocumentProperties--) | Indicates whether encrypt document properties when saving as .xls file. |
+| [getExportHiddenRows()](#getExportHiddenRows--) | Indicates whether hidden rows are exported. |
 | [getGridlineColor()](#getGridlineColor--) | Gets gridline color. |
 | [getGridlineType()](#getGridlineType--) | Gets gridline type. |
 | [getIgnoreError()](#getIgnoreError--) | Indicates if you need to hide the error while rendering. |
@@ -54,7 +55,6 @@ Represents options of saving .docx file.
 | [getRefreshChartCache()](#getRefreshChartCache--) | Indicates whether to cache the latest data of the chart. |
 | [getRenderingBehavior()](#getRenderingBehavior--) | Gets the Excel-specific rendering behaviors to apply. |
 | [getSaveAsEditableShapes()](#getSaveAsEditableShapes--) | Save all drawing objects as editable shapes in the word file, so you can edit them in Word. |
-| [getSaveAsEditableShaps()](#getSaveAsEditableShaps--) | Save all drawing objecgts as editable shapes in word file.So you can edit them in Word. |
 | [getSaveElementType()](#getSaveElementType--) | Indicates which elements should be saved. |
 | [getSaveFormat()](#getSaveFormat--) | Gets the save file format. |
 | [getSheetSet()](#getSheetSet--) | Gets the sheets to render. |
@@ -84,6 +84,7 @@ Represents options of saving .docx file.
 | [setEmbedXlsxAsChartDataSource(boolean value)](#setEmbedXlsxAsChartDataSource-boolean-) | Indicates whether embedding an xlsx file as data source of the chart. |
 | [setEmfRenderSetting(int value)](#setEmfRenderSetting-int-) | Setting for rendering Emf metafile. |
 | [setEncryptDocumentProperties(boolean value)](#setEncryptDocumentProperties-boolean-) | Indicates whether encrypt document properties when saving as .xls file. |
+| [setExportHiddenRows(boolean value)](#setExportHiddenRows-boolean-) | Indicates whether hidden rows are exported. |
 | [setFontSubstitutionCharGranularity(boolean value)](#setFontSubstitutionCharGranularity-boolean-) | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
 | [setGridlineColor(Color value)](#setGridlineColor-com.aspose.cells.Color-) | Sets gridline color. |
 | [setGridlineType(int value)](#setGridlineType-int-) | Sets gridline type. |
@@ -98,7 +99,6 @@ Represents options of saving .docx file.
 | [setRefreshChartCache(boolean value)](#setRefreshChartCache-boolean-) | Indicates whether to cache the latest data of the chart. |
 | [setRenderingBehavior(int value)](#setRenderingBehavior-int-) | Sets the Excel-specific rendering behaviors to apply. |
 | [setSaveAsEditableShapes(boolean value)](#setSaveAsEditableShapes-boolean-) | Save all drawing objects as editable shapes in the word file, so you can edit them in Word. |
-| [setSaveAsEditableShaps(boolean value)](#setSaveAsEditableShaps-boolean-) | Save all drawing objecgts as editable shapes in word file.So you can edit them in Word. |
 | [setSaveElementType(int value)](#setSaveElementType-int-) | Indicates which elements should be saved. |
 | [setSheetSet(SheetSet value)](#setSheetSet-com.aspose.cells.SheetSet-) | Sets the sheets to render. |
 | [setSortExternalNames(boolean value)](#setSortExternalNames-boolean-) | Indicates whether sorting external defined names before saving file. |
@@ -353,6 +353,16 @@ Only for .xls,xlsx,xlsb and xlsm file.
 
 **Returns:**
 boolean
+### getExportHiddenRows() {#getExportHiddenRows--}
+```
+public boolean getExportHiddenRows()
+```
+
+
+Indicates whether hidden rows are exported.
+
+**Returns:**
+boolean
 ### getGridlineColor() {#getGridlineColor--}
 ```
 public Color getGridlineColor()
@@ -583,20 +593,6 @@ Save all drawing objects as editable shapes in the word file, so you can edit th
 **Remarks**
 
 Only for charts.
-
-**Returns:**
-boolean
-### getSaveAsEditableShaps() {#getSaveAsEditableShaps--}
-```
-public boolean getSaveAsEditableShaps()
-```
-
-
-Save all drawing objecgts as editable shapes in word file.So you can edit them in Word.
-
-**Remarks**
-
-NOTE: This member is now obsolete. Instead, please use [getSaveAsEditableShapes()](../../com.aspose.cells/docxsaveoptions\#getSaveAsEditableShapes--) property. This property will be removed 6 months later since May 2025. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
 boolean
@@ -1003,6 +999,19 @@ Only for .xls,xlsx,xlsb and xlsm file.
 | --- | --- | --- |
 | value | boolean |  |
 
+### setExportHiddenRows(boolean value) {#setExportHiddenRows-boolean-}
+```
+public void setExportHiddenRows(boolean value)
+```
+
+
+Indicates whether hidden rows are exported.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
+
 ### setFontSubstitutionCharGranularity(boolean value) {#setFontSubstitutionCharGranularity-boolean-}
 ```
 public void setFontSubstitutionCharGranularity(boolean value)
@@ -1225,23 +1234,6 @@ Save all drawing objects as editable shapes in the word file, so you can edit th
 **Remarks**
 
 Only for charts.
-
-**Parameters:**
-| Parameter | Type | Description |
-| --- | --- | --- |
-| value | boolean |  |
-
-### setSaveAsEditableShaps(boolean value) {#setSaveAsEditableShaps-boolean-}
-```
-public void setSaveAsEditableShaps(boolean value)
-```
-
-
-Save all drawing objecgts as editable shapes in word file.So you can edit them in Word.
-
-**Remarks**
-
-NOTE: This member is now obsolete. Instead, please use [getSaveAsEditableShapes()](../../com.aspose.cells/docxsaveoptions\#getSaveAsEditableShapes--) property. This property will be removed 6 months later since May 2025. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |
