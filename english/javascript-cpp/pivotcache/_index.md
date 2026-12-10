@@ -21,6 +21,8 @@ All data will be gathered into this cache,and the pivot table only get data from
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [autoRefresh](#autoRefresh--)| boolean | Gets or sets a value indicating whether the PivotTable refreshes automatically. |
+| [dataSourceClean](#dataSourceClean--)| boolean | Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [missingItemsLimit](#missingItemsLimit--)| number | Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/); |
 
 ## Methods
@@ -33,6 +35,32 @@ All data will be gathered into this cache,and the pivot table only get data from
 | [getSourceType()](#getSourceType--)| Gets the [PivotTableSourceType](../pivottablesourcetype/). |
 | [dispose()](#dispose--)| Release all resource. |
 
+
+### autoRefresh {#autoRefresh--}
+
+Gets or sets a value indicating whether the PivotTable refreshes automatically.
+
+```javascript
+autoRefresh : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+### dataSourceClean {#dataSourceClean--}
+
+Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+```javascript
+dataSourceClean : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
 
 ### missingItemsLimit {#missingItemsLimit--}
 

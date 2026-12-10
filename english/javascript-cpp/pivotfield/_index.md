@@ -40,7 +40,6 @@ class PivotField;
 | [allowRemovingFromView](#allowRemovingFromView--)| boolean | Indicates whether this pivot field can be removed from the PivotTable view. The default value is true. |
 | [dragToData](#dragToData--)| boolean | Indicates whether the specified field can be dragged to the values region. The default value is true. |
 | [allowDraggingToData](#allowDraggingToData--)| boolean | Indicates whether the specified field can be dragged to the values region. The default value is true. |
-| [isMultipleItemSelectionAllowed](#isMultipleItemSelectionAllowed--)| boolean | Indicates whether multiple items could be selected in the page field. The default value is false. |
 | [isRepeatItemLabels](#isRepeatItemLabels--)| boolean | Indicates whether to repeat labels of the field in the row or column region. The default value is false. |
 | [isIncludeNewItemsInFilter](#isIncludeNewItemsInFilter--)| boolean | Indicates whether to include new items to the field in manual filter. The default value is false. |
 | [isInsertPageBreaksBetweenItems](#isInsertPageBreaksBetweenItems--)| boolean | Indicates whether to insert page breaks after each item. The default value is false. |
@@ -59,6 +58,9 @@ class PivotField;
 | [showValuesSetting](#showValuesSetting--)| PivotShowValuesSetting | Readonly. Gets the settings of showing values as when the ShowDataAs calculation is in use. |
 | [currentPageItem](#currentPageItem--)| number | Gets or sets the currently displayed page item for this pivot field (page field only). |
 | [currentPageItemText](#currentPageItemText--)| string | Gets the display text of the current page item for this pivot field (page field only). |
+| [isMultipleItemSelectionAllowed](#isMultipleItemSelectionAllowed--)| boolean | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [isMultipleItemSelection](#isMultipleItemSelection--)| boolean | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [pageFilterItem](#pageFilterItem--)| number | Identifies the selected entry for the page filter. If equal to [PivotItem.PageFilterAllItems](../pivotitem.pagefilterallitems/), all items are selected. |
 | [insertBlankRow](#insertBlankRow--)| boolean | Indicates whether to insert a blank line after each item. Only for row fields. |
 | [showSubtotalAtTop](#showSubtotalAtTop--)| boolean | Indicates whether to display subtotals at the top or bottom of items. |
 | [showInOutlineForm](#showInOutlineForm--)| boolean | Gets or sets a value indicating whether this row field uses outline layout. Only applies to row fields. |
@@ -103,6 +105,7 @@ class PivotField;
 | [sortBy(SortOrder, number)](#sortBy-sortorder-number-)| Sorts this pivot field. |
 | [sortBy(SortOrder, number, PivotLineType, string)](#sortBy-sortorder-number-pivotlinetype-string-)| Sorts this pivot field. |
 | [sortBy(SortOrder, number, string)](#sortBy-sortorder-number-string-)| Sorts this pivot field. |
+| [sortBy(SortOrder, string, string)](#sortBy-sortorder-string-string-)| Sorts this pivot field. |
 | [top10AutoShow(boolean, boolean, number, number)](#top10AutoShow-boolean-boolean-number-number-)| Configures Top10 AutoShow settings for this pivot field. |
 | [showValuesAs(PivotFieldDataDisplayFormat, number, PivotItemPositionType, number)](#showValuesAs-pivotfielddatadisplayformat-number-pivotitempositiontype-number-)| Shows values of data field as different display format when the ShowDataAs calculation is in use. |
 | [showValuesAs(PivotShowValuesAsType, number, number)](#showValuesAs-pivotshowvaluesastype-number-number-)| Sets the "Show Values As" calculation for this pivot field. |
@@ -339,19 +342,6 @@ allowDraggingToData : boolean;
 ```
 
 
-### isMultipleItemSelectionAllowed {#isMultipleItemSelectionAllowed--}
-
-Indicates whether multiple items could be selected in the page field. The default value is false.
-
-```javascript
-isMultipleItemSelectionAllowed : boolean;
-```
-
-
-**Remarks**
-
-Only for page (filter) fields.
-
 ### isRepeatItemLabels {#isRepeatItemLabels--}
 
 Indicates whether to repeat labels of the field in the row or column region. The default value is false.
@@ -552,7 +542,46 @@ currentPageItemText : string;
 
 **Remarks**
 
-Returns "(All)" when [CurrentPageItem](../currentpageitem/) equals [PivotItem.AllPageItemsIndex](../pivotitem.allpageitemsindex/). For other values, returns the string representation of the item index.
+Only for page (filter) fields. For other values, returns the string representation of the item index.
+
+### isMultipleItemSelectionAllowed {#isMultipleItemSelectionAllowed--}
+
+Indicates whether multiple items could be selected in the page field. The default value is false.
+
+```javascript
+isMultipleItemSelectionAllowed : boolean;
+```
+
+
+**Remarks**
+
+Only for page (filter) fields. NOTE: This property is now obsolete. Instead, please use PivotField.IsMultipleItemSelection property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### isMultipleItemSelection {#isMultipleItemSelection--}
+
+Indicates whether multiple items could be selected in the page field. The default value is false.
+
+```javascript
+isMultipleItemSelection : boolean;
+```
+
+
+**Remarks**
+
+Only for page (filter) fields.
+
+### pageFilterItem {#pageFilterItem--}
+
+Identifies the selected entry for the page filter. If equal to [PivotItem.PageFilterAllItems](../pivotitem.pagefilterallitems/), all items are selected.
+
+```javascript
+pageFilterItem : number;
+```
+
+
+**Remarks**
+
+Only works when [IsMultipleItemSelection](../ismultipleitemselection/) is false If this property is set, [IsMultipleItemSelection](../ismultipleitemselection/) will be changed as false too.
 
 ### insertBlankRow {#insertBlankRow--}
 
@@ -1152,6 +1181,21 @@ sortBy(sortType: SortOrder, fieldSortedBy: number, cellName: string) : void;
 | sortType | [SortOrder](../sortorder/) | The type of sorting this field. |
 | fieldSortedBy | number | The index of pivot field sorted by.         /// -1 means sorting by data labels of this field, others mean the index of data field sorted by. |
 | cellName | string | Sort by values in the row or column.         /// If Null, group by total of the field, else group by values in selected column or row. |
+
+### sortBy(SortOrder, string, string) {#sortBy-sortorder-string-string-}
+
+Sorts this pivot field.
+
+```javascript
+sortBy(sortType: SortOrder, fieldSortedBy: string, cellName: string) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sortType | [SortOrder](../sortorder/) | The type of sorting this field. |
+| fieldSortedBy | string | The name of pivot field sorted by.          /// null means sorting by data labels of this field, others mean the name of data field sorted by. |
+| cellName | string | Sort by values in the row or column.          /// If Null, group by total of the field, else group by values in selected column or row. |
 
 ### top10AutoShow(boolean, boolean, number, number) {#top10AutoShow-boolean-boolean-number-number-}
 

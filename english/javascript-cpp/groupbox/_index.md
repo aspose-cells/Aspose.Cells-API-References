@@ -106,7 +106,8 @@ var uint8Array = excelbook.save(SaveFormat.Xlsx);
 
 | Property | Type | Description |
 | --- | --- | --- |
-| [shadow](#shadow--)| boolean | Indicates whether the groupbox has shadow. |
+| [hasShadow](#hasShadow--)| boolean | Indicates whether the GroupBox has shadow. |
+| [shadow](#shadow--)| boolean | Indicates whether the GroupBox has shadow. |
 | [macroName](#macroName--)| string | Gets and sets the name of macro. |
 | [isEquation](#isEquation--)| boolean | Readonly. Indicates whether the shape only contains an equation. |
 | [isSmartArt](#isSmartArt--)| boolean | Readonly. Indicates whether the shape is a smart art. |
@@ -125,6 +126,7 @@ var uint8Array = excelbook.save(SaveFormat.Xlsx);
 | [isHidden](#isHidden--)| boolean | Indicates whether the object is visible. |
 | [isLockAspectRatio](#isLockAspectRatio--)| boolean | True means that aspect ratio of the shape is locked. |
 | [isAspectRatioLocked](#isAspectRatioLocked--)| boolean | True means that aspect ratio of the shape is locked. |
+| [rotation](#rotation--)| number | Gets and sets the rotation of the shape. |
 | [rotationAngle](#rotationAngle--)| number | Gets and sets the rotation of the shape. |
 | [hyperlink](#hyperlink--)| Hyperlink | Readonly. Gets the hyperlink of the shape. |
 | [id](#id--)| number | Readonly. Gets the identifier of this shape. |
@@ -135,6 +137,7 @@ var uint8Array = excelbook.save(SaveFormat.Xlsx);
 | [isInGroup](#isInGroup--)| boolean | Readonly. Indicates whether the shape is grouped. |
 | [isWordArt](#isWordArt--)| boolean | Readonly. Indicates whether this shape is a word art. |
 | [textEffect](#textEffect--)| TextEffectFormat | Readonly. Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt. |
+| [isLockedText](#isLockedText--)| boolean | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [isLocked](#isLocked--)| boolean | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
 | [isPrintable](#isPrintable--)| boolean | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [msoDrawingType](#msoDrawingType--)| MsoDrawingType | Readonly. Gets drawing type. |
@@ -169,7 +172,9 @@ var uint8Array = excelbook.save(SaveFormat.Xlsx);
 | [leftToCorner](#leftToCorner--)| number | Gets and sets the horizonal offset of shape from worksheet left border. |
 | [x](#x--)| number | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [y](#y--)| number | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [scaleWidth](#scaleWidth--)| number | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100; |
 | [widthScale](#widthScale--)| number | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [scaleHeight](#scaleHeight--)| number | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100; |
 | [heightScale](#heightScale--)| number | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
 | [topInShape](#topInShape--)| number | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
 | [leftInShape](#leftInShape--)| number | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
@@ -253,14 +258,27 @@ constructor(obj: Shape);
 | --- | --- | --- |
 | obj | Shape | The parent object. |
 
+### hasShadow {#hasShadow--}
+
+Indicates whether the GroupBox has shadow.
+
+```javascript
+hasShadow : boolean;
+```
+
+
 ### shadow {#shadow--}
 
-Indicates whether the groupbox has shadow.
+Indicates whether the GroupBox has shadow.
 
 ```javascript
 shadow : boolean;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use GroupBox.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### macroName {#macroName--}
 
@@ -436,6 +454,19 @@ isAspectRatioLocked : boolean;
 
 Only for pictures and Ole Objects.
 
+### rotation {#rotation--}
+
+Gets and sets the rotation of the shape.
+
+```javascript
+rotation : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Rotation
+
 ### rotationAngle {#rotationAngle--}
 
 Gets and sets the rotation of the shape.
@@ -444,6 +475,10 @@ Gets and sets the rotation of the shape.
 rotationAngle : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### hyperlink {#hyperlink--}
 
@@ -530,6 +565,19 @@ textEffect : TextEffectFormat;
 ```
 
 
+### isLockedText {#isLockedText--}
+
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+```javascript
+isLockedText : boolean;
+```
+
+
+**Remarks**
+
+Only works when worksheet is protected.
+
 ### isLocked {#isLocked--}
 
 True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
@@ -538,6 +586,10 @@ True means the object can not be modified when the sheet is protected. Note that
 isLocked : boolean;
 ```
 
+
+**Remarks**
+
+Only works when worksheet is protected.
 
 ### isPrintable {#isPrintable--}
 
@@ -860,6 +912,19 @@ y : number;
 ```
 
 
+### scaleWidth {#scaleWidth--}
+
+Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+```javascript
+scaleWidth : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Width
+
 ### widthScale {#widthScale--}
 
 Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
@@ -869,6 +934,23 @@ widthScale : number;
 ```
 
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### scaleHeight {#scaleHeight--}
+
+Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+```javascript
+scaleHeight : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Height
+
 ### heightScale {#heightScale--}
 
 Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
@@ -877,6 +959,10 @@ Gets and sets the height scale,in unit of percent of the original picture height
 heightScale : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### topInShape {#topInShape--}
 
@@ -1154,6 +1240,10 @@ Readonly. Gets the text information in the shape
 textBoxOptions : TextBoxOptions;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.TextOptions.Textbox property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### controlData {#controlData--}
 

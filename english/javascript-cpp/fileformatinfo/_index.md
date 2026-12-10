@@ -15,12 +15,6 @@ class FileFormatInfo;
 ```
 
 
-## Constructors
-
-| Name | Description |
-| --- | --- |
-| [constructor()](#constructor--)| Default Constructor. |
-
 ## Properties
 
 | Property | Type | Description |
@@ -29,15 +23,6 @@ class FileFormatInfo;
 | [isEncrypted](#isEncrypted--)| boolean | Readonly. Returns true if the document is encrypted and requires a password to open. |
 | [fileFormatType](#fileFormatType--)| FileFormatType | Readonly. Gets the detected file format. |
 | [loadFormat](#loadFormat--)| LoadFormat | Readonly. Gets the detected load format. |
-
-
-### constructor() {#constructor--}
-
-Default Constructor.
-
-```javascript
-constructor();
-```
 
 
 ### isProtectedByRMS {#isProtectedByRMS--}

@@ -25,4 +25,5 @@ Specifies the type (format) of an image.
 | Gltf | `70` | glTF |
 | OfficeCompatibleEmf | `71` | Windows Enhanced Metafile which is more compatible with Office. |
 | WebP | `72` | Weppy image format |
+| Wdp | `73` | Weppy image format |
 

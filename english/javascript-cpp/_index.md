@@ -245,6 +245,8 @@ is_root: true
 | [LowCodeSaveOptionsProviderOfAssembling](./lowcodesaveoptionsproviderofassembling) | Implementation to provide save options which save split parts to files and the path of resultant file are named as(it may contains directories): [PathHeader](../javascript-cpp/pathheader/)+[SheetPrefix](../javascript-cpp/sheetprefix/)+SheetIndex(or SheetName) +[SplitPartPrefix](../javascript-cpp/splitpartprefix/)+SplitPartIndex+[PathTail](../javascript-cpp/pathtail/). |
 | [LowCodeSaveOptionsProviderOfPlaceHolders](./lowcodesaveoptionsproviderofplaceholders) | Implementation to provide save options which save split parts to files and the path of resultant file are defined with placeholders. |
 | [LowCodeSplitOptions](./lowcodesplitoptions) | Options for splitting spreadsheet. |
+| [MapChartColorScale](./mapchartcolorscale) | Encapsulates the object that represents the Series Color for the Map Chart. |
+| [MapChartColorStop](./mapchartcolorstop) | Encapsulates the Color Stop of the Series Color for the Map Chart. |
 | [MarkdownLoadOptions](./markdownloadoptions) | Represents the options for loading markdown document. |
 | [MarkdownSaveOptions](./markdownsaveoptions) | Represents the save options for markdown. |
 | [Marker](./marker) | Represents the marker in a line chart, scatter chart, or radar chart. |
@@ -653,6 +655,7 @@ is_root: true
 | [GradientStyleType](./gradientstyletype) | Represents gradient shading style. |
 | [GridlineType](./gridlinetype) | Enumerates grid line Type. |
 | [HeaderFooterCommandType](./headerfootercommandtype) | Represents the command type of header and footer. |
+| [HeaderFooterType](./headerfootertype) | Represents Header and footer types. |
 | [HtmlCrossType](./htmlcrosstype) | Represents five types of html cross string. |
 | [HtmlEmbeddedFontType](./htmlembeddedfonttype) | Represents the embedded font type in html. |
 | [HtmlExportDataOptions](./htmlexportdataoptions) | Represents the options for exporting html data. |
@@ -685,6 +688,7 @@ is_root: true
 | [LoadNumbersTableType](./loadnumberstabletype) | Indicates type of loading tables when some tables are in a sheet. |
 | [LookAtType](./lookattype) | Represents look at type. |
 | [LookInType](./lookintype) | Represents look in type. |
+| [MapChartColorType](./mapchartcolortype) | Represents the Type of Series Color for the Map Chart. |
 | [MapChartLabelLayout](./mapchartlabellayout) | Represents the layout of map chart's labels. |
 | [MapChartProjectionType](./mapchartprojectiontype) | Represents the projection type of the map chart. |
 | [MapChartRegionType](./mapchartregiontype) | Represents the region type of the map chart. |

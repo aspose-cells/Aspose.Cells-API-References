@@ -150,6 +150,10 @@ addCopy(sourceShape: Shape, topRow: number, top: number, leftColumn: number, lef
 
 The new [Shape](../shape/) object.
 
+**Remarks**
+
+Table slicers can't be copied from one workbook to another if the entire table and the slicers are not slected.
+
 ### addCopy(Shape, number, number, number, number, CopyOptions) {#addCopy-shape-number-number-number-number-copyoptions-}
 
 Adds and copy a shape to the worksheet.

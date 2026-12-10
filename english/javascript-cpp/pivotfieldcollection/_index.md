@@ -29,11 +29,13 @@ class PivotFieldCollection;
 | [get(string)](#get-string-)| Gets the PivotField Object of the specific name. |
 | [removeAt(number)](#removeAt-number-)| Removes field by the index. Only for filter,row,column,data region. |
 | [addByBaseIndex(number)](#addByBaseIndex-number-)| Adds a PivotField Object to the specific type PivotFields. |
+| [add(string)](#add-string-)| Adds a PivotField Object to the specific type PivotFields. |
 | [add(PivotField)](#add-pivotfield-)| Adds a PivotField Object to the specific type PivotFields. |
 | [insert(number, PivotField)](#insert-number-pivotfield-)| Insert a pivot field at specific index. |
 | [clear()](#clear--)| clear all fields of PivotFieldCollection |
 | [remove(PivotField)](#remove-pivotfield-)| Removes field from the current region. |
-| [move(number, number)](#move-number-number-)| Moves the PivotField from current position to destination position |
+| [move(number, number)](#move-number-number-)| Moves the [PivotField](../pivotfield/) from current position to destination position |
+| [moveTo(number, number)](#moveTo-number-number-)| Moves the [PivotField](../pivotfield/) from current position to destination position |
 
 
 ### type {#type--}
@@ -109,6 +111,23 @@ addByBaseIndex(baseFieldIndex: number) : number;
 
 the index of  the PivotField Object in this PivotFields.
 
+### add(string) {#add-string-}
+
+Adds a PivotField Object to the specific type PivotFields.
+
+```javascript
+add(baseFieldName: string) : number;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldName | string | The name of pivot field. |
+
+**Returns**
+
+the index of  the PivotField Object in this PivotFields.
+
 ### add(PivotField) {#add-pivotfield-}
 
 Adds a PivotField Object to the specific type PivotFields.
@@ -164,7 +183,7 @@ remove(pivotField: PivotField) : void;
 
 ### move(number, number) {#move-number-number-}
 
-Moves the PivotField from current position to destination position
+Moves the [PivotField](../pivotfield/) from current position to destination position
 
 ```javascript
 move(currPos: number, destPos: number) : void;
@@ -175,5 +194,27 @@ move(currPos: number, destPos: number) : void;
 | --- | --- | --- |
 | currPos | number | Current position of PivotField based on zero |
 | destPos | number | Destination position of PivotField based on zero |
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use PivotField.MoveTo() method instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### moveTo(number, number) {#moveTo-number-number-}
+
+Moves the [PivotField](../pivotfield/) from current position to destination position
+
+```javascript
+moveTo(currPos: number, destPos: number) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| currPos | number | Current position of PivotField based on zero |
+| destPos | number | Destination position of PivotField based on zero |
+
+**Remarks**
+
+This method do not work if this is the base field list,
 
 
