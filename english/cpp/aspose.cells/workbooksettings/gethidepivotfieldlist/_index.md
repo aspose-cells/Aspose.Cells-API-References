@@ -4,7 +4,7 @@ linktitle: GetHidePivotFieldList
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::GetHidePivotFieldList method. Gets and sets whether hide the field list for the PivotTable in C++.'
 type: docs
-weight: 5600
+weight: 5800
 url: /cpp/aspose.cells/workbooksettings/gethidepivotfieldlist/
 ---
 ## WorkbookSettings::GetHidePivotFieldList method

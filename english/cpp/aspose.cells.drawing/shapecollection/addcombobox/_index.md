@@ -4,7 +4,7 @@ linktitle: AddComboBox
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddComboBox method. Adds a ComboBox to the worksheet in C++.'
 type: docs
-weight: 1600
+weight: 1700
 url: /cpp/aspose.cells.drawing/shapecollection/addcombobox/
 ---
 ## ShapeCollection::AddComboBox method

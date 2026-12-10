@@ -4,7 +4,7 @@ linktitle: AddLine
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddLine method. Adds a LineShape to the worksheet in C++.'
 type: docs
-weight: 2700
+weight: 2800
 url: /cpp/aspose.cells.drawing/shapecollection/addline/
 ---
 ## ShapeCollection::AddLine method

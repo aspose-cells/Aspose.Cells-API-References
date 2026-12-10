@@ -138,7 +138,7 @@ Aspose::Cells::Object Aspose::Cells::Worksheet::CalculateFormula(const U16String
 | cOpts | const CalculationOptions\& | Options for calculating formula. |
 | baseCellRow | int32_t | The row index of the base cell. |
 | baseCellColumn | int32_t | The column index of the base cell. |
-| calculationData | const CalculationData\& | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for AbstractCalculationEngine.Calculate(CalculationData). |
+| calculationData | const CalculationData\& | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for AbstractCalculationEngine.Calculate(CalculationData), and the "cOpts" parameter will be ignored. |
 
 ## ReturnValue
 
@@ -176,7 +176,7 @@ Aspose::Cells::Object Aspose::Cells::Worksheet::CalculateFormula(const char16_t 
 | cOpts | const CalculationOptions\& | Options for calculating formula. |
 | baseCellRow | int32_t | The row index of the base cell. |
 | baseCellColumn | int32_t | The column index of the base cell. |
-| calculationData | const CalculationData\& | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for AbstractCalculationEngine.Calculate(CalculationData). |
+| calculationData | const CalculationData\& | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for AbstractCalculationEngine.Calculate(CalculationData), and the "cOpts" parameter will be ignored. |
 
 ## ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: AddOleObject
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddOleObject method. Adds an OleObject in C++.'
 type: docs
-weight: 4200
+weight: 4300
 url: /cpp/aspose.cells.drawing/shapecollection/addoleobject/
 ---
 ## ShapeCollection::AddOleObject method

@@ -4,7 +4,7 @@ linktitle: GetTopMarginPt
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::GetTopMarginPt method. Gets and sets the top margin in unit of Points in C++.'
 type: docs
-weight: 1600
+weight: 2000
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/gettopmarginpt/
 ---
 ## TextBoxOptions::GetTopMarginPt method

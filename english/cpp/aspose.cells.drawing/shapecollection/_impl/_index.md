@@ -4,7 +4,7 @@ linktitle: _impl
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::_impl field. The implementation object in C++.'
 type: docs
-weight: 5800
+weight: 5900
 url: /cpp/aspose.cells.drawing/shapecollection/_impl/
 ---
 ## _impl field

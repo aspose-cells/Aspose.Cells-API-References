@@ -4,7 +4,7 @@ linktitle: SetSaveAsEditableShapes
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::DocxSaveOptions::SetSaveAsEditableShapes method. Save all drawing objects as editable shapes in the word file, so you can edit them in Word in C++.'
 type: docs
-weight: 900
+weight: 700
 url: /cpp/aspose.cells/docxsaveoptions/setsaveaseditableshapes/
 ---
 ## DocxSaveOptions::SetSaveAsEditableShapes method

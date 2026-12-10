@@ -4,7 +4,7 @@ linktitle: AddArc
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddArc method. Adds a ArcShape to the worksheet in C++.'
 type: docs
-weight: 3100
+weight: 3200
 url: /cpp/aspose.cells.drawing/shapecollection/addarc/
 ---
 ## ShapeCollection::AddArc method

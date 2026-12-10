@@ -4,7 +4,7 @@ linktitle: GetBuildVersion
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::GetBuildVersion method. Specifies the incremental public release of the application in C++.'
 type: docs
-weight: 10700
+weight: 10900
 url: /cpp/aspose.cells/workbooksettings/getbuildversion/
 ---
 ## WorkbookSettings::GetBuildVersion method

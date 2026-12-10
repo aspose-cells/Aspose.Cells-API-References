@@ -4,7 +4,7 @@ linktitle: AddAutoShape
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddAutoShape method. Adds a AutoShape to the worksheet in C++.'
 type: docs
-weight: 3300
+weight: 3400
 url: /cpp/aspose.cells.drawing/shapecollection/addautoshape/
 ---
 ## ShapeCollection::AddAutoShape method

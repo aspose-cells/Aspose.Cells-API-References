@@ -4,7 +4,7 @@ linktitle: SetShowInCompactForm
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotField::SetShowInCompactForm method. Gets or sets a value indicating whether this row field uses compact form layout. Only applies to row fields in C++.'
 type: docs
-weight: 10400
+weight: 10800
 url: /cpp/aspose.cells.pivot/pivotfield/setshowincompactform/
 ---
 ## PivotField::SetShowInCompactForm method

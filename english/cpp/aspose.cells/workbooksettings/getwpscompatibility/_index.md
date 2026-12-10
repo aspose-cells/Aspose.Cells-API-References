@@ -4,7 +4,7 @@ linktitle: GetWpsCompatibility
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::GetWpsCompatibility method. Indicates whether to be compatible with WPS in C++.'
 type: docs
-weight: 12800
+weight: 13000
 url: /cpp/aspose.cells/workbooksettings/getwpscompatibility/
 ---
 ## WorkbookSettings::GetWpsCompatibility method

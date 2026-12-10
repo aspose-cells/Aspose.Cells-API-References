@@ -4,7 +4,7 @@ linktitle: GetLowerRightRow
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetLowerRightRow method. Represents lower right corner row index in C++.'
 type: docs
-weight: 7000
+weight: 7400
 url: /cpp/aspose.cells.drawing/shape/getlowerrightrow/
 ---
 ## Shape::GetLowerRightRow method

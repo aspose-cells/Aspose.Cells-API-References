@@ -4,7 +4,7 @@ linktitle: IsGroup
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::IsGroup method. Indicates whether this shape is a group shape in C++.'
 type: docs
-weight: 4700
+weight: 4900
 url: /cpp/aspose.cells.drawing/shape/isgroup/
 ---
 ## Shape::IsGroup method

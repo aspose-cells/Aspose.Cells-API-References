@@ -4,7 +4,7 @@ linktitle: GetMaxColumn
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::GetMaxColumn method. Gets the max column index, zero-based in C++.'
 type: docs
-weight: 6400
+weight: 6600
 url: /cpp/aspose.cells/workbooksettings/getmaxcolumn/
 ---
 ## WorkbookSettings::GetMaxColumn method

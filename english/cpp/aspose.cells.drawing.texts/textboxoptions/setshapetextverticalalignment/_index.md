@@ -4,7 +4,7 @@ linktitle: SetShapeTextVerticalAlignment
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::SetShapeTextVerticalAlignment method. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel in C++.'
 type: docs
-weight: 700
+weight: 900
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/setshapetextverticalalignment/
 ---
 ## TextBoxOptions::SetShapeTextVerticalAlignment method
@@ -12,17 +12,19 @@ url: /cpp/aspose.cells.drawing.texts/textboxoptions/setshapetextverticalalignmen
 
 It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
 
+
+>Deprecated
+>
+>Use TextBoxOptions.VerticalAlignment property instead. 
 ```cpp
 void Aspose::Cells::Drawing::Texts::TextBoxOptions::SetShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType value)
 ```
 
+## Remarks
 
-## Examples
 
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. **Aspose** apologizes for any inconvenience you may have experienced.
 
-```cpp
-shape.GetTextBoxOptions().SetShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType::Left);
-```
 
 ## See Also
 

@@ -4,7 +4,7 @@ linktitle: GetType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetType method. Gets the auto shape type in C++.'
 type: docs
-weight: 13100
+weight: 13900
 url: /cpp/aspose.cells.drawing/shape/gettype/
 ---
 ## Shape::GetType method

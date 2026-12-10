@@ -4,7 +4,7 @@ linktitle: SetWindowHeight
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetWindowHeight method. The height of the window, in unit of point in C++.'
 type: docs
-weight: 8600
+weight: 8800
 url: /cpp/aspose.cells/workbooksettings/setwindowheight/
 ---
 ## WorkbookSettings::SetWindowHeight method

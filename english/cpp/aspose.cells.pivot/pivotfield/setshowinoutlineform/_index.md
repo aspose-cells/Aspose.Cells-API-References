@@ -4,7 +4,7 @@ linktitle: SetShowInOutlineForm
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotField::SetShowInOutlineForm method. Gets or sets a value indicating whether this row field uses outline layout. Only applies to row fields in C++.'
 type: docs
-weight: 10000
+weight: 10400
 url: /cpp/aspose.cells.pivot/pivotfield/setshowinoutlineform/
 ---
 ## PivotField::SetShowInOutlineForm method

@@ -41,6 +41,7 @@ class DocxSaveOptions : public Aspose::Cells::PaginatedSaveOptions
 | [GetEmbedXlsxAsChartDataSource()](./getembedxlsxaschartdatasource/) | Indicates whether embedding an xlsx file as data source of the chart. |
 | [GetEmfRenderSetting()](../paginatedsaveoptions/getemfrendersetting/) | Setting for rendering Emf metafile. |
 | [GetEncryptDocumentProperties()](../saveoptions/getencryptdocumentproperties/) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [GetExportHiddenRows()](./getexporthiddenrows/) | Indicates whether hidden rows are exported. |
 | [GetGridlineColor()](../paginatedsaveoptions/getgridlinecolor/) | Gets or sets gridline color. |
 | [GetGridlineType()](../paginatedsaveoptions/getgridlinetype/) | Gets or sets gridline type. |
 | [GetIgnoreError()](../paginatedsaveoptions/getignoreerror/) | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
@@ -54,7 +55,6 @@ class DocxSaveOptions : public Aspose::Cells::PaginatedSaveOptions
 | [GetRefreshChartCache()](../saveoptions/getrefreshchartcache/) | Indicates whether to cache the latest data of the chart. |
 | [GetRenderingBehavior()](../paginatedsaveoptions/getrenderingbehavior/) | Gets or sets the Excel-specific rendering behaviors to apply. |
 | [GetSaveAsEditableShapes()](./getsaveaseditableshapes/) | Save all drawing objects as editable shapes in the word file, so you can edit them in Word. |
-| [GetSaveAsEditableShaps()](./getsaveaseditableshaps/) |  **(Deprecated)** Save all drawing objecgts as editable shapes in word file.So you can edit them in Word. |
 | [GetSaveElementType()](./getsaveelementtype/) | Indicates which elements should be saved. |
 | [GetSaveFormat()](../saveoptions/getsaveformat/) | Gets the save file format. |
 | [GetSheetSet()](../paginatedsaveoptions/getsheetset/) | Gets or sets the sheets to render. Default is all visible sheets in the workbook: Aspose.Cells.Rendering.SheetSet.Visible. |
@@ -93,6 +93,7 @@ class DocxSaveOptions : public Aspose::Cells::PaginatedSaveOptions
 | [SetEmbedXlsxAsChartDataSource(bool value)](./setembedxlsxaschartdatasource/) | Indicates whether embedding an xlsx file as data source of the chart. |
 | [SetEmfRenderSetting(EmfRenderSetting value)](../paginatedsaveoptions/setemfrendersetting/) | Setting for rendering Emf metafile. |
 | [SetEncryptDocumentProperties(bool value)](../saveoptions/setencryptdocumentproperties/) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [SetExportHiddenRows(bool value)](./setexporthiddenrows/) | Indicates whether hidden rows are exported. |
 | [SetGridlineColor(const Aspose::Cells::Color\& value)](../paginatedsaveoptions/setgridlinecolor/) | Gets or sets gridline color. |
 | [SetGridlineType(GridlineType value)](../paginatedsaveoptions/setgridlinetype/) | Gets or sets gridline type. |
 | [SetIgnoreError(bool value)](../paginatedsaveoptions/setignoreerror/) | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
@@ -107,7 +108,6 @@ class DocxSaveOptions : public Aspose::Cells::PaginatedSaveOptions
 | [SetRefreshChartCache(bool value)](../saveoptions/setrefreshchartcache/) | Indicates whether to cache the latest data of the chart. |
 | [SetRenderingBehavior(ExcelRenderingBehavior value)](../paginatedsaveoptions/setrenderingbehavior/) | Gets or sets the Excel-specific rendering behaviors to apply. |
 | [SetSaveAsEditableShapes(bool value)](./setsaveaseditableshapes/) | Save all drawing objects as editable shapes in the word file, so you can edit them in Word. |
-| [SetSaveAsEditableShaps(bool value)](./setsaveaseditableshaps/) |  **(Deprecated)** Save all drawing objecgts as editable shapes in word file.So you can edit them in Word. |
 | [SetSaveElementType(SaveElementType value)](./setsaveelementtype/) | Indicates which elements should be saved. |
 | [SetSheetSet(const SheetSet\& value)](../paginatedsaveoptions/setsheetset/) | Gets or sets the sheets to render. Default is all visible sheets in the workbook: Aspose.Cells.Rendering.SheetSet.Visible. |
 | [SetSortExternalNames(bool value)](../saveoptions/setsortexternalnames/) | Indicates whether sorting external defined names before saving file. |

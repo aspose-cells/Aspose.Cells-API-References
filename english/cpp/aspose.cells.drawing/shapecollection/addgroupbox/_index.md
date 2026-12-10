@@ -4,7 +4,7 @@ linktitle: AddGroupBox
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddGroupBox method. Adds a GroupBox to the worksheet in C++.'
 type: docs
-weight: 1700
+weight: 1800
 url: /cpp/aspose.cells.drawing/shapecollection/addgroupbox/
 ---
 ## ShapeCollection::AddGroupBox method

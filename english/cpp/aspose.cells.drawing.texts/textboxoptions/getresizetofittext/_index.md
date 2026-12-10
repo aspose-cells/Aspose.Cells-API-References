@@ -4,7 +4,7 @@ linktitle: GetResizeToFitText
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::GetResizeToFitText method. Indicates whether to resize the shape to fit the text in C++.'
 type: docs
-weight: 800
+weight: 1000
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/getresizetofittext/
 ---
 ## TextBoxOptions::GetResizeToFitText method

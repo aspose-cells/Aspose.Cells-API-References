@@ -4,7 +4,7 @@ linktitle: AddListBox
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddListBox method. Adds a ListBox to the worksheet in C++.'
 type: docs
-weight: 1500
+weight: 1600
 url: /cpp/aspose.cells.drawing/shapecollection/addlistbox/
 ---
 ## ShapeCollection::AddListBox method

@@ -4,7 +4,7 @@ linktitle: SetPageChange
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ListBox::SetPageChange method. Specifies the amount by which the control''s value is changed when the user clicks on the scrollbar''s page up or page down region in C++.'
 type: docs
-weight: 1700
+weight: 1900
 url: /cpp/aspose.cells.drawing/listbox/setpagechange/
 ---
 ## ListBox::SetPageChange method

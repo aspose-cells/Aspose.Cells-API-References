@@ -4,7 +4,7 @@ linktitle: AddPicture
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddPicture method. Adds a picture to the collection in C++.'
 type: docs
-weight: 3600
+weight: 3700
 url: /cpp/aspose.cells.drawing/shapecollection/addpicture/
 ---
 ## ShapeCollection::AddPicture(int32_t, int32_t, int32_t, int32_t, const Vector \<uint8_t\>\&) method

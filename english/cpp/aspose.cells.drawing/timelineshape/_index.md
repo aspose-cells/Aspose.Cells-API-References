@@ -49,7 +49,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [GetHeightInch()](../shape/getheightinch/) | Represents the height of the shape, in unit of inches. |
 | [GetHeightInShape()](../shape/getheightinshape/) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
 | [GetHeightPt()](../shape/getheightpt/) | Represents the height of the shape, in unit of points. |
-| [GetHeightScale()](../shape/getheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
+| [GetHeightScale()](../shape/getheightscale/) |  **(Deprecated)** Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
 | [GetHtmlText()](../shape/gethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [GetHyperlink()](../shape/gethyperlink/) | Gets the hyperlink of the shape. |
 | [GetId()](../shape/getid/) | Gets the identifier of this shape. |
@@ -78,14 +78,17 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [GetResultOfSmartArt()](../shape/getresultofsmartart/) | Converting smart art to grouped shapes. |
 | [GetRichFormattings()](../shape/getrichformattings/) | Returns all Characters objects that represents a range of characters within the text . |
 | [GetRight()](../shape/getright/) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [GetRotationAngle()](../shape/getrotationangle/) | Gets and sets the rotation of the shape. |
+| [GetRotation()](../shape/getrotation/) | Gets and sets the rotation of the shape. |
+| [GetRotationAngle()](../shape/getrotationangle/) |  **(Deprecated)** Gets and sets the rotation of the shape. |
+| [GetScaleHeight()](../shape/getscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;. |
+| [GetScaleWidth()](../shape/getscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;. |
 | [GetShadowEffect()](../shape/getshadoweffect/) | Represents a [Drawing.ShadowEffect](../shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [GetSoftEdges()](../shape/getsoftedges/) | Gets and sets the radius of blur to apply to the edges, in unit of points. |
 | [GetSpid()](../shape/getspid/) | Specifies an optional string identifier that an application can use to identify the particular shape. |
 | [GetSpt()](../shape/getspt/) | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
 | [GetText()](../shape/gettext/) | Gets and sets the text of this shape. |
 | [GetTextBody()](../shape/gettextbody/) | Gets and sets the setting of the shape's text. |
-| [GetTextBoxOptions()](../shape/gettextboxoptions/) | Gets the text information in the shape. |
+| [GetTextBoxOptions()](../shape/gettextboxoptions/) |  **(Deprecated)** Gets the text information in the shape. |
 | [GetTextDirection()](../shape/gettextdirection/) | Gets/Sets the direction of the text flow for this object. |
 | [GetTextEffect()](../shape/gettexteffect/) | Returns a [TextEffectFormat](../texteffectformat/) object that contains text-effect formatting properties for the specified shape. Applies to [Shape](../shape/) objects that represent WordArt. |
 | [GetTextHorizontalAlignment()](../shape/gettexthorizontalalignment/) | Gets and sets the text horizontal alignment type of the shape. |
@@ -112,7 +115,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [GetWidthInch()](../shape/getwidthinch/) | Represents the width of the shape, in unit of inch. |
 | [GetWidthInShape()](../shape/getwidthinshape/) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
 | [GetWidthPt()](../shape/getwidthpt/) | Represents the width of the shape, in unit of point. |
-| [GetWidthScale()](../shape/getwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
+| [GetWidthScale()](../shape/getwidthscale/) |  **(Deprecated)** Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
 | [GetWorksheet()](../shape/getworksheet/) | Gets the [Aspose.Cells.Worksheet](../../aspose.cells/worksheet/) object which contains this shape. |
 | [GetX()](../shape/getx/) | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [GetY()](../shape/gety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
@@ -128,6 +131,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [IsInGroup()](../shape/isingroup/) | Indicates whether the shape is grouped. |
 | [IsLockAspectRatio()](../shape/islockaspectratio/) |  **(Deprecated)** True means that aspect ratio of the shape is locked. |
 | [IsLocked()](../shape/islocked/) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [IsLockedText()](../shape/islockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [IsNull()](./isnull/) const | Checks whether the implementation object is nullptr. |
 | [IsPrintable()](../shape/isprintable/) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [IsRichText()](../shape/isrichtext/) | Whether or not the text is rich text. |
@@ -154,7 +158,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [SetHeightInch(double value)](../shape/setheightinch/) | Represents the height of the shape, in unit of inches. |
 | [SetHeightInShape(int32_t value)](../shape/setheightinshape/) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
 | [SetHeightPt(double value)](../shape/setheightpt/) | Represents the height of the shape, in unit of points. |
-| [SetHeightScale(int32_t value)](../shape/setheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
+| [SetHeightScale(int32_t value)](../shape/setheightscale/) |  **(Deprecated)** Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
 | [SetHtmlText(const U16String\& value)](../shape/sethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [SetHtmlText(const char16_t* value)](../shape/sethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [SetInputRange(const U16String\& value)](../shape/setinputrange/) | Gets or sets the worksheet range used to fill the specified combo box. |
@@ -169,6 +173,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [SetIsHidden(bool value)](../shape/setishidden/) | Indicates whether the object is visible. |
 | [SetIsLockAspectRatio(bool value)](../shape/setislockaspectratio/) |  **(Deprecated)** True means that aspect ratio of the shape is locked. |
 | [SetIsLocked(bool value)](../shape/setislocked/) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [SetIsLockedText(bool value)](../shape/setislockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [SetIsPrintable(bool value)](../shape/setisprintable/) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [SetIsTextWrapped(bool value)](../shape/setistextwrapped/) | Gets and sets the text wrapped type of the shape which contains text. |
 | [SetLeft(int32_t value)](../shape/setleft/) | Represents the horizontal offset of shape from its left column, in unit of pixels. |
@@ -192,7 +197,10 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [SetPlacement(PlacementType value)](../shape/setplacement/) | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. |
 | [SetRelativeToOriginalPictureSize(bool value)](../shape/setrelativetooriginalpicturesize/) | Indicates whether shape is relative to original picture size. |
 | [SetRight(int32_t value)](../shape/setright/) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [SetRotationAngle(double value)](../shape/setrotationangle/) | Gets and sets the rotation of the shape. |
+| [SetRotation(double value)](../shape/setrotation/) | Gets and sets the rotation of the shape. |
+| [SetRotationAngle(double value)](../shape/setrotationangle/) |  **(Deprecated)** Gets and sets the rotation of the shape. |
+| [SetScaleHeight(int32_t value)](../shape/setscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;. |
+| [SetScaleWidth(int32_t value)](../shape/setscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;. |
 | [SetSoftEdges(double value)](../shape/setsoftedges/) | Gets and sets the radius of blur to apply to the edges, in unit of points. |
 | [SetText(const U16String\& value)](../shape/settext/) | Gets and sets the text of this shape. |
 | [SetText(const char16_t* value)](../shape/settext/) | Gets and sets the text of this shape. |
@@ -220,7 +228,7 @@ class TimelineShape : public Aspose::Cells::Drawing::Shape
 | [SetWidthInch(double value)](../shape/setwidthinch/) | Represents the width of the shape, in unit of inch. |
 | [SetWidthInShape(int32_t value)](../shape/setwidthinshape/) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
 | [SetWidthPt(double value)](../shape/setwidthpt/) | Represents the width of the shape, in unit of point. |
-| [SetWidthScale(int32_t value)](../shape/setwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
+| [SetWidthScale(int32_t value)](../shape/setwidthscale/) |  **(Deprecated)** Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
 | [SetX(int32_t value)](../shape/setx/) | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [SetY(int32_t value)](../shape/sety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
 | [SetZOrderPosition(int32_t value)](../shape/setzorderposition/) | Returns the position of a shape in the z-order. |

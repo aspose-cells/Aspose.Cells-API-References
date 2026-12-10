@@ -4,7 +4,7 @@ linktitle: SetDiscardImageEditData
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetDiscardImageEditData method. Indicates whether discarding editting image data in C++.'
 type: docs
-weight: 12500
+weight: 12700
 url: /cpp/aspose.cells/workbooksettings/setdiscardimageeditdata/
 ---
 ## WorkbookSettings::SetDiscardImageEditData method

@@ -4,7 +4,7 @@ linktitle: SetSaveElementType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::DocxSaveOptions::SetSaveElementType method. Indicates which elements should be saved in C++.'
 type: docs
-weight: 1500
+weight: 1300
 url: /cpp/aspose.cells/docxsaveoptions/setsaveelementtype/
 ---
 ## DocxSaveOptions::SetSaveElementType method

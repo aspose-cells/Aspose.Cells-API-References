@@ -4,7 +4,7 @@ linktitle: SetIsHorizontal
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ScrollBar::SetIsHorizontal method. Indicates whether this is a horizontal scroll bar in C++.'
 type: docs
-weight: 1900
+weight: 2100
 url: /cpp/aspose.cells.drawing/scrollbar/setishorizontal/
 ---
 ## ScrollBar::SetIsHorizontal method

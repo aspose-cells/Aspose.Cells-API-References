@@ -4,7 +4,7 @@ linktitle: Object
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Object class. Object class in C++.'
 type: docs
-weight: 10900
+weight: 11100
 url: /cpp/aspose.cells/object/
 ---
 ## Object class
@@ -55,6 +55,7 @@ class Object
 | [Object(const U16String\& value)](./object/) | Constructs from [U16String](../u16string/) value. |
 | [Object(const char16_t* value)](./object/) | Constructs from a const char16_t* string. |
 | [Object(const Range\& value)](./object/) | Constructs from a [Range](../range/) value. |
+| [Object(const ReferredArea\& value)](./object/) | Constructs from a [ReferredArea](../referredarea/) value. |
 | [Object(ReferredArea_Impl* value)](./object/) | Internal use. |
 | [Object(System::ObjPtr value)](./object/) | Internal use. |
 | [Object(const Vector \<Object\>\& value)](./object/) | Constructs from a one-dimensional array. |

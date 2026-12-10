@@ -4,7 +4,7 @@ linktitle: SetIsLocked
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::SetIsLocked method. True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected in C++.'
 type: docs
-weight: 5200
+weight: 5600
 url: /cpp/aspose.cells.drawing/shape/setislocked/
 ---
 ## Shape::SetIsLocked method
@@ -16,6 +16,10 @@ True means the object can not be modified when the sheet is protected. Note that
 void Aspose::Cells::Drawing::Shape::SetIsLocked(bool value)
 ```
 
+## Remarks
+
+
+Only works when worksheet is protected. 
 
 ## Examples
 

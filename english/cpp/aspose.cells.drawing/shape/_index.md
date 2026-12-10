@@ -49,7 +49,7 @@ class Shape
 | [GetHeightInch()](./getheightinch/) | Represents the height of the shape, in unit of inches. |
 | [GetHeightInShape()](./getheightinshape/) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
 | [GetHeightPt()](./getheightpt/) | Represents the height of the shape, in unit of points. |
-| [GetHeightScale()](./getheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
+| [GetHeightScale()](./getheightscale/) |  **(Deprecated)** Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
 | [GetHtmlText()](./gethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [GetHyperlink()](./gethyperlink/) | Gets the hyperlink of the shape. |
 | [GetId()](./getid/) | Gets the identifier of this shape. |
@@ -78,14 +78,17 @@ class Shape
 | [GetResultOfSmartArt()](./getresultofsmartart/) | Converting smart art to grouped shapes. |
 | [GetRichFormattings()](./getrichformattings/) | Returns all Characters objects that represents a range of characters within the text . |
 | [GetRight()](./getright/) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [GetRotationAngle()](./getrotationangle/) | Gets and sets the rotation of the shape. |
+| [GetRotation()](./getrotation/) | Gets and sets the rotation of the shape. |
+| [GetRotationAngle()](./getrotationangle/) |  **(Deprecated)** Gets and sets the rotation of the shape. |
+| [GetScaleHeight()](./getscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;. |
+| [GetScaleWidth()](./getscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;. |
 | [GetShadowEffect()](./getshadoweffect/) | Represents a [Drawing.ShadowEffect](../shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [GetSoftEdges()](./getsoftedges/) | Gets and sets the radius of blur to apply to the edges, in unit of points. |
 | [GetSpid()](./getspid/) | Specifies an optional string identifier that an application can use to identify the particular shape. |
 | [GetSpt()](./getspt/) | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
 | [GetText()](./gettext/) | Gets and sets the text of this shape. |
 | [GetTextBody()](./gettextbody/) | Gets and sets the setting of the shape's text. |
-| [GetTextBoxOptions()](./gettextboxoptions/) | Gets the text information in the shape. |
+| [GetTextBoxOptions()](./gettextboxoptions/) |  **(Deprecated)** Gets the text information in the shape. |
 | [GetTextDirection()](./gettextdirection/) | Gets/Sets the direction of the text flow for this object. |
 | [GetTextEffect()](./gettexteffect/) | Returns a [TextEffectFormat](../texteffectformat/) object that contains text-effect formatting properties for the specified shape. Applies to [Shape](./) objects that represent WordArt. |
 | [GetTextHorizontalAlignment()](./gettexthorizontalalignment/) | Gets and sets the text horizontal alignment type of the shape. |
@@ -112,7 +115,7 @@ class Shape
 | [GetWidthInch()](./getwidthinch/) | Represents the width of the shape, in unit of inch. |
 | [GetWidthInShape()](./getwidthinshape/) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
 | [GetWidthPt()](./getwidthpt/) | Represents the width of the shape, in unit of point. |
-| [GetWidthScale()](./getwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
+| [GetWidthScale()](./getwidthscale/) |  **(Deprecated)** Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
 | [GetWorksheet()](./getworksheet/) | Gets the [Aspose.Cells.Worksheet](../../aspose.cells/worksheet/) object which contains this shape. |
 | [GetX()](./getx/) | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [GetY()](./gety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
@@ -128,6 +131,7 @@ class Shape
 | [IsInGroup()](./isingroup/) | Indicates whether the shape is grouped. |
 | [IsLockAspectRatio()](./islockaspectratio/) |  **(Deprecated)** True means that aspect ratio of the shape is locked. |
 | [IsLocked()](./islocked/) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [IsLockedText()](./islockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [IsNull()](./isnull/) const | Checks whether the implementation object is nullptr. |
 | [IsPrintable()](./isprintable/) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [IsRichText()](./isrichtext/) | Whether or not the text is rich text. |
@@ -153,7 +157,7 @@ class Shape
 | [SetHeightInch(double value)](./setheightinch/) | Represents the height of the shape, in unit of inches. |
 | [SetHeightInShape(int32_t value)](./setheightinshape/) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
 | [SetHeightPt(double value)](./setheightpt/) | Represents the height of the shape, in unit of points. |
-| [SetHeightScale(int32_t value)](./setheightscale/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
+| [SetHeightScale(int32_t value)](./setheightscale/) |  **(Deprecated)** Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;. |
 | [SetHtmlText(const U16String\& value)](./sethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [SetHtmlText(const char16_t* value)](./sethtmltext/) | Gets and sets the html string which contains data and some formats in this textbox. |
 | [SetInputRange(const U16String\& value)](./setinputrange/) | Gets or sets the worksheet range used to fill the specified combo box. |
@@ -168,6 +172,7 @@ class Shape
 | [SetIsHidden(bool value)](./setishidden/) | Indicates whether the object is visible. |
 | [SetIsLockAspectRatio(bool value)](./setislockaspectratio/) |  **(Deprecated)** True means that aspect ratio of the shape is locked. |
 | [SetIsLocked(bool value)](./setislocked/) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [SetIsLockedText(bool value)](./setislockedtext/) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [SetIsPrintable(bool value)](./setisprintable/) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [SetIsTextWrapped(bool value)](./setistextwrapped/) | Gets and sets the text wrapped type of the shape which contains text. |
 | [SetLeft(int32_t value)](./setleft/) | Represents the horizontal offset of shape from its left column, in unit of pixels. |
@@ -191,7 +196,10 @@ class Shape
 | [SetPlacement(PlacementType value)](./setplacement/) | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. |
 | [SetRelativeToOriginalPictureSize(bool value)](./setrelativetooriginalpicturesize/) | Indicates whether shape is relative to original picture size. |
 | [SetRight(int32_t value)](./setright/) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [SetRotationAngle(double value)](./setrotationangle/) | Gets and sets the rotation of the shape. |
+| [SetRotation(double value)](./setrotation/) | Gets and sets the rotation of the shape. |
+| [SetRotationAngle(double value)](./setrotationangle/) |  **(Deprecated)** Gets and sets the rotation of the shape. |
+| [SetScaleHeight(int32_t value)](./setscaleheight/) | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;. |
+| [SetScaleWidth(int32_t value)](./setscalewidth/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;. |
 | [SetSoftEdges(double value)](./setsoftedges/) | Gets and sets the radius of blur to apply to the edges, in unit of points. |
 | [SetText(const U16String\& value)](./settext/) | Gets and sets the text of this shape. |
 | [SetText(const char16_t* value)](./settext/) | Gets and sets the text of this shape. |
@@ -219,7 +227,7 @@ class Shape
 | [SetWidthInch(double value)](./setwidthinch/) | Represents the width of the shape, in unit of inch. |
 | [SetWidthInShape(int32_t value)](./setwidthinshape/) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
 | [SetWidthPt(double value)](./setwidthpt/) | Represents the width of the shape, in unit of point. |
-| [SetWidthScale(int32_t value)](./setwidthscale/) | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
+| [SetWidthScale(int32_t value)](./setwidthscale/) |  **(Deprecated)** Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;. |
 | [SetX(int32_t value)](./setx/) | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [SetY(int32_t value)](./sety/) | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
 | [SetZOrderPosition(int32_t value)](./setzorderposition/) | Returns the position of a shape in the z-order. |

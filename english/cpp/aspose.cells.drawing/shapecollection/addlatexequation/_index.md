@@ -4,7 +4,7 @@ linktitle: AddLaTeXEquation
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddLaTeXEquation method. Adds an equation object to the worksheet using LaTeX format strings in C++.'
 type: docs
-weight: 1100
+weight: 1200
 url: /cpp/aspose.cells.drawing/shapecollection/addlatexequation/
 ---
 ## ShapeCollection::AddLaTeXEquation(int32_t, int32_t, int32_t, int32_t, int32_t, int32_t, const U16String\&) method

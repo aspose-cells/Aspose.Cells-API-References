@@ -108,6 +108,8 @@ class PageSetup
 | [SetHeaderMargin(double value)](./setheadermargin/) | Represents the distance from the top of the page to the header, in unit of centimeters. |
 | [SetHeaderMarginInch(double value)](./setheadermargininch/) | Represents the distance from the top of the page to the header, in unit of inches. |
 | [SetHeaderPicture(int32_t section, const Vector \<uint8_t\>\& headerPicture)](./setheaderpicture/) | Sets an image in the header of a worksheet. |
+| [SetHtmlHeaderFooter(HeaderFooterType type, int32_t section, const U16String\& htmlScripts)](./sethtmlheaderfooter/) | Sets section header/footer content with HTML rich text. |
+| [SetHtmlHeaderFooter(HeaderFooterType type, int32_t section, const char16_t* htmlScripts)](./sethtmlheaderfooter/) | Sets section header/footer content with HTML rich text. |
 | [SetIsAutoFirstPageNumber(bool value)](./setisautofirstpagenumber/) | Indicates whether the first the page number is automatically assigned. |
 | [SetIsHFAlignMargins(bool value)](./setishfalignmargins/) | Indicates whether header and footer margins are aligned with the page margins. If this property is true, the left header and footer will be aligned with the left margin, and the right header and footer will be aligned with the right margin. This option is enabled by default. |
 | [SetIsHFDiffFirst(bool value)](./setishfdifffirst/) | True means that the header/footer of the first page is different with other pages. |

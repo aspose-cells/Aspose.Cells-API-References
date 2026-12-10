@@ -4,7 +4,7 @@ linktitle: AddLinkedPicture
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddLinkedPicture method. Add a linked picture in C++.'
 type: docs
-weight: 3900
+weight: 4000
 url: /cpp/aspose.cells.drawing/shapecollection/addlinkedpicture/
 ---
 ## ShapeCollection::AddLinkedPicture(int32_t, int32_t, int32_t, int32_t, const U16String\&) method

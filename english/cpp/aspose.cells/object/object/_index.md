@@ -263,6 +263,22 @@ Aspose::Cells::Object::Object(const Range &value)
 * Class [Object](../)
 * Namespace [Aspose::Cells](../../)
 * Library [Aspose.Cells for C++](../../../)
+## Object::Object(const ReferredArea\&) constructor
+
+
+Constructs from a [ReferredArea](../../referredarea/) value.
+
+```cpp
+Aspose::Cells::Object::Object(const ReferredArea &value)
+```
+
+## See Also
+
+* Class [Vector](../../vector/)
+* Class [ReferredArea](../../referredarea/)
+* Class [Object](../)
+* Namespace [Aspose::Cells](../../)
+* Library [Aspose.Cells for C++](../../../)
 ## Object::Object(ReferredArea_Impl*) constructor
 
 

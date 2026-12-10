@@ -4,7 +4,7 @@ linktitle: AddButton
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddButton method. Adds a Button to the worksheet in C++.'
 type: docs
-weight: 1800
+weight: 1900
 url: /cpp/aspose.cells.drawing/shapecollection/addbutton/
 ---
 ## ShapeCollection::AddButton method

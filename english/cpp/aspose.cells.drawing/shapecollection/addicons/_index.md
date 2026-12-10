@@ -4,7 +4,7 @@ linktitle: AddIcons
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddIcons method. Adds svg image in C++.'
 type: docs
-weight: 3800
+weight: 3900
 url: /cpp/aspose.cells.drawing/shapecollection/addicons/
 ---
 ## ShapeCollection::AddIcons method

@@ -4,7 +4,7 @@ linktitle: AddCopy
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddCopy method. Adds and copy a shape to the worksheet in C++.'
 type: docs
-weight: 700
+weight: 800
 url: /cpp/aspose.cells.drawing/shapecollection/addcopy/
 ---
 ## ShapeCollection::AddCopy(const Shape\&, int32_t, int32_t, int32_t, int32_t) method
@@ -28,7 +28,11 @@ Shape Aspose::Cells::Drawing::ShapeCollection::AddCopy(const Shape &sourceShape,
 ## ReturnValue
 
 The new [Shape](../../shape/) object.
+## Remarks
 
+
+
+Table slicers can't be copied from one workbook to another if the entire table and the slicers are not slected. 
 
 ## Examples
 

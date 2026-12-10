@@ -4,7 +4,7 @@ linktitle: SetBottomMarginPt
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::SetBottomMarginPt method. Returns the bottom margin in unit of Points in C++.'
 type: docs
-weight: 1900
+weight: 2300
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/setbottommarginpt/
 ---
 ## TextBoxOptions::SetBottomMarginPt method

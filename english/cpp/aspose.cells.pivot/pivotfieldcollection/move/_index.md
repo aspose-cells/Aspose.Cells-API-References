@@ -12,6 +12,10 @@ url: /cpp/aspose.cells.pivot/pivotfieldcollection/move/
 
 Moves the [PivotField](../../pivotfield/) from current position to destination position.
 
+
+>Deprecated
+>
+>Use PivotField.MoveTo() method instead. 
 ```cpp
 void Aspose::Cells::Pivot::PivotFieldCollection::Move(int32_t currPos, int32_t destPos)
 ```
@@ -21,6 +25,12 @@ void Aspose::Cells::Pivot::PivotFieldCollection::Move(int32_t currPos, int32_t d
 | --- | --- | --- |
 | currPos | int32_t | Current position of [PivotField](../../pivotfield/) based on zero |
 | destPos | int32_t | Destination position of [PivotField](../../pivotfield/) based on zero |
+## Remarks
+
+
+
+NOTE: This property is now obsolete. Instead, please use PivotField.MoveTo() method instead. This method will be removed 12 months later since November 2026. **Aspose** apologizes for any inconvenience you may have experienced. 
+
 
 ## See Also
 

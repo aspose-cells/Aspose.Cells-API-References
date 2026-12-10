@@ -4,7 +4,7 @@ linktitle: SetPaperSize
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetPaperSize method. Gets and sets the default print paper size in C++.'
 type: docs
-weight: 11200
+weight: 11400
 url: /cpp/aspose.cells/workbooksettings/setpapersize/
 ---
 ## WorkbookSettings::SetPaperSize method

@@ -4,7 +4,7 @@ linktitle: SetIsFlippedHorizontally
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::SetIsFlippedHorizontally method. Gets and sets whether shape is horizontally flipped  in C++.'
 type: docs
-weight: 13700
+weight: 14500
 url: /cpp/aspose.cells.drawing/shape/setisflippedhorizontally/
 ---
 ## Shape::SetIsFlippedHorizontally method

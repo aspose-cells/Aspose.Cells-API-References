@@ -4,7 +4,7 @@ linktitle: Remove
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::Remove method. Remove the shape in C++.'
 type: docs
-weight: 5000
+weight: 5100
 url: /cpp/aspose.cells.drawing/shapecollection/remove/
 ---
 ## ShapeCollection::Remove method

@@ -4,7 +4,7 @@ linktitle: GetSpid
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetSpid method. Specifies an optional string identifier that an application can use to identify the particular shape in C++.'
 type: docs
-weight: 4400
+weight: 4600
 url: /cpp/aspose.cells.drawing/shape/getspid/
 ---
 ## Shape::GetSpid method

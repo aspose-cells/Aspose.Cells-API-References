@@ -4,7 +4,7 @@ linktitle: AddWordArt
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddWordArt method. Adds preset WordArt since Excel 2007.s in C++.'
 type: docs
-weight: 2400
+weight: 2500
 url: /cpp/aspose.cells.drawing/shapecollection/addwordart/
 ---
 ## ShapeCollection::AddWordArt(PresetWordArtStyle, const U16String\&, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) method

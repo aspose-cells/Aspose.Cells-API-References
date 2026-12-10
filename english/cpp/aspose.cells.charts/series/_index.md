@@ -4,7 +4,7 @@ linktitle: Series
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Charts::Series class. Encapsulates the object that represents a single data series in a chart in C++.'
 type: docs
-weight: 2500
+weight: 2700
 url: /cpp/aspose.cells.charts/series/
 ---
 ## Series class
@@ -26,6 +26,7 @@ class Series
 | [GetBubbleScale()](./getbubblescale/) | Gets or sets the scale factor for bubbles in the specified chart group. It can be an integer value from 0 (zero) to 300, corresponding to a percentage of the default size. Applies only to bubble charts. |
 | [GetBubbleSizes()](./getbubblesizes/) | Gets or sets the bubble size values of the chart series. |
 | [GetCategoryValues()](./getcategoryvalues/) | Gets the actual category values that are used to plot every point of this series in the chart. |
+| [GetColorScale()](./getcolorscale/) | Represents the [Series](./)[Color](../../aspose.cells/color/) for the Map [Chart](../chart/). |
 | [GetCountOfDataValues()](./getcountofdatavalues/) | Gets the number of the data values. |
 | [GetDataLabels()](./getdatalabels/) | Represents the [DataLabels](../datalabels/) object for the specified ASeries. |
 | [GetDisplayName()](./getdisplayname/) | Gets the series's name that displays on the chart graph. |

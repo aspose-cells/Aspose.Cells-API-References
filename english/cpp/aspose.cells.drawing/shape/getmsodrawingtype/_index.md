@@ -4,7 +4,7 @@ linktitle: GetMsoDrawingType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetMsoDrawingType method. Gets drawing type in C++.'
 type: docs
-weight: 5500
+weight: 5900
 url: /cpp/aspose.cells.drawing/shape/getmsodrawingtype/
 ---
 ## Shape::GetMsoDrawingType method

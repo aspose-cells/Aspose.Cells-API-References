@@ -2,25 +2,11 @@
 title: Aspose::Cells::AboveAverage::AboveAverage constructor
 linktitle: AboveAverage
 second_title: Aspose.Cells for C++ API Reference
-description: 'Aspose::Cells::AboveAverage::AboveAverage constructor. Default constructor in C++.'
+description: 'Aspose::Cells::AboveAverage::AboveAverage constructor. Constructs from an implementation object in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.cells/aboveaverage/aboveaverage/
 ---
-## AboveAverage::AboveAverage() constructor
-
-
-Default constructor.
-
-```cpp
-Aspose::Cells::AboveAverage::AboveAverage()
-```
-
-## See Also
-
-* Class [AboveAverage](../)
-* Namespace [Aspose::Cells](../../)
-* Library [Aspose.Cells for C++](../../../)
 ## AboveAverage::AboveAverage(AboveAverage_Impl*) constructor
 
 
