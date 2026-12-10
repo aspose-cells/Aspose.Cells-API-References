@@ -43,6 +43,7 @@ class CustomXmlShape extends Shape;
 | [isHidden](#isHidden--)| boolean | Indicates whether the object is visible. |
 | [isLockAspectRatio](#isLockAspectRatio--)| boolean | True means that aspect ratio of the shape is locked. |
 | [isAspectRatioLocked](#isAspectRatioLocked--)| boolean | True means that aspect ratio of the shape is locked. |
+| [rotation](#rotation--)| number | Gets and sets the rotation of the shape. |
 | [rotationAngle](#rotationAngle--)| number | Gets and sets the rotation of the shape. |
 | [hyperlink](#hyperlink--)| Hyperlink | Readonly. Gets the hyperlink of the shape. |
 | [id](#id--)| number | Readonly. Gets the identifier of this shape. |
@@ -53,6 +54,7 @@ class CustomXmlShape extends Shape;
 | [isInGroup](#isInGroup--)| boolean | Readonly. Indicates whether the shape is grouped. |
 | [isWordArt](#isWordArt--)| boolean | Readonly. Indicates whether this shape is a word art. |
 | [textEffect](#textEffect--)| TextEffectFormat | Readonly. Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt. |
+| [isLockedText](#isLockedText--)| boolean | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [isLocked](#isLocked--)| boolean | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
 | [isPrintable](#isPrintable--)| boolean | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
 | [msoDrawingType](#msoDrawingType--)| MsoDrawingType | Readonly. Gets drawing type. |
@@ -87,7 +89,9 @@ class CustomXmlShape extends Shape;
 | [leftToCorner](#leftToCorner--)| number | Gets and sets the horizonal offset of shape from worksheet left border. |
 | [x](#x--)| number | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [y](#y--)| number | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [scaleWidth](#scaleWidth--)| number | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100; |
 | [widthScale](#widthScale--)| number | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [scaleHeight](#scaleHeight--)| number | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100; |
 | [heightScale](#heightScale--)| number | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
 | [topInShape](#topInShape--)| number | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
 | [leftInShape](#leftInShape--)| number | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
@@ -156,6 +160,8 @@ class CustomXmlShape extends Shape;
 | [setIsLockAspectRatio(boolean)](#setIsLockAspectRatio-boolean-)| <b>@deprecated.</b> Please use the 'isLockAspectRatio' property instead. True means that aspect ratio of the shape is locked. |
 | [isAspectRatioLocked()](#isAspectRatioLocked--)| <b>@deprecated.</b> Please use the 'isAspectRatioLocked' property instead. True means that aspect ratio of the shape is locked. |
 | [setIsAspectRatioLocked(boolean)](#setIsAspectRatioLocked-boolean-)| <b>@deprecated.</b> Please use the 'isAspectRatioLocked' property instead. True means that aspect ratio of the shape is locked. |
+| [getRotation()](#getRotation--)| <b>@deprecated.</b> Please use the 'rotation' property instead. Gets and sets the rotation of the shape. |
+| [setRotation(number)](#setRotation-number-)| <b>@deprecated.</b> Please use the 'rotation' property instead. Gets and sets the rotation of the shape. |
 | [getRotationAngle()](#getRotationAngle--)| <b>@deprecated.</b> Please use the 'rotationAngle' property instead. Gets and sets the rotation of the shape. |
 | [setRotationAngle(number)](#setRotationAngle-number-)| <b>@deprecated.</b> Please use the 'rotationAngle' property instead. Gets and sets the rotation of the shape. |
 | [getHyperlink()](#getHyperlink--)| <b>@deprecated.</b> Please use the 'hyperlink' property instead. Gets the hyperlink of the shape. |
@@ -167,6 +173,8 @@ class CustomXmlShape extends Shape;
 | [isInGroup()](#isInGroup--)| <b>@deprecated.</b> Please use the 'isInGroup' property instead. Indicates whether the shape is grouped. |
 | [isWordArt()](#isWordArt--)| <b>@deprecated.</b> Please use the 'isWordArt' property instead. Indicates whether this shape is a word art. |
 | [getTextEffect()](#getTextEffect--)| <b>@deprecated.</b> Please use the 'textEffect' property instead. Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt. |
+| [isLockedText()](#isLockedText--)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
+| [setIsLockedText(boolean)](#setIsLockedText-boolean-)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [isLocked()](#isLocked--)| <b>@deprecated.</b> Please use the 'isLocked' property instead. True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
 | [setIsLocked(boolean)](#setIsLocked-boolean-)| <b>@deprecated.</b> Please use the 'isLocked' property instead. True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
 | [isPrintable()](#isPrintable--)| <b>@deprecated.</b> Please use the 'isPrintable' property instead. Indicates whether the object is printable. If False, this shape will not be printed when printing. |
@@ -234,8 +242,12 @@ class CustomXmlShape extends Shape;
 | [setX(number)](#setX-number-)| <b>@deprecated.</b> Please use the 'x' property instead. Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
 | [getY()](#getY--)| <b>@deprecated.</b> Please use the 'y' property instead. Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
 | [setY(number)](#setY-number-)| <b>@deprecated.</b> Please use the 'y' property instead. Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [getScaleWidth()](#getScaleWidth--)| <b>@deprecated.</b> Please use the 'scaleWidth' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100; |
+| [setScaleWidth(number)](#setScaleWidth-number-)| <b>@deprecated.</b> Please use the 'scaleWidth' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100; |
 | [getWidthScale()](#getWidthScale--)| <b>@deprecated.</b> Please use the 'widthScale' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
 | [setWidthScale(number)](#setWidthScale-number-)| <b>@deprecated.</b> Please use the 'widthScale' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [getScaleHeight()](#getScaleHeight--)| <b>@deprecated.</b> Please use the 'scaleHeight' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100; |
+| [setScaleHeight(number)](#setScaleHeight-number-)| <b>@deprecated.</b> Please use the 'scaleHeight' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100; |
 | [getHeightScale()](#getHeightScale--)| <b>@deprecated.</b> Please use the 'heightScale' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
 | [setHeightScale(number)](#setHeightScale-number-)| <b>@deprecated.</b> Please use the 'heightScale' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
 | [getTopInShape()](#getTopInShape--)| <b>@deprecated.</b> Please use the 'topInShape' property instead. Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
@@ -513,6 +525,19 @@ isAspectRatioLocked : boolean;
 
 Only for pictures and Ole Objects.
 
+### rotation {#rotation--}
+
+Gets and sets the rotation of the shape.
+
+```javascript
+rotation : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Rotation
+
 ### rotationAngle {#rotationAngle--}
 
 Gets and sets the rotation of the shape.
@@ -521,6 +546,10 @@ Gets and sets the rotation of the shape.
 rotationAngle : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### hyperlink {#hyperlink--}
 
@@ -607,6 +636,19 @@ textEffect : TextEffectFormat;
 ```
 
 
+### isLockedText {#isLockedText--}
+
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+```javascript
+isLockedText : boolean;
+```
+
+
+**Remarks**
+
+Only works when worksheet is protected.
+
 ### isLocked {#isLocked--}
 
 True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
@@ -615,6 +657,10 @@ True means the object can not be modified when the sheet is protected. Note that
 isLocked : boolean;
 ```
 
+
+**Remarks**
+
+Only works when worksheet is protected.
 
 ### isPrintable {#isPrintable--}
 
@@ -937,6 +983,19 @@ y : number;
 ```
 
 
+### scaleWidth {#scaleWidth--}
+
+Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+```javascript
+scaleWidth : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Width
+
 ### widthScale {#widthScale--}
 
 Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
@@ -946,6 +1005,23 @@ widthScale : number;
 ```
 
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### scaleHeight {#scaleHeight--}
+
+Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+```javascript
+scaleHeight : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Height
+
 ### heightScale {#heightScale--}
 
 Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
@@ -954,6 +1030,10 @@ Gets and sets the height scale,in unit of percent of the original picture height
 heightScale : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### topInShape {#topInShape--}
 
@@ -1231,6 +1311,10 @@ Readonly. Gets the text information in the shape
 textBoxOptions : TextBoxOptions;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.TextOptions.Textbox property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### controlData {#controlData--}
 
@@ -1613,6 +1697,36 @@ setIsAspectRatioLocked(value: boolean) : void;
 
 Only for pictures and Ole Objects.
 
+### getRotation() {#getRotation--}
+
+<b>@deprecated.</b> Please use the 'rotation' property instead. Gets and sets the rotation of the shape.
+
+```javascript
+getRotation() : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Rotation
+
+### setRotation(number) {#setRotation-number-}
+
+<b>@deprecated.</b> Please use the 'rotation' property instead. Gets and sets the rotation of the shape.
+
+```javascript
+setRotation(value: number) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | number | The value to set. |
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Rotation
+
 ### getRotationAngle() {#getRotationAngle--}
 
 <b>@deprecated.</b> Please use the 'rotationAngle' property instead. Gets and sets the rotation of the shape.
@@ -1621,6 +1735,10 @@ Only for pictures and Ole Objects.
 getRotationAngle() : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### setRotationAngle(number) {#setRotationAngle-number-}
 
@@ -1634,6 +1752,10 @@ setRotationAngle(value: number) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | number | The value to set. |
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getHyperlink() {#getHyperlink--}
 
@@ -1732,6 +1854,36 @@ getTextEffect() : TextEffectFormat;
 
 [TextEffectFormat](../texteffectformat/)
 
+### isLockedText() {#isLockedText--}
+
+<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+```javascript
+isLockedText() : boolean;
+```
+
+
+**Remarks**
+
+Only works when worksheet is protected.
+
+### setIsLockedText(boolean) {#setIsLockedText-boolean-}
+
+<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+```javascript
+setIsLockedText(value: boolean) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+**Remarks**
+
+Only works when worksheet is protected.
+
 ### isLocked() {#isLocked--}
 
 <b>@deprecated.</b> Please use the 'isLocked' property instead. True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
@@ -1740,6 +1892,10 @@ getTextEffect() : TextEffectFormat;
 isLocked() : boolean;
 ```
 
+
+**Remarks**
+
+Only works when worksheet is protected.
 
 ### setIsLocked(boolean) {#setIsLocked-boolean-}
 
@@ -1753,6 +1909,10 @@ setIsLocked(value: boolean) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | boolean | The value to set. |
+
+**Remarks**
+
+Only works when worksheet is protected.
 
 ### isPrintable() {#isPrintable--}
 
@@ -2531,6 +2691,36 @@ setY(value: number) : void;
 | --- | --- | --- |
 | value | number | The value to set. |
 
+### getScaleWidth() {#getScaleWidth--}
+
+<b>@deprecated.</b> Please use the 'scaleWidth' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+```javascript
+getScaleWidth() : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Width
+
+### setScaleWidth(number) {#setScaleWidth-number-}
+
+<b>@deprecated.</b> Please use the 'scaleWidth' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+```javascript
+setScaleWidth(value: number) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | number | The value to set. |
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Width
+
 ### getWidthScale() {#getWidthScale--}
 
 <b>@deprecated.</b> Please use the 'widthScale' property instead. Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
@@ -2539,6 +2729,10 @@ setY(value: number) : void;
 getWidthScale() : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### setWidthScale(number) {#setWidthScale-number-}
 
@@ -2553,6 +2747,40 @@ setWidthScale(value: number) : void;
 | --- | --- | --- |
 | value | number | The value to set. |
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+### getScaleHeight() {#getScaleHeight--}
+
+<b>@deprecated.</b> Please use the 'scaleHeight' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+```javascript
+getScaleHeight() : number;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Height
+
+### setScaleHeight(number) {#setScaleHeight-number-}
+
+<b>@deprecated.</b> Please use the 'scaleHeight' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+```javascript
+setScaleHeight(value: number) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | number | The value to set. |
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Size-> Scale Height
+
 ### getHeightScale() {#getHeightScale--}
 
 <b>@deprecated.</b> Please use the 'heightScale' property instead. Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
@@ -2561,6 +2789,10 @@ setWidthScale(value: number) : void;
 getHeightScale() : number;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### setHeightScale(number) {#setHeightScale-number-}
 
@@ -2574,6 +2806,10 @@ setHeightScale(value: number) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | number | The value to set. |
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getTopInShape() {#getTopInShape--}
 
@@ -3218,6 +3454,10 @@ getTextBoxOptions() : TextBoxOptions;
 **Returns**
 
 [TextBoxOptions](../textboxoptions/)
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.TextOptions.Textbox property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getControlData() {#getControlData--}
 

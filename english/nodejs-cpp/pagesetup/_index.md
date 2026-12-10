@@ -176,6 +176,7 @@ sheet.pageSetup.printTitleColumns = "$A:$B";
 | [getFirstPageHeader(number)](#getFirstPageHeader-number-)| Gets a script formatting the first page header of an Excel file. |
 | [setFirstPageFooter(number, string)](#setFirstPageFooter-number-string-)| Sets a script formatting the first page footer of an Excel file. |
 | [getFirstPageFooter(number)](#getFirstPageFooter-number-)| Gets a script formatting the first page footer of an Excel file. |
+| [setHtmlHeaderFooter(HeaderFooterType, number, string)](#setHtmlHeaderFooter-headerfootertype-number-string-)| Sets section header/footer content with HTML rich text. |
 | [setHeaderPicture(number, Uint8Array)](#setHeaderPicture-number-uint8array-)| Sets an image in the header of a worksheet. |
 | [setFooterPicture(number, Uint8Array)](#setFooterPicture-number-uint8array-)| Sets an image in the footer of a worksheet. |
 | [setPicture(boolean, boolean, boolean, number, Uint8Array)](#setPicture-boolean-boolean-boolean-number-uint8array-)| Sets an image in the header/footer of a worksheet. |
@@ -1750,6 +1751,25 @@ getFirstPageFooter(section: number) : string;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | section | number | 0: Left Section, 1: Center Section, 2: Right Section. |
+
+### setHtmlHeaderFooter(HeaderFooterType, number, string) {#setHtmlHeaderFooter-headerfootertype-number-string-}
+
+Sets section header/footer content with HTML rich text.
+
+```javascript
+setHtmlHeaderFooter(type: HeaderFooterType, section: number, htmlScripts: string) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | [HeaderFooterType](../headerfootertype/) | Header/footer type. |
+| section | number | Zero-based section index. |
+| htmlScripts | string | HTML rich text string. |
+
+**Remarks**
+
+ara>Requires [IsHFDiffOddEven](../ishfdiffoddeven/) = true for EvenHeader / EvenFooter.</para> <para>Requires [IsHFDiffFirst](../ishfdifffirst/) = true for FirstPageHeader / FirstPageFooter.</para
 
 ### setHeaderPicture(number, Uint8Array) {#setHeaderPicture-number-uint8array-}
 

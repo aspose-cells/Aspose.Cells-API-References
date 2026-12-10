@@ -15,12 +15,6 @@ class FileFormatInfo;
 ```
 
 
-## Constructors
-
-| Constructor | Description |
-| --- | --- |
-| [constructor()](#constructor--)| Default Constructor. |
-
 ## Properties
 
 | Property | Type | Description |
@@ -39,15 +33,6 @@ class FileFormatInfo;
 | [getFileFormatType()](#getFileFormatType--)| <b>@deprecated.</b> Please use the 'fileFormatType' property instead. Gets the detected file format. |
 | [getLoadFormat()](#getLoadFormat--)| <b>@deprecated.</b> Please use the 'loadFormat' property instead. Gets the detected load format. |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
-
-
-### constructor() {#constructor--}
-
-Default Constructor.
-
-```javascript
-constructor();
-```
 
 
 ### isProtectedByRMS {#isProtectedByRMS--}

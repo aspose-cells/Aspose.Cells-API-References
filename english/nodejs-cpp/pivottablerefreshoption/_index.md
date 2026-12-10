@@ -28,6 +28,7 @@ class PivotTableRefreshOption;
 | [reserveMissingPivotItemType](#reserveMissingPivotItemType--)| ReserveMissingPivotItemType | Represents how to reserve missing pivot items. |
 | [isKeepOriginalOrder](#isKeepOriginalOrder--)| boolean | Indicates whether to keep pivot items' original order as old data source. |
 | [keepCachedLocalGroupData](#keepCachedLocalGroupData--)| boolean | Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged. The default value is false which means refreshing group with local setting. |
+| [significantDigitsType](#significantDigitsType--)| SignificantDigitsType | Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/). |
 
 ## Methods
 
@@ -39,6 +40,8 @@ class PivotTableRefreshOption;
 | [setIsKeepOriginalOrder(boolean)](#setIsKeepOriginalOrder-boolean-)| <b>@deprecated.</b> Please use the 'isKeepOriginalOrder' property instead. Indicates whether to keep pivot items' original order as old data source. |
 | [getKeepCachedLocalGroupData()](#getKeepCachedLocalGroupData--)| <b>@deprecated.</b> Please use the 'keepCachedLocalGroupData' property instead. Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged. The default value is false which means refreshing group with local setting. |
 | [setKeepCachedLocalGroupData(boolean)](#setKeepCachedLocalGroupData-boolean-)| <b>@deprecated.</b> Please use the 'keepCachedLocalGroupData' property instead. Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged. The default value is false which means refreshing group with local setting. |
+| [getSignificantDigitsType()](#getSignificantDigitsType--)| <b>@deprecated.</b> Please use the 'significantDigitsType' property instead. Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/). |
+| [setSignificantDigitsType(SignificantDigitsType)](#setSignificantDigitsType-significantdigitstype-)| <b>@deprecated.</b> Please use the 'significantDigitsType' property instead. Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/). |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
 
 
@@ -85,6 +88,15 @@ keepCachedLocalGroupData : boolean;
 **Remarks**
 
 This is a temporary solution, please localize pivot tables by implementing [Aspose.Cells.Settings.PivotGlobalizationSettings](../aspose.cells.settings.pivotglobalizationsettings/)
+
+### significantDigitsType {#significantDigitsType--}
+
+Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/).
+
+```javascript
+significantDigitsType : SignificantDigitsType;
+```
+
 
 ### getReserveMissingPivotItemType() {#getReserveMissingPivotItemType--}
 
@@ -171,6 +183,32 @@ setKeepCachedLocalGroupData(value: boolean) : void;
 **Remarks**
 
 This is a temporary solution, please localize pivot tables by implementing [Aspose.Cells.Settings.PivotGlobalizationSettings](../aspose.cells.settings.pivotglobalizationsettings/)
+
+### getSignificantDigitsType() {#getSignificantDigitsType--}
+
+<b>@deprecated.</b> Please use the 'significantDigitsType' property instead. Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/).
+
+```javascript
+getSignificantDigitsType() : SignificantDigitsType;
+```
+
+
+**Returns**
+
+[SignificantDigitsType](../significantdigitstype/)
+
+### setSignificantDigitsType(SignificantDigitsType) {#setSignificantDigitsType-significantdigitstype-}
+
+<b>@deprecated.</b> Please use the 'significantDigitsType' property instead. Gets and sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.SignificantDigitsType](../cellshelper.significantdigitstype/).
+
+```javascript
+setSignificantDigitsType(value: SignificantDigitsType) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [SignificantDigitsType](../significantdigitstype/) | The value to set. |
 
 ### isNull() {#isNull--}
 

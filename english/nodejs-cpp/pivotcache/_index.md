@@ -21,12 +21,18 @@ All data will be gathered into this cache,and the pivot table only get data from
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [autoRefresh](#autoRefresh--)| boolean | Gets or sets a value indicating whether the PivotTable refreshes automatically. |
+| [dataSourceClean](#dataSourceClean--)| boolean | Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [missingItemsLimit](#missingItemsLimit--)| number | Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/); |
 
 ## Methods
 
 | Method | Description |
 | --- | --- |
+| [getAutoRefresh()](#getAutoRefresh--)| <b>@deprecated.</b> Please use the 'autoRefresh' property instead. Gets or sets a value indicating whether the PivotTable refreshes automatically. |
+| [setAutoRefresh(boolean)](#setAutoRefresh-boolean-)| <b>@deprecated.</b> Please use the 'autoRefresh' property instead. Gets or sets a value indicating whether the PivotTable refreshes automatically. |
+| [getDataSourceClean()](#getDataSourceClean--)| <b>@deprecated.</b> Please use the 'dataSourceClean' property instead. Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
+| [setDataSourceClean(boolean)](#setDataSourceClean-boolean-)| <b>@deprecated.</b> Please use the 'dataSourceClean' property instead. Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [getMissingItemsLimit()](#getMissingItemsLimit--)| <b>@deprecated.</b> Please use the 'missingItemsLimit' property instead. Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/); |
 | [setMissingItemsLimit(number)](#setMissingItemsLimit-number-)| <b>@deprecated.</b> Please use the 'missingItemsLimit' property instead. Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/); |
 | [refresh(PivotTableRefreshOption)](#refresh-pivottablerefreshoption-)| Refreshes data from the data source and calculates data for the view of all pivottables which data source is this pivot cache. |
@@ -37,6 +43,32 @@ All data will be gathered into this cache,and the pivot table only get data from
 | [dispose()](#dispose--)| Release all resource. |
 
 
+### autoRefresh {#autoRefresh--}
+
+Gets or sets a value indicating whether the PivotTable refreshes automatically.
+
+```javascript
+autoRefresh : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+### dataSourceClean {#dataSourceClean--}
+
+Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+```javascript
+dataSourceClean : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
 ### missingItemsLimit {#missingItemsLimit--}
 
 Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/);
@@ -45,6 +77,66 @@ Gets and sets the number of unused items to allow before discarding unused items
 missingItemsLimit : number;
 ```
 
+
+### getAutoRefresh() {#getAutoRefresh--}
+
+<b>@deprecated.</b> Please use the 'autoRefresh' property instead. Gets or sets a value indicating whether the PivotTable refreshes automatically.
+
+```javascript
+getAutoRefresh() : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+### setAutoRefresh(boolean) {#setAutoRefresh-boolean-}
+
+<b>@deprecated.</b> Please use the 'autoRefresh' property instead. Gets or sets a value indicating whether the PivotTable refreshes automatically.
+
+```javascript
+setAutoRefresh(value: boolean) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+### getDataSourceClean() {#getDataSourceClean--}
+
+<b>@deprecated.</b> Please use the 'dataSourceClean' property instead. Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+```javascript
+getDataSourceClean() : boolean;
+```
+
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
+
+### setDataSourceClean(boolean) {#setDataSourceClean-boolean-}
+
+<b>@deprecated.</b> Please use the 'dataSourceClean' property instead. Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh.
+
+```javascript
+setDataSourceClean(value: boolean) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean | The value to set. |
+
+**Remarks**
+
+This property takes effect in Microsoft 365.
 
 ### getMissingItemsLimit() {#getMissingItemsLimit--}
 
