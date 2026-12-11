@@ -7,11 +7,15 @@ url: /net/aspose.cells.gridjs/gridjsservice/gridjsservice/
 ---
 ## GridJsService(IOptions&lt;GridJsOptions&gt;) {#constructor_1}
 
-The default constructor for GridJsService
+The default constructor for GridJsService.
 
 ```csharp
 public GridJsService(IOptions<GridJsOptions> options)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | IOptions`1 | The configuration options wrapped by the dependency injection container. |
 
 ### See Also
 
@@ -29,6 +33,10 @@ The constructor for GridJsService for hosts that build the options object themse
 ```csharp
 public GridJsService(GridJsOptions options)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | GridJsOptions | The GridJs configuration options. |
 
 ### See Also
 

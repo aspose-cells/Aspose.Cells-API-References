@@ -1,17 +1,23 @@
 ---
 title: RadioButton.Shadow
 second_title: Aspose.Cells for .NET API Reference
-description: RadioButton property. Indicates whether the combobox has 3D shading
+description: RadioButton property. Indicates whether the RadioButton has 3D shading
 type: docs
 url: /net/aspose.cells.drawing/radiobutton/shadow/
 ---
 ## RadioButton.Shadow property
 
-Indicates whether the combobox has 3-D shading.
+Indicates whether the RadioButton has 3-D shading.
 
 ```csharp
+[Obsolete("Use RadioButton.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use RadioButton.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

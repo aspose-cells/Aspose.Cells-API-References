@@ -22,9 +22,11 @@ public class TextBoxOptions
 | [LeftMarginPt](../../aspose.cells.drawing.texts/textboxoptions/leftmarginpt/) { get; set; } | Gets and sets the left margin in unit of Points. |
 | [ResizeToFitText](../../aspose.cells.drawing.texts/textboxoptions/resizetofittext/) { get; set; } | Indicates whether to resize the shape to fit the text |
 | [RightMarginPt](../../aspose.cells.drawing.texts/textboxoptions/rightmarginpt/) { get; set; } | Gets and sets the right margin in unit of Points. |
-| [ShapeTextDirection](../../aspose.cells.drawing.texts/textboxoptions/shapetextdirection/) { get; set; } | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
-| [ShapeTextVerticalAlignment](../../aspose.cells.drawing.texts/textboxoptions/shapetextverticalalignment/) { get; set; } | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [ShapeTextDirection](../../aspose.cells.drawing.texts/textboxoptions/shapetextdirection/) { get; set; } | (**Obsolete.**) Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
+| [ShapeTextVerticalAlignment](../../aspose.cells.drawing.texts/textboxoptions/shapetextverticalalignment/) { get; set; } | (**Obsolete.**) It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [TextDirection](../../aspose.cells.drawing.texts/textboxoptions/textdirection/) { get; set; } | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [TopMarginPt](../../aspose.cells.drawing.texts/textboxoptions/topmarginpt/) { get; set; } | Gets and sets the top margin in unit of Points. |
+| [VerticalAlignment](../../aspose.cells.drawing.texts/textboxoptions/verticalalignment/) { get; set; } | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [WrapTextInShape](../../aspose.cells.drawing.texts/textboxoptions/wraptextinshape/) { get; set; } | Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body. |
 
 ### Examples

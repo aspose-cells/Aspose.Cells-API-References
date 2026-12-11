@@ -38,7 +38,7 @@ public class SmartArtShape : Shape
 | [HeightInch](../../aspose.cells.drawing/shape/heightinch/) { get; set; } | Represents the height of the shape, in unit of inches.(Inherited from [`Shape`](../shape/).) |
 | [HeightInShape](../../aspose.cells.drawing/shape/heightinshape/) { get; set; } | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape..(Inherited from [`Shape`](../shape/).) |
 | [HeightPt](../../aspose.cells.drawing/shape/heightpt/) { get; set; } | Represents the height of the shape, in unit of points.(Inherited from [`Shape`](../shape/).) |
-| [HeightScale](../../aspose.cells.drawing/shape/heightscale/) { get; set; } | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;(Inherited from [`Shape`](../shape/).) |
+| [HeightScale](../../aspose.cells.drawing/shape/heightscale/) { get; set; } | (**Obsolete.**) Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;(Inherited from [`Shape`](../shape/).) |
 | [HtmlText](../../aspose.cells.drawing/shape/htmltext/) { get; set; } | Gets and sets the html string which contains data and some formats in this textbox.(Inherited from [`Shape`](../shape/).) |
 | [Hyperlink](../../aspose.cells.drawing/shape/hyperlink/) { get; } | Gets the hyperlink of the shape.(Inherited from [`Shape`](../shape/).) |
 | [Id](../../aspose.cells.drawing/shape/id/) { get; } | Gets the identifier of this shape.(Inherited from [`Shape`](../shape/).) |
@@ -54,6 +54,7 @@ public class SmartArtShape : Shape
 | [IsInGroup](../../aspose.cells.drawing/shape/isingroup/) { get; } | Indicates whether the shape is grouped.(Inherited from [`Shape`](../shape/).) |
 | [IsLockAspectRatio](../../aspose.cells.drawing/shape/islockaspectratio/) { get; set; } | (**Obsolete.**) True means that aspect ratio of the shape is locked.(Inherited from [`Shape`](../shape/).) |
 | [IsLocked](../../aspose.cells.drawing/shape/islocked/) { get; set; } | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.(Inherited from [`Shape`](../shape/).) |
+| [IsLockedText](../../aspose.cells.drawing/shape/islockedtext/) { get; set; } | Indicates whether to allow text editing within this drawing object when the worksheet is protected.(Inherited from [`Shape`](../shape/).) |
 | [IsPrintable](../../aspose.cells.drawing/shape/isprintable/) { get; set; } | Indicates whether the object is printable. If False, this shape will not be printed when printing.(Inherited from [`Shape`](../shape/).) |
 | [IsRichText](../../aspose.cells.drawing/shape/isrichtext/) { get; } | Whether or not the text is rich text.(Inherited from [`Shape`](../shape/).) |
 | [IsSmartArt](../../aspose.cells.drawing/shape/issmartart/) { get; } | Indicates whether the shape is a smart art.(Inherited from [`Shape`](../shape/).) |
@@ -79,14 +80,17 @@ public class SmartArtShape : Shape
 | [Reflection](../../aspose.cells.drawing/shape/reflection/) { get; } | Represents a [`ReflectionEffect`](../reflectioneffect/) object that specifies reflection effect for the chart element or shape.(Inherited from [`Shape`](../shape/).) |
 | [RelativeToOriginalPictureSize](../../aspose.cells.drawing/shape/relativetooriginalpicturesize/) { get; set; } | Indicates whether shape is relative to original picture size.(Inherited from [`Shape`](../shape/).) |
 | [Right](../../aspose.cells.drawing/shape/right/) { get; set; } | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels.(Inherited from [`Shape`](../shape/).) |
-| [RotationAngle](../../aspose.cells.drawing/shape/rotationangle/) { get; set; } | Gets and sets the rotation of the shape.(Inherited from [`Shape`](../shape/).) |
+| [Rotation](../../aspose.cells.drawing/shape/rotation/) { get; set; } | Gets and sets the rotation of the shape.(Inherited from [`Shape`](../shape/).) |
+| [RotationAngle](../../aspose.cells.drawing/shape/rotationangle/) { get; set; } | (**Obsolete.**) Gets and sets the rotation of the shape.(Inherited from [`Shape`](../shape/).) |
+| [ScaleHeight](../../aspose.cells.drawing/shape/scaleheight/) { get; set; } | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;(Inherited from [`Shape`](../shape/).) |
+| [ScaleWidth](../../aspose.cells.drawing/shape/scalewidth/) { get; set; } | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;(Inherited from [`Shape`](../shape/).) |
 | [ShadowEffect](../../aspose.cells.drawing/shape/shadoweffect/) { get; } | Represents a [`ShadowEffect`](../shadoweffect/) object that specifies shadow effect for the chart element or shape.(Inherited from [`Shape`](../shape/).) |
 | [SoftEdges](../../aspose.cells.drawing/shape/softedges/) { get; set; } | Gets and sets the radius of blur to apply to the edges, in unit of points.(Inherited from [`Shape`](../shape/).) |
 | [Spid](../../aspose.cells.drawing/shape/spid/) { get; } | Specifies an optional string identifier that an application can use to identify the particular shape.(Inherited from [`Shape`](../shape/).) |
 | [Spt](../../aspose.cells.drawing/shape/spt/) { get; } | Specifies an optional number that an application can use to associate the particular shape with a defined shape type.(Inherited from [`Shape`](../shape/).) |
 | [Text](../../aspose.cells.drawing/shape/text/) { get; set; } | Gets and sets the text of this shape.(Inherited from [`Shape`](../shape/).) |
 | [TextBody](../../aspose.cells.drawing/shape/textbody/) { get; } | Gets and sets the setting of the shape's text.(Inherited from [`Shape`](../shape/).) |
-| [TextBoxOptions](../../aspose.cells.drawing/shape/textboxoptions/) { get; } | Gets the text information in the shape(Inherited from [`Shape`](../shape/).) |
+| [TextBoxOptions](../../aspose.cells.drawing/shape/textboxoptions/) { get; } | (**Obsolete.**) Gets the text information in the shape(Inherited from [`Shape`](../shape/).) |
 | [TextDirection](../../aspose.cells.drawing/shape/textdirection/) { get; set; } | Gets/Sets the direction of the text flow for this object.(Inherited from [`Shape`](../shape/).) |
 | [TextEffect](../../aspose.cells.drawing/shape/texteffect/) { get; } | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt.(Inherited from [`Shape`](../shape/).) |
 | [TextHorizontalAlignment](../../aspose.cells.drawing/shape/texthorizontalalignment/) { get; set; } | Gets and sets the text horizontal alignment type of the shape.(Inherited from [`Shape`](../shape/).) |
@@ -113,7 +117,7 @@ public class SmartArtShape : Shape
 | [WidthInch](../../aspose.cells.drawing/shape/widthinch/) { get; set; } | Represents the width of the shape, in unit of inch.(Inherited from [`Shape`](../shape/).) |
 | [WidthInShape](../../aspose.cells.drawing/shape/widthinshape/) { get; set; } | Represents the width of the shape, in unit of 1/4000 of the parent shape.(Inherited from [`Shape`](../shape/).) |
 | [WidthPt](../../aspose.cells.drawing/shape/widthpt/) { get; set; } | Represents the width of the shape, in unit of point.(Inherited from [`Shape`](../shape/).) |
-| [WidthScale](../../aspose.cells.drawing/shape/widthscale/) { get; set; } | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;(Inherited from [`Shape`](../shape/).) |
+| [WidthScale](../../aspose.cells.drawing/shape/widthscale/) { get; set; } | (**Obsolete.**) Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;(Inherited from [`Shape`](../shape/).) |
 | [Worksheet](../../aspose.cells.drawing/shape/worksheet/) { get; } | Gets the [`Worksheet`](../../aspose.cells/worksheet/) object which contains this shape.(Inherited from [`Shape`](../shape/).) |
 | [X](../../aspose.cells.drawing/shape/x/) { get; set; } | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels.(Inherited from [`Shape`](../shape/).) |
 | [Y](../../aspose.cells.drawing/shape/y/) { get; set; } | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels.(Inherited from [`Shape`](../shape/).) |
@@ -130,7 +134,6 @@ public class SmartArtShape : Shape
 | [FitToTextSize](../../aspose.cells.drawing/shape/fittotextsize/)() | Recalculate a text area suitable for displaying all text content.(Inherited from [`Shape`](../shape/).) |
 | [FormatCharacters](../../aspose.cells.drawing/shape/formatcharacters/)(int, int, Font, StyleFlag) | Formats some characters with the font setting.(Inherited from [`Shape`](../shape/).) |
 | [GetActualBox](../../aspose.cells.drawing/shape/getactualbox/)() | Get the actual position and size of the shape (after applying rotation, flip, etc.)(Inherited from [`Shape`](../shape/).) |
-| [GetCharacters](../../aspose.cells.drawing/shape/getcharacters/)() | (**Obsolete.**) Returns all Characters objects that represents a range of characters within the text .(Inherited from [`Shape`](../shape/).) |
 | [GetConnectionPoints](../../aspose.cells.drawing/shape/getconnectionpoints/)() | Get the connection points(Inherited from [`Shape`](../shape/).) |
 | [GetInputRange](../../aspose.cells.drawing/shape/getinputrange/)(bool, bool) | Gets the range used to fill the control.(Inherited from [`Shape`](../shape/).) |
 | [GetLinkedCell](../../aspose.cells.drawing/shape/getlinkedcell/)(bool, bool) | Gets the range linked to the control's value.(Inherited from [`Shape`](../shape/).) |

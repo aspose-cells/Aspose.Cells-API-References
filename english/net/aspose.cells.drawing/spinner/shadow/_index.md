@@ -1,17 +1,23 @@
 ---
 title: Spinner.Shadow
 second_title: Aspose.Cells for .NET API Reference
-description: Spinner property. Indicates whether the shape has 3D shading
+description: Spinner property. Indicates whether the Spinner has 3D shading
 type: docs
 url: /net/aspose.cells.drawing/spinner/shadow/
 ---
 ## Spinner.Shadow property
 
-Indicates whether the shape has 3-D shading.
+Indicates whether the Spinner has 3-D shading.
 
 ```csharp
+[Obsolete("Use Spinner.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use Spinner.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

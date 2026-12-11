@@ -10,8 +10,14 @@ url: /net/aspose.cells/workbooksettings/displaydrawingobjects/
 Indicates whether and how to show objects in the workbook.
 
 ```csharp
+[Obsolete("Use WorkbookSettings.ShapeDisplayType property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public DisplayDrawingObjects DisplayDrawingObjects { get; set; }
 ```
+
+### Remarks
+
+NOTE: This property is now obsolete. Instead, please use WorkbookSettings.ShapeDisplayType v instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

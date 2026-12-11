@@ -13,6 +13,11 @@ Implements this method to save cache,save the stream to the cache with the key u
 public abstract void SaveStream(Stream s, string uid)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| s | Stream | The stream to be saved to the cache. |
+| uid | String | The unique id for the file cache. |
+
 ### See Also
 
 * class [GridCacheForStream](../)

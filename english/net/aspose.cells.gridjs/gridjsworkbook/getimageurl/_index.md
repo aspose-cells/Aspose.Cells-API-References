@@ -19,6 +19,10 @@ public static string GetImageUrl(string uid, string picid, string delimiter)
 | picid | String | The image id. |
 | delimiter | String | The string delimiter. |
 
+### Return Value
+
+The URL of the image.
+
 ### See Also
 
 * class [GridJsWorkbook](../)

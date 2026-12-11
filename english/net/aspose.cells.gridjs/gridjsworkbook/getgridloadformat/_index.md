@@ -17,6 +17,10 @@ public static GridLoadFormat GetGridLoadFormat(string extension)
 | --- | --- | --- |
 | extension | String | The file extention ,usually start with '.' . |
 
+### Return Value
+
+The load format that corresponds to the given file extension; Unknown if the extension is not recognized.
+
 ### See Also
 
 * enum [GridLoadFormat](../../gridloadformat/)

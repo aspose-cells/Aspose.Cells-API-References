@@ -17,6 +17,8 @@ public abstract class PivotCache : IDisposable
 
 | Name | Description |
 | --- | --- |
+| [AutoRefresh](../../aspose.cells.pivot/pivotcache/autorefresh/) { get; set; } | Gets or sets a value indicating whether the PivotTable refreshes automatically. |
+| [DataSourceClean](../../aspose.cells.pivot/pivotcache/datasourceclean/) { get; set; } | Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [MissingItemsLimit](../../aspose.cells.pivot/pivotcache/missingitemslimit/) { get; set; } | Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [`PivotCacheMissingItemsLimitConst`](../pivotcachemissingitemslimitconst/); |
 | abstract [SourceType](../../aspose.cells.pivot/pivotcache/sourcetype/) { get; } | Gets the [`PivotTableSourceType`](../pivottablesourcetype/). |
 

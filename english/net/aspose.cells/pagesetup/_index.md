@@ -86,6 +86,7 @@ public class PageSetup
 | [SetFooterPicture](../../aspose.cells/pagesetup/setfooterpicture/)(int, byte[]) | Sets an image in the footer of a worksheet. |
 | [SetHeader](../../aspose.cells/pagesetup/setheader/)(int, string) | Sets a script formatting the header of an Excel file. |
 | [SetHeaderPicture](../../aspose.cells/pagesetup/setheaderpicture/)(int, byte[]) | Sets an image in the header of a worksheet. |
+| [SetHtmlHeaderFooter](../../aspose.cells/pagesetup/sethtmlheaderfooter/)(HeaderFooterType, int, string) | Sets section header/footer content with HTML rich text. |
 | [SetPicture](../../aspose.cells/pagesetup/setpicture/)(bool, bool, bool, int, byte[]) | Sets an image in the header/footer of a worksheet. |
 
 ### Examples

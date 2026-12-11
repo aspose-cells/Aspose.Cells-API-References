@@ -173,7 +173,7 @@ public object CalculateFormula(string formula, FormulaParseOptions pOpts, Calcul
 | cOpts | CalculationOptions | Options for calculating formula. |
 | baseCellRow | Int32 | The row index of the base cell. |
 | baseCellColumn | Int32 | The column index of the base cell. |
-| calculationData | CalculationData | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for [`Calculate`](../../abstractcalculationengine/calculate/). |
+| calculationData | CalculationData | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for [`Calculate`](../../abstractcalculationengine/calculate/), and the "cOpts" parameter will be ignored. |
 
 ### Return Value
 

@@ -1,13 +1,13 @@
 ---
 title: GridJsWorkbook.CheckInCacheForCollaborative
 second_title: Aspose.Cells for .NET API Reference
-description: GridJsWorkbook method. Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only
+description: GridJsWorkbook method. Checks whether the workbook instance is in the inmemory cache. Applies to collaborative mode only
 type: docs
 url: /net/aspose.cells.gridjs/gridjsworkbook/checkincacheforcollaborative/
 ---
 ## GridJsWorkbook.CheckInCacheForCollaborative method
 
-Check wether workbook instance is in memory cache .this method is apply for Collaborative mode only.
+Checks whether the workbook instance is in the in-memory cache. Applies to collaborative mode only.
 
 ```csharp
 public bool CheckInCacheForCollaborative(string uid)
@@ -15,7 +15,11 @@ public bool CheckInCacheForCollaborative(string uid)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | String |  |
+| uid | String | The unique id for the file cache. |
+
+### Return Value
+
+`true` if the workbook is in the in-memory cache; otherwise, `false`.
 
 ### See Also
 

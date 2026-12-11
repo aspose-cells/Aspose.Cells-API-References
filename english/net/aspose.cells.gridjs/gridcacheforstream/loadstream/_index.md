@@ -13,6 +13,14 @@ Implements this method to load cache with the key uid,return the stream from the
 public abstract Stream LoadStream(string uid)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | String | The unique id for the file cache. |
+
+### Return Value
+
+The stream loaded from the cache.
+
 ### See Also
 
 * class [GridCacheForStream](../)

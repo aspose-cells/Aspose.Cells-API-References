@@ -15,7 +15,11 @@ public bool CheckInCacheForCollaborative(string uid)
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| uid | String |  |
+| uid | String | The unique id for the file cache. |
+
+### Return Value
+
+`true` if the workbook instance is present in the in-memory cache; otherwise, `false`.
 
 ### See Also
 

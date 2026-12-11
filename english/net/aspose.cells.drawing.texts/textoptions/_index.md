@@ -33,14 +33,16 @@ public class TextOptions : Font
 | [Kerning](../../aspose.cells.drawing.texts/textoptions/kerning/) { get; set; } | Specifies the minimum font size at which character kerning will occur for this text run. |
 | [LanguageCode](../../aspose.cells.drawing.texts/textoptions/languagecode/) { get; set; } | Gets and sets the user interface language. |
 | [LatinName](../../aspose.cells.drawing.texts/textoptions/latinname/) { get; set; } | Gets and sets the latin name. |
+| [Line](../../aspose.cells.drawing.texts/textoptions/line/) { get; } | Represents the outline format of the text. |
 | override [Name](../../aspose.cells.drawing.texts/textoptions/name/) { get; set; } | Gets and sets the name of the shape. |
-| [Outline](../../aspose.cells.drawing.texts/textoptions/outline/) { get; } | Represents the outline format of the text. |
+| [Outline](../../aspose.cells.drawing.texts/textoptions/outline/) { get; } | (**Obsolete.**) Represents the outline format of the text. |
 | [SchemeType](../../aspose.cells/font/schemetype/) { get; set; } | Gets and sets the scheme type of the font.(Inherited from [`Font`](../../aspose.cells/font/).) |
 | [ScriptOffset](../../aspose.cells/font/scriptoffset/) { get; set; } | Gets and sets the script offset,in unit of percentage(Inherited from [`Font`](../../aspose.cells/font/).) |
 | [Shadow](../../aspose.cells.drawing.texts/textoptions/shadow/) { get; } | Represents a [`ShadowEffect`](../../aspose.cells.drawing/shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [Size](../../aspose.cells/font/size/) { get; set; } | Gets or sets the size of the font.(Inherited from [`Font`](../../aspose.cells/font/).) |
 | [Spacing](../../aspose.cells.drawing.texts/textoptions/spacing/) { get; set; } | Specifies the spacing between characters within a text run. |
 | [StrikeType](../../aspose.cells/font/striketype/) { get; set; } | Gets the strike type of the text.(Inherited from [`Font`](../../aspose.cells/font/).) |
+| [Textbox](../../aspose.cells.drawing.texts/textoptions/textbox/) { get; } | Gets the text information in the shape |
 | [ThemeColor](../../aspose.cells/font/themecolor/) { get; set; } | Gets and sets the theme color.(Inherited from [`Font`](../../aspose.cells/font/).) |
 | [Underline](../../aspose.cells/font/underline/) { get; set; } | Gets or sets the font underline type.(Inherited from [`Font`](../../aspose.cells/font/).) |
 | [UnderlineColor](../../aspose.cells.drawing.texts/textoptions/underlinecolor/) { get; set; } | Gets or sets the color of underline. |

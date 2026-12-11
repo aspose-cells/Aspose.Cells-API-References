@@ -13,6 +13,10 @@ Represents the fill format of the text.
 public FillFormat Fill { get; }
 ```
 
+### Remarks
+
+Corresponds to Excel UI: Format Shape -&gt; Text Options -&gt; Text Fill&amp;Outline -&gt; Text Fill
+
 ### Examples
 
 ```csharp

@@ -32,6 +32,11 @@ public class GridJsControllerBase : ControllerBase
 | virtual [LazyLoadingStreamJson](../../aspose.cells.gridjs/gridjscontrollerbase/lazyloadingstreamjson/)() |  |
 | virtual [Load](../../aspose.cells.gridjs/gridjscontrollerbase/load/)(string, string) |  |
 | virtual [Ole](../../aspose.cells.gridjs/gridjscontrollerbase/ole/)() |  |
+| virtual [SsrmBlock](../../aspose.cells.gridjs/gridjscontrollerbase/ssrmblock/)(string, string, string, int) |  |
+| virtual [SsrmBundle](../../aspose.cells.gridjs/gridjscontrollerbase/ssrmbundle/)(string, string, string) |  |
+| virtual [SsrmGenerationStatus](../../aspose.cells.gridjs/gridjscontrollerbase/ssrmgenerationstatus/)(string, string) |  |
+| virtual [SsrmInit](../../aspose.cells.gridjs/gridjscontrollerbase/ssrminit/)() |  |
+| virtual [SsrmSearch](../../aspose.cells.gridjs/gridjscontrollerbase/ssrmsearch/)() |  |
 | virtual [UpdateCell](../../aspose.cells.gridjs/gridjscontrollerbase/updatecell/)() |  |
 
 ### See Also

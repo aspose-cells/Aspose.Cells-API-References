@@ -1,13 +1,13 @@
 ---
 title: WorkbookSettings.RemovePersonalInformation
 second_title: Aspose.Cells for .NET API Reference
-description: WorkbookSettings property. True if personal information can be removed from the specified workbook
+description: WorkbookSettings property. True if personal information can be removed from the specified workbook when the workbook is saved
 type: docs
 url: /net/aspose.cells/workbooksettings/removepersonalinformation/
 ---
 ## WorkbookSettings.RemovePersonalInformation property
 
-True if personal information can be removed from the specified workbook.
+True if personal information can be removed from the specified workbook when the workbook is saved.
 
 ```csharp
 public bool RemovePersonalInformation { get; set; }

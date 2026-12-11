@@ -27,7 +27,8 @@ public class PivotFieldCollection : CollectionBase<PivotField>
 
 | Name | Description |
 | --- | --- |
-| [Add](../../aspose.cells.pivot/pivotfieldcollection/add/)(PivotField) | Adds a PivotField Object to the specific type PivotFields. |
+| [Add](../../aspose.cells.pivot/pivotfieldcollection/add/#add)(PivotField) | Adds a PivotField Object to the specific type PivotFields. |
+| [Add](../../aspose.cells.pivot/pivotfieldcollection/add/#add_1)(string) | Adds a PivotField Object to the specific type PivotFields. |
 | [AddByBaseIndex](../../aspose.cells.pivot/pivotfieldcollection/addbybaseindex/)(int) | Adds a PivotField Object to the specific type PivotFields. |
 | [BinarySearch](../../aspose.cells/collectionbase-1/binarysearch/)(PivotField) |  |
 | [BinarySearch](../../aspose.cells/collectionbase-1/binarysearch/)(PivotField, IComparer&lt;PivotField&gt;) |  |
@@ -55,7 +56,8 @@ public class PivotFieldCollection : CollectionBase<PivotField>
 | [LastIndexOf](../../aspose.cells/collectionbase-1/lastindexof/)(PivotField) |  |
 | [LastIndexOf](../../aspose.cells/collectionbase-1/lastindexof/)(PivotField, int) |  |
 | [LastIndexOf](../../aspose.cells/collectionbase-1/lastindexof/)(PivotField, int, int) |  |
-| [Move](../../aspose.cells.pivot/pivotfieldcollection/move/)(int, int) | Moves the PivotField from current position to destination position |
+| [Move](../../aspose.cells.pivot/pivotfieldcollection/move/)(int, int) | (**Obsolete.**) Moves the [`PivotField`](../pivotfield/) from current position to destination position |
+| [MoveTo](../../aspose.cells.pivot/pivotfieldcollection/moveto/)(int, int) | Moves the [`PivotField`](../pivotfield/) from current position to destination position |
 | [Remove](../../aspose.cells.pivot/pivotfieldcollection/remove/)(PivotField) | Removes field from the current region. |
 | [RemoveAt](../../aspose.cells.pivot/pivotfieldcollection/removeat/#removeat)(int) | Removes field by the index. Only for filter,row,column,data region. (2 methods) |
 

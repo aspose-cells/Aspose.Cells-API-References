@@ -13,12 +13,6 @@ Represents Cell Watch Item in the 'watch window'.
 public class CellWatch
 ```
 
-## Constructors
-
-| Name | Description |
-| --- | --- |
-| [CellWatch](cellwatch/)() | The default constructor. |
-
 ## Properties
 
 | Name | Description |

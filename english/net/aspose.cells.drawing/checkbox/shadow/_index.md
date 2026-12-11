@@ -10,8 +10,14 @@ url: /net/aspose.cells.drawing/checkbox/shadow/
 Indicates whether the combobox has 3-D shading.
 
 ```csharp
+[Obsolete("Use CheckBox.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use CheckBox.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

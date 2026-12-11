@@ -26,7 +26,7 @@ public class PivotField : IDisposable
 | [AutoShowField](../../aspose.cells.pivot/pivotfield/autoshowfield/) { get; set; } | (**Obsolete.**) Represents auto show field index. -1 means PivotField itself. It should be the index of the data fields. |
 | [AutoSortField](../../aspose.cells.pivot/pivotfield/autosortfield/) { get; set; } | (**Obsolete.**) Represents the index of field which is auto sorted. -1 means PivotField itself,others means the position of the data fields. |
 | [BaseIndex](../../aspose.cells.pivot/pivotfield/baseindex/) { get; set; } | Represents the index in the source pivot fields. |
-| [CurrentPageItem](../../aspose.cells.pivot/pivotfield/currentpageitem/) { get; set; } | Gets or sets the currently displayed page item for this pivot field (page field only). |
+| [CurrentPageItem](../../aspose.cells.pivot/pivotfield/currentpageitem/) { get; set; } | (**Obsolete.**) Gets or sets the currently displayed page item for this pivot field (page field only). |
 | [CurrentPageItemText](../../aspose.cells.pivot/pivotfield/currentpageitemtext/) { get; set; } | Gets the display text of the current page item for this pivot field (page field only). |
 | [DisplayName](../../aspose.cells.pivot/pivotfield/displayname/) { get; set; } | Represents the display name of pivot field in the pivot table view. |
 | [DragToColumn](../../aspose.cells.pivot/pivotfield/dragtocolumn/) { get; set; } | (**Obsolete.**) Indicates whether the specified field can be dragged to the column region. The default value is true. |
@@ -45,7 +45,8 @@ public class PivotField : IDisposable
 | [IsCalculatedField](../../aspose.cells.pivot/pivotfield/iscalculatedfield/) { get; } | Indicates whether the this pivot field is a calculated field. |
 | [IsIncludeNewItemsInFilter](../../aspose.cells.pivot/pivotfield/isincludenewitemsinfilter/) { get; set; } | Indicates whether to include new items to the field in manual filter. The default value is false. |
 | [IsInsertPageBreaksBetweenItems](../../aspose.cells.pivot/pivotfield/isinsertpagebreaksbetweenitems/) { get; set; } | Indicates whether to insert page breaks after each item. The default value is false. |
-| [IsMultipleItemSelectionAllowed](../../aspose.cells.pivot/pivotfield/ismultipleitemselectionallowed/) { get; set; } | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [IsMultipleItemSelection](../../aspose.cells.pivot/pivotfield/ismultipleitemselection/) { get; set; } | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [IsMultipleItemSelectionAllowed](../../aspose.cells.pivot/pivotfield/ismultipleitemselectionallowed/) { get; set; } | (**Obsolete.**) Indicates whether multiple items could be selected in the page field. The default value is false. |
 | [IsRepeatItemLabels](../../aspose.cells.pivot/pivotfield/isrepeatitemlabels/) { get; set; } | Indicates whether to repeat labels of the field in the row or column region. The default value is false. |
 | [IsValueFields](../../aspose.cells.pivot/pivotfield/isvaluefields/) { get; } | (**Obsolete.**) Indicates whether this field represents values fields. |
 | [IsValuesField](../../aspose.cells.pivot/pivotfield/isvaluesfield/) { get; } | Indicates whether this field represents values field. |
@@ -56,6 +57,7 @@ public class PivotField : IDisposable
 | [Number](../../aspose.cells.pivot/pivotfield/number/) { get; set; } | Represents the built-in display format of numbers and dates. |
 | [NumberFormat](../../aspose.cells.pivot/pivotfield/numberformat/) { get; set; } | Represents the custom display format of numbers and dates. |
 | [OriginalItems](../../aspose.cells.pivot/pivotfield/originalitems/) { get; } | Get the original base items; |
+| [PageFilterItem](../../aspose.cells.pivot/pivotfield/pagefilteritem/) { get; set; } | Identifies the selected entry for the page filter. If equal to [`PageFilterAllItems`](../pivotitem/pagefilterallitems/), all items are selected. |
 | [PivotItems](../../aspose.cells.pivot/pivotfield/pivotitems/) { get; } | Gets the pivot items of the pivot field |
 | [Position](../../aspose.cells.pivot/pivotfield/position/) { get; } | Represents the index of `PivotField` in the region. |
 | [RegionType](../../aspose.cells.pivot/pivotfield/regiontype/) { get; } | Specifies the region of the pivot table that this field is displayed. |
@@ -114,6 +116,7 @@ public class PivotField : IDisposable
 | [SortBy](../../aspose.cells.pivot/pivotfield/sortby/#sortby)(SortOrder) | Sorts this pivot field. |
 | [SortBy](../../aspose.cells.pivot/pivotfield/sortby/#sortby_1)(SortOrder, int) | (**Obsolete.**) Sorts this pivot field. |
 | [SortBy](../../aspose.cells.pivot/pivotfield/sortby/#sortby_3)(SortOrder, int, string) | Sorts this pivot field. |
+| [SortBy](../../aspose.cells.pivot/pivotfield/sortby/#sortby_4)(SortOrder, string, string) | Sorts this pivot field. |
 | [SortBy](../../aspose.cells.pivot/pivotfield/sortby/#sortby_2)(SortOrder, int, PivotLineType, string) | (**Obsolete.**) Sorts this pivot field. |
 | [Top10AutoShow](../../aspose.cells.pivot/pivotfield/top10autoshow/)(bool, bool, int, int) | Configures Top10 AutoShow settings for this pivot field. |
 | [Ungroup](../../aspose.cells.pivot/pivotfield/ungroup/)() | Ungroup the pivot field. |

@@ -18,14 +18,19 @@ public PivotFieldSubtotalType Subtotals { get; set; }
 ```csharp
 
 [C#]
-//No subtotals
-rowField.Subtotals = PivotFieldSubtotalType.None;
-//Automatic subtotals
-//rowField.Subtotals = PivotFieldSubtotalType.Automatic;
-//Single subtotals: Sum
-//rowField.Subtotals = PivotFieldSubtotalType.Sum;
-//Multipl subtotals: Sum and count numbers 
-//rowField.Subtotals = PivotFieldSubtotalType.Sum | PivotFieldSubtotalType.Count;
+// get
+if (rowField.Subtotals != PivotFieldSubtotalType.Average)
+{
+    // set
+    //No subtotals
+    rowField.Subtotals = PivotFieldSubtotalType.None;
+    //Automatic subtotals
+    //rowField.Subtotals = PivotFieldSubtotalType.Automatic;
+    //Single subtotals: Sum
+    //rowField.Subtotals = PivotFieldSubtotalType.Sum;
+    //Multipl subtotals: Sum and count numbers
+    //rowField.Subtotals = PivotFieldSubtotalType.Sum | PivotFieldSubtotalType.Count;
+}
 ```
 
 ### See Also

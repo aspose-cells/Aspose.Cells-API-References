@@ -10,8 +10,14 @@ url: /net/aspose.cells.drawing.texts/textoptions/outline/
 Represents the outline format of the text.
 
 ```csharp
+[Obsolete("Use TextOptions.Line property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public LineFormat Outline { get; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use TextOptions.Line property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

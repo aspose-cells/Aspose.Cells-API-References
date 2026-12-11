@@ -13,12 +13,6 @@ Contains data returned by [`FileFormatUtil`](../fileformatutil/) file format det
 public class FileFormatInfo
 ```
 
-## Constructors
-
-| Name | Description |
-| --- | --- |
-| [FileFormatInfo](fileformatinfo/)() | The default constructor. |
-
 ## Properties
 
 | Name | Description |

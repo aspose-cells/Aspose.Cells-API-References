@@ -10,13 +10,14 @@ url: /net/aspose.cells/workbookdesigner/sortdatasource/
 Indicates whether sorting data source.
 
 ```csharp
+[Obsolete("Please simply remove calling this property.")]
 [EditorBrowsable(EditorBrowsableState.Never)]
 public bool SortDataSource { get; set; }
 ```
 
 ### Remarks
 
-NOTE: This property is now obsolete. This property will be removed 12 months later since October 2026. Aspose apologizes for any inconvenience you may have experienced. Json data source willed sorted if smart marker contains ascending and descending parameters.
+NOTE: This property is now obsolete. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced. Json data source willed sorted if smart marker contains ascending and descending parameters.
 
 ### Examples
 

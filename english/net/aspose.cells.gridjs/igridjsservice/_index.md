@@ -39,7 +39,18 @@ public interface IGridJsService : IDisposable
 | [LazyLoadingStreamJson](../../aspose.cells.gridjs/igridjsservice/lazyloadingstreamjson/)(Stream, string, string) | Writes the JSON string of the specified sheet in the file from the cache using the specified unique id to the stream.. |
 | [Load](../../aspose.cells.gridjs/igridjsservice/load/)(string, string) | Gets the JSON string of the file from the cache using the specified unique id,set the output filename in the JSON. |
 | [Ole](../../aspose.cells.gridjs/igridjsservice/ole/)(string, string, int, out string) | Gets the byte array data of the embedded ole object . |
+| [PurgeExpiredJsonCache](../../aspose.cells.gridjs/igridjsservice/purgeexpiredjsoncache/)() | Purges JSON cache files on disk that exceeded the disk TTL, together with orphan metadata and leftover temp files. The library enforces the TTL lazily on read only, so files of workbooks that are never reopened would otherwise stay until the disk size limit evicts them; call this periodically (e.g. at startup or on a timer in the host application). Supported by the default cache implementation only. |
 | [SetWarningCallback](../../aspose.cells.gridjs/igridjsservice/setwarningcallback/)(IWarningCallback) | Sets custom warning callback for import file. |
+| [SsrmApplyOperationsAsync](../../aspose.cells.gridjs/igridjsservice/ssrmapplyoperationsasync/#ssrmapplyoperationsasync)(string, string, string) | Applies a server-side row model operation batch. |
+| [SsrmApplyOperationsAsync](../../aspose.cells.gridjs/igridjsservice/ssrmapplyoperationsasync/#ssrmapplyoperationsasync_1)(string, string, string, CancellationToken) | Applies a server-side row model operation batch while observing caller cancellation. |
+| [SsrmBlockAsync](../../aspose.cells.gridjs/igridjsservice/ssrmblockasync/#ssrmblockasync)(string, string, string, int) | Reads one compressed server-side row model block. |
+| [SsrmBlockAsync](../../aspose.cells.gridjs/igridjsservice/ssrmblockasync/#ssrmblockasync_1)(string, string, string, int, CancellationToken) | Reads one compressed server-side row model block while observing caller cancellation. |
+| [SsrmGenerationStatus](../../aspose.cells.gridjs/igridjsservice/ssrmgenerationstatus/#ssrmgenerationstatus)(string, string) | Gets generation diagnostics for a server-side row model sheet. |
+| [SsrmGenerationStatus](../../aspose.cells.gridjs/igridjsservice/ssrmgenerationstatus/#ssrmgenerationstatus_1)(string, string, CancellationToken) | Gets generation diagnostics while observing caller cancellation. |
+| [SsrmInitAsync](../../aspose.cells.gridjs/igridjsservice/ssrminitasync/#ssrminitasync)(string, string, string) | Initializes a server-side row model sheet and returns its metadata and first blocks. |
+| [SsrmInitAsync](../../aspose.cells.gridjs/igridjsservice/ssrminitasync/#ssrminitasync_1)(string, string, string, CancellationToken) | Initializes a server-side row model sheet while observing caller cancellation. |
+| [SsrmSearchAsync](../../aspose.cells.gridjs/igridjsservice/ssrmsearchasync/#ssrmsearchasync)(string, string, string, string, string, string, string, bool, bool, int) | Searches the current server-side row model generation for an Excel-style query. |
+| [SsrmSearchAsync](../../aspose.cells.gridjs/igridjsservice/ssrmsearchasync/#ssrmsearchasync_1)(string, string, string, string, string, string, string, bool, bool, int, CancellationToken) | Searches the current server-side row model generation while observing caller cancellation. |
 | [UpdateCell](../../aspose.cells.gridjs/igridjsservice/updatecell/)(string, string) | Applies the update operation. |
 
 ### See Also

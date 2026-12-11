@@ -13,12 +13,6 @@ Describe the AboveAverage conditional formatting rule. This conditional formatti
 public class AboveAverage
 ```
 
-## Constructors
-
-| Name | Description |
-| --- | --- |
-| [AboveAverage](aboveaverage/)() | The default constructor. |
-
 ## Properties
 
 | Name | Description |

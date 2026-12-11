@@ -13,6 +13,10 @@ True means the object can not be modified when the sheet is protected. Note that
 public bool IsLocked { get; set; }
 ```
 
+### Remarks
+
+Only works when worksheet is protected.
+
 ### Examples
 
 ```csharp
