@@ -2,86 +2,214 @@
 title: "PatternFill Class"
 linktitle: "PatternFill"
 articleTitle: "PatternFill"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents pattern fill format"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PatternFill class. Encapsulates the object that represents pattern fill format"
 type: docs
-weight: 4280
-url: /python-java/asposecells.api/patternfill/
+weight: 4760
+url: "/python-java/asposecells.api/patternfill/"
+keywords: "PatternFill, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PatternFill class
 
 Encapsulates the object that represents pattern fill format
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Pattern](#pattern) | int | Gets or sets the fill pattern type The value of the property is FillPattern integer constant. |
-| [BackgroundColor](#backgroundcolor) | Color | Gets or sets the background com.aspose.cells.Color of the Area . |
-| [BackgroundCellsColor](#backgroundcellscolor) | CellsColor | Gets and sets the foreground CellsColor object. |
-| [ForegroundColor](#foregroundcolor) | Color | Gets or sets the foreground com.aspose.cells.Color . |
-| [ForegroundCellsColor](#foregroundcellscolor) | CellsColor | Gets and sets the foreground CellsColor object. |
-| [ForeTransparency](#foretransparency) | float | Gets or sets the transparency of foreground color. |
-| [BackTransparency](#backtransparency) | float | Gets or sets the transparency of background color. |
+```python
+class PatternFill : Fill
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | / |
-| [hashCode](#hashcode) | Gets the hash code. |
+| [equals](../../asposecells.api/fill/#equals)(Any) | / |
+| [getBackTransparency](#getbacktransparency)() | Gets the transparency of background color. |
+| [getBackgroundCellsColor](#getbackgroundcellscolor)() | Gets the foreground CellsColor object. |
+| [getBackgroundColor](#getbackgroundcolor)() | Gets the background Color of the Area. |
+| [getForeTransparency](#getforetransparency)() | Gets the transparency of foreground color. |
+| [getForegroundCellsColor](#getforegroundcellscolor)() | Gets the foreground CellsColor object. |
+| [getForegroundColor](#getforegroundcolor)() | Gets the foreground Color. |
+| [getPattern](#getpattern)() | Gets the fill pattern type See FillPattern |
+| [hashCode](../../asposecells.api/fill/#hashcode)() | Gets the hash code. |
+| [setBackTransparency](#setbacktransparency)(float) | Sets the transparency of background color. |
+| [setBackgroundCellsColor](#setbackgroundcellscolor)(CellsColor) | Sets the foreground CellsColor object. |
+| [setBackgroundColor](#setbackgroundcolor)(Color) | Sets the background Color of the Area. |
+| [setForeTransparency](#setforetransparency)(float) | Sets the transparency of foreground color. |
+| [setForegroundCellsColor](#setforegroundcellscolor)(CellsColor) | Sets the foreground CellsColor object. |
+| [setForegroundColor](#setforegroundcolor)(Color) | Sets the foreground Color. |
+| [setPattern](#setpattern)(int) | Sets the fill pattern type See FillPattern |
 
-### PatternFill.Pattern property {#pattern}
+### getBackTransparency() {#getbacktransparency}
 
-Gets or sets the fill pattern type The value of the property is FillPattern integer constant.
+Gets the transparency of background color.
 
-**Type:** int
+```python
+def getBackTransparency(self) -> float
+```
 
-### PatternFill.BackgroundColor property {#backgroundcolor}
+**Returns:** float
 
-Gets or sets the background com.aspose.cells.Color of the Area .
+### getBackgroundCellsColor() {#getbackgroundcellscolor}
 
-**Type:** Color
+Gets the foreground CellsColor object.
 
-### PatternFill.BackgroundCellsColor property {#backgroundcellscolor}
+```python
+def getBackgroundCellsColor(self) -> CellsColor
+```
 
-Gets and sets the foreground CellsColor object.
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
-**Type:** CellsColor
+### getBackgroundColor() {#getbackgroundcolor}
 
-### PatternFill.ForegroundColor property {#foregroundcolor}
+Gets the background Color of the Area.
 
-Gets or sets the foreground com.aspose.cells.Color .
+```python
+def getBackgroundColor(self) -> Color
+```
 
-**Type:** Color
+**Returns:** [Color](../../../asposecells.api/color/)
 
-### PatternFill.ForegroundCellsColor property {#foregroundcellscolor}
+### getForeTransparency() {#getforetransparency}
 
-Gets and sets the foreground CellsColor object.
+Gets the transparency of foreground color.
 
-**Type:** CellsColor
+```python
+def getForeTransparency(self) -> float
+```
 
-### PatternFill.ForeTransparency property {#foretransparency}
+**Returns:** float
 
-Gets or sets the transparency of foreground color.
+### getForegroundCellsColor() {#getforegroundcellscolor}
 
-**Type:** float
+Gets the foreground CellsColor object.
 
-### PatternFill.BackTransparency property {#backtransparency}
+```python
+def getForegroundCellsColor(self) -> CellsColor
+```
 
-Gets or sets the transparency of background color.
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
-**Type:** float
+### getForegroundColor() {#getforegroundcolor}
 
-### equals(obj) {#equals}
+Gets the foreground Color.
 
-/
+```python
+def getForegroundColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getPattern() {#getpattern}
+
+Gets the fill pattern type See FillPattern
+
+```python
+def getPattern(self) -> int
+```
+
+**Returns:** int
+
+### setBackTransparency(float) {#setbacktransparency}
+
+Sets the transparency of background color.
+
+```python
+def setBackTransparency(self, value : float) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object |  |
+| value | float |  |
 
-### hashCode() {#hashcode}
+**Returns:** None
 
-Gets the hash code.
+### setBackgroundCellsColor(CellsColor) {#setbackgroundcellscolor}
+
+Sets the foreground CellsColor object.
+
+```python
+def setBackgroundCellsColor(self, value : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellsColor |  |
+
+**Returns:** None
+
+### setBackgroundColor(Color) {#setbackgroundcolor}
+
+Sets the background Color of the Area.
+
+```python
+def setBackgroundColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setForeTransparency(float) {#setforetransparency}
+
+Sets the transparency of foreground color.
+
+```python
+def setForeTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setForegroundCellsColor(CellsColor) {#setforegroundcellscolor}
+
+Sets the foreground CellsColor object.
+
+```python
+def setForegroundCellsColor(self, value : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellsColor |  |
+
+**Returns:** None
+
+### setForegroundColor(Color) {#setforegroundcolor}
+
+Sets the foreground Color.
+
+```python
+def setForegroundColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setPattern(int) {#setpattern}
+
+Sets the fill pattern type See FillPattern
+
+```python
+def setPattern(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [Fill](../fill/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

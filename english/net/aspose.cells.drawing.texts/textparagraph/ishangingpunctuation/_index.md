@@ -35,9 +35,8 @@ namespace AsposeCellsExamples
             TextBox textBox = worksheet.Shapes.AddTextBox(0, 0, 200, 100, 200, 100);
             textBox.Text = "This is a sample text with punctuation: \"Hello, world!\"";
 
-            // Get the text paragraph from the text box (fixed by casting to TextParagraph)
-            FontSetting fontSetting = (FontSetting)textBox.GetCharacters()[0];
-            TextParagraph textParagraph = (TextParagraph)fontSetting;
+            // Get the text paragraph from the text box
+            TextParagraph textParagraph = textBox.TextBody.TextParagraphs[0];
 
             // Display the current value of IsHangingPunctuation
             Console.WriteLine("Current IsHangingPunctuation value: " + textParagraph.IsHangingPunctuation);

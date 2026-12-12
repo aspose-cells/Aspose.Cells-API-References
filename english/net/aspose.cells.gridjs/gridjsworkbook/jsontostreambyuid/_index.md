@@ -19,6 +19,10 @@ public bool JsonToStreamByUid(Stream stream, string uid, string filename)
 | uid | String | The unique id for the file cache. |
 | filename | String | Specifies the file name in the JSON. If set to null,the default filename is: book1. |
 
+### Return Value
+
+`true` if the JSON was written to the stream successfully; otherwise, `false`.
+
 ### See Also
 
 * class [GridJsWorkbook](../)

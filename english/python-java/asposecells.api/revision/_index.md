@@ -2,39 +2,62 @@
 title: "Revision Class"
 linktitle: "Revision"
 articleTitle: "Revision"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the revision."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Revision class. Represents the revision."
 type: docs
-weight: 5420
-url: /python-java/asposecells.api/revision/
+weight: 5970
+url: "/python-java/asposecells.api/revision/"
+keywords: "Revision, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Revision class
 
 Represents the revision.
 
-## Properties
+```python
+class Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of revision. The value of the property is RevisionType integer constant. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### Revision.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getId](#getid)() | Gets the number of this revision. |
+| [getType](#gettype)() | Represents the type of revision. See RevisionType |
+| [getWorksheet](#getworksheet)() | Gets the worksheet. |
 
-Represents the type of revision. The value of the property is RevisionType integer constant.
+### getId() {#getid}
 
-**Type:** int
+Gets the number of this revision.
 
-### Revision.Worksheet property {#worksheet}
+```python
+def getId(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Represents the type of revision. See RevisionType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getWorksheet() {#getworksheet}
 
 Gets the worksheet.
 
-**Type:** Worksheet
+```python
+def getWorksheet(self) -> Worksheet
+```
 
-### Revision.Id property {#id}
+**Returns:** [Worksheet](../../../asposecells.api/worksheet/)
 
-Gets the number of this revision. Zero means this revision does not contains id.
+### See Also
 
-**Type:** int
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

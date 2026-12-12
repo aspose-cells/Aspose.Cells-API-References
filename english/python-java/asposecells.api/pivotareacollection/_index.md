@@ -2,65 +2,111 @@
 title: "PivotAreaCollection Class"
 linktitle: "PivotAreaCollection"
 articleTitle: "PivotAreaCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotAreaCollection class. Represents a list of pivot area."
 type: docs
-weight: 4440
-url: /python-java/asposecells.api/pivotareacollection/
+weight: 4930
+url: "/python-java/asposecells.api/pivotareacollection/"
+keywords: "PivotAreaCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotAreaCollection class
 
-## Properties
+Represents a list of pivot area.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PivotArea |  |
+```python
+class PivotAreaCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) |  |
-| [addPivotArea](#addpivotarea) |  |
-| [removeAt](#removeat) |  |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(PivotArea) | :deprecated: Use PivotAreaCollection.AddPivotArea(PivotArea) method instead. |
+| [add](#add_1)(CellArea) | Adds an area based on pivot table view. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addPivotArea](#addpivotarea)(PivotArea) | Adds pivot area into this collection. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets a PivotArea object; |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove one pivot conditional formatted area setting. |
 
-### PivotAreaCollection.Count property {#count}
+### add(PivotArea) {#add}
 
-**Type:** int
+:deprecated: Use PivotAreaCollection.AddPivotArea(PivotArea) method instead.
 
-### PivotAreaCollection.Item (int) property {#itemint}
+```python
+def add(self, pivotArea : PivotArea) -> int
+```
 
-**Type:** PivotArea
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pivotArea | PivotArea |  |
 
-### add(pivotArea) (1 of 2) {#add}
+**Returns:** int
 
----
+### add(CellArea) {#add_1}
 
-### add(cellArea) (2 of 2) {#add-1}
+Adds an area based on pivot table view.
 
-### addPivotArea(pivotArea) {#addpivotarea}
+```python
+def add(self, cellArea : CellArea) -> None
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellArea | CellArea | The area based on pivot table view. |
 
-### clear() {#clear}
+**Returns:** None
 
-### iterator() {#iterator}
+### addPivotArea(PivotArea) {#addpivotarea}
 
-### get(index) {#get}
+Adds pivot area into this collection.
 
-Reserved for internal use.
+```python
+def addPivotArea(self, pivotArea : PivotArea) -> int
+```
 
-### contains(value) {#contains}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pivotArea | PivotArea |  |
 
-Reserved for internal use.
+**Returns:** index of the added pivot area in this collection
 
-### indexOf(value) {#indexof}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets a PivotArea object;
+
+```python
+def get(self, index : int) -> PivotArea
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
+
+**Returns:** [PivotArea](../../../asposecells.api/pivotarea/)
+
+### removeAt(int) {#removeat}
+
+Remove one pivot conditional formatted area setting.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

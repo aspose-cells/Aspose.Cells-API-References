@@ -65,7 +65,7 @@ Represents all settings of the workbook.
 | [getProtectionType()](#getProtectionType--) | Gets the protection type of the workbook. |
 | [getQuotePrefixToStyle()](#getQuotePrefixToStyle--) | Indicates whether setting [Style.getQuotePrefix()](../../com.aspose.cells/style\#getQuotePrefix--) property when entering the string value(which starts with single quote mark ) to the cell |
 | [getRegion()](#getRegion--) | Gets the regional settings for workbook. |
-| [getRemovePersonalInformation()](#getRemovePersonalInformation--) | True if personal information can be removed from the specified workbook. |
+| [getRemovePersonalInformation()](#getRemovePersonalInformation--) | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [getRepairLoad()](#getRepairLoad--) | Indicates whether the application last opened the workbook in safe or repair mode. |
 | [getResourceProvider()](#getResourceProvider--) | Gets the stream provider for external resource, such as loading image data for picture of type "LinkToFile". |
 | [getShapeDisplayType()](#getShapeDisplayType--) | Gets how the application displays shapes in this workbook |
@@ -139,7 +139,7 @@ Represents all settings of the workbook.
 | [setPropertiesFollowChartPoint(boolean value)](#setPropertiesFollowChartPoint-boolean-) | Indicates whether datapoint properties and datalabels in all charts in this workbook follow their reference. |
 | [setQuotePrefixToStyle(boolean value)](#setQuotePrefixToStyle-boolean-) | Indicates whether setting [Style.getQuotePrefix()](../../com.aspose.cells/style\#getQuotePrefix--) property when entering the string value(which starts with single quote mark ) to the cell |
 | [setRegion(int value)](#setRegion-int-) | Sets the regional settings for workbook. |
-| [setRemovePersonalInformation(boolean value)](#setRemovePersonalInformation-boolean-) | True if personal information can be removed from the specified workbook. |
+| [setRemovePersonalInformation(boolean value)](#setRemovePersonalInformation-boolean-) | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [setRepairLoad(boolean value)](#setRepairLoad-boolean-) | Indicates whether the application last opened the workbook in safe or repair mode. |
 | [setResourceProvider(IStreamProvider value)](#setResourceProvider-com.aspose.cells.IStreamProvider-) | Sets the stream provider for external resource, such as loading image data for picture of type "LinkToFile". |
 | [setShapeDisplayType(int value)](#setShapeDisplayType-int-) | Sets how the application displays shapes in this workbook |
@@ -366,6 +366,10 @@ public int getDisplayDrawingObjects()
 Indicates whether and how to show objects in the workbook.
 
 See [DisplayDrawingObjects](../../com.aspose.cells/displaydrawingobjects).
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use WorkbookSettings.ShapeDisplayType v instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Returns:**
 int
@@ -619,7 +623,7 @@ public boolean getRemovePersonalInformation()
 ```
 
 
-True if personal information can be removed from the specified workbook.
+True if personal information can be removed from the specified workbook when the workbook is saved.
 
 **Remarks**
 
@@ -965,7 +969,7 @@ Indicates whether encrypting the workbook with default password if Structure and
 
 **Remarks**
 
-The default value is false now. It's same as MS Excel 2013.
+The default value is false now. If Structure and Windows of the workbook are locked, Excel versions prior to 2013 apply file-level encryption by default; Excel 2013 and later do NOT encrypt the file.
 
 **Returns:**
 boolean
@@ -1238,7 +1242,7 @@ Indicates whether encrypting the workbook with default password if Structure and
 
 **Remarks**
 
-The default value is false now. It's same as MS Excel 2013.
+The default value is false now. If Structure and Windows of the workbook are locked, Excel versions prior to 2013 apply file-level encryption by default; Excel 2013 and later do NOT encrypt the file.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -1280,6 +1284,10 @@ public void setDisplayDrawingObjects(int value)
 Indicates whether and how to show objects in the workbook.
 
 See [DisplayDrawingObjects](../../com.aspose.cells/displaydrawingobjects).
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use WorkbookSettings.ShapeDisplayType v instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -1590,7 +1598,7 @@ public void setRemovePersonalInformation(boolean value)
 ```
 
 
-True if personal information can be removed from the specified workbook.
+True if personal information can be removed from the specified workbook when the workbook is saved.
 
 **Remarks**
 

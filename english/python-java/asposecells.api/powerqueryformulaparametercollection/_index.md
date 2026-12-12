@@ -2,79 +2,77 @@
 title: "PowerQueryFormulaParameterCollection Class"
 linktitle: "PowerQueryFormulaParameterCollection"
 articleTitle: "PowerQueryFormulaParameterCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the parameters of power query formula."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormulaParameterCollection class. Represents the parameters of power query formula."
 type: docs
-weight: 5030
-url: /python-java/asposecells.api/powerqueryformulaparametercollection/
+weight: 5580
+url: "/python-java/asposecells.api/powerqueryformulaparametercollection/"
+keywords: "PowerQueryFormulaParameterCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormulaParameterCollection class
 
 Represents the parameters of power query formula.
+
+```python
+class PowerQueryFormulaParameterCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PowerQueryFormulaParameterCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PowerQueryFormulaParameter | Gets PowerQueryFormulaParameter by the index in the list. |
-| [Item (java.lang.String)](#itemjavalangstring) | PowerQueryFormulaParameter | Gets PowerQueryFormulaParameter by the name of the item. |
+| [PowerQueryFormulaParameterCollection](#constructor)() | Initializes a new instance of the PowerQueryFormulaParameterCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets PowerQueryFormulaParameter by the index in the list. |
+| [get](#get_1)(str) | Gets PowerQueryFormulaParameter by the name of the item. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### PowerQueryFormulaParameterCollection() {#constructor}
 
-### PowerQueryFormulaParameterCollection.Count property {#count}
+Initializes a new instance of the PowerQueryFormulaParameterCollection class.
 
-**Type:** int
-
-### PowerQueryFormulaParameterCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets PowerQueryFormulaParameter by the index in the list.
 
-**Type:** PowerQueryFormulaParameter
+```python
+def get(self, index : int) -> PowerQueryFormulaParameter
+```
 
-### PowerQueryFormulaParameterCollection.Item (java.lang.String) property {#itemjavalangstring}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** [PowerQueryFormulaParameter](../../../asposecells.api/powerqueryformulaparameter/)
+
+### get(str) {#get_1}
 
 Gets PowerQueryFormulaParameter by the name of the item.
 
-**Type:** PowerQueryFormulaParameter
+```python
+def get(self, name : str) -> PowerQueryFormulaParameter
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the item. |
 
-### removeAt(index) {#removeat}
+**Returns:** [PowerQueryFormulaParameter](../../../asposecells.api/powerqueryformulaparameter/)
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

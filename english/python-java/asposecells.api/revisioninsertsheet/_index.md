@@ -2,60 +2,76 @@
 title: "RevisionInsertSheet Class"
 linktitle: "RevisionInsertSheet"
 articleTitle: "RevisionInsertSheet"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of a sheet that was inserted."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionInsertSheet class. Represents a revision record of a sheet that was inserted."
 type: docs
-weight: 5540
-url: /python-java/asposecells.api/revisioninsertsheet/
+weight: 6090
+url: "/python-java/asposecells.api/revisioninsertsheet/"
+keywords: "RevisionInsertSheet, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionInsertSheet class
 
 Represents a revision record of a sheet that was inserted.
 
-## Properties
+```python
+class RevisionInsertSheet : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of revision. The value of the property is RevisionType integer constant. |
-| [ActionType](#actiontype) | int | Gets the action type of the revision. The value of the property is RevisionActionType integer constant. |
-| [Name](#name) | String | Gets the name of the worksheet. |
-| [SheetPosition](#sheetposition) | int | Gets the zero based position of the new sheet in the sheet tab bar. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionInsertSheet.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getActionType](#getactiontype)() | Gets the action type of the revision. See RevisionActionType |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getName](#getname)() | Gets the name of the worksheet. |
+| [getSheetPosition](#getsheetposition)() | Gets the zero based position of the new sheet in the sheet tab bar. |
+| [getType](#gettype)() | Gets the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Gets the type of revision. The value of the property is RevisionType integer constant.
+### getActionType() {#getactiontype}
 
-**Type:** int
+Gets the action type of the revision. See RevisionActionType
 
-### RevisionInsertSheet.ActionType property {#actiontype}
+```python
+def getActionType(self) -> int
+```
 
-Gets the action type of the revision. The value of the property is RevisionActionType integer constant.
+**Returns:** int
 
-**Type:** int
-
-### RevisionInsertSheet.Name property {#name}
+### getName() {#getname}
 
 Gets the name of the worksheet.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### RevisionInsertSheet.SheetPosition property {#sheetposition}
+**Returns:** str
+
+### getSheetPosition() {#getsheetposition}
 
 Gets the zero based position of the new sheet in the sheet tab bar.
 
-**Type:** int
+```python
+def getSheetPosition(self) -> int
+```
 
-### RevisionInsertSheet.Worksheet property {#worksheet}
+**Returns:** int
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Gets the type of revision. See RevisionType
 
-### RevisionInsertSheet.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

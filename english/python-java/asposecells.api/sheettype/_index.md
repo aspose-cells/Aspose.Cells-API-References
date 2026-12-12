@@ -2,25 +2,35 @@
 title: "SheetType Enum"
 linktitle: "SheetType"
 articleTitle: "SheetType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SheetType enum. Specifies the worksheet type."
 type: docs
-weight: 6010
-url: /python-java/asposecells.api/sheettype/
+weight: 6600
+url: "/python-java/asposecells.api/sheettype/"
+product_version: "26.11"
 ---
-
 ## SheetType enumeration
 
-Utility class containing constants. Specifies the worksheet type.
+Specifies the worksheet type.
 
-## Values
+```python
+enum SheetType
+```
 
-| Name | Description |
-| --- | --- |
-| VB | Visual Basic module |
-| WORKSHEET |  |
-| CHART | Chart |
-| BIFF_4_MACRO | BIFF4 Macro sheet |
-| INTERNATIONAL_MACRO | International Macro sheet |
-| OTHER |  |
-| DIALOG | Dialog worksheet |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| VB |  | Visual Basic module |
+| WORKSHEET |  |  |
+| CHART |  | Chart |
+| BIFF_4_MACRO |  | BIFF4 Macro sheet |
+| INTERNATIONAL_MACRO |  | International Macro sheet |
+| OTHER |  |  |
+| DIALOG |  | Dialog worksheet |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

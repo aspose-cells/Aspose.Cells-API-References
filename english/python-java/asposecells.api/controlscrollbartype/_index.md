@@ -2,22 +2,32 @@
 title: "ControlScrollBarType Enum"
 linktitle: "ControlScrollBarType"
 articleTitle: "ControlScrollBarType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ControlScrollBarType enum. Represents the type of scroll bar."
 type: docs
-weight: 1280
-url: /python-java/asposecells.api/controlscrollbartype/
+weight: 1360
+url: "/python-java/asposecells.api/controlscrollbartype/"
+product_version: "26.11"
 ---
-
 ## ControlScrollBarType enumeration
 
-Utility class containing constants. Represents the type of scroll bar.
+Represents the type of scroll bar.
 
-## Values
+```python
+enum ControlScrollBarType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | Displays no scroll bars. |
-| HORIZONTAL | Displays a horizontal scroll bar. |
-| BARS_VERTICAL | Displays a vertical scroll bar. |
-| BARS_BOTH | Displays both a horizontal and a vertical scroll bar. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Displays no scroll bars. |
+| HORIZONTAL |  | Displays a horizontal scroll bar. |
+| BARS_VERTICAL |  | Displays a vertical scroll bar. |
+| BARS_BOTH |  | Displays both a horizontal and a vertical scroll bar. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

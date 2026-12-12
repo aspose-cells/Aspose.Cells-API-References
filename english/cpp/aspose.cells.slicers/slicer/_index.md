@@ -22,6 +22,7 @@ class Slicer
 | --- | --- |
 | [AddPivotConnection(const PivotTable\& pivot)](./addpivotconnection/) | Adds PivotTable connection. |
 | [ClearFilter()](./clearfilter/) | Remove filters. |
+| [GetAllItemLabels()](./getallitemlabels/) | Gets all labels of slicer items. |
 | [GetAlternativeText()](./getalternativetext/) |  **(Deprecated)** Returns or sets the descriptive (alternative) text string of the [Slicer](./) object. |
 | [GetCaption()](./getcaption/) | Returns or sets the caption of the specified slicer. |
 | [GetCaptionVisible()](./getcaptionvisible/) |  **(Deprecated)** Returns or sets whether the header that displays the slicer Caption is visible. The default value is true. |
@@ -30,6 +31,7 @@ class Slicer
 | [GetFirstItemIndex()](./getfirstitemindex/) | Specifies the zero-based index of the first slicer item. |
 | [GetHeight()](./getheight/) |  **(Deprecated)** Returns or sets the height of the specified slicer, in points. |
 | [GetHeightPixel()](./getheightpixel/) |  **(Deprecated)** Returns or sets the height of the specified slicer, in pixels. |
+| [GetItemLabel(int32_t index)](./getitemlabel/) | Gets all labels of slicer items. |
 | [GetLeftPixel()](./getleftpixel/) |  **(Deprecated)** Returns or sets the horizontal offset of slicer shape from its left column, in pixels. |
 | [GetLockedAspectRatio()](./getlockedaspectratio/) |  **(Deprecated)** Indicates whether locking aspect ratio. |
 | [GetLockedPosition()](./getlockedposition/) | Indicates whether the specified slicer can be moved or resized by using the user interface. |

@@ -20,7 +20,6 @@ class FileFormatInfo
 
 | Method | Description |
 | --- | --- |
-| [FileFormatInfo()](./fileformatinfo/) | Default constructor. |
 | [FileFormatInfo(FileFormatInfo_Impl* impl)](./fileformatinfo/) | Constructs from an implementation object. |
 | [FileFormatInfo(const FileFormatInfo\& src)](./fileformatinfo/) | Copy constructor. |
 | [GetFileFormatType()](./getfileformattype/) | Gets the detected file format. |

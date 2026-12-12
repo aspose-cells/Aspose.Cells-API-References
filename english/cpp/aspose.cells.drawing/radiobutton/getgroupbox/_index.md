@@ -4,7 +4,7 @@ linktitle: GetGroupBox
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::RadioButton::GetGroupBox method. Gets the GroupBox that contains this RadioButton in C++.'
 type: docs
-weight: 1100
+weight: 1300
 url: /cpp/aspose.cells.drawing/radiobutton/getgroupbox/
 ---
 ## RadioButton::GetGroupBox method

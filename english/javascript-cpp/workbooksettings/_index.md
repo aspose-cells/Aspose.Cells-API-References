@@ -44,7 +44,7 @@ class WorkbookSettings;
 | [isMinimized](#isMinimized--)| boolean | Represents whether the generated spreadsheet will be opened Minimized. |
 | [isHidden](#isHidden--)| boolean | Indicates whether this workbook is hidden. |
 | [autoCompressPictures](#autoCompressPictures--)| boolean | Specifies a boolean value that indicates the application automatically compressed pictures in the workbook. |
-| [removePersonalInformation](#removePersonalInformation--)| boolean | True if personal information can be removed from the specified workbook. |
+| [removePersonalInformation](#removePersonalInformation--)| boolean | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [shapeDisplayType](#shapeDisplayType--)| ShapeDisplayType | Gets and sets how the application displays shapes in this workbook |
 | [hidePivotFieldList](#hidePivotFieldList--)| boolean | Gets and sets whether hide the field list for the PivotTable. |
 | [maxUniqueItemsPerField](#maxUniqueItemsPerField--)| number | Gets and set the limitation of unique items per field |
@@ -156,6 +156,10 @@ Indicates whether and how to show objects in the workbook.
 displayDrawingObjects : DisplayDrawingObjects;
 ```
 
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use WorkbookSettings.ShapeDisplayType v instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### sheetTabBarWidth {#sheetTabBarWidth--}
 
@@ -359,7 +363,7 @@ isDefaultEncrypted : boolean;
 
 **Remarks**
 
-The default value is false now. It's same as MS Excel 2013.
+The default value is false now. If Structure and Windows of the workbook are locked, Excel versions prior to 2013 apply file-level encryption by default; Excel 2013 and later do NOT encrypt the file.
 
 ### isMinimized {#isMinimized--}
 
@@ -390,7 +394,7 @@ autoCompressPictures : boolean;
 
 ### removePersonalInformation {#removePersonalInformation--}
 
-True if personal information can be removed from the specified workbook.
+True if personal information can be removed from the specified workbook when the workbook is saved.
 
 ```javascript
 removePersonalInformation : boolean;

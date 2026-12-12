@@ -2,47 +2,117 @@
 title: "WebExtensionBinding Class"
 linktitle: "WebExtensionBinding"
 articleTitle: "WebExtensionBinding"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a binding relationship between an Office Add-in and the data in the document."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebExtensionBinding class. Represents a binding relationship between an Office Add-in and the data in the document."
 type: docs
-weight: 7410
-url: /python-java/asposecells.api/webextensionbinding/
+weight: 8080
+url: "/python-java/asposecells.api/webextensionbinding/"
+keywords: "WebExtensionBinding, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebExtensionBinding class
 
 Represents a binding relationship between an Office Add-in and the data in the document.
+
+```python
+class WebExtensionBinding
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [WebExtensionBinding](#constructor) |  |
+| [WebExtensionBinding](#constructor)() | Initializes a new instance of the WebExtensionBinding class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Id](#id) | String | Gets and sets the binding identifier. |
-| [Type](#type) | String | Gets and sets the binding type. |
-| [Appref](#appref) | String | Gets and sets the binding key used to map the binding entry in this list with the bound data in the document. |
+| Name | Description |
+| --- | --- |
+| [getAppref](#getappref)() | Gets the binding key used to map the binding entry in this list with the bound data in the document. |
+| [getId](#getid)() | Gets the binding identifier. |
+| [getType](#gettype)() | Gets the binding type. |
+| [setAppref](#setappref)(str) | Sets the binding key used to map the binding entry in this list with the bound data in the document. |
+| [setId](#setid)(str) | Sets the binding identifier. |
+| [setType](#settype)(str) | Sets the binding type. |
 
 ### WebExtensionBinding() {#constructor}
 
-### WebExtensionBinding.Id property {#id}
+Initializes a new instance of the WebExtensionBinding class.
 
-Gets and sets the binding identifier.
+### getAppref() {#getappref}
 
-**Type:** String
+Gets the binding key used to map the binding entry in this list with the bound data in the document.
 
-### WebExtensionBinding.Type property {#type}
+```python
+def getAppref(self) -> str
+```
 
-Gets and sets the binding type.
+**Returns:** str
 
-**Type:** String
+### getId() {#getid}
 
-### WebExtensionBinding.Appref property {#appref}
+Gets the binding identifier.
 
-Gets and sets the binding key used to map the binding entry in this list with the bound data in the document.
+```python
+def getId(self) -> str
+```
 
-**Type:** String
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the binding type.
+
+```python
+def getType(self) -> str
+```
+
+**Returns:** str
+
+### setAppref(str) {#setappref}
+
+Sets the binding key used to map the binding entry in this list with the bound data in the document.
+
+```python
+def setAppref(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setId(str) {#setid}
+
+Sets the binding identifier.
+
+```python
+def setId(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setType(str) {#settype}
+
+Sets the binding type.
+
+```python
+def setType(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

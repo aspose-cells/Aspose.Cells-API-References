@@ -2,39 +2,62 @@
 title: "AdvancedFilter Class"
 linktitle: "AdvancedFilter"
 articleTitle: "AdvancedFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the settings of advanced filter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AdvancedFilter class. Represents the settings of the advanced filter."
 type: docs
-weight: 120
-url: /python-java/asposecells.api/advancedfilter/
+weight: 180
+url: "/python-java/asposecells.api/advancedfilter/"
+keywords: "AdvancedFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AdvancedFilter class
 
-Represents the settings of advanced filter.
+Represents the settings of the advanced filter.
 
-## Properties
+```python
+class AdvancedFilter
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ListRange](#listrange) | String | Gets the list range of this advanced filter. |
-| [CriteriaRange](#criteriarange) | String | Gets the criteria range of this advanced filter. |
-| [CopyToRange](#copytorange) | String | Gets the range where copying the resut of this advanced filter to. |
+## Methods
 
-### AdvancedFilter.ListRange property {#listrange}
+| Name | Description |
+| --- | --- |
+| [getCopyToRange](#getcopytorange)() | Gets the range where copying the result of this advanced filter to. |
+| [getCriteriaRange](#getcriteriarange)() | Gets the criteria range of this advanced filter. |
+| [getListRange](#getlistrange)() | Gets the list range of this advanced filter. |
 
-Gets the list range of this advanced filter.
+### getCopyToRange() {#getcopytorange}
 
-**Type:** String
+Gets the range where copying the result of this advanced filter to.
 
-### AdvancedFilter.CriteriaRange property {#criteriarange}
+```python
+def getCopyToRange(self) -> str
+```
+
+**Returns:** str
+
+### getCriteriaRange() {#getcriteriarange}
 
 Gets the criteria range of this advanced filter.
 
-**Type:** String
+```python
+def getCriteriaRange(self) -> str
+```
 
-### AdvancedFilter.CopyToRange property {#copytorange}
+**Returns:** str
 
-Gets the range where copying the resut of this advanced filter to.
+### getListRange() {#getlistrange}
 
-**Type:** String
+Gets the list range of this advanced filter.
+
+```python
+def getListRange(self) -> str
+```
+
+**Returns:** str
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

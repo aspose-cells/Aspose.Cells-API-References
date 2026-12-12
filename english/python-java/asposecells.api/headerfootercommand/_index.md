@@ -2,39 +2,62 @@
 title: "HeaderFooterCommand Class"
 linktitle: "HeaderFooterCommand"
 articleTitle: "HeaderFooterCommand"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the command of header/footer"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HeaderFooterCommand class. Represents the command of header/footer"
 type: docs
-weight: 2800
-url: /python-java/asposecells.api/headerfootercommand/
+weight: 3030
+url: "/python-java/asposecells.api/headerfootercommand/"
+keywords: "HeaderFooterCommand, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HeaderFooterCommand class
 
 Represents the command of header/footer
 
-## Properties
+```python
+class HeaderFooterCommand
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the header/footer' command type . The value of the property is HeaderFooterCommandType integer constant. |
-| [Font](#font) | Font | Gets the font of the command's value. Useless for HeaderFooterCommandType.Picture. |
-| [Text](#text) | String | Gets the text of the command. Only valid for HeaderFooterCommandType.Text. |
+## Methods
 
-### HeaderFooterCommand.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getFont](#getfont)() | Gets the font of the command's value. |
+| [getText](#gettext)() | Gets the text of the command. |
+| [getType](#gettype)() | Gets the header/footer' command type . See HeaderFooterCommandType |
 
-Gets the header/footer' command type . The value of the property is HeaderFooterCommandType integer constant.
+### getFont() {#getfont}
 
-**Type:** int
+Gets the font of the command's value.
 
-### HeaderFooterCommand.Font property {#font}
+```python
+def getFont(self) -> Font
+```
 
-Gets the font of the command's value. Useless for HeaderFooterCommandType.Picture.
+**Returns:** [Font](../../../asposecells.api/font/)
 
-**Type:** Font
+### getText() {#gettext}
 
-### HeaderFooterCommand.Text property {#text}
+Gets the text of the command.
 
-Gets the text of the command. Only valid for HeaderFooterCommandType.Text.
+```python
+def getText(self) -> str
+```
 
-**Type:** String
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the header/footer' command type . See HeaderFooterCommandType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,33 +2,65 @@
 title: "TableToRangeOptions Class"
 linktitle: "TableToRangeOptions"
 articleTitle: "TableToRangeOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options when converting table to range."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TableToRangeOptions class. Represents the options when converting table to range."
 type: docs
-weight: 6580
-url: /python-java/asposecells.api/tabletorangeoptions/
+weight: 7220
+url: "/python-java/asposecells.api/tabletorangeoptions/"
+keywords: "TableToRangeOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TableToRangeOptions class
 
 Represents the options when converting table to range.
+
+```python
+class TableToRangeOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TableToRangeOptions](#constructor) |  |
+| [TableToRangeOptions](#constructor)() | Initializes a new instance of the TableToRangeOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [LastRow](#lastrow) | int | Gets and sets the last row index of the table. |
+| Name | Description |
+| --- | --- |
+| [getLastRow](#getlastrow)() | Gets the last row index of the table. |
+| [setLastRow](#setlastrow)(int) | Sets the last row index of the table. |
 
 ### TableToRangeOptions() {#constructor}
 
-### TableToRangeOptions.LastRow property {#lastrow}
+Initializes a new instance of the TableToRangeOptions class.
 
-Gets and sets the last row index of the table.
+### getLastRow() {#getlastrow}
 
-**Type:** int
+Gets the last row index of the table.
+
+```python
+def getLastRow(self) -> int
+```
+
+**Returns:** int
+
+### setLastRow(int) {#setlastrow}
+
+Sets the last row index of the table.
+
+```python
+def setLastRow(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

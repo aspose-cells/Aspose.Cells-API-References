@@ -30,5 +30,6 @@ type PivotConditionalFormatCollection struct  {
 | --- | --- |
 |[IsNull](./isnull/) | Checks whether the implementation object is nullptr. | 
 |[Add](./add/) | Adds a pivot FormatCondition to the collection. | 
+|[Add_Int_Int_PivotConditionFormatScopeType](./add_int_int_pivotconditionformatscopetype/) | Applies the conditional format to range which must in data region. | 
 |[Get](./get/) | Gets the pivot FormatCondition object at the specific index. | 
 |[GetCount](./getcount/) | Gets the number of elements contained in the instance. | 

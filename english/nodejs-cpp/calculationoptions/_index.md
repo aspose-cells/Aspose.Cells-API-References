@@ -30,7 +30,7 @@ class CalculationOptions;
 | [userSpecifiedRefreshDynamicArrayFormula](#userSpecifiedRefreshDynamicArrayFormula--)| boolean | Readonly. Indicates whether user has explicitly specified the behavior of refreshing dynamic array formulas before calculating specified formulas. |
 | [refreshDynamicArrayFormula](#refreshDynamicArrayFormula--)| boolean | Indicates whether dynamic array formulas should be refreshed before calculating formulas. |
 | [customEngine](#customEngine--)| AbstractCalculationEngine | The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. |
-| [calcStackSize](#calcStackSize--)| number | The stack size for calculating cells recursively. Default value is 200. |
+| [recursionLimit](#recursionLimit--)| number | The maximum number of cells permitted for recursive calculation. Default value is 200. |
 | [precisionStrategy](#precisionStrategy--)| CalculationPrecisionStrategy | Specifies the strategy for processing precision of calculation. |
 | [linkedDataSources](#linkedDataSources--)| Workbook[] | Specifies the data sources for external links used in formulas. |
 | [characterEncoding](#characterEncoding--)| EncodingType | Specifies the encoding used for encoding/decoding characters when calculating formulas. For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment. With this property user can specify the proper encoding used for those function to get the expected result. |
@@ -48,8 +48,8 @@ class CalculationOptions;
 | [setRefreshDynamicArrayFormula(boolean)](#setRefreshDynamicArrayFormula-boolean-)| <b>@deprecated.</b> Please use the 'refreshDynamicArrayFormula' property instead. Indicates whether dynamic array formulas should be refreshed before calculating formulas. |
 | [getCustomEngine()](#getCustomEngine--)| <b>@deprecated.</b> Please use the 'customEngine' property instead. The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. |
 | [setCustomEngine(AbstractCalculationEngine)](#setCustomEngine-abstractcalculationengine-)| <b>@deprecated.</b> Please use the 'customEngine' property instead. The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. |
-| [getCalcStackSize()](#getCalcStackSize--)| <b>@deprecated.</b> Please use the 'calcStackSize' property instead. The stack size for calculating cells recursively. Default value is 200. |
-| [setCalcStackSize(number)](#setCalcStackSize-number-)| <b>@deprecated.</b> Please use the 'calcStackSize' property instead. The stack size for calculating cells recursively. Default value is 200. |
+| [getRecursionLimit()](#getRecursionLimit--)| <b>@deprecated.</b> Please use the 'recursionLimit' property instead. The maximum number of cells permitted for recursive calculation. Default value is 200. |
+| [setRecursionLimit(number)](#setRecursionLimit-number-)| <b>@deprecated.</b> Please use the 'recursionLimit' property instead. The maximum number of cells permitted for recursive calculation. Default value is 200. |
 | [getPrecisionStrategy()](#getPrecisionStrategy--)| <b>@deprecated.</b> Please use the 'precisionStrategy' property instead. Specifies the strategy for processing precision of calculation. |
 | [setPrecisionStrategy(CalculationPrecisionStrategy)](#setPrecisionStrategy-calculationprecisionstrategy-)| <b>@deprecated.</b> Please use the 'precisionStrategy' property instead. Specifies the strategy for processing precision of calculation. |
 | [getLinkedDataSources()](#getLinkedDataSources--)| <b>@deprecated.</b> Please use the 'linkedDataSources' property instead. Specifies the data sources for external links used in formulas. |
@@ -57,6 +57,7 @@ class CalculationOptions;
 | [getCharacterEncoding()](#getCharacterEncoding--)| <b>@deprecated.</b> Please use the 'characterEncoding' property instead. Specifies the encoding used for encoding/decoding characters when calculating formulas. For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment. With this property user can specify the proper encoding used for those function to get the expected result. |
 | [setCharacterEncoding(EncodingType)](#setCharacterEncoding-encodingtype-)| <b>@deprecated.</b> Please use the 'characterEncoding' property instead. Specifies the encoding used for encoding/decoding characters when calculating formulas. For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment. With this property user can specify the proper encoding used for those function to get the expected result. |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
+| [equals(Object)](#equals-object-)| Checks whether options defined in this instance are same with another one |
 
 
 ### constructor() {#constructor--}
@@ -117,18 +118,18 @@ customEngine : AbstractCalculationEngine;
 ```
 
 
-### calcStackSize {#calcStackSize--}
+### recursionLimit {#recursionLimit--}
 
-The stack size for calculating cells recursively. Default value is 200.
+The maximum number of cells permitted for recursive calculation. Default value is 200.
 
 ```javascript
-calcStackSize : number;
+recursionLimit : number;
 ```
 
 
 **Remarks**
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+When there are large amount of cells require to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. Another thing to note is that too small value may cause performance degradation for the formula calculation, and it should not be less than 2 because that will make it impossible to calculate formulas that depend on other cells. So, for complicated situation, user should determine the proper value for this property according to the actual formulas and data.
 
 ### precisionStrategy {#precisionStrategy--}
 
@@ -270,25 +271,25 @@ setCustomEngine(value: AbstractCalculationEngine) : void;
 | --- | --- | --- |
 | value | [AbstractCalculationEngine](../abstractcalculationengine/) | The value to set. |
 
-### getCalcStackSize() {#getCalcStackSize--}
+### getRecursionLimit() {#getRecursionLimit--}
 
-<b>@deprecated.</b> Please use the 'calcStackSize' property instead. The stack size for calculating cells recursively. Default value is 200.
+<b>@deprecated.</b> Please use the 'recursionLimit' property instead. The maximum number of cells permitted for recursive calculation. Default value is 200.
 
 ```javascript
-getCalcStackSize() : number;
+getRecursionLimit() : number;
 ```
 
 
 **Remarks**
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+When there are large amount of cells require to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. Another thing to note is that too small value may cause performance degradation for the formula calculation, and it should not be less than 2 because that will make it impossible to calculate formulas that depend on other cells. So, for complicated situation, user should determine the proper value for this property according to the actual formulas and data.
 
-### setCalcStackSize(number) {#setCalcStackSize-number-}
+### setRecursionLimit(number) {#setRecursionLimit-number-}
 
-<b>@deprecated.</b> Please use the 'calcStackSize' property instead. The stack size for calculating cells recursively. Default value is 200.
+<b>@deprecated.</b> Please use the 'recursionLimit' property instead. The maximum number of cells permitted for recursive calculation. Default value is 200.
 
 ```javascript
-setCalcStackSize(value: number) : void;
+setRecursionLimit(value: number) : void;
 ```
 
 **Parameters:**
@@ -298,7 +299,7 @@ setCalcStackSize(value: number) : void;
 
 **Remarks**
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+When there are large amount of cells require to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. Another thing to note is that too small value may cause performance degradation for the formula calculation, and it should not be less than 2 because that will make it impossible to calculate formulas that depend on other cells. So, for complicated situation, user should determine the proper value for this property according to the actual formulas and data.
 
 ### getPrecisionStrategy() {#getPrecisionStrategy--}
 
@@ -394,5 +395,18 @@ Checks whether the implementation object is null.
 isNull() : boolean;
 ```
 
+
+### equals(Object) {#equals-object-}
+
+Checks whether options defined in this instance are same with another one
+
+```javascript
+equals(obj: Object) : boolean;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Object |  |
 
 

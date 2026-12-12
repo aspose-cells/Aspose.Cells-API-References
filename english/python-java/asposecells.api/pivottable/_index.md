@@ -2,809 +2,477 @@
 title: "PivotTable Class"
 linktitle: "PivotTable"
 articleTitle: "PivotTable"
-second_title: "Aspose.Cells for Python via Java"
-description: "Summary description for PivotTable."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotTable class. Summary description for PivotTable."
 type: docs
-weight: 4820
-url: /python-java/asposecells.api/pivottable/
+weight: 5350
+url: "/python-java/asposecells.api/pivottable/"
+keywords: "PivotTable, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotTable class
 
 Summary description for PivotTable.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [PivotCache](#pivotcache) | PivotCache |  |
-| [IsExcel2003Compatible](#isexcel2003compatible) | boolean | Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less  |
-| [RefreshedByWho](#refreshedbywho) | String | Gets the name of the last user who refreshed this PivotTable |
-| [RefreshDate](#refreshdate) | DateTime | Gets the last date time when the PivotTable was refreshed. |
-| [PivotTableStyle](#pivottablestyle) | TableStyle |  |
-| [PivotTableStyleName](#pivottablestylename) | String | Gets and sets the pivottable style name. |
-| [PivotTableStyleType](#pivottablestyletype) | int | Gets and sets the built-in pivot table style. The value of the property is PivotTableStyleType integer constant. |
-| [ColumnFields](#columnfields) | PivotFieldCollection | Returns a PivotFields object that are currently shown as column fields. |
-| [RowFields](#rowfields) | PivotFieldCollection | Returns a PivotFields object that are currently shown as row fields. |
-| [PageFields](#pagefields) | PivotFieldCollection | Returns a PivotFields object that are currently shown as page fields. |
-| [DataFields](#datafields) | PivotFieldCollection | Gets a PivotField object that represents all the data fields in a PivotTable. Read-only.It would be init only when there |
-| [DataField](#datafield) | PivotField | Gets a PivotField object that represents all the data fields in a PivotTable. Read-only. It would only be created when t |
-| [ValuesField](#valuesfield) | PivotField |  |
-| [BaseFields](#basefields) | PivotFieldCollection | Returns all base pivot fields in the PivotTable. |
-| [PivotFilters](#pivotfilters) | PivotFilterCollection | Returns a list of pivot filters. |
-| [TopRightArea](#toprightarea) | CellArea |  |
-| [FilterArea](#filterarea) | CellArea |  |
-| [ColumnRange](#columnrange) | CellArea | Returns a CellArea object that represents the range that contains the column area in the PivotTable report. Read-only. |
-| [RowRange](#rowrange) | CellArea | Returns a CellArea object that represents the range that contains the row area in the PivotTable report. Read-only. |
-| [DataBodyRange](#databodyrange) | CellArea | Returns a CellArea object that represents the range that contains the data area in the list between the header row and t |
-| [TableRange1](#tablerange1) | CellArea | Returns a CellArea object that represents the range containing the entire PivotTable report, but doesn't include page fi |
-| [TableRange2](#tablerange2) | CellArea | Returns a CellArea object that represents the range containing the entire PivotTable report, includes page fields. Read- |
-| [IsGridDropZones](#isgriddropzones) | boolean | Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid) |
-| [ShowColumnGrandTotals](#showcolumngrandtotals) | boolean |  |
-| [ShowRowGrandTotals](#showrowgrandtotals) | boolean |  |
-| [ColumnGrand](#columngrand) | boolean | Indicates whether the PivotTable report shows grand totals for columns. |
-| [RowGrand](#rowgrand) | boolean | Indicates whether the PivotTable report shows grand totals for rows. |
-| [DisplayNullString](#displaynullstring) | boolean | Indicates whether the PivotTable report displays a custom string if the value is null. |
-| [NullString](#nullstring) | String | Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default valu |
-| [DisplayErrorString](#displayerrorstring) | boolean | Indicates whether the PivotTable report displays a custom string in cells that contain errors. |
-| [DataFieldHeaderName](#datafieldheadername) | String | Gets and sets the name of the value area field header in the PivotTable. |
-| [ErrorString](#errorstring) | String | Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is |
-| [IsAutoFormat](#isautoformat) | boolean | Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable  |
-| [AutofitColumnWidthOnUpdate](#autofitcolumnwidthonupdate) | boolean | Indicates whether autofitting column width on update |
-| [AutoFormatType](#autoformattype) | int | Gets and sets the auto format type of PivotTable. The value of the property is PivotTableAutoFormatType integer constant |
-| [HasBlankRows](#hasblankrows) | boolean | Indicates whether to add blank rows. This property only applies for the PivotTable auto format types which needs to add  |
-| [MergeLabels](#mergelabels) | boolean | True if the specified PivotTable report's outer-row item, column item, subtotal, and grand total labels use merged cells |
-| [PreserveFormatting](#preserveformatting) | boolean | Indicates whether formatting is preserved when the PivotTable is refreshed or recalculated. |
-| [ShowDrill](#showdrill) | boolean | Gets and sets whether showing expand/collapse buttons. |
-| [EnableDrilldown](#enabledrilldown) | boolean | Gets whether drilldown is enabled. |
-| [EnableFieldDialog](#enablefielddialog) | boolean | Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field. |
-| [EnableFieldList](#enablefieldlist) | boolean | Gets whether enable the field list for the PivotTable. |
-| [EnableWizard](#enablewizard) | boolean | Indicates whether the PivotTable Wizard is available. |
-| [SubtotalHiddenPageItems](#subtotalhiddenpageitems) | boolean | Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block total |
-| [GrandTotalName](#grandtotalname) | String | Returns the text string label that is displayed in the grand total column or row heading. The default value is the strin |
-| [ManualUpdate](#manualupdate) | boolean | Indicates whether the PivotTable report is recalculated only at the user's request. |
-| [IsMultipleFieldFilters](#ismultiplefieldfilters) | boolean | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. |
-| [AllowMultipleFiltersPerField](#allowmultiplefiltersperfield) | boolean |  |
-| [MissingItemsLimit](#missingitemslimit) | int | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. The v |
-| [EnableDataValueEditing](#enabledatavalueediting) | boolean | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottabl |
-| [ShowDataTips](#showdatatips) | boolean | Specifies a boolean value that indicates whether tooltips should be displayed for PivotTable data cells. |
-| [ShowMemberPropertyTips](#showmemberpropertytips) | boolean | Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips. |
-| [ShowValuesRow](#showvaluesrow) | boolean | Specifies a boolean value that indicates whether show values row. show the values row |
-| [ShowEmptyCol](#showemptycol) | boolean | Specifies a boolean value that indicates whether to include empty columns in the table |
-| [ShowEmptyRow](#showemptyrow) | boolean | Specifies a boolean value that indicates whether to include empty rows in the table. |
-| [FieldListSortAscending](#fieldlistsortascending) | boolean | Indicates whether fields in the PivotTable are sorted in non-default order in the field list. |
-| [PrintDrill](#printdrill) | boolean | Specifies a boolean value that indicates whether drill indicators should be printed. print expand/collapse buttons when  |
-| [AltTextTitle](#alttexttitle) | String | Gets the title of the altertext |
-| [AltTextDescription](#alttextdescription) | String | Gets the description of the alt text |
-| [Name](#name) | String | Gets the name of the PivotTable |
-| [ColumnHeaderCaption](#columnheadercaption) | String | Gets the Column Header Caption of the PivotTable. |
-| [Indent](#indent) | int | Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form. |
-| [RowHeaderCaption](#rowheadercaption) | String | Gets the Row Header Caption of the PivotTable. |
-| [ShowRowHeaderCaption](#showrowheadercaption) | boolean | Indicates whether row header caption is shown in the PivotTable report Indicates whether Display field captions and filt |
-| [CustomListSort](#customlistsort) | boolean | Indicates whether consider built-in custom list when sort data |
-| [PivotFormatConditions](#pivotformatconditions) | PivotFormatConditionCollection | Gets the Format Conditions of the pivot table. |
-| [ConditionalFormats](#conditionalformats) | PivotConditionalFormatCollection |  |
-| [PageFieldOrder](#pagefieldorder) | int | Gets the order in which page fields are added to the PivotTable report's layout. The value of the property is PrintOrder |
-| [PageFieldWrapCount](#pagefieldwrapcount) | int | Gets the number of page fields in each column or row in the PivotTable report. |
-| [Tag](#tag) | String | Gets a string saved with the PivotTable report. |
-| [SaveData](#savedata) | boolean | Indicates whether data for the PivotTable report is saved with the workbook. |
-| [RefreshDataOnOpeningFile](#refreshdataonopeningfile) | boolean | Indicates whether Refresh Data when Opening File. |
-| [RefreshDataFlag](#refreshdataflag) | boolean | Indicates whether Refreshing Data or not. |
-| [SourceType](#sourcetype) | byte | The value of the property is PivotTableSourceType integer constant. |
-| [ExternalConnectionDataSource](#externalconnectiondatasource) | ExternalConnection | Gets the external connection data source. |
-| [DataSource](#datasource) | String[] | Gets and sets the data source of the pivot table. |
-| [PivotFormats](#pivotformats) | PivotTableFormatCollection | Gets the collection of formats applied to PivotTable. |
-| [ItemPrintTitles](#itemprinttitles) | boolean | Indicates whether PivotItem names should be repeated at the top of each printed page. |
-| [RepeatItemsOnEachPrintedPage](#repeatitemsoneachprintedpage) | boolean |  |
-| [PrintTitles](#printtitles) | boolean | Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false. |
-| [DisplayImmediateItems](#displayimmediateitems) | boolean | Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The defau |
-| [IsSelected](#isselected) | boolean | Indicates whether this PivotTable is selected. |
-| [ShowPivotStyleRowHeader](#showpivotstylerowheader) | boolean | Indicates whether the row header in the pivot table should have the style applied. |
-| [ShowPivotStyleColumnHeader](#showpivotstylecolumnheader) | boolean | Indicates whether the column header in the pivot table should have the style applied. |
-| [ShowPivotStyleRowStripes](#showpivotstylerowstripes) | boolean | Indicates whether row stripe formatting is applied. |
-| [ShowPivotStyleColumnStripes](#showpivotstylecolumnstripes) | boolean | Indicates whether stripe formatting is applied for column. |
-| [ShowPivotStyleLastColumn](#showpivotstylelastcolumn) | boolean | Indicates whether the column formatting is applied. |
+```python
+class PivotTable
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getHorizontalPageBreaks](#gethorizontalpagebreaks) |  |
-| [getHorizontalBreaks](#gethorizontalbreaks) | get pivot table row index list of horizontal pagebreaks |
-| [showInCompactForm](#showincompactform) | Layouts the PivotTable in compact form. |
-| [showInOutlineForm](#showinoutlineform) | Layouts the PivotTable in outline form. |
-| [showInTabularForm](#showintabularform) | Layouts the PivotTable in tabular form. |
-| [getCellByDisplayName](#getcellbydisplayname) | Gets the Cell object by the display name of PivotField. |
-| [getDependentPivotTables](#getdependentpivottables) |  |
-| [getChildren](#getchildren) | Gets the Children Pivot Tables which use this PivotTable data as data source. |
-| [getSourceDataConnections](#getsourcedataconnections) |  |
-| [getNamesOfSourceDataConnections](#getnamesofsourcedataconnections) |  |
-| [changeDataSource](#changedatasource) | Set pivottable's source data. Sheet1!$A$1:$C$3 |
-| [getSource](#getsource) | Get pivottable's source data. |
-| [refreshData](#refreshdata) | Refreshes pivottable's data and setting from it's data source.
-
-We will gather data from data source to a pivot cache ,t |
-| [calculateData](#calculatedata) | Calculates pivottable's data to cells.
-
-Cell.Value in the pivot range could not return the correct result if the method  |
-| [getPivotTablesWithSamePivotCache](#getpivottableswithsamepivotcache) |  |
-| [clearData](#cleardata) | Clear PivotTable's data and formatting
-
-If this method is not called before you add or delete PivotField, Maybe the Pivo |
-| [clearFilters](#clearfilters) |  |
-| [clearAll](#clearall) |  |
-| [calculateRange](#calculaterange) | Calculates pivottable's range.
-
-If this method is not been called,maybe the pivottable range is not corrected. |
-| [formatAll](#formatall) | Format all the cell in the pivottable area |
-| [formatRow](#formatrow) | Format the row data in the pivottable area |
-| [format](#format) | Formats selected area of the PivotTable. |
-| [selectArea](#selectarea) |  |
-| [showDetail](#showdetail) |  |
-| [setAutoGroupField](#setautogroupfield) | Sets auto field group by the PivotTable.
-
-baseFieldIndex - The row or column field index in the base fields NOTE: This m |
-| [setManualGroupField](#setmanualgroupfield) | Sets manual field group by the PivotTable.
-
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy()  |
-| [setUngroup](#setungroup) | Sets ungroup by the PivotTable
-
-NOTE: This method is now obsolete. Instead, please use PivotField.Ungroup() method. This |
-| [dispose](#dispose) | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
-| [copyStyle](#copystyle) | Copies named style from another pivot table. |
-| [showReportFilterPage](#showreportfilterpage) | Show all the report filter pages according to PivotField, the PivotField must be located in the PageFields. |
-| [showReportFilterPageByName](#showreportfilterpagebyname) | Show all the report filter pages according to PivotField's name, the PivotField must be located in the PageFields. |
-| [showReportFilterPageByIndex](#showreportfilterpagebyindex) | Show all the report filter pages according to the position index in the PageFields |
-| [removeField](#removefield) | Removes a field from specific field area |
-| [addFieldToArea](#addfieldtoarea) | Adds the field to the specific area. |
-| [addCalculatedField](#addcalculatedfield) | Adds a calculated field to pivot field. |
-| [getFields](#getfields) | Gets the specific pivot field list by the region. |
-| [fields](#fields) | Gets the specific fields by the field type.
-
-NOTE: This method is now obsolete. Instead, please use PivotField.GetFields |
-| [getButtonArea](#getbuttonarea) |  |
-| [move](#move) | Moves the PivotTable to a different location in the worksheet. |
-| [moveTo](#moveto) |  |
-
-### PivotTable.PivotCache property {#pivotcache}
-
-**Type:** PivotCache
-
-### PivotTable.IsExcel2003Compatible property {#isexcel2003compatible}
-
-Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less than or equal to 255 characters, so if the string is greater than 255 characters, it will be truncated. if false, a string will not have the aforementioned restriction. The default value is true.
-
-**Type:** boolean
-
-### PivotTable.RefreshedByWho property {#refreshedbywho}
-
-Gets the name of the last user who refreshed this PivotTable
-
-**Type:** String
-
-### PivotTable.RefreshDate property {#refreshdate}
-
-Gets the last date time when the PivotTable was refreshed.
-
-**Type:** DateTime
-
-### PivotTable.PivotTableStyle property {#pivottablestyle}
-
-**Type:** TableStyle
-
-### PivotTable.PivotTableStyleName property {#pivottablestylename}
-
-Gets and sets the pivottable style name.
-
-**Type:** String
-
-### PivotTable.PivotTableStyleType property {#pivottablestyletype}
-
-Gets and sets the built-in pivot table style. The value of the property is PivotTableStyleType integer constant.
-
-**Type:** int
-
-### PivotTable.ColumnFields property {#columnfields}
-
-Returns a PivotFields object that are currently shown as column fields.
-
-**Type:** PivotFieldCollection
-
-### PivotTable.RowFields property {#rowfields}
-
-Returns a PivotFields object that are currently shown as row fields.
-
-**Type:** PivotFieldCollection
-
-### PivotTable.PageFields property {#pagefields}
-
-Returns a PivotFields object that are currently shown as page fields.
-
-**Type:** PivotFieldCollection
-
-### PivotTable.DataFields property {#datafields}
-
-Gets a PivotField object that represents all the data fields in a PivotTable. Read-only.It would be init only when there are two or more data fields in the DataPiovtFiels. It only use to add DataPivotField to the PivotTable row/column area . Default is in row area.
-
-**Type:** PivotFieldCollection
-
-### PivotTable.DataField property {#datafield}
-
-Gets a PivotField object that represents all the data fields in a PivotTable. Read-only. It would only be created when there are two or more data fields in the Data region. Defaultly it is in row region. You can drag it to the row/column region with PivotTable.AddFieldToArea() method .
-
-**Type:** PivotField
-
-### PivotTable.ValuesField property {#valuesfield}
-
-**Type:** PivotField
-
-### PivotTable.BaseFields property {#basefields}
-
-Returns all base pivot fields in the PivotTable.
-
-**Type:** PivotFieldCollection
-
-### PivotTable.PivotFilters property {#pivotfilters}
-
-Returns a list of pivot filters.
-
-**Type:** PivotFilterCollection
-
-### PivotTable.TopRightArea property {#toprightarea}
-
-**Type:** CellArea
-
-### PivotTable.FilterArea property {#filterarea}
-
-**Type:** CellArea
-
-### PivotTable.ColumnRange property {#columnrange}
-
-Returns a CellArea object that represents the range that contains the column area in the PivotTable report. Read-only.
-
-**Type:** CellArea
-
-### PivotTable.RowRange property {#rowrange}
-
-Returns a CellArea object that represents the range that contains the row area in the PivotTable report. Read-only.
-
-**Type:** CellArea
-
-### PivotTable.DataBodyRange property {#databodyrange}
-
-Returns a CellArea object that represents the range that contains the data area in the list between the header row and the insert row. Read-only.
-
-**Type:** CellArea
-
-### PivotTable.TableRange1 property {#tablerange1}
-
-Returns a CellArea object that represents the range containing the entire PivotTable report, but doesn't include page fields. Read-only.
-
-**Type:** CellArea
-
-### PivotTable.TableRange2 property {#tablerange2}
-
-Returns a CellArea object that represents the range containing the entire PivotTable report, includes page fields. Read-only.
-
-**Type:** CellArea
-
-### PivotTable.IsGridDropZones property {#isgriddropzones}
-
-Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid)
-
-**Type:** boolean
-
-### PivotTable.ShowColumnGrandTotals property {#showcolumngrandtotals}
-
-**Type:** boolean
-
-### PivotTable.ShowRowGrandTotals property {#showrowgrandtotals}
-
-**Type:** boolean
-
-### PivotTable.ColumnGrand property {#columngrand}
-
-Indicates whether the PivotTable report shows grand totals for columns.
-
-**Type:** boolean
-
-### PivotTable.RowGrand property {#rowgrand}
-
-Indicates whether the PivotTable report shows grand totals for rows.
-
-**Type:** boolean
-
-### PivotTable.DisplayNullString property {#displaynullstring}
-
-Indicates whether the PivotTable report displays a custom string if the value is null.
-
-**Type:** boolean
-
-### PivotTable.NullString property {#nullstring}
-
-Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default value is an empty string.
-
-**Type:** String
-
-### PivotTable.DisplayErrorString property {#displayerrorstring}
-
-Indicates whether the PivotTable report displays a custom string in cells that contain errors.
-
-**Type:** boolean
-
-### PivotTable.DataFieldHeaderName property {#datafieldheadername}
-
-Gets and sets the name of the value area field header in the PivotTable.
-
-**Type:** String
-
-### PivotTable.ErrorString property {#errorstring}
-
-Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is an empty string.
-
-**Type:** String
-
-### PivotTable.IsAutoFormat property {#isautoformat}
-
-Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable option for Excel 2003
-
-**Type:** boolean
-
-### PivotTable.AutofitColumnWidthOnUpdate property {#autofitcolumnwidthonupdate}
-
-Indicates whether autofitting column width on update
-
-**Type:** boolean
-
-### PivotTable.AutoFormatType property {#autoformattype}
-
-Gets and sets the auto format type of PivotTable. The value of the property is PivotTableAutoFormatType integer constant.
-
-**Type:** int
-
-### PivotTable.HasBlankRows property {#hasblankrows}
-
-Indicates whether to add blank rows. This property only applies for the PivotTable auto format types which needs to add blank rows.
-
-**Type:** boolean
-
-### PivotTable.MergeLabels property {#mergelabels}
-
-True if the specified PivotTable report's outer-row item, column item, subtotal, and grand total labels use merged cells.
-
-**Type:** boolean
-
-### PivotTable.PreserveFormatting property {#preserveformatting}
-
-Indicates whether formatting is preserved when the PivotTable is refreshed or recalculated.
-
-**Type:** boolean
-
-### PivotTable.ShowDrill property {#showdrill}
-
-Gets and sets whether showing expand/collapse buttons.
-
-**Type:** boolean
-
-### PivotTable.EnableDrilldown property {#enabledrilldown}
-
-Gets whether drilldown is enabled.
-
-**Type:** boolean
-
-### PivotTable.EnableFieldDialog property {#enablefielddialog}
-
-Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field.
-
-**Type:** boolean
-
-### PivotTable.EnableFieldList property {#enablefieldlist}
-
-Gets whether enable the field list for the PivotTable.
-
-**Type:** boolean
-
-### PivotTable.EnableWizard property {#enablewizard}
-
-Indicates whether the PivotTable Wizard is available.
-
-**Type:** boolean
-
-### PivotTable.SubtotalHiddenPageItems property {#subtotalhiddenpageitems}
-
-Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block totals, and grand totals. The default value is False.
-
-**Type:** boolean
-
-### PivotTable.GrandTotalName property {#grandtotalname}
-
-Returns the text string label that is displayed in the grand total column or row heading. The default value is the string "Grand Total".
-
-**Type:** String
-
-### PivotTable.ManualUpdate property {#manualupdate}
-
-Indicates whether the PivotTable report is recalculated only at the user's request.
-
-**Type:** boolean
-
-### PivotTable.IsMultipleFieldFilters property {#ismultiplefieldfilters}
-
-Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them.
-
-**Type:** boolean
-
-### PivotTable.AllowMultipleFiltersPerField property {#allowmultiplefiltersperfield}
-
-**Type:** boolean
-
-### PivotTable.MissingItemsLimit property {#missingitemslimit}
-
-Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. The value of the property is PivotMissingItemLimitType integer constant.
-
-**Type:** int
-
-### PivotTable.EnableDataValueEditing property {#enabledatavalueediting}
-
-Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable. Enable cell editing in the values area
-
-**Type:** boolean
-
-### PivotTable.ShowDataTips property {#showdatatips}
-
-Specifies a boolean value that indicates whether tooltips should be displayed for PivotTable data cells.
-
-**Type:** boolean
-
-### PivotTable.ShowMemberPropertyTips property {#showmemberpropertytips}
-
-Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips.
-
-**Type:** boolean
-
-### PivotTable.ShowValuesRow property {#showvaluesrow}
-
-Specifies a boolean value that indicates whether show values row. show the values row
-
-**Type:** boolean
-
-### PivotTable.ShowEmptyCol property {#showemptycol}
-
-Specifies a boolean value that indicates whether to include empty columns in the table
-
-**Type:** boolean
-
-### PivotTable.ShowEmptyRow property {#showemptyrow}
-
-Specifies a boolean value that indicates whether to include empty rows in the table.
-
-**Type:** boolean
-
-### PivotTable.FieldListSortAscending property {#fieldlistsortascending}
-
-Indicates whether fields in the PivotTable are sorted in non-default order in the field list.
-
-**Type:** boolean
-
-### PivotTable.PrintDrill property {#printdrill}
-
-Specifies a boolean value that indicates whether drill indicators should be printed. print expand/collapse buttons when displayed on pivottable.
-
-**Type:** boolean
-
-### PivotTable.AltTextTitle property {#alttexttitle}
-
-Gets the title of the altertext
-
-**Type:** String
-
-### PivotTable.AltTextDescription property {#alttextdescription}
-
-Gets the description of the alt text
-
-**Type:** String
-
-### PivotTable.Name property {#name}
-
-Gets the name of the PivotTable
-
-**Type:** String
-
-### PivotTable.ColumnHeaderCaption property {#columnheadercaption}
-
-Gets the Column Header Caption of the PivotTable.
-
-**Type:** String
-
-### PivotTable.Indent property {#indent}
-
-Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form.
-
-**Type:** int
-
-### PivotTable.RowHeaderCaption property {#rowheadercaption}
-
-Gets the Row Header Caption of the PivotTable.
-
-**Type:** String
-
-### PivotTable.ShowRowHeaderCaption property {#showrowheadercaption}
-
-Indicates whether row header caption is shown in the PivotTable report Indicates whether Display field captions and filter drop downs
-
-**Type:** boolean
-
-### PivotTable.CustomListSort property {#customlistsort}
-
-Indicates whether consider built-in custom list when sort data
-
-**Type:** boolean
-
-### PivotTable.PivotFormatConditions property {#pivotformatconditions}
-
-Gets the Format Conditions of the pivot table.
-
-**Type:** PivotFormatConditionCollection
-
-### PivotTable.ConditionalFormats property {#conditionalformats}
-
-**Type:** PivotConditionalFormatCollection
-
-### PivotTable.PageFieldOrder property {#pagefieldorder}
-
-Gets the order in which page fields are added to the PivotTable report's layout. The value of the property is PrintOrderType integer constant.
-
-**Type:** int
-
-### PivotTable.PageFieldWrapCount property {#pagefieldwrapcount}
-
-Gets the number of page fields in each column or row in the PivotTable report.
-
-**Type:** int
-
-### PivotTable.Tag property {#tag}
-
-Gets a string saved with the PivotTable report.
-
-**Type:** String
-
-### PivotTable.SaveData property {#savedata}
-
-Indicates whether data for the PivotTable report is saved with the workbook.
-
-**Type:** boolean
-
-### PivotTable.RefreshDataOnOpeningFile property {#refreshdataonopeningfile}
-
-Indicates whether Refresh Data when Opening File.
-
-**Type:** boolean
-
-### PivotTable.RefreshDataFlag property {#refreshdataflag}
-
-Indicates whether Refreshing Data or not.
-
-**Type:** boolean
-
-### PivotTable.SourceType property {#sourcetype}
-
-The value of the property is PivotTableSourceType integer constant.
-
-**Type:** byte
-
-### PivotTable.ExternalConnectionDataSource property {#externalconnectiondatasource}
-
-Gets the external connection data source.
-
-**Type:** ExternalConnection
-
-### PivotTable.DataSource property {#datasource}
-
-Gets and sets the data source of the pivot table.
-
-**Type:** String[]
-
-### PivotTable.PivotFormats property {#pivotformats}
-
-Gets the collection of formats applied to PivotTable.
-
-**Type:** PivotTableFormatCollection
-
-### PivotTable.ItemPrintTitles property {#itemprinttitles}
-
-Indicates whether PivotItem names should be repeated at the top of each printed page.
-
-**Type:** boolean
-
-### PivotTable.RepeatItemsOnEachPrintedPage property {#repeatitemsoneachprintedpage}
-
-**Type:** boolean
-
-### PivotTable.PrintTitles property {#printtitles}
-
-Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false.
-
-**Type:** boolean
-
-### PivotTable.DisplayImmediateItems property {#displayimmediateitems}
-
-Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The default value is true.
-
-**Type:** boolean
-
-### PivotTable.IsSelected property {#isselected}
-
-Indicates whether this PivotTable is selected.
-
-**Type:** boolean
-
-### PivotTable.ShowPivotStyleRowHeader property {#showpivotstylerowheader}
-
-Indicates whether the row header in the pivot table should have the style applied.
-
-**Type:** boolean
-
-### PivotTable.ShowPivotStyleColumnHeader property {#showpivotstylecolumnheader}
-
-Indicates whether the column header in the pivot table should have the style applied.
-
-**Type:** boolean
-
-### PivotTable.ShowPivotStyleRowStripes property {#showpivotstylerowstripes}
-
-Indicates whether row stripe formatting is applied.
-
-**Type:** boolean
-
-### PivotTable.ShowPivotStyleColumnStripes property {#showpivotstylecolumnstripes}
-
-Indicates whether stripe formatting is applied for column.
-
-**Type:** boolean
-
-### PivotTable.ShowPivotStyleLastColumn property {#showpivotstylelastcolumn}
-
-Indicates whether the column formatting is applied.
-
-**Type:** boolean
-
-### getHorizontalPageBreaks() {#gethorizontalpagebreaks}
-
-### getHorizontalBreaks() {#gethorizontalbreaks}
-
-get pivot table row index list of horizontal pagebreaks
-
-### showInCompactForm() {#showincompactform}
-
-Layouts the PivotTable in compact form.
-
-### showInOutlineForm() {#showinoutlineform}
-
-Layouts the PivotTable in outline form.
-
-### showInTabularForm() {#showintabularform}
-
-Layouts the PivotTable in tabular form.
-
-### getCellByDisplayName(displayName) {#getcellbydisplayname}
-
-Gets the Cell object by the display name of PivotField.
+| [addCalculatedField](#addcalculatedfield)(str, str, bool) | Adds a calculated field to pivot field. |
+| [addCalculatedField](#addcalculatedfield_1)(str, str) | Adds a calculated field to pivot field and drag it to data area. |
+| [addFieldToArea](#addfieldtoarea)(int, str) | Adds the field to the specific area. |
+| [addFieldToArea](#addfieldtoarea_1)(int, int) | Adds the field to the specific area. |
+| [addFieldToArea](#addfieldtoarea_2)(int, PivotField) | Adds the field to the specific area. |
+| [calculateData](#calculatedata)() | Calculates data of pivottable to cells. |
+| [calculateData](#calculatedata_1)(PivotTableCalculateOption) | Calculates pivot table with options. |
+| [calculateRange](#calculaterange)() | Calculates pivottable's range. |
+| [changeDataSource](#changedatasource)(list[str]) | Change data source of the pivot table. |
+| [clearAll](#clearall)() | Remove all fields from regions. |
+| [clearData](#cleardata)() | Clear data and formatting of PivotTable view. |
+| [clearFilters](#clearfilters)() | Clears all filters of this pivot table. |
+| [copyStyle](#copystyle)(PivotTable) | Copies named style from another pivot table. |
+| [dispose](#dispose)() | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
+| [exportViewToJson](#exportviewtojson)(PivotViewToJsonOptions) | Exports pivot view as JSON. |
+| [fields](#fields)(int) | :deprecated: Use PivotField.GetFields(PivotFieldType) method instead. |
+| [format](#format)(PivotArea, Style) | Formats selected area of the PivotTable. |
+| [format](#format_1)(CellArea, Style) | Formats selected area of the PivotTable. |
+| [format](#format_2)(int, int, Style) | Formats the cell in the pivottable area |
+| [formatAll](#formatall)(Style) | Format all the cell in the pivottable area |
+| [formatRow](#formatrow)(int, Style) | Format the row data in the pivottable area |
+| [getAllowMultipleFiltersPerField](#getallowmultiplefiltersperfield)() | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. |
+| [getAltTextDescription](#getalttextdescription)() | Gets the description of the alt text. |
+| [getAltTextTitle](#getalttexttitle)() | Gets the title of the alter text. |
+| [getAutoFormatType](#getautoformattype)() | Gets the auto format type of PivotTable. See PivotTableAutoFormatType |
+| [getAutofitColumnWidthOnUpdate](#getautofitcolumnwidthonupdate)() | Indicates whether to autofit column width on update |
+| [getBaseFields](#getbasefields)() | Returns all base pivot fields in the PivotTable. |
+| [getButtonArea](#getbuttonarea)(int) | Gets the area contains field button. |
+| [getCellByDisplayName](#getcellbydisplayname)(str) | Gets the Cell object by the display name of PivotField. |
+| [getChildren](#getchildren)() | :deprecated: Use PivotTable.GetDependentPivotTables() method instead. |
+| [getColumnFields](#getcolumnfields)() | Returns a PivotFields object that are currently shown as column fields. |
+| [getColumnGrand](#getcolumngrand)() | :deprecated: Use PivotTable.ShowColumnGrandTotals property instead. |
+| [getColumnHeaderCaption](#getcolumnheadercaption)() | Gets the custom Caption of the Column Header of the PivotTable. |
+| [getColumnRange](#getcolumnrange)() | Returns a CellArea object that represents the range that contains the column area in the PivotTable report. Read-only. |
+| [getConditionalFormats](#getconditionalformats)() | Gets the conditional formats of the pivot table. |
+| [getCustomListSort](#getcustomlistsort)() | Indicates whether consider built-in custom list when sort data |
+| [getDataBodyRange](#getdatabodyrange)() | Returns a CellArea object that represents the range that contains the data area in the list between the header row and the insert row. Read-only. |
+| [getDataField](#getdatafield)() | :deprecated: Use PivotTable.ValuesField property instead. |
+| [getDataFieldHeaderName](#getdatafieldheadername)() | Gets the name of the value area field header in the PivotTable. |
+| [getDataFields](#getdatafields)() | Gets a PivotFieldCollection that represents all the data fields in a PivotTable. |
+| [getDataSource](#getdatasource)() | Gets the data source of the pivot table. |
+| [getDependentPivotTables](#getdependentpivottables)() | Gets all PivotTables that use this PivotTable as their data source. |
+| [getDisplayErrorString](#getdisplayerrorstring)() | Indicates whether the PivotTable report displays a custom string in cells that contain errors. |
+| [getDisplayImmediateItems](#getdisplayimmediateitems)() | Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The default value is true. |
+| [getDisplayNullString](#getdisplaynullstring)() | Indicates whether the PivotTable report displays a custom string if the value is null. |
+| [getEnableDataValueEditing](#getenabledatavalueediting)() | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable. The default value is false. |
+| [getEnableDrilldown](#getenabledrilldown)() | Indicates whether drilldown is enabled. |
+| [getEnableFieldDialog](#getenablefielddialog)() | Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field. |
+| [getEnableFieldList](#getenablefieldlist)() | Indicates whether the field list for the PivotTable is available on the view of Excel. |
+| [getEnableWizard](#getenablewizard)() | Indicates whether the PivotTable Wizard is available. |
+| [getErrorString](#geterrorstring)() | Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is an empty string. |
+| [getExternalConnectionDataSource](#getexternalconnectiondatasource)() | :deprecated: Use PivotTable.GetSourceDataConnections() method instead. |
+| [getFieldListSortAscending](#getfieldlistsortascending)() | Indicates whether fields in the PivotTable are sorted in non-default order in the field list. |
+| [getFields](#getfields)(int) | Gets the specific pivot field list by the region. |
+| [getFilterArea](#getfilterarea)() | Gets the area of filter region. |
+| [getGrandTotalName](#getgrandtotalname)() | Returns the label that is displayed in the grand total column or row heading. The default value is the string "Grand Total". |
+| [getHorizontalBreaks](#gethorizontalbreaks)() | :deprecated: Use ivotTable.GetHorizontalPageBreaks() method instead. |
+| [getHorizontalPageBreaks](#gethorizontalpagebreaks)() | Gets horizontal page breaks of this pivot table. |
+| [getIndent](#getindent)() | Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form. |
+| [getItemPrintTitles](#getitemprinttitles)() | :deprecated: Use PivotTable.RepeatItemsOnEachPrintedPage property instead. |
+| [getManualUpdate](#getmanualupdate)() | Indicates whether the PivotTable report is recalculated only at the user's request. |
+| [getMergeLabels](#getmergelabels)() | Gets whether to merge row/column field labels that span multiple cells. |
+| [getMissingItemsLimit](#getmissingitemslimit)() | :deprecated: Use PivotCache.MissingItemsLimit propery instead. |
+| [getName](#getname)() | Gets the name of the PivotTable |
+| [getNamesOfSourceDataConnections](#getnamesofsourcedataconnections)() | Gets the names of external source data connections. |
+| [getNullString](#getnullstring)() | Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default value is an empty string. |
+| [getPageFieldOrder](#getpagefieldorder)() | Gets the order in which page fields are added to the PivotTable report's layout. See PrintOrderType |
+| [getPageFieldWrapCount](#getpagefieldwrapcount)() | Gets the number of page fields in each column or row in the PivotTable report. |
+| [getPageFields](#getpagefields)() | Returns a PivotFieldCollection that are currently shown as page fields. |
+| [getPivotCache](#getpivotcache)() | Gets the data source. |
+| [getPivotFilters](#getpivotfilters)() | Returns all filters in the pivot table. |
+| [getPivotFormatConditions](#getpivotformatconditions)() | :deprecated: Use PivotTable.ConditionalFormats property instead. |
+| [getPivotFormats](#getpivotformats)() | Gets all cell formats applied to this pivot table. |
+| [getPivotTableStyle](#getpivottablestyle)() | Gets TableStyle settings of this pivot table. |
+| [getPivotTableStyleName](#getpivottablestylename)() | Gets style name of the pivot table. |
+| [getPivotTableStyleType](#getpivottablestyletype)() | Gets the built-in pivot table style. See PivotTableStyleType |
+| [getPivotTablesWithSamePivotCache](#getpivottableswithsamepivotcache)() | Gets all pivot tables with same pivot cache. |
+| [getPreserveCellFormattingOnUpdate](#getpreservecellformattingonupdate)() | Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated. |
+| [getPreserveFormatting](#getpreserveformatting)() | :deprecated: Use PivotTable.PreserveCellFormattingOnUpdate property instead. |
+| [getPrintDrill](#getprintdrill)() | Specifies a boolean value that indicates whether drill indicators should be printed. Print expand/collapse buttons when displayed on pivottable. |
+| [getPrintTitles](#getprinttitles)() | Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false. |
+| [getRefreshDataOnOpeningFile](#getrefreshdataonopeningfile)() | Indicates whether Refresh Data when Opening File. |
+| [getRefreshDate](#getrefreshdate)() | Gets the last date time when the PivotTable was refreshed. |
+| [getRefreshedByWho](#getrefreshedbywho)() | Gets the name of the last user who refreshed this PivotTable |
+| [getRepeatItemsOnEachPrintedPage](#getrepeatitemsoneachprintedpage)() | Indicates whether captions of pivot item on the row area are repeated on each printed page for pivot fields in tabular form. |
+| [getRowFields](#getrowfields)() | Returns a PivotFieldCollection that are currently shown as row fields. |
+| [getRowGrand](#getrowgrand)() | :deprecated: Use PivotTable.ShowRowGrandTotals property instead. |
+| [getRowHeaderCaption](#getrowheadercaption)() | Gets custom caption of the Row Header in this PivotTable. |
+| [getRowRange](#getrowrange)() | Returns a CellArea object that represents the range that contains the row area in the PivotTable report. Read-only. |
+| [getSaveData](#getsavedata)() | Indicates whether data for the PivotTable report is saved with the workbook. |
+| [getShowColumnGrandTotals](#getshowcolumngrandtotals)() | Indicates whether to show grand totals for columns of this pivot table. |
+| [getShowDataTips](#getshowdatatips)() | Indicates whether tooltips should be displayed for PivotTable data cells. |
+| [getShowDrill](#getshowdrill)() | Gets whether showing expand/collapse buttons. |
+| [getShowEmptyCol](#getshowemptycol)() | Indicates whether to include empty columns in the table |
+| [getShowEmptyRow](#getshowemptyrow)() | Indicates whether to include empty rows in the table. |
+| [getShowHeaders](#getshowheaders)() | Whether to show data field captions and pivot field captions on the row axis and the column axis in the PivotTable view. |
+| [getShowMemberPropertyTips](#getshowmemberpropertytips)() | Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips. |
+| [getShowPivotStyleColumnHeader](#getshowpivotstylecolumnheader)() | Indicates whether the column header in the pivot table should have the style applied. |
+| [getShowPivotStyleColumnStripes](#getshowpivotstylecolumnstripes)() | Indicates whether stripe formatting is applied for column. |
+| [getShowPivotStyleLastColumn](#getshowpivotstylelastcolumn)() | Indicates whether the column formatting is applied. |
+| [getShowPivotStyleRowHeader](#getshowpivotstylerowheader)() | Indicates whether the row header in the pivot table should have the style applied. |
+| [getShowPivotStyleRowStripes](#getshowpivotstylerowstripes)() | Indicates whether row stripe formatting is applied. |
+| [getShowRowGrandTotals](#getshowrowgrandtotals)() | Indicates whether to show grand totals for rows of the pivot table. |
+| [getShowRowHeaderCaption](#getshowrowheadercaption)() | :deprecated: Use PivotTable.ShowHeaders property instead. |
+| [getShowValuesRow](#getshowvaluesrow)() | Indicates whether showing values row. |
+| [getSource](#getsource)() | Get the data source of this pivot table. |
+| [getSource](#getsource_1)(bool) | Get the data source of this pivot table. |
+| [getSourceDataConnections](#getsourcedataconnections)() | Gets the external connection data sources. |
+| [getSourceType](#getsourcetype)() | Gets the data source type of the pivot table. See PivotTableSourceType |
+| [getSubtotalHiddenPageItems](#getsubtotalhiddenpageitems)() | Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block totals, and grand totals. The default value is False. |
+| [getTableRange1](#gettablerange1)() | Returns a CellArea object that represents the range containing the entire PivotTable report, but doesn't include page fields. Read-only. |
+| [getTableRange2](#gettablerange2)() | Returns a CellArea object that represents the range containing the entire PivotTable report, includes page fields. Read-only. |
+| [getTag](#gettag)() | Gets a user-defined string that is associated with this PivotTable view. |
+| [getTopRightArea](#gettoprightarea)() | Represents the blank area at the top-right of the PivotTable (top-left for RTL sheets). |
+| [getValuesField](#getvaluesfield)() | Gets a PivotField object that represents all the data fields in a PivotTable. Read-only. It would only be created when there are two or more data fields in the Data region. Defaultly it is in row region. You can drag it to the row/column region with PivotTable.AddFieldToArea() method . |
+| [hasBlankRows](#hasblankrows)() | :deprecated: Use PivotField.InsertBlankRow property instead. |
+| [isAutoFormat](#isautoformat)() | Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable option for Excel 2003 |
+| [isExcel2003Compatible](#isexcel2003compatible)() | Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less than or equal to 255 characters, so if the string is greater than 255 characters, it will be truncated. if false, a string will not have the aforementioned restriction. The default value is true. |
+| [isGridDropZones](#isgriddropzones)() | Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid) |
+| [isMultipleFieldFilters](#ismultiplefieldfilters)() | :deprecated: Use PivotTable.AllowMultipleFiltersPerField property instead. |
+| [isSelected](#isselected)() | Indicates whether this PivotTable is selected. |
+| [move](#move)(int, int) | :deprecated: Use PivotTable.MoveTo() method instead. |
+| [move](#move_1)(str) | :deprecated: Use PivotTable.MoveTo() method instead. |
+| [moveItem](#moveitem)(int, list[str], bool, int) | Move one item up or down. |
+| [moveTo](#moveto)(int, int) | Moves the PivotTable to a different location in the worksheet. |
+| [moveTo](#moveto_1)(int, int, int) | Moves the PivotTable to a different location in the worksheet. |
+| [moveTo](#moveto_2)(str) | Moves the PivotTable to a different location in the worksheet. |
+| [refresh](#refresh)(PivotTableRefreshOption) | Refresh PivotTable.getPivotCache() from data source and calculate data and style for pivot view. |
+| [refresh](#refresh_1)() | Refresh PivotTable.getPivotCache() from data source and calculate data and style for pivot view. |
+| [refreshData](#refreshdata)() | :deprecated: Use PivotCache.Refresh() method instead. |
+| [refreshData](#refreshdata_1)(PivotTableRefreshOption) | :deprecated: Use PivotCache.Refresh() method instead. |
+| [removeField](#removefield)(int, str) | Removes a field from specific field area |
+| [removeField](#removefield_1)(int, int) | Removes a field from specific pivot region. |
+| [removeField](#removefield_2)(int, PivotField) | Remove field from specific field area |
+| [selectArea](#selectarea)(CellArea) | Select an area of pivot table view. |
+| [setAllowMultipleFiltersPerField](#setallowmultiplefiltersperfield)(bool) | Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them. |
+| [setAltTextDescription](#setalttextdescription)(str) | Gets the description of the alt text. |
+| [setAltTextTitle](#setalttexttitle)(str) | Sets the title of the alter text. |
+| [setAutoFormat](#setautoformat)(bool) | Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable option for Excel 2003 |
+| [setAutoFormatType](#setautoformattype)(int) | Sets the auto format type of PivotTable. See PivotTableAutoFormatType |
+| [setAutofitColumnWidthOnUpdate](#setautofitcolumnwidthonupdate)(bool) | Indicates whether to autofit column width on update |
+| [setColumnGrand](#setcolumngrand)(bool) | :deprecated: Use PivotTable.ShowColumnGrandTotals property instead. |
+| [setColumnHeaderCaption](#setcolumnheadercaption)(str) | Sets the custom Caption of the Column Header of the PivotTable. |
+| [setCustomListSort](#setcustomlistsort)(bool) | Indicates whether consider built-in custom list when sort data |
+| [setDataFieldHeaderName](#setdatafieldheadername)(str) | Sets the name of the value area field header in the PivotTable. |
+| [setDataSource](#setdatasource)(list[str]) | Sets the data source of the pivot table. |
+| [setDisplayErrorString](#setdisplayerrorstring)(bool) | Indicates whether the PivotTable report displays a custom string in cells that contain errors. |
+| [setDisplayImmediateItems](#setdisplayimmediateitems)(bool) | Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The default value is true. |
+| [setDisplayNullString](#setdisplaynullstring)(bool) | Indicates whether the PivotTable report displays a custom string if the value is null. |
+| [setEnableDataValueEditing](#setenabledatavalueediting)(bool) | Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable. The default value is false. |
+| [setEnableDrilldown](#setenabledrilldown)(bool) | Indicates whether drilldown is enabled. |
+| [setEnableFieldDialog](#setenablefielddialog)(bool) | Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field. |
+| [setEnableFieldList](#setenablefieldlist)(bool) | Indicates whether the field list for the PivotTable is available on the view of Excel. |
+| [setEnableWizard](#setenablewizard)(bool) | Indicates whether the PivotTable Wizard is available. |
+| [setErrorString](#seterrorstring)(str) | Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is an empty string. |
+| [setExcel2003Compatible](#setexcel2003compatible)(bool) | Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less than or equal to 255 characters, so if the string is greater than 255 characters, it will be truncated. if false, a string will not have the aforementioned restriction. The default value is true. |
+| [setFieldListSortAscending](#setfieldlistsortascending)(bool) | Indicates whether fields in the PivotTable are sorted in non-default order in the field list. |
+| [setGrandTotalName](#setgrandtotalname)(str) | Returns the label that is displayed in the grand total column or row heading. The default value is the string "Grand Total". |
+| [setGridDropZones](#setgriddropzones)(bool) | Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid) |
+| [setHasBlankRows](#sethasblankrows)(bool) | :deprecated: Use PivotField.InsertBlankRow property instead. |
+| [setIndent](#setindent)(int) | Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form. |
+| [setItemPrintTitles](#setitemprinttitles)(bool) | :deprecated: Use PivotTable.RepeatItemsOnEachPrintedPage property instead. |
+| [setManualUpdate](#setmanualupdate)(bool) | Indicates whether the PivotTable report is recalculated only at the user's request. |
+| [setMergeLabels](#setmergelabels)(bool) | Sets whether to merge row/column field labels that span multiple cells. |
+| [setMissingItemsLimit](#setmissingitemslimit)(int) | :deprecated: Use PivotCache.MissingItemsLimit propery instead. |
+| [setMultipleFieldFilters](#setmultiplefieldfilters)(bool) | :deprecated: Use PivotTable.AllowMultipleFiltersPerField property instead. |
+| [setName](#setname)(str) | Gets the name of the PivotTable |
+| [setNullString](#setnullstring)(str) | Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default value is an empty string. |
+| [setPageFieldOrder](#setpagefieldorder)(int) | Sets the order in which page fields are added to the PivotTable report's layout. See PrintOrderType |
+| [setPageFieldWrapCount](#setpagefieldwrapcount)(int) | Gets the number of page fields in each column or row in the PivotTable report. |
+| [setPivotTableStyle](#setpivottablestyle)(TableStyle) | Gets TableStyle settings of this pivot table. |
+| [setPivotTableStyleName](#setpivottablestylename)(str) | Sets style name of the pivot table. |
+| [setPivotTableStyleType](#setpivottablestyletype)(int) | Sets the built-in pivot table style. See PivotTableStyleType |
+| [setPreserveCellFormattingOnUpdate](#setpreservecellformattingonupdate)(bool) | Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated. |
+| [setPreserveFormatting](#setpreserveformatting)(bool) | :deprecated: Use PivotTable.PreserveCellFormattingOnUpdate property instead. |
+| [setPrintDrill](#setprintdrill)(bool) | Specifies a boolean value that indicates whether drill indicators should be printed. Print expand/collapse buttons when displayed on pivottable. |
+| [setPrintTitles](#setprinttitles)(bool) | Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false. |
+| [setRefreshDataOnOpeningFile](#setrefreshdataonopeningfile)(bool) | Indicates whether Refresh Data when Opening File. |
+| [setRepeatItemsOnEachPrintedPage](#setrepeatitemsoneachprintedpage)(bool) | Indicates whether captions of pivot item on the row area are repeated on each printed page for pivot fields in tabular form. |
+| [setRowGrand](#setrowgrand)(bool) | :deprecated: Use PivotTable.ShowRowGrandTotals property instead. |
+| [setRowHeaderCaption](#setrowheadercaption)(str) | Sets custom caption of the Row Header in this PivotTable. |
+| [setSaveData](#setsavedata)(bool) | Indicates whether data for the PivotTable report is saved with the workbook. |
+| [setSelected](#setselected)(bool) | Indicates whether this PivotTable is selected. |
+| [setShowColumnGrandTotals](#setshowcolumngrandtotals)(bool) | Indicates whether to show grand totals for columns of this pivot table. |
+| [setShowDataTips](#setshowdatatips)(bool) | Indicates whether tooltips should be displayed for PivotTable data cells. |
+| [setShowDrill](#setshowdrill)(bool) | Sets whether showing expand/collapse buttons. |
+| [setShowEmptyCol](#setshowemptycol)(bool) | Indicates whether to include empty columns in the table |
+| [setShowEmptyRow](#setshowemptyrow)(bool) | Indicates whether to include empty rows in the table. |
+| [setShowHeaders](#setshowheaders)(bool) | Whether to show data field captions and pivot field captions on the row axis and the column axis in the PivotTable view. |
+| [setShowMemberPropertyTips](#setshowmemberpropertytips)(bool) | Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips. |
+| [setShowPivotStyleColumnHeader](#setshowpivotstylecolumnheader)(bool) | Indicates whether the column header in the pivot table should have the style applied. |
+| [setShowPivotStyleColumnStripes](#setshowpivotstylecolumnstripes)(bool) | Indicates whether stripe formatting is applied for column. |
+| [setShowPivotStyleLastColumn](#setshowpivotstylelastcolumn)(bool) | Indicates whether the column formatting is applied. |
+| [setShowPivotStyleRowHeader](#setshowpivotstylerowheader)(bool) | Indicates whether the row header in the pivot table should have the style applied. |
+| [setShowPivotStyleRowStripes](#setshowpivotstylerowstripes)(bool) | Indicates whether row stripe formatting is applied. |
+| [setShowRowGrandTotals](#setshowrowgrandtotals)(bool) | Indicates whether to show grand totals for rows of the pivot table. |
+| [setShowRowHeaderCaption](#setshowrowheadercaption)(bool) | :deprecated: Use PivotTable.ShowHeaders property instead. |
+| [setShowValuesRow](#setshowvaluesrow)(bool) | Indicates whether showing values row. |
+| [setSubtotalHiddenPageItems](#setsubtotalhiddenpageitems)(bool) | Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block totals, and grand totals. The default value is False. |
+| [setTag](#settag)(str) | Sets a user-defined string that is associated with this PivotTable view. |
+| [showDetail](#showdetail)(int, int, bool, int, int) | Show the detail of one item in the data region to a new Table. |
+| [showInCompactForm](#showincompactform)() | Layouts the PivotTable view in compact form. |
+| [showInOutlineForm](#showinoutlineform)() | Layouts the PivotTable in outline form. |
+| [showInTabularForm](#showintabularform)() | Layouts the PivotTable in tabular form. |
+| [showReportFilterPage](#showreportfilterpage)(PivotField) | Show all the report filter pages according to PivotField, the PivotField must be located in the PageFields. |
+| [showReportFilterPageByIndex](#showreportfilterpagebyindex)(int) | Show all the report filter pages according to the position index in the PageFields |
+| [showReportFilterPageByName](#showreportfilterpagebyname)(str) | Show all the report filter pages according to PivotField's name, the PivotField must be located in the PageFields. |
+
+### addCalculatedField(str, str, bool) {#addcalculatedfield}
+
+Adds a calculated field to pivot field.
+
+```python
+def addCalculatedField(self, name : str, formula : str, dragToDataArea : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| displayName | String | the DisplayName of PivotField |
+| name | str | The name of the calculated field |
+| formula | str | The formula of the calculated field. |
+| dragToDataArea | bool | True,drag this field to data area immediately |
 
-**Returns:** the Cell object
+**Returns:** None
 
-### getDependentPivotTables() {#getdependentpivottables}
+### addCalculatedField(str, str) {#addcalculatedfield_1}
 
-### getChildren() {#getchildren}
+Adds a calculated field to pivot field and drag it to data area.
 
-Gets the Children Pivot Tables which use this PivotTable data as data source.
-
-**Returns:** the PivotTable array object
-
-### getSourceDataConnections() {#getsourcedataconnections}
-
-### getNamesOfSourceDataConnections() {#getnamesofsourcedataconnections}
-
-### changeDataSource(source) {#changedatasource}
-
-Set pivottable's source data. Sheet1!$A$1:$C$3
-
-### getSource() (1 of 2) {#getsource}
-
-Get pivottable's source data.
-
----
-
-### getSource(isOriginal) (2 of 2) {#getsource-1}
-
-### refreshData() (1 of 2) {#refreshdata}
-
-Refreshes pivottable's data and setting from it's data source.
-
-We will gather data from data source to a pivot cache ,then calculate the data in the cache to the cells. This method is only used to gather all data to a pivot cache.
-
----
-
-### refreshData(option) (2 of 2) {#refreshdata-1}
-
-Refreshes pivottable's data and setting from it's data source with options.
+```python
+def addCalculatedField(self, name : str, formula : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | PivotTableRefreshOption | The options for refreshing data source of pivot table. |
+| name | str | The name of the calculated field |
+| formula | str | The formula of the calculated field. |
 
-### calculateData() (1 of 2) {#calculatedata}
+**Returns:** None
 
-Calculates pivottable's data to cells.
+### addFieldToArea(int, str) {#addfieldtoarea}
 
-Cell.Value in the pivot range could not return the correct result if the method is not been called. This method calculates data with an inner pivot cache,not original data source. So if the data source is changed, please call RefreshData() method first.
+Adds the field to the specific area.
 
----
-
-### calculateData(option) (2 of 2) {#calculatedata-1}
-
-Calculating pivot tables with options
+```python
+def addFieldToArea(self, fieldType : int, fieldName : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| option | PivotTableCalculateOption |  |
+| fieldType | int | PivotFieldType. The fields area type. |
+| fieldName | str | The name in the base fields. |
 
-### getPivotTablesWithSamePivotCache() {#getpivottableswithsamepivotcache}
+**Returns:** The field position in the specific fields.If there is no field named as it, return -1.
 
-### clearData() {#cleardata}
+### addFieldToArea(int, int) {#addfieldtoarea_1}
 
-Clear PivotTable's data and formatting
+Adds the field to the specific area.
 
-If this method is not called before you add or delete PivotField, Maybe the PivotTable data is not corrected
+```python
+def addFieldToArea(self, fieldType : int, baseFieldIndex : int) -> int
+```
 
-### clearFilters() {#clearfilters}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int | PivotFieldType. The fields area type. |
+| baseFieldIndex | int | The index in the base fields. |
 
-### clearAll() {#clearall}
+**Returns:** The field position in the specific fields.
+
+### addFieldToArea(int, PivotField) {#addfieldtoarea_2}
+
+Adds the field to the specific area.
+
+```python
+def addFieldToArea(self, fieldType : int, pivotField : PivotField) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int | PivotFieldType. the fields area type. |
+| pivotField | PivotField | the field in the base fields. |
+
+**Returns:** the field position in the specific fields.
+
+### calculateData() {#calculatedata}
+
+Calculates data of pivottable to cells.
+
+```python
+def calculateData(self) -> None
+```
+
+**Returns:** None
+
+### calculateData(PivotTableCalculateOption) {#calculatedata_1}
+
+Calculates pivot table with options.
+
+```python
+def calculateData(self, option : PivotTableCalculateOption) -> list[PivotTable]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| option | PivotTableCalculateOption | The options for calculating the pivot table |
+
+**Returns:** Returns all pivot tables which have been calculated. If PivotTableCalculateOption.getRefreshData() is true,all pivot tables based on same pivot cache will be calculated together.
 
 ### calculateRange() {#calculaterange}
 
 Calculates pivottable's range.
 
-If this method is not been called,maybe the pivottable range is not corrected.
+```python
+def calculateRange(self) -> None
+```
 
-### formatAll(style) {#formatall}
+**Returns:** None
 
-Format all the cell in the pivottable area
+### changeDataSource(list[str]) {#changedatasource}
+
+Change data source of the pivot table.
+
+```python
+def changeDataSource(self, source : list[str]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| style | Style | Style which is to format |
+| source | list[str] |  |
 
-### formatRow(row, style) {#formatrow}
+**Returns:** None
 
-Format the row data in the pivottable area
+### clearAll() {#clearall}
+
+Remove all fields from regions.
+
+```python
+def clearAll(self) -> None
+```
+
+**Returns:** None
+
+### clearData() {#cleardata}
+
+Clear data and formatting of PivotTable view.
+
+```python
+def clearData(self) -> None
+```
+
+**Returns:** None
+
+### clearFilters() {#clearfilters}
+
+Clears all filters of this pivot table.
+
+```python
+def clearFilters(self) -> None
+```
+
+**Returns:** None
+
+### copyStyle(PivotTable) {#copystyle}
+
+Copies named style from another pivot table.
+
+```python
+def copyStyle(self, pivotTable : PivotTable) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| row | int | Row Index of the Row object |
-| style | Style | Style which is to format |
+| pivotTable | PivotTable | Source pivot table. |
 
-### format(pivotArea, style) (1 of 3) {#format}
+**Returns:** None
+
+### dispose() {#dispose}
+
+Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+
+```python
+def dispose(self) -> None
+```
+
+**Returns:** None
+
+### exportViewToJson(PivotViewToJsonOptions) {#exportviewtojson}
+
+Exports pivot view as JSON.
+
+```python
+def exportViewToJson(self, options : PivotViewToJsonOptions) -> str
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | PivotViewToJsonOptions |  |
+
+**Returns:** str
+
+### fields(int) {#fields}
+
+:deprecated: Use PivotField.GetFields(PivotFieldType) method instead.
+
+```python
+def fields(self, fieldType : int) -> PivotFieldCollection
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int |  |
+
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
+
+### format(PivotArea, Style) {#format}
 
 Formats selected area of the PivotTable.
 
+```python
+def format(self, pivotArea : PivotArea, style : Style) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pivotArea | PivotArea |  |
-| style | Style |  |
+| pivotArea | PivotArea | The selected pivot view area. |
+| style | Style | The formatted setting. |
 
----
+**Returns:** None
 
-### format(ca, style) (2 of 3) {#format-1}
+### format(CellArea, Style) {#format_1}
 
----
+Formats selected area of the PivotTable.
 
-### format(row, column, style) (3 of 3) {#format-2}
+```python
+def format(self, ca : CellArea, style : Style) -> None
+```
 
-Format the cell in the pivottable area
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ca | CellArea | The range of the cells. |
+| style | Style | The style |
+
+**Returns:** None
+
+### format(int, int, Style) {#format_2}
+
+Formats the cell in the pivottable area
+
+```python
+def format(self, row : int, column : int, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -812,282 +480,2253 @@ Format the cell in the pivottable area
 | column | int | Column index of the cell |
 | style | Style | Style which is to format the cell |
 
-### selectArea(ca) {#selectarea}
+**Returns:** None
 
-### showDetail(rowOffset, columnOffset, newSheet, destRow, destColumn) {#showdetail}
+### formatAll(Style) {#formatall}
 
-### setAutoGroupField(baseFieldIndex) (1 of 2) {#setautogroupfield}
+Format all the cell in the pivottable area
 
-Sets auto field group by the PivotTable.
-
-baseFieldIndex - The row or column field index in the base fields NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
-
----
-
-### setAutoGroupField(pivotField) (2 of 2) {#setautogroupfield-1}
-
-Sets auto field group by the PivotTable.
-
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def formatAll(self, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pivotField | PivotField | The row or column field in the specific fields |
+| style | Style | Style which is to format |
 
-### setManualGroupField(baseFieldIndex, startVal, endVal, groupByList, intervalNum) (1 of 4) {#setmanualgroupfield}
+**Returns:** None
 
-Sets manual field group by the PivotTable.
+### formatRow(int, Style) {#formatrow}
 
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+Format the row data in the pivottable area
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| baseFieldIndex | int | The row or column field index in the base fields |
-| startVal | float | Specifies the starting value for numeric grouping. |
-| endVal | float | Specifies the ending value for numeric grouping. |
-| groupByList | ArrayList | Specifies the grouping type list. Specified by PivotTableGroupType |
-| intervalNum | float | Specifies the interval number group by numeric grouping. |
-
----
-
-### setManualGroupField(pivotField, startVal, endVal, groupByList, intervalNum) (2 of 4) {#setmanualgroupfield-1}
-
-Sets manual field group by the PivotTable.
-
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def formatRow(self, row : int, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pivotField | PivotField | The row or column field in the base fields |
-| startVal | float | Specifies the starting value for numeric grouping. |
-| endVal | float | Specifies the ending value for numeric grouping. |
-| groupByList | ArrayList | Specifies the grouping type list. Specified by PivotTableGroupType |
-| intervalNum | float | Specifies the interval number group by numeric grouping. |
+| row | int | Row Index of the Row object |
+| style | Style | Style which is to format |
 
----
+**Returns:** None
 
-### setManualGroupField(baseFieldIndex, startVal, endVal, groupByList, intervalNum) (3 of 4) {#setmanualgroupfield-2}
+### getAllowMultipleFiltersPerField() {#getallowmultiplefiltersperfield}
 
-Sets manual field group by the PivotTable.
+Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them.
 
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getAllowMultipleFiltersPerField(self) -> bool
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| baseFieldIndex | int | The row or column field index in the base fields |
-| startVal | DateTime | Specifies the starting value for date grouping. |
-| endVal | DateTime | Specifies the ending value for date grouping. |
-| groupByList | ArrayList | Specifies the grouping type list. Specified by PivotTableGroupType |
-| intervalNum | int | Specifies the interval number group by in days grouping.The number of days must be positive integer of nonzero |
+**Returns:** bool
 
----
+### getAltTextDescription() {#getalttextdescription}
 
-### setManualGroupField(pivotField, startVal, endVal, groupByList, intervalNum) (4 of 4) {#setmanualgroupfield-3}
+Gets the description of the alt text.
 
-Sets manual field group by the PivotTable.
+```python
+def getAltTextDescription(self) -> str
+```
 
-NOTE: This method is now obsolete. Instead, please use PivotField.GroupBy() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** str
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| pivotField | PivotField | The row or column field in the base fields |
-| startVal | DateTime | Specifies the starting value for date grouping. |
-| endVal | DateTime | Specifies the ending value for date grouping. |
-| groupByList | ArrayList | Specifies the grouping type list. Specified by PivotTableGroupType |
-| intervalNum | int | Specifies the interval number group by in days grouping.The number of days must be positive integer of nonzero |
+### getAltTextTitle() {#getalttexttitle}
 
-### setUngroup(baseFieldIndex) (1 of 2) {#setungroup}
+Gets the title of the alter text.
 
-Sets ungroup by the PivotTable
+```python
+def getAltTextTitle(self) -> str
+```
 
-NOTE: This method is now obsolete. Instead, please use PivotField.Ungroup() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** str
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| baseFieldIndex | int | The row or column field index in the base fields |
+### getAutoFormatType() {#getautoformattype}
 
----
+Gets the auto format type of PivotTable. See PivotTableAutoFormatType
 
-### setUngroup(pivotField) (2 of 2) {#setungroup-1}
+```python
+def getAutoFormatType(self) -> int
+```
 
-Sets ungroup by the PivotTable
+**Returns:** int
 
-NOTE: This method is now obsolete. Instead, please use PivotField.Ungroup() method. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced.
+### getAutofitColumnWidthOnUpdate() {#getautofitcolumnwidthonupdate}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| pivotField | PivotField | The row or column field in the base fields |
+Indicates whether to autofit column width on update
 
-### dispose() {#dispose}
+```python
+def getAutofitColumnWidthOnUpdate(self) -> bool
+```
 
-Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+**Returns:** bool
 
-### copyStyle(pivotTable) {#copystyle}
+### getBaseFields() {#getbasefields}
 
-Copies named style from another pivot table.
+Returns all base pivot fields in the PivotTable.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| pivotTable | PivotTable | Source pivot table. |
+```python
+def getBaseFields(self) -> PivotFieldCollection
+```
 
-### showReportFilterPage(pageField) {#showreportfilterpage}
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
 
-Show all the report filter pages according to PivotField, the PivotField must be located in the PageFields.
+### getButtonArea(int) {#getbuttonarea}
+
+Gets the area contains field button.
+
+```python
+def getButtonArea(self, axisType : int) -> CellArea
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pageField | PivotField | The PivotField object |
+| axisType | int | PivotFieldType. The region type. |
 
-### showReportFilterPageByName(fieldName) {#showreportfilterpagebyname}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-Show all the report filter pages according to PivotField's name, the PivotField must be located in the PageFields.
+### getCellByDisplayName(str) {#getcellbydisplayname}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldName | String | The name of PivotField |
+Gets the Cell object by the display name of PivotField.
 
-### showReportFilterPageByIndex(posIndex) {#showreportfilterpagebyindex}
-
-Show all the report filter pages according to the position index in the PageFields
+```python
+def getCellByDisplayName(self, displayName : str) -> Cell
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| posIndex | int | The position index in the PageFields |
+| displayName | str | the DisplayName of PivotField |
 
-### removeField(fieldType, fieldName) (1 of 3) {#removefield}
+**Returns:** the Cell object
 
-Removes a field from specific field area
+### getChildren() {#getchildren}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. The fields area type. |
-| fieldName | String | The name in the base fields. |
+:deprecated: Use PivotTable.GetDependentPivotTables() method instead.
 
----
+```python
+def getChildren(self) -> list[PivotTable]
+```
 
-### removeField(fieldType, baseFieldIndex) (2 of 3) {#removefield-1}
+**Returns:** list[PivotTable]
 
-Removes a field from specific field area
+### getColumnFields() {#getcolumnfields}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. The fields area type. |
-| baseFieldIndex | int | The field index in the base fields. |
+Returns a PivotFields object that are currently shown as column fields.
 
----
+```python
+def getColumnFields(self) -> PivotFieldCollection
+```
 
-### removeField(fieldType, pivotField) (3 of 3) {#removefield-2}
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
 
-Remove field from specific field area
+### getColumnGrand() {#getcolumngrand}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. the fields area type. |
-| pivotField | PivotField | the field in the base fields. |
+:deprecated: Use PivotTable.ShowColumnGrandTotals property instead.
 
-### addFieldToArea(fieldType, fieldName) (1 of 3) {#addfieldtoarea}
+```python
+def getColumnGrand(self) -> bool
+```
 
-Adds the field to the specific area.
+**Returns:** bool
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. The fields area type. |
-| fieldName | String | The name in the base fields. |
+### getColumnHeaderCaption() {#getcolumnheadercaption}
 
-**Returns:** The field position in the specific fields.If there is no field named as it, return -1.
+Gets the custom Caption of the Column Header of the PivotTable.
 
----
+```python
+def getColumnHeaderCaption(self) -> str
+```
 
-### addFieldToArea(fieldType, baseFieldIndex) (2 of 3) {#addfieldtoarea-1}
+**Returns:** str
 
-Adds the field to the specific area.
+### getColumnRange() {#getcolumnrange}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. The fields area type. |
-| baseFieldIndex | int | The field index in the base fields. |
+Returns a CellArea object that represents the range that contains the column area in the PivotTable report. Read-only.
 
-**Returns:** The field position in the specific fields.
+```python
+def getColumnRange(self) -> CellArea
+```
 
----
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-### addFieldToArea(fieldType, pivotField) (3 of 3) {#addfieldtoarea-2}
+### getConditionalFormats() {#getconditionalformats}
 
-Adds the field to the specific area.
+Gets the conditional formats of the pivot table.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fieldType | int | A PivotFieldType value. the fields area type. |
-| pivotField | PivotField | the field in the base fields. |
+```python
+def getConditionalFormats(self) -> PivotConditionalFormatCollection
+```
 
-**Returns:** the field position in the specific fields.
+**Returns:** [PivotConditionalFormatCollection](../../../asposecells.api/pivotconditionalformatcollection/)
 
-### addCalculatedField(name, formula, dragToDataArea) (1 of 2) {#addcalculatedfield}
+### getCustomListSort() {#getcustomlistsort}
 
-Adds a calculated field to pivot field.
+Indicates whether consider built-in custom list when sort data
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The name of the calculated field |
-| formula | String | The formula of the calculated field. |
-| dragToDataArea | boolean | True,drag this field to data area immediately |
+```python
+def getCustomListSort(self) -> bool
+```
 
----
+**Returns:** bool
 
-### addCalculatedField(name, formula) (2 of 2) {#addcalculatedfield-1}
+### getDataBodyRange() {#getdatabodyrange}
 
-Adds a calculated field to pivot field and drag it to data area.
+Returns a CellArea object that represents the range that contains the data area in the list between the header row and the insert row. Read-only.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | The name of the calculated field |
-| formula | String | The formula of the calculated field. |
+```python
+def getDataBodyRange(self) -> CellArea
+```
 
-### getFields(fieldType) {#getfields}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getDataField() {#getdatafield}
+
+:deprecated: Use PivotTable.ValuesField property instead.
+
+```python
+def getDataField(self) -> PivotField
+```
+
+**Returns:** [PivotField](../../../asposecells.api/pivotfield/)
+
+### getDataFieldHeaderName() {#getdatafieldheadername}
+
+Gets the name of the value area field header in the PivotTable.
+
+```python
+def getDataFieldHeaderName(self) -> str
+```
+
+**Returns:** str
+
+### getDataFields() {#getdatafields}
+
+Gets a PivotFieldCollection that represents all the data fields in a PivotTable.
+
+```python
+def getDataFields(self) -> PivotFieldCollection
+```
+
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
+
+### getDataSource() {#getdatasource}
+
+Gets the data source of the pivot table.
+
+```python
+def getDataSource(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getDependentPivotTables() {#getdependentpivottables}
+
+Gets all PivotTables that use this PivotTable as their data source.
+
+```python
+def getDependentPivotTables(self) -> list[PivotTable]
+```
+
+**Returns:** list[PivotTable]
+
+### getDisplayErrorString() {#getdisplayerrorstring}
+
+Indicates whether the PivotTable report displays a custom string in cells that contain errors.
+
+```python
+def getDisplayErrorString(self) -> bool
+```
+
+**Returns:** bool
+
+### getDisplayImmediateItems() {#getdisplayimmediateitems}
+
+Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The default value is true.
+
+```python
+def getDisplayImmediateItems(self) -> bool
+```
+
+**Returns:** bool
+
+### getDisplayNullString() {#getdisplaynullstring}
+
+Indicates whether the PivotTable report displays a custom string if the value is null.
+
+```python
+def getDisplayNullString(self) -> bool
+```
+
+**Returns:** bool
+
+### getEnableDataValueEditing() {#getenabledatavalueediting}
+
+Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable. The default value is false.
+
+```python
+def getEnableDataValueEditing(self) -> bool
+```
+
+**Returns:** bool
+
+### getEnableDrilldown() {#getenabledrilldown}
+
+Indicates whether drilldown is enabled.
+
+```python
+def getEnableDrilldown(self) -> bool
+```
+
+**Returns:** bool
+
+### getEnableFieldDialog() {#getenablefielddialog}
+
+Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field.
+
+```python
+def getEnableFieldDialog(self) -> bool
+```
+
+**Returns:** bool
+
+### getEnableFieldList() {#getenablefieldlist}
+
+Indicates whether the field list for the PivotTable is available on the view of Excel.
+
+```python
+def getEnableFieldList(self) -> bool
+```
+
+**Returns:** bool
+
+### getEnableWizard() {#getenablewizard}
+
+Indicates whether the PivotTable Wizard is available.
+
+```python
+def getEnableWizard(self) -> bool
+```
+
+**Returns:** bool
+
+### getErrorString() {#geterrorstring}
+
+Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is an empty string.
+
+```python
+def getErrorString(self) -> str
+```
+
+**Returns:** str
+
+### getExternalConnectionDataSource() {#getexternalconnectiondatasource}
+
+:deprecated: Use PivotTable.GetSourceDataConnections() method instead.
+
+```python
+def getExternalConnectionDataSource(self) -> ExternalConnection
+```
+
+**Returns:** [ExternalConnection](../../../asposecells.api/externalconnection/)
+
+### getFieldListSortAscending() {#getfieldlistsortascending}
+
+Indicates whether fields in the PivotTable are sorted in non-default order in the field list.
+
+```python
+def getFieldListSortAscending(self) -> bool
+```
+
+**Returns:** bool
+
+### getFields(int) {#getfields}
 
 Gets the specific pivot field list by the region.
 
+```python
+def getFields(self, fieldType : int) -> PivotFieldCollection
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldType | int | A PivotFieldType value. the region type. |
+| fieldType | int | PivotFieldType. the region type. |
 
 **Returns:** the specific pivot field collection
 
-### fields(fieldType) {#fields}
+### getFilterArea() {#getfilterarea}
 
-Gets the specific fields by the field type.
+Gets the area of filter region.
 
-NOTE: This method is now obsolete. Instead, please use PivotField.GetFields() method. This method will be removed 12 months later since May 2024. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getFilterArea(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getGrandTotalName() {#getgrandtotalname}
+
+Returns the label that is displayed in the grand total column or row heading. The default value is the string "Grand Total".
+
+```python
+def getGrandTotalName(self) -> str
+```
+
+**Returns:** str
+
+### getHorizontalBreaks() {#gethorizontalbreaks}
+
+:deprecated: Use ivotTable.GetHorizontalPageBreaks() method instead.
+
+```python
+def getHorizontalBreaks(self) -> list[Any]
+```
+
+**Returns:** list[Any]
+
+### getHorizontalPageBreaks() {#gethorizontalpagebreaks}
+
+Gets horizontal page breaks of this pivot table.
+
+```python
+def getHorizontalPageBreaks(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getIndent() {#getindent}
+
+Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form.
+
+```python
+def getIndent(self) -> int
+```
+
+**Returns:** int
+
+### getItemPrintTitles() {#getitemprinttitles}
+
+:deprecated: Use PivotTable.RepeatItemsOnEachPrintedPage property instead.
+
+```python
+def getItemPrintTitles(self) -> bool
+```
+
+**Returns:** bool
+
+### getManualUpdate() {#getmanualupdate}
+
+Indicates whether the PivotTable report is recalculated only at the user's request.
+
+```python
+def getManualUpdate(self) -> bool
+```
+
+**Returns:** bool
+
+### getMergeLabels() {#getmergelabels}
+
+Gets whether to merge row/column field labels that span multiple cells.
+
+```python
+def getMergeLabels(self) -> bool
+```
+
+**Returns:** bool
+
+### getMissingItemsLimit() {#getmissingitemslimit}
+
+:deprecated: Use PivotCache.MissingItemsLimit propery  instead.
+
+```python
+def getMissingItemsLimit(self) -> int
+```
+
+**Returns:** int
+
+### getName() {#getname}
+
+Gets the name of the PivotTable
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getNamesOfSourceDataConnections() {#getnamesofsourcedataconnections}
+
+Gets the names of external source data connections.
+
+```python
+def getNamesOfSourceDataConnections(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getNullString() {#getnullstring}
+
+Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default value is an empty string.
+
+```python
+def getNullString(self) -> str
+```
+
+**Returns:** str
+
+### getPageFieldOrder() {#getpagefieldorder}
+
+Gets the order in which page fields are added to the PivotTable report's layout. See PrintOrderType
+
+```python
+def getPageFieldOrder(self) -> int
+```
+
+**Returns:** int
+
+### getPageFieldWrapCount() {#getpagefieldwrapcount}
+
+Gets the number of page fields in each column or row in the PivotTable report.
+
+```python
+def getPageFieldWrapCount(self) -> int
+```
+
+**Returns:** int
+
+### getPageFields() {#getpagefields}
+
+Returns a PivotFieldCollection that are currently shown as page fields.
+
+```python
+def getPageFields(self) -> PivotFieldCollection
+```
+
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
+
+### getPivotCache() {#getpivotcache}
+
+Gets the data source.
+
+```python
+def getPivotCache(self) -> PivotCache
+```
+
+**Returns:** [PivotCache](../../../asposecells.api/pivotcache/)
+
+### getPivotFilters() {#getpivotfilters}
+
+Returns all filters in the pivot table.
+
+```python
+def getPivotFilters(self) -> PivotFilterCollection
+```
+
+**Returns:** [PivotFilterCollection](../../../asposecells.api/pivotfiltercollection/)
+
+### getPivotFormatConditions() {#getpivotformatconditions}
+
+:deprecated: Use PivotTable.ConditionalFormats property instead.
+
+```python
+def getPivotFormatConditions(self) -> PivotFormatConditionCollection
+```
+
+**Returns:** [PivotFormatConditionCollection](../../../asposecells.api/pivotformatconditioncollection/)
+
+### getPivotFormats() {#getpivotformats}
+
+Gets all cell formats applied to this pivot table.
+
+```python
+def getPivotFormats(self) -> PivotTableFormatCollection
+```
+
+**Returns:** [PivotTableFormatCollection](../../../asposecells.api/pivottableformatcollection/)
+
+### getPivotTableStyle() {#getpivottablestyle}
+
+Gets TableStyle settings of this pivot table.
+
+```python
+def getPivotTableStyle(self) -> TableStyle
+```
+
+**Returns:** [TableStyle](../../../asposecells.api/tablestyle/)
+
+### getPivotTableStyleName() {#getpivottablestylename}
+
+Gets style name of the pivot table.
+
+```python
+def getPivotTableStyleName(self) -> str
+```
+
+**Returns:** str
+
+### getPivotTableStyleType() {#getpivottablestyletype}
+
+Gets the built-in pivot table style. See PivotTableStyleType
+
+```python
+def getPivotTableStyleType(self) -> int
+```
+
+**Returns:** int
+
+### getPivotTablesWithSamePivotCache() {#getpivottableswithsamepivotcache}
+
+Gets all pivot tables with same pivot cache.
+
+```python
+def getPivotTablesWithSamePivotCache(self) -> list[PivotTable]
+```
+
+**Returns:** list[PivotTable]
+
+### getPreserveCellFormattingOnUpdate() {#getpreservecellformattingonupdate}
+
+Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated.
+
+```python
+def getPreserveCellFormattingOnUpdate(self) -> bool
+```
+
+**Returns:** bool
+
+### getPreserveFormatting() {#getpreserveformatting}
+
+:deprecated: Use PivotTable.PreserveCellFormattingOnUpdate property instead.
+
+```python
+def getPreserveFormatting(self) -> bool
+```
+
+**Returns:** bool
+
+### getPrintDrill() {#getprintdrill}
+
+Specifies a boolean value that indicates whether drill indicators should be printed. Print expand/collapse buttons when displayed on pivottable.
+
+```python
+def getPrintDrill(self) -> bool
+```
+
+**Returns:** bool
+
+### getPrintTitles() {#getprinttitles}
+
+Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false.
+
+```python
+def getPrintTitles(self) -> bool
+```
+
+**Returns:** bool
+
+### getRefreshDataOnOpeningFile() {#getrefreshdataonopeningfile}
+
+Indicates whether Refresh Data when Opening File.
+
+```python
+def getRefreshDataOnOpeningFile(self) -> bool
+```
+
+**Returns:** bool
+
+### getRefreshDate() {#getrefreshdate}
+
+Gets the last date time when the PivotTable was refreshed.
+
+```python
+def getRefreshDate(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getRefreshedByWho() {#getrefreshedbywho}
+
+Gets the name of the last user who refreshed this PivotTable
+
+```python
+def getRefreshedByWho(self) -> str
+```
+
+**Returns:** str
+
+### getRepeatItemsOnEachPrintedPage() {#getrepeatitemsoneachprintedpage}
+
+Indicates whether captions of pivot item  on the row area are repeated on each printed page for pivot fields in tabular form.
+
+```python
+def getRepeatItemsOnEachPrintedPage(self) -> bool
+```
+
+**Returns:** bool
+
+### getRowFields() {#getrowfields}
+
+Returns a PivotFieldCollection that are currently shown as row fields.
+
+```python
+def getRowFields(self) -> PivotFieldCollection
+```
+
+**Returns:** [PivotFieldCollection](../../../asposecells.api/pivotfieldcollection/)
+
+### getRowGrand() {#getrowgrand}
+
+:deprecated: Use PivotTable.ShowRowGrandTotals property instead.
+
+```python
+def getRowGrand(self) -> bool
+```
+
+**Returns:** bool
+
+### getRowHeaderCaption() {#getrowheadercaption}
+
+Gets custom caption of the Row Header in this PivotTable.
+
+```python
+def getRowHeaderCaption(self) -> str
+```
+
+**Returns:** str
+
+### getRowRange() {#getrowrange}
+
+Returns a CellArea object that represents the range that contains the row area in the PivotTable report. Read-only.
+
+```python
+def getRowRange(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getSaveData() {#getsavedata}
+
+Indicates whether data for the PivotTable report is saved with the workbook.
+
+```python
+def getSaveData(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowColumnGrandTotals() {#getshowcolumngrandtotals}
+
+Indicates whether to show grand totals for columns of this pivot table.
+
+```python
+def getShowColumnGrandTotals(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowDataTips() {#getshowdatatips}
+
+Indicates whether tooltips should be displayed for PivotTable data cells.
+
+```python
+def getShowDataTips(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowDrill() {#getshowdrill}
+
+Gets whether showing expand/collapse buttons.
+
+```python
+def getShowDrill(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowEmptyCol() {#getshowemptycol}
+
+Indicates whether to include empty columns in the table
+
+```python
+def getShowEmptyCol(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowEmptyRow() {#getshowemptyrow}
+
+Indicates whether to include empty rows in the table.
+
+```python
+def getShowEmptyRow(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowHeaders() {#getshowheaders}
+
+Whether to show data field captions and pivot field captions on the row axis and the column axis in the PivotTable view.
+
+```python
+def getShowHeaders(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowMemberPropertyTips() {#getshowmemberpropertytips}
+
+Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips.
+
+```python
+def getShowMemberPropertyTips(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowPivotStyleColumnHeader() {#getshowpivotstylecolumnheader}
+
+Indicates whether the column header in the pivot table should have the style applied.
+
+```python
+def getShowPivotStyleColumnHeader(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowPivotStyleColumnStripes() {#getshowpivotstylecolumnstripes}
+
+Indicates whether stripe formatting is applied for column.
+
+```python
+def getShowPivotStyleColumnStripes(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowPivotStyleLastColumn() {#getshowpivotstylelastcolumn}
+
+Indicates whether the column formatting is applied.
+
+```python
+def getShowPivotStyleLastColumn(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowPivotStyleRowHeader() {#getshowpivotstylerowheader}
+
+Indicates whether the row header in the pivot table should have the style applied.
+
+```python
+def getShowPivotStyleRowHeader(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowPivotStyleRowStripes() {#getshowpivotstylerowstripes}
+
+Indicates whether row stripe formatting is applied.
+
+```python
+def getShowPivotStyleRowStripes(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowRowGrandTotals() {#getshowrowgrandtotals}
+
+Indicates whether to show grand totals for rows of the pivot table.
+
+```python
+def getShowRowGrandTotals(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowRowHeaderCaption() {#getshowrowheadercaption}
+
+:deprecated: Use PivotTable.ShowHeaders property instead.
+
+```python
+def getShowRowHeaderCaption(self) -> bool
+```
+
+**Returns:** bool
+
+### getShowValuesRow() {#getshowvaluesrow}
+
+Indicates whether showing values row.
+
+```python
+def getShowValuesRow(self) -> bool
+```
+
+**Returns:** bool
+
+### getSource() {#getsource}
+
+Get the data source of this pivot table.
+
+```python
+def getSource(self) -> list[str]
+```
+
+**Returns:** list[str]
+
+### getSource(bool) {#getsource_1}
+
+Get the data source of this pivot table.
+
+```python
+def getSource(self, isOriginal : bool) -> list[str]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldType | int | A PivotFieldType value. the field type. |
+| isOriginal | bool | Indicates whether to return original or display data source. |
 
-**Returns:** the specific field collection
+**Returns:** list[str]
 
-### getButtonArea(axisType) {#getbuttonarea}
+### getSourceDataConnections() {#getsourcedataconnections}
 
-### move(row, column) (1 of 2) {#move}
+Gets the external connection data sources.
+
+```python
+def getSourceDataConnections(self) -> list[ExternalConnection]
+```
+
+**Returns:** list[ExternalConnection]
+
+### getSourceType() {#getsourcetype}
+
+Gets the data source type of the pivot table. See PivotTableSourceType
+
+```python
+def getSourceType(self) -> int
+```
+
+**Returns:** int
+
+### getSubtotalHiddenPageItems() {#getsubtotalhiddenpageitems}
+
+Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block totals, and grand totals. The default value is False.
+
+```python
+def getSubtotalHiddenPageItems(self) -> bool
+```
+
+**Returns:** bool
+
+### getTableRange1() {#gettablerange1}
+
+Returns a CellArea object that represents the range containing the entire PivotTable report, but doesn't include page fields. Read-only.
+
+```python
+def getTableRange1(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getTableRange2() {#gettablerange2}
+
+Returns a CellArea object that represents the range containing the entire PivotTable report, includes page fields. Read-only.
+
+```python
+def getTableRange2(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getTag() {#gettag}
+
+Gets a user-defined string that is associated with this PivotTable view.
+
+```python
+def getTag(self) -> str
+```
+
+**Returns:** str
+
+### getTopRightArea() {#gettoprightarea}
+
+Represents the blank area at the top-right of the PivotTable (top-left for RTL sheets).
+
+```python
+def getTopRightArea(self) -> CellArea
+```
+
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
+
+### getValuesField() {#getvaluesfield}
+
+Gets a PivotField object that represents all the data fields in a PivotTable. Read-only. It would only be created when there are two or more data fields in the Data region. Defaultly it is in row region. You can drag it to the row/column region with PivotTable.AddFieldToArea() method .
+
+```python
+def getValuesField(self) -> PivotField
+```
+
+**Returns:** [PivotField](../../../asposecells.api/pivotfield/)
+
+### hasBlankRows() {#hasblankrows}
+
+:deprecated: Use PivotField.InsertBlankRow property instead.
+
+```python
+def hasBlankRows(self) -> bool
+```
+
+**Returns:** bool
+
+### isAutoFormat() {#isautoformat}
+
+Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable option for Excel 2003
+
+```python
+def isAutoFormat(self) -> bool
+```
+
+**Returns:** bool
+
+### isExcel2003Compatible() {#isexcel2003compatible}
+
+Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less than or equal to 255 characters, so if the string is greater than 255 characters, it will be truncated. if false, a string will not have the aforementioned restriction. The default value is true.
+
+```python
+def isExcel2003Compatible(self) -> bool
+```
+
+**Returns:** bool
+
+### isGridDropZones() {#isgriddropzones}
+
+Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid)
+
+```python
+def isGridDropZones(self) -> bool
+```
+
+**Returns:** bool
+
+### isMultipleFieldFilters() {#ismultiplefieldfilters}
+
+:deprecated: Use PivotTable.AllowMultipleFiltersPerField property instead.
+
+```python
+def isMultipleFieldFilters(self) -> bool
+```
+
+**Returns:** bool
+
+### isSelected() {#isselected}
+
+Indicates whether this PivotTable is selected.
+
+```python
+def isSelected(self) -> bool
+```
+
+**Returns:** bool
+
+### move(int, int) {#move}
+
+:deprecated: Use PivotTable.MoveTo() method instead.
+
+```python
+def move(self, row : int, column : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int |  |
+| column | int |  |
+
+**Returns:** None
+
+### move(str) {#move_1}
+
+:deprecated: Use PivotTable.MoveTo() method instead.
+
+```python
+def move(self, destCellName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| destCellName | str |  |
+
+**Returns:** None
+
+### moveItem(int, list[str], bool, int) {#moveitem}
+
+Move one item up or down.
+
+```python
+def moveItem(self, region : int, nodes : list[str], absolute : bool, offset : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| region | int | PivotFieldType. The region. Only for row or column. |
+| nodes | list[str] | The item. |
+| absolute | bool | Indicates whether offset is absolute position. |
+| offset | int | is a relative position. |
+
+**Returns:** None
+
+### moveTo(int, int) {#moveto}
 
 Moves the PivotTable to a different location in the worksheet.
+
+```python
+def moveTo(self, row : int, column : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | row index. |
 | column | int | column index. |
 
----
+**Returns:** None
 
-### move(destCellName) (2 of 2) {#move-1}
+### moveTo(int, int, int) {#moveto_1}
 
 Moves the PivotTable to a different location in the worksheet.
 
+```python
+def moveTo(self, sheetIndex : int, row : int, column : int) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| destCellName | String | the dest cell name. |
+| sheetIndex | int | the index of the target worksheet |
+| row | int | row index. |
+| column | int | column index. |
 
-### moveTo(row, column) (1 of 2) {#moveto}
+**Returns:** None
 
----
+### moveTo(str) {#moveto_2}
 
-### moveTo(destCellName) (2 of 2) {#moveto-1}
+Moves the PivotTable to a different location in the worksheet.
+
+```python
+def moveTo(self, destCellName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| destCellName | str | the dest cell name. |
+
+**Returns:** None
+
+### refresh(PivotTableRefreshOption) {#refresh}
+
+Refresh PivotTable.getPivotCache() from data source and calculate data and style for pivot view.
+
+```python
+def refresh(self, option : PivotTableRefreshOption) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| option | PivotTableRefreshOption |  |
+
+**Returns:** PivotRefreshState.
+
+### refresh() {#refresh_1}
+
+Refresh PivotTable.getPivotCache() from data source and calculate data and style for pivot view.
+
+```python
+def refresh(self) -> int
+```
+
+**Returns:** int
+
+### refreshData() {#refreshdata}
+
+:deprecated: Use PivotCache.Refresh() method instead.
+
+```python
+def refreshData(self) -> int
+```
+
+**Returns:** int
+
+### refreshData(PivotTableRefreshOption) {#refreshdata_1}
+
+:deprecated: Use PivotCache.Refresh() method instead.
+
+```python
+def refreshData(self, option : PivotTableRefreshOption) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| option | PivotTableRefreshOption |  |
+
+**Returns:** int
+
+### removeField(int, str) {#removefield}
+
+Removes a field from specific field area
+
+```python
+def removeField(self, fieldType : int, fieldName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int | PivotFieldType. The fields area type. |
+| fieldName | str | The name in the base fields. |
+
+**Returns:** None
+
+### removeField(int, int) {#removefield_1}
+
+Removes a field from specific pivot region.
+
+```python
+def removeField(self, fieldType : int, baseFieldIndex : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int | PivotFieldType. The fields area type. |
+| baseFieldIndex | int | The field index in the base fields. |
+
+**Returns:** None
+
+### removeField(int, PivotField) {#removefield_2}
+
+Remove field from specific field area
+
+```python
+def removeField(self, fieldType : int, pivotField : PivotField) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldType | int | PivotFieldType. the fields area type. |
+| pivotField | PivotField | the field in the base fields. |
+
+**Returns:** None
+
+### selectArea(CellArea) {#selectarea}
+
+Select an area of pivot table view.
+
+```python
+def selectArea(self, ca : CellArea) -> PivotAreaCollection
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ca | CellArea | The cell area. |
+
+**Returns:** [PivotAreaCollection](../../../asposecells.api/pivotareacollection/)
+
+### setAllowMultipleFiltersPerField(bool) {#setallowmultiplefiltersperfield}
+
+Specifies a boolean value that indicates whether the fields of a PivotTable can have multiple filters set on them.
+
+```python
+def setAllowMultipleFiltersPerField(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAltTextDescription(str) {#setalttextdescription}
+
+Gets the description of the alt text.
+
+```python
+def setAltTextDescription(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setAltTextTitle(str) {#setalttexttitle}
+
+Sets the title of the alter text.
+
+```python
+def setAltTextTitle(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setAutoFormat(bool) {#setautoformat}
+
+Indicates whether the PivotTable report is automatically formatted. Checkbox "autoformat table " which is in pivottable option for Excel 2003
+
+```python
+def setAutoFormat(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutoFormatType(int) {#setautoformattype}
+
+Sets the auto format type of PivotTable. See PivotTableAutoFormatType
+
+```python
+def setAutoFormatType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setAutofitColumnWidthOnUpdate(bool) {#setautofitcolumnwidthonupdate}
+
+Indicates whether to autofit column width on update
+
+```python
+def setAutofitColumnWidthOnUpdate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setColumnGrand(bool) {#setcolumngrand}
+
+:deprecated: Use PivotTable.ShowColumnGrandTotals property instead.
+
+```python
+def setColumnGrand(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setColumnHeaderCaption(str) {#setcolumnheadercaption}
+
+Sets the custom Caption of the Column Header of the PivotTable.
+
+```python
+def setColumnHeaderCaption(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setCustomListSort(bool) {#setcustomlistsort}
+
+Indicates whether consider built-in custom list when sort data
+
+```python
+def setCustomListSort(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDataFieldHeaderName(str) {#setdatafieldheadername}
+
+Sets the name of the value area field header in the PivotTable.
+
+```python
+def setDataFieldHeaderName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setDataSource(list[str]) {#setdatasource}
+
+Sets the data source of the pivot table.
+
+```python
+def setDataSource(self, value : list[str]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[str] |  |
+
+**Returns:** None
+
+### setDisplayErrorString(bool) {#setdisplayerrorstring}
+
+Indicates whether the PivotTable report displays a custom string in cells that contain errors.
+
+```python
+def setDisplayErrorString(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDisplayImmediateItems(bool) {#setdisplayimmediateitems}
+
+Indicates whether items in the row and column areas are visible when the data area of the PivotTable is empty. The default value is true.
+
+```python
+def setDisplayImmediateItems(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setDisplayNullString(bool) {#setdisplaynullstring}
+
+Indicates whether the PivotTable report displays a custom string if the value is null.
+
+```python
+def setDisplayNullString(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableDataValueEditing(bool) {#setenabledatavalueediting}
+
+Specifies a boolean value that indicates whether the user is allowed to edit the cells in the data area of the pivottable. The default value is false.
+
+```python
+def setEnableDataValueEditing(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableDrilldown(bool) {#setenabledrilldown}
+
+Indicates whether drilldown is enabled.
+
+```python
+def setEnableDrilldown(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableFieldDialog(bool) {#setenablefielddialog}
+
+Indicates whether the PivotTable Field dialog box is available when the user double-clicks the PivotTable field.
+
+```python
+def setEnableFieldDialog(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableFieldList(bool) {#setenablefieldlist}
+
+Indicates whether the field list for the PivotTable is available on the view of Excel.
+
+```python
+def setEnableFieldList(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableWizard(bool) {#setenablewizard}
+
+Indicates whether the PivotTable Wizard is available.
+
+```python
+def setEnableWizard(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setErrorString(str) {#seterrorstring}
+
+Gets the string displayed in cells that contain errors when the DisplayErrorString property is true.The default value is an empty string.
+
+```python
+def setErrorString(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setExcel2003Compatible(bool) {#setexcel2003compatible}
+
+Specifies whether the PivotTable is compatible for Excel2003 when refreshing PivotTable, if true, a string must be less than or equal to 255 characters, so if the string is greater than 255 characters, it will be truncated. if false, a string will not have the aforementioned restriction. The default value is true.
+
+```python
+def setExcel2003Compatible(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setFieldListSortAscending(bool) {#setfieldlistsortascending}
+
+Indicates whether fields in the PivotTable are sorted in non-default order in the field list.
+
+```python
+def setFieldListSortAscending(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setGrandTotalName(str) {#setgrandtotalname}
+
+Returns the label that is displayed in the grand total column or row heading. The default value is the string "Grand Total".
+
+```python
+def setGrandTotalName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setGridDropZones(bool) {#setgriddropzones}
+
+Indicates whether the PivotTable report displays classic pivottable layout. (enables dragging fields in the grid)
+
+```python
+def setGridDropZones(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasBlankRows(bool) {#sethasblankrows}
+
+:deprecated: Use PivotField.InsertBlankRow property instead.
+
+```python
+def setHasBlankRows(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIndent(int) {#setindent}
+
+Specifies the indentation increment for compact axis and can be used to set the Report Layout to Compact Form.
+
+```python
+def setIndent(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setItemPrintTitles(bool) {#setitemprinttitles}
+
+:deprecated: Use PivotTable.RepeatItemsOnEachPrintedPage property instead.
+
+```python
+def setItemPrintTitles(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setManualUpdate(bool) {#setmanualupdate}
+
+Indicates whether the PivotTable report is recalculated only at the user's request.
+
+```python
+def setManualUpdate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMergeLabels(bool) {#setmergelabels}
+
+Sets whether to merge row/column field labels that span multiple cells.
+
+```python
+def setMergeLabels(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMissingItemsLimit(int) {#setmissingitemslimit}
+
+:deprecated: Use PivotCache.MissingItemsLimit propery  instead.
+
+```python
+def setMissingItemsLimit(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMultipleFieldFilters(bool) {#setmultiplefieldfilters}
+
+:deprecated: Use PivotTable.AllowMultipleFiltersPerField property instead.
+
+```python
+def setMultipleFieldFilters(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Gets the name of the PivotTable
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNullString(str) {#setnullstring}
+
+Gets the string displayed in cells that contain null values when the DisplayNullString property is true.The default value is an empty string.
+
+```python
+def setNullString(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setPageFieldOrder(int) {#setpagefieldorder}
+
+Sets the order in which page fields are added to the PivotTable report's layout. See PrintOrderType
+
+```python
+def setPageFieldOrder(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPageFieldWrapCount(int) {#setpagefieldwrapcount}
+
+Gets the number of page fields in each column or row in the PivotTable report.
+
+```python
+def setPageFieldWrapCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPivotTableStyle(TableStyle) {#setpivottablestyle}
+
+Gets TableStyle settings of this pivot table.
+
+```python
+def setPivotTableStyle(self, value : TableStyle) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TableStyle |  |
+
+**Returns:** None
+
+### setPivotTableStyleName(str) {#setpivottablestylename}
+
+Sets style name of the pivot table.
+
+```python
+def setPivotTableStyleName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setPivotTableStyleType(int) {#setpivottablestyletype}
+
+Sets the built-in pivot table style. See PivotTableStyleType
+
+```python
+def setPivotTableStyleType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPreserveCellFormattingOnUpdate(bool) {#setpreservecellformattingonupdate}
+
+Indicates whether to preserve cell formatting (PivotTableFormat) when the pivot table is refreshed or recalculated.
+
+```python
+def setPreserveCellFormattingOnUpdate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPreserveFormatting(bool) {#setpreserveformatting}
+
+:deprecated: Use PivotTable.PreserveCellFormattingOnUpdate property instead.
+
+```python
+def setPreserveFormatting(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPrintDrill(bool) {#setprintdrill}
+
+Specifies a boolean value that indicates whether drill indicators should be printed. Print expand/collapse buttons when displayed on pivottable.
+
+```python
+def setPrintDrill(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPrintTitles(bool) {#setprinttitles}
+
+Indicates whether the print titles for the worksheet are set based on the PivotTable report. The default value is false.
+
+```python
+def setPrintTitles(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRefreshDataOnOpeningFile(bool) {#setrefreshdataonopeningfile}
+
+Indicates whether Refresh Data when Opening File.
+
+```python
+def setRefreshDataOnOpeningFile(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRepeatItemsOnEachPrintedPage(bool) {#setrepeatitemsoneachprintedpage}
+
+Indicates whether captions of pivot item  on the row area are repeated on each printed page for pivot fields in tabular form.
+
+```python
+def setRepeatItemsOnEachPrintedPage(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRowGrand(bool) {#setrowgrand}
+
+:deprecated: Use PivotTable.ShowRowGrandTotals property instead.
+
+```python
+def setRowGrand(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRowHeaderCaption(str) {#setrowheadercaption}
+
+Sets custom caption of the Row Header in this PivotTable.
+
+```python
+def setRowHeaderCaption(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSaveData(bool) {#setsavedata}
+
+Indicates whether data for the PivotTable report is saved with the workbook.
+
+```python
+def setSaveData(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSelected(bool) {#setselected}
+
+Indicates whether this PivotTable is selected.
+
+```python
+def setSelected(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowColumnGrandTotals(bool) {#setshowcolumngrandtotals}
+
+Indicates whether to show grand totals for columns of this pivot table.
+
+```python
+def setShowColumnGrandTotals(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowDataTips(bool) {#setshowdatatips}
+
+Indicates whether tooltips should be displayed for PivotTable data cells.
+
+```python
+def setShowDataTips(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowDrill(bool) {#setshowdrill}
+
+Sets whether showing expand/collapse buttons.
+
+```python
+def setShowDrill(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowEmptyCol(bool) {#setshowemptycol}
+
+Indicates whether to include empty columns in the table
+
+```python
+def setShowEmptyCol(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowEmptyRow(bool) {#setshowemptyrow}
+
+Indicates whether to include empty rows in the table.
+
+```python
+def setShowEmptyRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowHeaders(bool) {#setshowheaders}
+
+Whether to show data field captions and pivot field captions on the row axis and the column axis in the PivotTable view.
+
+```python
+def setShowHeaders(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowMemberPropertyTips(bool) {#setshowmemberpropertytips}
+
+Specifies a boolean value that indicates whether member property information should be omitted from PivotTable tooltips.
+
+```python
+def setShowMemberPropertyTips(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowPivotStyleColumnHeader(bool) {#setshowpivotstylecolumnheader}
+
+Indicates whether the column header in the pivot table should have the style applied.
+
+```python
+def setShowPivotStyleColumnHeader(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowPivotStyleColumnStripes(bool) {#setshowpivotstylecolumnstripes}
+
+Indicates whether stripe formatting is applied for column.
+
+```python
+def setShowPivotStyleColumnStripes(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowPivotStyleLastColumn(bool) {#setshowpivotstylelastcolumn}
+
+Indicates whether the column formatting is applied.
+
+```python
+def setShowPivotStyleLastColumn(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowPivotStyleRowHeader(bool) {#setshowpivotstylerowheader}
+
+Indicates whether the row header in the pivot table should have the style applied.
+
+```python
+def setShowPivotStyleRowHeader(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowPivotStyleRowStripes(bool) {#setshowpivotstylerowstripes}
+
+Indicates whether row stripe formatting is applied.
+
+```python
+def setShowPivotStyleRowStripes(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowRowGrandTotals(bool) {#setshowrowgrandtotals}
+
+Indicates whether to show grand totals for rows of the pivot table.
+
+```python
+def setShowRowGrandTotals(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowRowHeaderCaption(bool) {#setshowrowheadercaption}
+
+:deprecated: Use PivotTable.ShowHeaders property instead.
+
+```python
+def setShowRowHeaderCaption(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowValuesRow(bool) {#setshowvaluesrow}
+
+Indicates whether showing values row.
+
+```python
+def setShowValuesRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSubtotalHiddenPageItems(bool) {#setsubtotalhiddenpageitems}
+
+Indicates whether hidden page field items in the PivotTable report are included in row and column subtotals, block totals, and grand totals. The default value is False.
+
+```python
+def setSubtotalHiddenPageItems(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTag(str) {#settag}
+
+Sets a user-defined string that is associated with this PivotTable view.
+
+```python
+def setTag(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### showDetail(int, int, bool, int, int) {#showdetail}
+
+Show the detail of one item in the data region to a new Table.
+
+```python
+def showDetail(self, rowOffset : int, columnOffset : int, newSheet : bool, destRow : int, destColumn : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| rowOffset | int | Offset to the first data row in the data region. |
+| columnOffset | int | Offset to the first data column in the data region. |
+| newSheet | bool | Show the detail to a new worksheet. |
+| destRow | int | The target row. |
+| destColumn | int | The target column. |
+
+**Returns:** None
+
+### showInCompactForm() {#showincompactform}
+
+Layouts the PivotTable view in compact form.
+
+```python
+def showInCompactForm(self) -> None
+```
+
+**Returns:** None
+
+### showInOutlineForm() {#showinoutlineform}
+
+Layouts the PivotTable in outline form.
+
+```python
+def showInOutlineForm(self) -> None
+```
+
+**Returns:** None
+
+### showInTabularForm() {#showintabularform}
+
+Layouts the PivotTable in tabular form.
+
+```python
+def showInTabularForm(self) -> None
+```
+
+**Returns:** None
+
+### showReportFilterPage(PivotField) {#showreportfilterpage}
+
+Show all the report filter pages according to PivotField, the PivotField must be located in the PageFields.
+
+```python
+def showReportFilterPage(self, pageField : PivotField) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pageField | PivotField | The PivotField object |
+
+**Returns:** None
+
+### showReportFilterPageByIndex(int) {#showreportfilterpagebyindex}
+
+Show all the report filter pages according to the position index in the PageFields
+
+```python
+def showReportFilterPageByIndex(self, posIndex : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| posIndex | int | The position index in the PageFields |
+
+**Returns:** None
+
+### showReportFilterPageByName(str) {#showreportfilterpagebyname}
+
+Show all the report filter pages according to PivotField's name, the PivotField must be located in the PageFields.
+
+```python
+def showReportFilterPageByName(self, fieldName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fieldName | str | The name of PivotField |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

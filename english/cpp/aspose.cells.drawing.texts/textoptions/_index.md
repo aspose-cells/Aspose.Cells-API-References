@@ -33,14 +33,16 @@ class TextOptions : public Aspose::Cells::Font
 | [GetKerning()](./getkerning/) | Specifies the minimum font size at which character kerning will occur for this text run. |
 | [GetLanguageCode()](./getlanguagecode/) | Gets and sets the user interface language. |
 | [GetLatinName()](./getlatinname/) | Gets and sets the latin name. |
+| [GetLine()](./getline/) | Represents the outline format of the text. |
 | [GetName()](./getname/) | Gets and sets the name of the shape. |
-| [GetOutline()](./getoutline/) | Represents the outline format of the text. |
+| [GetOutline()](./getoutline/) |  **(Deprecated)** Represents the outline format of the text. |
 | [GetSchemeType()](../../aspose.cells/font/getschemetype/) | Gets and sets the scheme type of the font. |
 | [GetScriptOffset()](../../aspose.cells/font/getscriptoffset/) | Gets and sets the script offset,in unit of percentage. |
 | [GetShadow()](./getshadow/) | Represents a [ShadowEffect](../../aspose.cells.drawing/shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [GetSize()](../../aspose.cells/font/getsize/) | Gets or sets the size of the font. |
 | [GetSpacing()](./getspacing/) | Specifies the spacing between characters within a text run. |
 | [GetStrikeType()](../../aspose.cells/font/getstriketype/) | Gets the strike type of the text. |
+| [GetTextbox()](./gettextbox/) | Gets the text information in the shape. |
 | [GetThemeColor()](../../aspose.cells/font/getthemecolor/) | Gets and sets the theme color. |
 | [GetUnderline()](../../aspose.cells/font/getunderline/) | Gets or sets the font underline type. |
 | [GetUnderlineColor()](./getunderlinecolor/) | Gets or sets the color of underline. |

@@ -2,22 +2,33 @@
 title: "PivotFieldGroupType Enum"
 linktitle: "PivotFieldGroupType"
 articleTitle: "PivotFieldGroupType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotFieldGroupType enum. Represents the group type of pivot field."
 type: docs
-weight: 4600
-url: /python-java/asposecells.api/pivotfieldgrouptype/
+weight: 5110
+url: "/python-java/asposecells.api/pivotfieldgrouptype/"
+product_version: "26.11"
 ---
-
 ## PivotFieldGroupType enumeration
 
-Utility class containing constants. Represents the group type of pivot field.
+Represents the group type of pivot field.
 
-## Values
+```python
+enum PivotFieldGroupType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | No group |
-| DATE_TIME_RANGE | Grouped by DateTime range. |
-| NUMBERIC_RANGE | Grouped by numberic range. |
-| DISCRETE | Grouped by discrete points. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | No group |
+| DATE_TIME_RANGE |  | Grouped by DateTime range. |
+| NUMBERIC_RANGE |  | Grouped by numeric range. |
+| NUMERIC_RANGE |  | Grouped by numeric range. |
+| DISCRETE |  | Grouped by discrete points. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

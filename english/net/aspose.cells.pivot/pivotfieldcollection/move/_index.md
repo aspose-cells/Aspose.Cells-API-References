@@ -7,9 +7,11 @@ url: /net/aspose.cells.pivot/pivotfieldcollection/move/
 ---
 ## PivotFieldCollection.Move method
 
-Moves the PivotField from current position to destination position
+Moves the [`PivotField`](../../pivotfield/) from current position to destination position
 
 ```csharp
+[Obsolete("Use PivotField.MoveTo() method instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public void Move(int currPos, int destPos)
 ```
 
@@ -17,6 +19,10 @@ public void Move(int currPos, int destPos)
 | --- | --- | --- |
 | currPos | Int32 | Current position of PivotField based on zero |
 | destPos | Int32 | Destination position of PivotField based on zero |
+
+### Remarks
+
+NOTE: This property is now obsolete. Instead, please use PivotField.MoveTo() method instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

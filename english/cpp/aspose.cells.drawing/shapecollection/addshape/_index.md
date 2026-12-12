@@ -4,7 +4,7 @@ linktitle: AddShape
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddShape method. Adds a Shape to the worksheet in C++.'
 type: docs
-weight: 3200
+weight: 3300
 url: /cpp/aspose.cells.drawing/shapecollection/addshape/
 ---
 ## ShapeCollection::AddShape method

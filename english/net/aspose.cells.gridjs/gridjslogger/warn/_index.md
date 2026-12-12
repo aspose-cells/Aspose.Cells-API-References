@@ -13,6 +13,10 @@ Logs a warning level message.
 public static void Warn(string message)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| message | String | The message to log. |
+
 ### See Also
 
 * class [GridJsLogger](../)

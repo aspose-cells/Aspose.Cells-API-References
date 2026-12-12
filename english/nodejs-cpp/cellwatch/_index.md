@@ -15,12 +15,6 @@ class CellWatch;
 ```
 
 
-## Constructors
-
-| Constructor | Description |
-| --- | --- |
-| [constructor()](#constructor--)| Default Constructor. |
-
 ## Properties
 
 | Property | Type | Description |
@@ -40,15 +34,6 @@ class CellWatch;
 | [getCellName()](#getCellName--)| <b>@deprecated.</b> Please use the 'cellName' property instead. Gets and sets the name of the cell. |
 | [setCellName(string)](#setCellName-string-)| <b>@deprecated.</b> Please use the 'cellName' property instead. Gets and sets the name of the cell. |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
-
-
-### constructor() {#constructor--}
-
-Default Constructor.
-
-```javascript
-constructor();
-```
 
 
 ### row {#row--}

@@ -2,21 +2,31 @@
 title: "DisplayDrawingObjects Enum"
 linktitle: "DisplayDrawingObjects"
 articleTitle: "DisplayDrawingObjects"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DisplayDrawingObjects enum. Represents whether and how to show objects in the workbook."
 type: docs
-weight: 1800
-url: /python-java/asposecells.api/displaydrawingobjects/
+weight: 1970
+url: "/python-java/asposecells.api/displaydrawingobjects/"
+product_version: "26.11"
 ---
-
 ## DisplayDrawingObjects enumeration
 
-Utility class containing constants. Represents whether and how to show objects in the workbook.
+Represents whether and how to show objects in the workbook.
 
-## Values
+```python
+enum DisplayDrawingObjects
+```
 
-| Name | Description |
-| --- | --- |
-| DISPLAY_SHAPES | Show all objects |
-| PLACEHOLDERS | Show placeholders |
-| HIDE | Hide all shapes. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DISPLAY_SHAPES |  | Show all objects |
+| PLACEHOLDERS |  | Show placeholders |
+| HIDE |  | Hide all shapes. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

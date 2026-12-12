@@ -3038,7 +3038,7 @@ calculateFormula(formula: string, pOpts: FormulaParseOptions, cOpts: Calculation
 | cOpts | [CalculationOptions](../calculationoptions/) | Options for calculating formula. |
 | baseCellRow | number | The row index of the base cell. |
 | baseCellColumn | number | The column index of the base cell. |
-| calculationData | [CalculationData](../calculationdata/) | The calculation data. It is used for the situation         /// that user needs to calculate some static formulas when implementing custom calculation engine.         /// For such kind of situation, user needs to specify it with the calculation data provided         /// for [AbstractCalculationEngine.Calculate(CalculationData)](../abstractcalculationengine.calculate(calculationdata)/). |
+| calculationData | [CalculationData](../calculationdata/) | The calculation data. It is used for the situation         /// that user needs to calculate some static formulas when implementing custom calculation engine.         /// For such kind of situation, user needs to specify it with the calculation data provided         /// for [AbstractCalculationEngine.Calculate(CalculationData)](../abstractcalculationengine.calculate(calculationdata)/),         /// and the "cOpts" parameter will be ignored. |
 
 **Returns**
 
@@ -3117,7 +3117,7 @@ calculateFormulaAsync(formula: string, pOpts: FormulaParseOptions, cOpts: Calcul
 | cOpts | [CalculationOptions](../calculationoptions/) | Options for calculating formula. |
 | baseCellRow | number | The row index of the base cell. |
 | baseCellColumn | number | The column index of the base cell. |
-| calculationData | [CalculationData](../calculationdata/) | The calculation data. It is used for the situation         /// that user needs to calculate some static formulas when implementing custom calculation engine.         /// For such kind of situation, user needs to specify it with the calculation data provided         /// for [AbstractCalculationEngine.Calculate(CalculationData)](../abstractcalculationengine.calculate(calculationdata)/). |
+| calculationData | [CalculationData](../calculationdata/) | The calculation data. It is used for the situation         /// that user needs to calculate some static formulas when implementing custom calculation engine.         /// For such kind of situation, user needs to specify it with the calculation data provided         /// for [AbstractCalculationEngine.Calculate(CalculationData)](../abstractcalculationengine.calculate(calculationdata)/),         /// and the "cOpts" parameter will be ignored. |
 
 **Returns**
 

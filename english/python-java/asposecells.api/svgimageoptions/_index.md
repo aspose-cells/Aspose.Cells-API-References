@@ -2,339 +2,217 @@
 title: "SvgImageOptions Class"
 linktitle: "SvgImageOptions"
 articleTitle: "SvgImageOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SvgImageOptions class. Options for generating Svg image."
 type: docs
-weight: 6470
-url: /python-java/asposecells.api/svgimageoptions/
+weight: 7120
+url: "/python-java/asposecells.api/svgimageoptions/"
+keywords: "SvgImageOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SvgImageOptions class
+
+Options for generating Svg image.
+
+```python
+class SvgImageOptions : ImageOrPrintOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SvgImageOptions](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [ImageType](#imagetype) | int | The value of the property is ImageType integer constant. |
-| [FitToViewPort](#fittoviewport) | boolean |  |
-| [CssPrefix](#cssprefix) | String |  |
-| [EmbeddedFontType](#embeddedfonttype) | int | The value of the property is SvgEmbeddedFontType integer constant. |
-| [SaveFormat](#saveformat) | int | Gets or sets the output file format type Support Tiff/XPS The value of the property is SaveFormat integer constant. NOTE |
-| [PrintWithStatusDialog](#printwithstatusdialog) | boolean | If PrintWithStatusDialog = true , there will be a dialog that shows current print status. else no such dialog will show. |
-| [HorizontalResolution](#horizontalresolution) | int | Gets or sets the horizontal resolution for generated images, in dots per inch. Applies generating image method except Em |
-| [VerticalResolution](#verticalresolution) | int | Gets or sets the vertical resolution for generated images, in dots per inch. Applies generating image method except Emf  |
-| [TiffCompression](#tiffcompression) | int | Gets or sets the type of compression to apply only when saving pages to the Tiff format. The value of the property is Ti |
-| [TiffColorDepth](#tiffcolordepth) | int | Gets or sets bit depth to apply only when saving pages to the Tiff format. The value of the property is ColorDepth integ |
-| [PrintingPage](#printingpage) | int | Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. |
-| [Quality](#quality) | int | Gets or sets a value determining the quality of the generated images to apply only when saving pages to the Jpeg format. |
-| [IsCellAutoFit](#iscellautofit) | boolean | Indicates whether the width and height of the cells is automatically fitted by cell value. The default value is false. N |
-| [OnePagePerSheet](#onepagepersheet) | boolean | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetu |
-| [AllColumnsInOnePagePerSheet](#allcolumnsinonepagepersheet) | boolean | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The wid |
-| [DrawObjectEventHandler](#drawobjecteventhandler) | DrawObjectEventHandler | Implements this interface to get DrawObject and Bound when rendering. |
-| [ChartImageType](#chartimagetype) | ImageFormat | Indicate the chart imagetype when converting. default value: PNG. NOTE: This member is now obsolete. Instead, Chart and  |
-| [EmbededImageNameInSvg](#embededimagenameinsvg) | String | Indicate the filename of embedded image in svg. This should be full path with directory like "c:\\xpsEmbedded" |
-| [SVGFitToViewPort](#svgfittoviewport) | boolean | if this property is true, the generated svg will fit to view port. |
-| [SvgCssPrefix](#svgcssprefix) | String |  |
-| [OnlyArea](#onlyarea) | boolean | If this property is true , one Area will be output, and no scale will take effect. |
-| [Transparent](#transparent) | boolean | Indicates if the background of generated image should be transparent. The default value is false. That means the backgro |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [PageSavingCallback](#pagesavingcallback) | IPageSavingCallback | Control/Indicate progress of page saving process. |
-| [IsFontSubstitutionCharGranularity](#isfontsubstitutionchargranularity) | boolean | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is fa |
-| [PageIndex](#pageindex) | int | Gets or sets the 0-based index of the first page to save. Default is 0. |
-| [PageCount](#pagecount) | int | Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered. |
-| [IsOptimized](#isoptimized) | boolean | Indicates whether to optimize the output elements. Default value is false. Currently when this property is set to true,  |
-| [DefaultFont](#defaultfont) | String | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckWorkbookDefaultFont](#checkworkbookdefaultfont) | boolean | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [OutputBlankPageWhenNothingToPrint](#outputblankpagewhennothingtoprint) | boolean | Indicates whether to output a blank page when there is nothing to print. Default is false. |
-| [GridlineType](#gridlinetype) | int | Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type. |
-| [GridlineColor](#gridlinecolor) | Color |  |
-| [TextCrossType](#textcrosstype) | int | Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossT |
-| [DefaultEditLanguage](#defaulteditlanguage) | int | Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/re |
-| [SheetSet](#sheetset) | SheetSet | Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible . The set is ignored  |
-| [EmfRenderSetting](#emfrendersetting) | int | Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identi |
-| [CustomRenderSettings](#customrendersettings) | CustomRenderSettings |  |
+| [SvgImageOptions](#constructor)() | Initializes a new instance of the SvgImageOptions class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getTiffPhotometricInterpretation](#gettiffphotometricinterpretation) | Gets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format.
-
-Has effect only when sav |
-| [setTiffPhotometricInterpretation](#settiffphotometricinterpretation) | Sets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format.
-
-Has effect only when sav |
-| [setRenderingHint](#setrenderinghint) | Sets the value of a single preference for the rendering algorithms. Hint categories include controls for rendering quali |
-| [setDesiredSize](#setdesiredsize) | Sets desired width and height of image.
-
-NOTE: This member is now obsolete. Instead, please use setDesiredSize(int, int, |
+| [getAllColumnsInOnePagePerSheet](../../asposecells.api/imageorprintoptions/#getallcolumnsinonepagepersheet)() | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [getChartImageType](../../asposecells.api/imageorprintoptions/#getchartimagetype)() | :deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. |
+| [getCheckWorkbookDefaultFont](../../asposecells.api/imageorprintoptions/#getcheckworkbookdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [getCssPrefix](#getcssprefix)() | Gets the prefix of the css name in svg,the default value is empty string. |
+| [getCustomRenderSettings](../../asposecells.api/imageorprintoptions/#getcustomrendersettings)() | Gets custom settings during rendering. |
+| [getDefaultEditLanguage](../../asposecells.api/imageorprintoptions/#getdefaulteditlanguage)() | Gets default edit language. See DefaultEditLanguage |
+| [getDefaultFont](../../asposecells.api/imageorprintoptions/#getdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [getDrawObjectEventHandler](../../asposecells.api/imageorprintoptions/#getdrawobjecteventhandler)() | Implements this interface to get DrawObject and Bound when rendering. |
+| [getEmbeddedFontType](#getembeddedfonttype)() | Gets the type of font that embedded in Svg. See SvgEmbeddedFontType |
+| [getEmbededImageNameInSvg](../../asposecells.api/imageorprintoptions/#getembededimagenameinsvg)() | :deprecated: Images are now always embedded in Svg with base64 format, please remove this property. |
+| [getEmfRenderSetting](../../asposecells.api/imageorprintoptions/#getemfrendersetting)() | Setting for rendering Emf metafiles in source file. See EmfRenderSetting |
+| [getFitToViewPort](#getfittoviewport)() | if this property is true, the generated svg will fit to view port. |
+| [getGridlineColor](../../asposecells.api/imageorprintoptions/#getgridlinecolor)() | Gets gridline colr. |
+| [getGridlineType](../../asposecells.api/imageorprintoptions/#getgridlinetype)() | Gets gridline type. See GridlineType |
+| [getHorizontalResolution](../../asposecells.api/imageorprintoptions/#gethorizontalresolution)() | Gets the horizontal resolution for generated images, in dots per inch. |
+| [getImageType](#getimagetype)() | Gets the format of the generated images. default value: PNG. See ImageType |
+| [getOnePagePerSheet](../../asposecells.api/imageorprintoptions/#getonepagepersheet)() | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [getOnlyArea](../../asposecells.api/imageorprintoptions/#getonlyarea)() | If this property is true , one Area will be output, and no scale will take effect. |
+| [getOutputBlankPageWhenNothingToPrint](../../asposecells.api/imageorprintoptions/#getoutputblankpagewhennothingtoprint)() | Indicates whether to output a blank page when there is nothing to print. |
+| [getPageCount](../../asposecells.api/imageorprintoptions/#getpagecount)() | Gets the number of pages to save. |
+| [getPageIndex](../../asposecells.api/imageorprintoptions/#getpageindex)() | Gets the 0-based index of the first page to save. |
+| [getPageSavingCallback](../../asposecells.api/imageorprintoptions/#getpagesavingcallback)() | Control/Indicate progress of page saving process. |
+| [getPrintWithStatusDialog](../../asposecells.api/imageorprintoptions/#getprintwithstatusdialog)() | If PrintWithStatusDialog = true , there will be a dialog that shows current print status. else no such dialog will show. |
+| [getPrintingPage](../../asposecells.api/imageorprintoptions/#getprintingpage)() | Indicates which pages will not be printed. See PrintingPageType |
+| [getQuality](../../asposecells.api/imageorprintoptions/#getquality)() | Gets a value determining the quality of the generated images to apply only when saving pages to the Jpeg format. The default value is 100 |
+| [getSVGFitToViewPort](../../asposecells.api/imageorprintoptions/#getsvgfittoviewport)() | :deprecated: Use SvgImageOptions.FitToViewPort property instead. |
+| [getSaveFormat](../../asposecells.api/imageorprintoptions/#getsaveformat)() | :deprecated: For Tiff/Svg, use ImageType; For Xps, use Workbook.Save(string, SaveOptions) with XpsSaveOptions |
+| [getSheetSet](../../asposecells.api/imageorprintoptions/#getsheetset)() | Gets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). |
+| [getSvgCssPrefix](../../asposecells.api/imageorprintoptions/#getsvgcssprefix)() | :deprecated: Use SvgImageOptions.CssPrefix property instead. |
+| [getTextCrossType](../../asposecells.api/imageorprintoptions/#gettextcrosstype)() | Gets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [getTiffColorDepth](../../asposecells.api/imageorprintoptions/#gettiffcolordepth)() | Gets bit depth to apply only when saving pages to the Tiff format. See ColorDepth |
+| [getTiffCompression](../../asposecells.api/imageorprintoptions/#gettiffcompression)() | Gets the type of compression to apply only when saving pages to the Tiff format. See TiffCompression |
+| [getTiffPhotometricInterpretation](../../asposecells.api/imageorprintoptions/#gettiffphotometricinterpretation)() | Gets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format. |
+| [getTransparent](../../asposecells.api/imageorprintoptions/#gettransparent)() | Indicates if the background of generated image should be transparent. |
+| [getVerticalResolution](../../asposecells.api/imageorprintoptions/#getverticalresolution)() | Gets the vertical resolution for generated images, in dots per inch. |
+| [getWarningCallback](../../asposecells.api/imageorprintoptions/#getwarningcallback)() | Gets warning callback. |
+| [isCellAutoFit](../../asposecells.api/imageorprintoptions/#iscellautofit)() | :deprecated: This property is not used, please remove this property. |
+| [isFontSubstitutionCharGranularity](../../asposecells.api/imageorprintoptions/#isfontsubstitutionchargranularity)() | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [isOptimized](../../asposecells.api/imageorprintoptions/#isoptimized)() | Indicates whether to optimize the output elements. |
+| [setAllColumnsInOnePagePerSheet](../../asposecells.api/imageorprintoptions/#setallcolumnsinonepagepersheet)(bool) | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [setCellAutoFit](../../asposecells.api/imageorprintoptions/#setcellautofit)(bool) | :deprecated: This property is not used, please remove this property. |
+| [setChartImageType](../../asposecells.api/imageorprintoptions/#setchartimagetype)(ImageFormat) | :deprecated: Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. |
+| [setCheckWorkbookDefaultFont](../../asposecells.api/imageorprintoptions/#setcheckworkbookdefaultfont)(bool) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [setCssPrefix](#setcssprefix)(str) | Sets the prefix of the css name in svg,the default value is empty string. |
+| [setCustomRenderSettings](../../asposecells.api/imageorprintoptions/#setcustomrendersettings)(CustomRenderSettings) | Sets custom settings during rendering. |
+| [setDefaultEditLanguage](../../asposecells.api/imageorprintoptions/#setdefaulteditlanguage)(int) | Sets default edit language. See DefaultEditLanguage |
+| [setDefaultFont](../../asposecells.api/imageorprintoptions/#setdefaultfont)(str) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [setDesiredSize](../../asposecells.api/imageorprintoptions/#setdesiredsize)(int, int) | :deprecated: Use SetDesiredSize(int, int, bool) by setting param keepAspectRatio to false instead. |
+| [setDesiredSize](../../asposecells.api/imageorprintoptions/#setdesiredsize)(int, int, bool) | Sets desired width and height of image. |
+| [setDrawObjectEventHandler](../../asposecells.api/imageorprintoptions/#setdrawobjecteventhandler)(DrawObjectEventHandler) | Implements this interface to get DrawObject and Bound when rendering. |
+| [setEmbeddedFontType](#setembeddedfonttype)(int) | Sets the type of font that embedded in Svg. See SvgEmbeddedFontType |
+| [setEmbededImageNameInSvg](../../asposecells.api/imageorprintoptions/#setembededimagenameinsvg)(str) | :deprecated: Images are now always embedded in Svg with base64 format, please remove this property. |
+| [setEmfRenderSetting](../../asposecells.api/imageorprintoptions/#setemfrendersetting)(int) | Setting for rendering Emf metafiles in source file. See EmfRenderSetting |
+| [setFitToViewPort](#setfittoviewport)(bool) | if this property is true, the generated svg will fit to view port. |
+| [setFontSubstitutionCharGranularity](../../asposecells.api/imageorprintoptions/#setfontsubstitutionchargranularity)(bool) | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setGridlineColor](../../asposecells.api/imageorprintoptions/#setgridlinecolor)(Color) | Sets gridline colr. |
+| [setGridlineType](../../asposecells.api/imageorprintoptions/#setgridlinetype)(int) | Sets gridline type. See GridlineType |
+| [setHorizontalResolution](../../asposecells.api/imageorprintoptions/#sethorizontalresolution)(int) | Sets the horizontal resolution for generated images, in dots per inch. |
+| [setImageType](#setimagetype)(int) | Sets the format of the generated images. default value: PNG. See ImageType |
+| [setOnePagePerSheet](../../asposecells.api/imageorprintoptions/#setonepagepersheet)(bool) | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [setOnlyArea](../../asposecells.api/imageorprintoptions/#setonlyarea)(bool) | If this property is true , one Area will be output, and no scale will take effect. |
+| [setOptimized](../../asposecells.api/imageorprintoptions/#setoptimized)(bool) | Indicates whether to optimize the output elements. |
+| [setOutputBlankPageWhenNothingToPrint](../../asposecells.api/imageorprintoptions/#setoutputblankpagewhennothingtoprint)(bool) | Indicates whether to output a blank page when there is nothing to print. |
+| [setPageCount](../../asposecells.api/imageorprintoptions/#setpagecount)(int) | Sets the number of pages to save. |
+| [setPageIndex](../../asposecells.api/imageorprintoptions/#setpageindex)(int) | Sets the 0-based index of the first page to save. |
+| [setPageSavingCallback](../../asposecells.api/imageorprintoptions/#setpagesavingcallback)(IPageSavingCallback) | Control/Indicate progress of page saving process. |
+| [setPrintWithStatusDialog](../../asposecells.api/imageorprintoptions/#setprintwithstatusdialog)(bool) | If PrintWithStatusDialog = true , there will be a dialog that shows current print status. else no such dialog will show. |
+| [setPrintingPage](../../asposecells.api/imageorprintoptions/#setprintingpage)(int) | Indicates which pages will not be printed. See PrintingPageType |
+| [setQuality](../../asposecells.api/imageorprintoptions/#setquality)(int) | Sets a value determining the quality of the generated images to apply only when saving pages to the Jpeg format. The default value is 100 |
+| [setRenderingHint](../../asposecells.api/imageorprintoptions/#setrenderinghint)(Key, Any) | Sets the value of a single preference for the rendering algorithms. Hint categories include controls for rendering quality and overall time/quality trade-off in the rendering process. Refer to the RenderingHints class for definitions of some common keys and values. |
+| [setSVGFitToViewPort](../../asposecells.api/imageorprintoptions/#setsvgfittoviewport)(bool) | :deprecated: Use SvgImageOptions.FitToViewPort property instead. |
+| [setSaveFormat](../../asposecells.api/imageorprintoptions/#setsaveformat)(int) | :deprecated: For Tiff/Svg, use ImageType; For Xps, use Workbook.Save(string, SaveOptions) with XpsSaveOptions |
+| [setSheetSet](../../asposecells.api/imageorprintoptions/#setsheetset)(SheetSet) | Sets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). |
+| [setSvgCssPrefix](../../asposecells.api/imageorprintoptions/#setsvgcssprefix)(str) | :deprecated: Use SvgImageOptions.CssPrefix property instead. |
+| [setTextCrossType](../../asposecells.api/imageorprintoptions/#settextcrosstype)(int) | Sets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [setTiffColorDepth](../../asposecells.api/imageorprintoptions/#settiffcolordepth)(int) | Sets bit depth to apply only when saving pages to the Tiff format. See ColorDepth |
+| [setTiffCompression](../../asposecells.api/imageorprintoptions/#settiffcompression)(int) | Sets the type of compression to apply only when saving pages to the Tiff format. See TiffCompression |
+| [setTiffPhotometricInterpretation](../../asposecells.api/imageorprintoptions/#settiffphotometricinterpretation)(int) | Sets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format. |
+| [setTransparent](../../asposecells.api/imageorprintoptions/#settransparent)(bool) | Indicates if the background of generated image should be transparent. |
+| [setVerticalResolution](../../asposecells.api/imageorprintoptions/#setverticalresolution)(int) | Sets the vertical resolution for generated images, in dots per inch. |
+| [setWarningCallback](../../asposecells.api/imageorprintoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
 ### SvgImageOptions() {#constructor}
 
-### SvgImageOptions.ImageType property {#imagetype}
+Initializes a new instance of the SvgImageOptions class.
 
-The value of the property is ImageType integer constant.
+### getCssPrefix() {#getcssprefix}
 
-**Type:** int
+Gets the prefix of the css name in svg,the default value is empty string.
 
-### SvgImageOptions.FitToViewPort property {#fittoviewport}
+```python
+def getCssPrefix(self) -> str
+```
 
-**Type:** boolean
+**Returns:** str
 
-### SvgImageOptions.CssPrefix property {#cssprefix}
+### getEmbeddedFontType() {#getembeddedfonttype}
 
-**Type:** String
+Gets the type of font that embedded in Svg. See SvgEmbeddedFontType
 
-### SvgImageOptions.EmbeddedFontType property {#embeddedfonttype}
+```python
+def getEmbeddedFontType(self) -> int
+```
 
-The value of the property is SvgEmbeddedFontType integer constant.
+**Returns:** int
 
-**Type:** int
-
-### SvgImageOptions.SaveFormat property {#saveformat}
-
-Gets or sets the output file format type Support Tiff/XPS The value of the property is SaveFormat integer constant. NOTE: This member is now obsolete. Instead, For Tiff/Svg, use ImageType ; For Xps, use Workbook.save(java.lang.String, com.aspose.cells.SaveOptions) with XpsSaveOptions . This property will be removed 12 months later since August 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** int
-
-### SvgImageOptions.PrintWithStatusDialog property {#printwithstatusdialog}
-
-If PrintWithStatusDialog = true , there will be a dialog that shows current print status. else no such dialog will show.
-
-**Type:** boolean
-
-### SvgImageOptions.HorizontalResolution property {#horizontalresolution}
-
-Gets or sets the horizontal resolution for generated images, in dots per inch. Applies generating image method except Emf format images. The default value is 96.
-
-**Type:** int
-
-### SvgImageOptions.VerticalResolution property {#verticalresolution}
-
-Gets or sets the vertical resolution for generated images, in dots per inch. Applies generating image method except Emf format image. The default value is 96.
-
-**Type:** int
-
-### SvgImageOptions.TiffCompression property {#tiffcompression}
-
-Gets or sets the type of compression to apply only when saving pages to the Tiff format. The value of the property is TiffCompression integer constant. Has effect only when saving to TIFF. The default value is Lzw.
-
-**Type:** int
-
-### SvgImageOptions.TiffColorDepth property {#tiffcolordepth}
-
-Gets or sets bit depth to apply only when saving pages to the Tiff format. The value of the property is ColorDepth integer constant. Has effect only when saving to TIFF. If TiffCompression is set to CCITT3, CCITT4, this will not take effect, the bit depth of the generated tiff image will be always 1.
-
-**Type:** int
-
-### SvgImageOptions.PrintingPage property {#printingpage}
-
-Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant.
-
-**Type:** int
-
-### SvgImageOptions.Quality property {#quality}
-
-Gets or sets a value determining the quality of the generated images to apply only when saving pages to the Jpeg format. The default value is 100 Has effect only when saving to JPEG. The value must be between 0 and 100. The default value is 100.
-
-**Type:** int
-
-### SvgImageOptions.IsCellAutoFit property {#iscellautofit}
-
-Indicates whether the width and height of the cells is automatically fitted by cell value. The default value is false. NOTE: This member is now obsolete. Instead, please use Worksheet.autoFitColumns(com.aspose.cells.AutoFitterOptions) and Worksheet.autoFitRows(com.aspose.cells.AutoFitterOptions) . This property will be removed 12 months later since August 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### SvgImageOptions.OnePagePerSheet property {#onepagepersheet}
-
-If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
-
-**Type:** boolean
-
-### SvgImageOptions.AllColumnsInOnePagePerSheet property {#allcolumnsinonepagepersheet}
-
-If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
-
-**Type:** boolean
-
-### SvgImageOptions.DrawObjectEventHandler property {#drawobjecteventhandler}
-
-Implements this interface to get DrawObject and Bound when rendering.
-
-**Type:** DrawObjectEventHandler
-
-### SvgImageOptions.ChartImageType property {#chartimagetype}
-
-Indicate the chart imagetype when converting. default value: PNG. NOTE: This member is now obsolete. Instead, Chart and Shape are always rendered as vector elements(e.g. point, line) for rendering quality. This property will be removed 12 months later since June 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** ImageFormat
-
-### SvgImageOptions.EmbededImageNameInSvg property {#embededimagenameinsvg}
-
-Indicate the filename of embedded image in svg. This should be full path with directory like "c:\\xpsEmbedded"
-
-**Type:** String
-
-### SvgImageOptions.SVGFitToViewPort property {#svgfittoviewport}
+### getFitToViewPort() {#getfittoviewport}
 
 if this property is true, the generated svg will fit to view port.
 
-**Type:** boolean
+```python
+def getFitToViewPort(self) -> bool
+```
 
-### SvgImageOptions.SvgCssPrefix property {#svgcssprefix}
+**Returns:** bool
 
-**Type:** String
+### getImageType() {#getimagetype}
 
-### SvgImageOptions.OnlyArea property {#onlyarea}
+Gets the format of the generated images. default value: PNG. See ImageType
 
-If this property is true , one Area will be output, and no scale will take effect.
+```python
+def getImageType(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### SvgImageOptions.Transparent property {#transparent}
+### setCssPrefix(str) {#setcssprefix}
 
-Indicates if the background of generated image should be transparent. The default value is false. That means the background of the generated images is white.
+Sets the prefix of the css name in svg,the default value is empty string.
 
-**Type:** boolean
-
-### SvgImageOptions.WarningCallback property {#warningcallback}
-
-Gets or sets warning callback.
-
-**Type:** IWarningCallback
-
-### SvgImageOptions.PageSavingCallback property {#pagesavingcallback}
-
-Control/Indicate progress of page saving process.
-
-**Type:** IPageSavingCallback
-
-### SvgImageOptions.IsFontSubstitutionCharGranularity property {#isfontsubstitutionchargranularity}
-
-Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is false. We will try default font of Workbook and PdfSaveOption/system for cell font first.
-
-**Type:** boolean
-
-### SvgImageOptions.PageIndex property {#pageindex}
-
-Gets or sets the 0-based index of the first page to save. Default is 0.
-
-**Type:** int
-
-### SvgImageOptions.PageCount property {#pagecount}
-
-Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered.
-
-**Type:** int
-
-### SvgImageOptions.IsOptimized property {#isoptimized}
-
-Indicates whether to optimize the output elements. Default value is false. Currently when this property is set to true, the following optimizations will be done: 1. optimize the border lines. 2. optimize the file size while rendering to Svg image.
-
-**Type:** boolean
-
-### SvgImageOptions.DefaultFont property {#defaultfont}
-
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
-
-**Type:** String
-
-### SvgImageOptions.CheckWorkbookDefaultFont property {#checkworkbookdefaultfont}
-
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. Default is true.
-
-**Type:** boolean
-
-### SvgImageOptions.OutputBlankPageWhenNothingToPrint property {#outputblankpagewhennothingtoprint}
-
-Indicates whether to output a blank page when there is nothing to print. Default is false.
-
-**Type:** boolean
-
-### SvgImageOptions.GridlineType property {#gridlinetype}
-
-Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type.
-
-**Type:** int
-
-### SvgImageOptions.GridlineColor property {#gridlinecolor}
-
-**Type:** Color
-
-### SvgImageOptions.TextCrossType property {#textcrosstype}
-
-Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossType integer constant.
-
-**Type:** int
-
-### SvgImageOptions.DefaultEditLanguage property {#defaulteditlanguage}
-
-Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/render different layouts for text paragraph when different edit languages is set. Default is DefaultEditLanguage.AUTO .
-
-**Type:** int
-
-### SvgImageOptions.SheetSet property {#sheetset}
-
-Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible . The set is ignored when it is used in SheetRender
-
-**Type:** SheetSet
-
-### SvgImageOptions.EmfRenderSetting property {#emfrendersetting}
-
-Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identified as "EMF+ Dual" can contain both EMF+ records and EMF records. Either type of record can be used to render the image, only EMF+ records, or only EMF records. When EmfRenderSetting.EMF_PLUS_PREFER is set, then EMF+ records will be parsed while rendering to image, otherwise only EMF records will be parsed. Default value is EmfRenderSetting.EMF_ONLY . For the frameworks that depend on .Net System.Drawing.Common, this setting is ignored.
-
-**Type:** int
-
-### SvgImageOptions.CustomRenderSettings property {#customrendersettings}
-
-**Type:** CustomRenderSettings
-
-### getTiffPhotometricInterpretation() {#gettiffphotometricinterpretation}
-
-Gets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format.
-
-Has effect only when saving to TIFF. The default value is -1, represent no PhotometricInterpretation is applied.
-
-### setTiffPhotometricInterpretation(value) {#settiffphotometricinterpretation}
-
-Sets the type of PhotometricInterpretation to apply only when saving pages to the Tiff format.
-
-Has effect only when saving to TIFF. The default value is -1, represent no PhotometricInterpretation is applied.
-
-### setRenderingHint(key, value) {#setrenderinghint}
-
-Sets the value of a single preference for the rendering algorithms. Hint categories include controls for rendering quality and overall time/quality trade-off in the rendering process. Refer to the RenderingHints class for definitions of some common keys and values.
+```python
+def setCssPrefix(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| key | Key | the key of the hint to be set. |
-| value | Object | the value indicating preferences for the specified hint category. |
+| value | str |  |
 
-### setDesiredSize(desiredWidth, desiredHeight) (1 of 2) {#setdesiredsize}
+**Returns:** None
 
-Sets desired width and height of image.
+### setEmbeddedFontType(int) {#setembeddedfonttype}
 
-NOTE: This member is now obsolete. Instead, please use setDesiredSize(int, int, boolean) by setting param keepAspectRatio to false. This property will be removed 12 months later since May 2023. Aspose apologizes for any inconvenience you may have experienced.
+Sets the type of font that embedded in Svg. See SvgEmbeddedFontType
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| desiredWidth | int | desired width in pixels |
-| desiredHeight | int | desired height in pixels |
-
----
-
-### setDesiredSize(desiredWidth, desiredHeight, keepAspectRatio) (2 of 2) {#setdesiredsize-1}
-
-Sets desired width and height of image.
+```python
+def setEmbeddedFontType(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| desiredWidth | int | desired width in pixels |
-| desiredHeight | int | desired height in pixels |
-| keepAspectRatio | boolean | whether to keep aspect ratio of origin image |
+| value | int |  |
+
+**Returns:** None
+
+### setFitToViewPort(bool) {#setfittoviewport}
+
+if this property is true, the generated svg will fit to view port.
+
+```python
+def setFitToViewPort(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setImageType(int) {#setimagetype}
+
+Sets the format of the generated images. default value: PNG. See ImageType
+
+```python
+def setImageType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [ImageOrPrintOptions](../imageorprintoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

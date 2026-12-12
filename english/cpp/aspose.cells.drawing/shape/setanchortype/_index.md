@@ -4,7 +4,7 @@ linktitle: SetAnchorType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::SetAnchorType method. Gets and set the type of the shape anchor placeholder in C++.'
 type: docs
-weight: 5900
+weight: 6300
 url: /cpp/aspose.cells.drawing/shape/setanchortype/
 ---
 ## Shape::SetAnchorType method

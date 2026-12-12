@@ -1,17 +1,23 @@
 ---
 title: ListBox.Shadow
 second_title: Aspose.Cells for .NET API Reference
-description: ListBox property. Indicates whether the combobox has 3D shading
+description: ListBox property. Indicates whether the ListBox has 3D shading
 type: docs
 url: /net/aspose.cells.drawing/listbox/shadow/
 ---
 ## ListBox.Shadow property
 
-Indicates whether the combobox has 3-D shading.
+Indicates whether the ListBox has 3-D shading.
 
 ```csharp
+[Obsolete("Use ListBox.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use ListBox.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

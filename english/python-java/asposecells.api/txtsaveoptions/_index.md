@@ -2,210 +2,412 @@
 title: "TxtSaveOptions Class"
 linktitle: "TxtSaveOptions"
 articleTitle: "TxtSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the save options for csv/tab delimited/other text format."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TxtSaveOptions class. Represents the save options for csv/tab delimited/other text format."
 type: docs
-weight: 7170
-url: /python-java/asposecells.api/txtsaveoptions/
+weight: 7820
+url: "/python-java/asposecells.api/txtsaveoptions/"
+keywords: "TxtSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TxtSaveOptions class
 
 Represents the save options for csv/tab delimited/other text format.
+
+```python
+class TxtSaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TxtSaveOptions](#constructor) | Creates text file save options. |
-| [TxtSaveOptions](#constructor) | Creates text file save options. |
+| [TxtSaveOptions](#constructor)() | Initializes a new instance of the TxtSaveOptions class. |
+| [TxtSaveOptions](#constructor_1)(int) | Initializes a new instance of the TxtSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Separator](#separator) | char | Gets and sets char Delimiter of text file. |
-| [SeparatorString](#separatorstring) | String | Gets and sets a string value as separator. |
-| [Encoding](#encoding) | Encoding | Gets and sets the default encoding. |
-| [AlwaysQuoted](#alwaysquoted) | boolean | Indicates whether always adding '"' for each field. If true then all values will be quoted; If false then values will on |
-| [QuoteType](#quotetype) | int | Gets or sets how to quote values in the exported text file. The value of the property is TxtValueQuoteType integer const |
-| [FormatStrategy](#formatstrategy) | int | Gets and sets the format strategy when exporting the cell value as string. The value of the property is CellValueFormatS |
-| [LightCellsDataProvider](#lightcellsdataprovider) | LightCellsDataProvider | The data provider for saving workbook in light mode. |
-| [TrimLeadingBlankRowAndColumn](#trimleadingblankrowandcolumn) | boolean | Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true. Same with t |
-| [TrimTailingBlankCells](#trimtailingblankcells) | boolean | Indicates whether tailing blank cells in one row should be trimmed. Default is false. When saving with LightCells mode a |
-| [KeepSeparatorsForBlankRow](#keepseparatorsforblankrow) | boolean | Indicates whether separators should be output for blank row. Default value is false so by default the content for blank  |
-| [ExportArea](#exportarea) | CellArea | The range of cells to be exported. If the exported area has been specified, TrimLeadingBlankRowAndColumn will takes no e |
-| [ExportQuotePrefix](#exportquoteprefix) | boolean | Indicates whether the single quote sign should be exported as part of the value of one cell when Style.QuotePrefix is tr |
-| [ExportAllSheets](#exportallsheets) | boolean | Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getAlwaysQuoted](#getalwaysquoted)() | :deprecated: Use QuoteType property instead. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncoding](#getencoding)() | Gets the default encoding. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getExportAllSheets](#getexportallsheets)() | Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel. |
+| [getExportArea](#getexportarea)() | The range of cells to be exported. |
+| [getExportQuotePrefix](#getexportquoteprefix)() | Indicates whether the single quote sign should be exported as part of the value of one cell when Style.getQuotePrefix() is true for it. Default is false. |
+| [getFormatStrategy](#getformatstrategy)() | Gets the format strategy when exporting the cell value as string. See CellValueFormatStrategy |
+| [getKeepSeparatorsForBlankRow](#getkeepseparatorsforblankrow)() | Indicates whether separators should be output for blank row. Default value is false so by default the content for blank row will be empty. |
+| [getLightCellsDataProvider](#getlightcellsdataprovider)() | The data provider for saving workbook in light mode. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getQuoteType](#getquotetype)() | Gets how to quote values in the exported text file. See TxtValueQuoteType |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSeparator](#getseparator)() | Gets char Delimiter of text file. |
+| [getSeparatorString](#getseparatorstring)() | Gets a string value as separator. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getTrimLeadingBlankRowAndColumn](#gettrimleadingblankrowandcolumn)() | Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true. |
+| [getTrimTailingBlankCells](#gettrimtailingblankcells)() | Indicates whether tailing blank cells in one row should be trimmed. Default is false. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [setAlwaysQuoted](#setalwaysquoted)(bool) | :deprecated: Use QuoteType property instead. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncoding](#setencoding)(Encoding) | Sets the default encoding. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setExportAllSheets](#setexportallsheets)(bool) | Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel. |
+| [setExportArea](#setexportarea)(CellArea) | The range of cells to be exported. |
+| [setExportQuotePrefix](#setexportquoteprefix)(bool) | Indicates whether the single quote sign should be exported as part of the value of one cell when Style.getQuotePrefix() is true for it. Default is false. |
+| [setFormatStrategy](#setformatstrategy)(int) | Sets the format strategy when exporting the cell value as string. See CellValueFormatStrategy |
+| [setKeepSeparatorsForBlankRow](#setkeepseparatorsforblankrow)(bool) | Indicates whether separators should be output for blank row. Default value is false so by default the content for blank row will be empty. |
+| [setLightCellsDataProvider](#setlightcellsdataprovider)(LightCellsDataProvider) | The data provider for saving workbook in light mode. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setQuoteType](#setquotetype)(int) | Sets how to quote values in the exported text file. See TxtValueQuoteType |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSeparator](#setseparator)(str) | Sets char Delimiter of text file. |
+| [setSeparatorString](#setseparatorstring)(str) | Sets a string value as separator. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setTrimLeadingBlankRowAndColumn](#settrimleadingblankrowandcolumn)(bool) | Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true. |
+| [setTrimTailingBlankCells](#settrimtailingblankcells)(bool) | Indicates whether tailing blank cells in one row should be trimmed. Default is false. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-### TxtSaveOptions() (1 of 2) {#constructor}
+### TxtSaveOptions() {#constructor}
 
-Creates text file save options.
+Initializes a new instance of the TxtSaveOptions class.
 
----
+### TxtSaveOptions(int) {#constructor_1}
 
-### TxtSaveOptions(saveFormat) (2 of 2) {#constructor-1}
-
-Creates text file save options.
+Initializes a new instance of the TxtSaveOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The file format. It should be SaveFormat.CSV or SaveFormat.TSV , otherwise the saved format will be set as SaveFormat.CSV automatically. |
+| value | int |  |
 
-### TxtSaveOptions.Separator property {#separator}
+### getAlwaysQuoted() {#getalwaysquoted}
 
-Gets and sets char Delimiter of text file.
+:deprecated: Use QuoteType property instead.
 
-**Type:** char
+```python
+def getAlwaysQuoted(self) -> bool
+```
 
-### TxtSaveOptions.SeparatorString property {#separatorstring}
+**Returns:** bool
 
-Gets and sets a string value as separator.
+### getEncoding() {#getencoding}
 
-**Type:** String
+Gets the default encoding.
 
-### TxtSaveOptions.Encoding property {#encoding}
+```python
+def getEncoding(self) -> Encoding
+```
 
-Gets and sets the default encoding.
+**Returns:** [Encoding](../../../asposecells.api/encoding/)
 
-**Type:** Encoding
+### getExportAllSheets() {#getexportallsheets}
 
-### TxtSaveOptions.AlwaysQuoted property {#alwaysquoted}
+Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel.
 
-Indicates whether always adding '"' for each field. If true then all values will be quoted; If false then values will only be quoted when needed(for example, when values contain special characters such as '"' , '\n' or separator character). Default is false. NOTE: This member is now obsolete. Instead, please use QuoteType property instead. This property will be removed 12 months later since August 2012. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getExportAllSheets(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### TxtSaveOptions.QuoteType property {#quotetype}
+### getExportArea() {#getexportarea}
 
-Gets or sets how to quote values in the exported text file. The value of the property is TxtValueQuoteType integer constant.
+The range of cells to be exported.
 
-**Type:** int
+```python
+def getExportArea(self) -> CellArea
+```
 
-### TxtSaveOptions.FormatStrategy property {#formatstrategy}
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-Gets and sets the format strategy when exporting the cell value as string. The value of the property is CellValueFormatStrategy integer constant.
+### getExportQuotePrefix() {#getexportquoteprefix}
 
-**Type:** int
+Indicates whether the single quote sign should be exported as part of the value of one cell when Style.getQuotePrefix() is true for it. Default is false.
 
-### TxtSaveOptions.LightCellsDataProvider property {#lightcellsdataprovider}
+```python
+def getExportQuotePrefix(self) -> bool
+```
 
-The data provider for saving workbook in light mode.
+**Returns:** bool
 
-**Type:** LightCellsDataProvider
+### getFormatStrategy() {#getformatstrategy}
 
-### TxtSaveOptions.TrimLeadingBlankRowAndColumn property {#trimleadingblankrowandcolumn}
+Gets the format strategy when exporting the cell value as string. See CellValueFormatStrategy
 
-Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true. Same with the rule in ms excel, a row/column will not be taken as blank if it has custom style, even if it contains no cell data. When saving with LightCells mode, this option takes no effect. User should control the output range by the implementation of LightCellsDataProvider or by speicifing ExportArea
+```python
+def getFormatStrategy(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### TxtSaveOptions.TrimTailingBlankCells property {#trimtailingblankcells}
-
-Indicates whether tailing blank cells in one row should be trimmed. Default is false. When saving with LightCells mode and the ExportArea has not been specified, this option takes no effect and one row will be extended to just the last cell provided by the implementation LightCellsDataProvider
-
-**Type:** boolean
-
-### TxtSaveOptions.KeepSeparatorsForBlankRow property {#keepseparatorsforblankrow}
+### getKeepSeparatorsForBlankRow() {#getkeepseparatorsforblankrow}
 
 Indicates whether separators should be output for blank row. Default value is false so by default the content for blank row will be empty.
 
-**Type:** boolean
+```python
+def getKeepSeparatorsForBlankRow(self) -> bool
+```
 
-### TxtSaveOptions.ExportArea property {#exportarea}
+**Returns:** bool
 
-The range of cells to be exported. If the exported area has been specified, TrimLeadingBlankRowAndColumn will takes no effect.
+### getLightCellsDataProvider() {#getlightcellsdataprovider}
 
-**Type:** CellArea
+The data provider for saving workbook in light mode.
 
-### TxtSaveOptions.ExportQuotePrefix property {#exportquoteprefix}
+```python
+def getLightCellsDataProvider(self) -> LightCellsDataProvider
+```
 
-Indicates whether the single quote sign should be exported as part of the value of one cell when Style.QuotePrefix is true for it. Default is false.
+**Returns:** [LightCellsDataProvider](../../../asposecells.api/lightcellsdataprovider/)
 
-**Type:** boolean
+### getQuoteType() {#getquotetype}
 
-### TxtSaveOptions.ExportAllSheets property {#exportallsheets}
+Gets how to quote values in the exported text file. See TxtValueQuoteType
 
-Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel. The defult value is false.
+```python
+def getQuoteType(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### TxtSaveOptions.SaveFormat property {#saveformat}
+### getSeparator() {#getseparator}
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+Gets char Delimiter of text file.
 
-**Type:** int
+```python
+def getSeparator(self) -> str
+```
 
-### TxtSaveOptions.ClearData property {#cleardata}
+**Returns:** str
 
-Make the workbook empty after saving the file.
+### getSeparatorString() {#getseparatorstring}
 
-**Type:** boolean
+Gets a string value as separator.
 
-### TxtSaveOptions.CachedFileFolder property {#cachedfilefolder}
+```python
+def getSeparatorString(self) -> str
+```
 
-The cached file folder is used to store some large data.
+**Returns:** str
 
-**Type:** String
+### getTrimLeadingBlankRowAndColumn() {#gettrimleadingblankrowandcolumn}
 
-### TxtSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true.
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+```python
+def getTrimLeadingBlankRowAndColumn(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### TxtSaveOptions.MergeAreas property {#mergeareas}
+### getTrimTailingBlankCells() {#gettrimtailingblankcells}
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+Indicates whether tailing blank cells in one row should be trimmed. Default is false.
 
-**Type:** boolean
+```python
+def getTrimTailingBlankCells(self) -> bool
+```
 
-### TxtSaveOptions.CreateDirectory property {#createdirectory}
+**Returns:** bool
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+### setAlwaysQuoted(bool) {#setalwaysquoted}
 
-**Type:** boolean
+:deprecated: Use QuoteType property instead.
 
-### TxtSaveOptions.SortNames property {#sortnames}
+```python
+def setAlwaysQuoted(self, value : bool) -> None
+```
 
-Indicates whether sorting defined names before saving file.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### TxtSaveOptions.SortExternalNames property {#sortexternalnames}
+### setEncoding(Encoding) {#setencoding}
 
-Indicates whether sorting external defined names before saving file.
+Sets the default encoding.
 
-**Type:** boolean
+```python
+def setEncoding(self, value : Encoding) -> None
+```
 
-### TxtSaveOptions.RefreshChartCache property {#refreshchartcache}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Encoding |  |
 
-Indicates whether refreshing chart cache data
+**Returns:** None
 
-**Type:** boolean
+### setExportAllSheets(bool) {#setexportallsheets}
 
-### TxtSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
+Indicates whether exporting all sheets to the text file. If it is false, only export the activesheet, just like MS Excel.
 
-**Type:** boolean
+```python
+def setExportAllSheets(self, value : bool) -> None
+```
 
-### TxtSaveOptions.UpdateSmartArt property {#updatesmartart}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
+**Returns:** None
 
-**Type:** boolean
+### setExportArea(CellArea) {#setexportarea}
 
-### TxtSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
+The range of cells to be exported.
 
-**Type:** boolean
+```python
+def setExportArea(self, value : CellArea) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellArea |  |
+
+**Returns:** None
+
+### setExportQuotePrefix(bool) {#setexportquoteprefix}
+
+Indicates whether the single quote sign should be exported as part of the value of one cell when Style.getQuotePrefix() is true for it. Default is false.
+
+```python
+def setExportQuotePrefix(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setFormatStrategy(int) {#setformatstrategy}
+
+Sets the format strategy when exporting the cell value as string. See CellValueFormatStrategy
+
+```python
+def setFormatStrategy(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setKeepSeparatorsForBlankRow(bool) {#setkeepseparatorsforblankrow}
+
+Indicates whether separators should be output for blank row. Default value is false so by default the content for blank row will be empty.
+
+```python
+def setKeepSeparatorsForBlankRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLightCellsDataProvider(LightCellsDataProvider) {#setlightcellsdataprovider}
+
+The data provider for saving workbook in light mode.
+
+```python
+def setLightCellsDataProvider(self, value : LightCellsDataProvider) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | LightCellsDataProvider |  |
+
+**Returns:** None
+
+### setQuoteType(int) {#setquotetype}
+
+Sets how to quote values in the exported text file. See TxtValueQuoteType
+
+```python
+def setQuoteType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSeparator(str) {#setseparator}
+
+Sets char Delimiter of text file.
+
+```python
+def setSeparator(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSeparatorString(str) {#setseparatorstring}
+
+Sets a string value as separator.
+
+```python
+def setSeparatorString(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTrimLeadingBlankRowAndColumn(bool) {#settrimleadingblankrowandcolumn}
+
+Indicates whether leading blank rows and columns should be trimmed like what ms excel does. Default is true.
+
+```python
+def setTrimLeadingBlankRowAndColumn(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTrimTailingBlankCells(bool) {#settrimtailingblankcells}
+
+Indicates whether tailing blank cells in one row should be trimmed. Default is false.
+
+```python
+def setTrimTailingBlankCells(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

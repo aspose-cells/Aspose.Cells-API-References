@@ -2,199 +2,453 @@
 title: "FillFormat Class"
 linktitle: "FillFormat"
 articleTitle: "FillFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents fill formatting for a shape."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FillFormat class. Encapsulates the object that represents fill formatting for a shape."
 type: docs
-weight: 2280
-url: /python-java/asposecells.api/fillformat/
+weight: 2510
+url: "/python-java/asposecells.api/fillformat/"
+keywords: "FillFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FillFormat class
 
 Encapsulates the object that represents fill formatting for a shape.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets and sets the fill type. The value of the property is FillType integer constant. NOTE: This member is now obsolete.  |
-| [FillType](#filltype) | int | Gets and sets fill type The value of the property is FillType integer constant. |
-| [Transparency](#transparency) | float | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
-| [SetType](#settype) | int | Gets the fill format set type. The value of the property is FormatSetType integer constant. NOTE: This member is now obs |
-| [GradientFill](#gradientfill) | GradientFill | Gets GradientFill object. |
-| [TextureFill](#texturefill) | TextureFill | Gets TextureFill object. |
-| [SolidFill](#solidfill) | SolidFill | Gets SolidFill object. |
-| [PatternFill](#patternfill) | PatternFill | Gets PatternFill object. |
-| [GradientColorType](#gradientcolortype) | int | Returns the gradient color type for the specified fill. The value of the property is GradientColorType integer constant. |
-| [GradientStyle](#gradientstyle) | int | Returns the gradient style for the specified fill. The value of the property is GradientStyleType integer constant. |
-| [GradientColor1](#gradientcolor1) | Color | Returns the gradient color 1 for the specified fill. |
-| [GradientColor2](#gradientcolor2) | Color | Returns the gradient color 2 for the specified fill. Only when the gradient color type is GradientColorType.TwoColors, t |
-| [GradientDegree](#gradientdegree) | float | Returns the gradient degree for the specified fill. Only applies for Excel 2007. Can only be a value from 0.0 (dark) thr |
-| [GradientVariant](#gradientvariant) | int | Returns the gradient variant for the specified fill. Only applies for Excel 2007. Can only be a value from 1 through 4,  |
-| [PresetColor](#presetcolor) | int | Returns the gradient preset color for the specified fill. The value of the property is GradientPresetType integer consta |
-| [Texture](#texture) | int | Represents the texture type for the specified fill. The value of the property is TextureType integer constant. |
-| [Pattern](#pattern) | int | Represents an area's display pattern. The value of the property is FillPattern integer constant. |
-| [PictureFormatType](#pictureformattype) | int | Gets and sets the picture format type. The value of the property is FillPictureType integer constant. |
-| [Scale](#scale) | float | Gets and sets the picture format scale. |
-| [ImageData](#imagedata) | byte[] | Gets and sets the picture image data. If the fill format is not custom texture format, returns null. |
+```python
+class FillFormat
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setOneColorGradient](#setonecolorgradient) | Sets the specified fill to a one-color gradient. Only applies for Excel 2007. |
-| [setTwoColorGradient](#settwocolorgradient) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
-| [setPresetColorGradient](#setpresetcolorgradient) | Sets the specified fill to a preset-color gradient. Only applies for Excel 2007. |
-| [equals](#equals) |  |
-| [hashCode](#hashcode) | Gets the hash code. |
+| [equals](#equals)(Any) |  |
+| [getFillType](#getfilltype)() | Gets fill type See FillType |
+| [getGradientColor1](#getgradientcolor1)() | Returns the gradient color 1 for the specified fill. |
+| [getGradientColor2](#getgradientcolor2)() | Returns the gradient color 2 for the specified fill. |
+| [getGradientColorType](#getgradientcolortype)() | Returns the gradient color type for the specified fill. See GradientColorType |
+| [getGradientDegree](#getgradientdegree)() | Returns the gradient degree for the specified fill. Only applies for Excel 2007. |
+| [getGradientFill](#getgradientfill)() | Gets FillFormat.getGradientFill() object. |
+| [getGradientStyle](#getgradientstyle)() | Returns the gradient style for the specified fill. See GradientStyleType |
+| [getGradientVariant](#getgradientvariant)() | Returns the gradient variant for the specified fill. Only applies for Excel 2007. |
+| [getImageData](#getimagedata)() | Gets the picture image data. |
+| [getPattern](#getpattern)() | Represents an area's display pattern. See FillPattern |
+| [getPatternFill](#getpatternfill)() | Gets FillFormat.getPatternFill() object. |
+| [getPictureFormatType](#getpictureformattype)() | Gets the picture format type. See FillPictureType |
+| [getPresetColor](#getpresetcolor)() | Returns the gradient preset color for the specified fill. See GradientPresetType |
+| [getScale](#getscale)() | Gets the picture format scale. |
+| [getSetType](#getsettype)() | :deprecated: Use FillFormat.FillType instead. |
+| [getSolidFill](#getsolidfill)() | Gets FillFormat.getSolidFill() object. |
+| [getTexture](#gettexture)() | Represents the texture type for the specified fill. See TextureType |
+| [getTextureFill](#gettexturefill)() | Gets FillFormat.getTextureFill() object. |
+| [getTransparency](#gettransparency)() | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getType](#gettype)() | :deprecated: Use FillFormat.FillType instead. |
+| [hashCode](#hashcode)() | Gets the hash code. |
+| [setFillType](#setfilltype)(int) | Sets fill type See FillType |
+| [setImageData](#setimagedata)(list[int]) | Sets the picture image data. |
+| [setOneColorGradient](#setonecolorgradient)(Color, float, int, int) | Sets the specified fill to a one-color gradient. Only applies for Excel 2007. |
+| [setPattern](#setpattern)(int) | Represents an area's display pattern. See FillPattern |
+| [setPictureFormatType](#setpictureformattype)(int) | Sets the picture format type. See FillPictureType |
+| [setPresetColorGradient](#setpresetcolorgradient)(int, int, int) | Sets the specified fill to a preset-color gradient. Only applies for Excel 2007. |
+| [setScale](#setscale)(float) | Sets the picture format scale. |
+| [setSetType](#setsettype)(int) | :deprecated: Use FillFormat.FillType instead. |
+| [setTexture](#settexture)(int) | Represents the texture type for the specified fill. See TextureType |
+| [setTransparency](#settransparency)(float) | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [setTwoColorGradient](#settwocolorgradient)(Color, Color, int, int) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
+| [setTwoColorGradient](#settwocolorgradient_1)(Color, float, Color, float, int, int) | Sets the specified fill to a two-color gradient. Only applies for Excel 2007. |
+| [setType](#settype)(int) | :deprecated: Use FillFormat.FillType instead. |
 
-### FillFormat.Type property {#type}
+### equals(Any) {#equals}
 
-Gets and sets the fill type. The value of the property is FillType integer constant. NOTE: This member is now obsolete. Instead, please use FillFormat.FillType property instead. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def equals(self, obj : Any) -> bool
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Any |  |
 
-### FillFormat.FillType property {#filltype}
+**Returns:** bool
 
-Gets and sets fill type The value of the property is FillType integer constant.
+### getFillType() {#getfilltype}
 
-**Type:** int
+Gets fill type See FillType
 
-### FillFormat.Transparency property {#transparency}
+```python
+def getFillType(self) -> int
+```
 
-Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+**Returns:** int
 
-**Type:** float
-
-### FillFormat.SetType property {#settype}
-
-Gets the fill format set type. The value of the property is FormatSetType integer constant. NOTE: This member is now obsolete. Instead, please use FillFormat.FillType property instead. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** int
-
-### FillFormat.GradientFill property {#gradientfill}
-
-Gets GradientFill object.
-
-**Type:** GradientFill
-
-### FillFormat.TextureFill property {#texturefill}
-
-Gets TextureFill object.
-
-**Type:** TextureFill
-
-### FillFormat.SolidFill property {#solidfill}
-
-Gets SolidFill object.
-
-**Type:** SolidFill
-
-### FillFormat.PatternFill property {#patternfill}
-
-Gets PatternFill object.
-
-**Type:** PatternFill
-
-### FillFormat.GradientColorType property {#gradientcolortype}
-
-Returns the gradient color type for the specified fill. The value of the property is GradientColorType integer constant.
-
-**Type:** int
-
-### FillFormat.GradientStyle property {#gradientstyle}
-
-Returns the gradient style for the specified fill. The value of the property is GradientStyleType integer constant.
-
-**Type:** int
-
-### FillFormat.GradientColor1 property {#gradientcolor1}
+### getGradientColor1() {#getgradientcolor1}
 
 Returns the gradient color 1 for the specified fill.
 
-**Type:** Color
+```python
+def getGradientColor1(self) -> Color
+```
 
-### FillFormat.GradientColor2 property {#gradientcolor2}
+**Returns:** [Color](../../../asposecells.api/color/)
 
-Returns the gradient color 2 for the specified fill. Only when the gradient color type is GradientColorType.TwoColors, this property is meaningful.
+### getGradientColor2() {#getgradientcolor2}
 
-**Type:** Color
+Returns the gradient color 2 for the specified fill.
 
-### FillFormat.GradientDegree property {#gradientdegree}
+```python
+def getGradientColor2(self) -> Color
+```
 
-Returns the gradient degree for the specified fill. Only applies for Excel 2007. Can only be a value from 0.0 (dark) through 1.0 (light).
+**Returns:** [Color](../../../asposecells.api/color/)
 
-**Type:** float
+### getGradientColorType() {#getgradientcolortype}
 
-### FillFormat.GradientVariant property {#gradientvariant}
+Returns the gradient color type for the specified fill. See GradientColorType
 
-Returns the gradient variant for the specified fill. Only applies for Excel 2007. Can only be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2.
+```python
+def getGradientColorType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### FillFormat.PresetColor property {#presetcolor}
+### getGradientDegree() {#getgradientdegree}
 
-Returns the gradient preset color for the specified fill. The value of the property is GradientPresetType integer constant.
+Returns the gradient degree for the specified fill. Only applies for Excel 2007.
 
-**Type:** int
+```python
+def getGradientDegree(self) -> float
+```
 
-### FillFormat.Texture property {#texture}
+**Returns:** float
 
-Represents the texture type for the specified fill. The value of the property is TextureType integer constant.
+### getGradientFill() {#getgradientfill}
 
-**Type:** int
+Gets FillFormat.getGradientFill() object.
 
-### FillFormat.Pattern property {#pattern}
+```python
+def getGradientFill(self) -> GradientFill
+```
 
-Represents an area's display pattern. The value of the property is FillPattern integer constant.
+**Returns:** [GradientFill](../../../asposecells.api/gradientfill/)
 
-**Type:** int
+### getGradientStyle() {#getgradientstyle}
 
-### FillFormat.PictureFormatType property {#pictureformattype}
+Returns the gradient style for the specified fill. See GradientStyleType
 
-Gets and sets the picture format type. The value of the property is FillPictureType integer constant.
+```python
+def getGradientStyle(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### FillFormat.Scale property {#scale}
+### getGradientVariant() {#getgradientvariant}
 
-Gets and sets the picture format scale.
+Returns the gradient variant for the specified fill. Only applies for Excel 2007.
 
-**Type:** float
+```python
+def getGradientVariant(self) -> int
+```
 
-### FillFormat.ImageData property {#imagedata}
+**Returns:** int
 
-Gets and sets the picture image data. If the fill format is not custom texture format, returns null.
+### getImageData() {#getimagedata}
 
-**Type:** byte[]
+Gets the picture image data.
 
-### setOneColorGradient(color, degree, style, variant) {#setonecolorgradient}
+```python
+def getImageData(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getPattern() {#getpattern}
+
+Represents an area's display pattern. See FillPattern
+
+```python
+def getPattern(self) -> int
+```
+
+**Returns:** int
+
+### getPatternFill() {#getpatternfill}
+
+Gets FillFormat.getPatternFill() object.
+
+```python
+def getPatternFill(self) -> PatternFill
+```
+
+**Returns:** [PatternFill](../../../asposecells.api/patternfill/)
+
+### getPictureFormatType() {#getpictureformattype}
+
+Gets the picture format type. See FillPictureType
+
+```python
+def getPictureFormatType(self) -> int
+```
+
+**Returns:** int
+
+### getPresetColor() {#getpresetcolor}
+
+Returns the gradient preset color for the specified fill. See GradientPresetType
+
+```python
+def getPresetColor(self) -> int
+```
+
+**Returns:** int
+
+### getScale() {#getscale}
+
+Gets the picture format scale.
+
+```python
+def getScale(self) -> float
+```
+
+**Returns:** float
+
+### getSetType() {#getsettype}
+
+:deprecated: Use FillFormat.FillType instead.
+
+```python
+def getSetType(self) -> int
+```
+
+**Returns:** int
+
+### getSolidFill() {#getsolidfill}
+
+Gets FillFormat.getSolidFill() object.
+
+```python
+def getSolidFill(self) -> SolidFill
+```
+
+**Returns:** [SolidFill](../../../asposecells.api/solidfill/)
+
+### getTexture() {#gettexture}
+
+Represents the texture type for the specified fill. See TextureType
+
+```python
+def getTexture(self) -> int
+```
+
+**Returns:** int
+
+### getTextureFill() {#gettexturefill}
+
+Gets FillFormat.getTextureFill() object.
+
+```python
+def getTextureFill(self) -> TextureFill
+```
+
+**Returns:** [TextureFill](../../../asposecells.api/texturefill/)
+
+### getTransparency() {#gettransparency}
+
+Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def getTransparency(self) -> float
+```
+
+**Returns:** float
+
+### getType() {#gettype}
+
+:deprecated: Use FillFormat.FillType  instead.
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### hashCode() {#hashcode}
+
+Gets the hash code.
+
+```python
+def hashCode(self) -> int
+```
+
+**Returns:** int
+
+### setFillType(int) {#setfilltype}
+
+Sets fill type See FillType
+
+```python
+def setFillType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setImageData(list[int]) {#setimagedata}
+
+Sets the picture image data.
+
+```python
+def setImageData(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setOneColorGradient(Color, float, int, int) {#setonecolorgradient}
 
 Sets the specified fill to a one-color gradient. Only applies for Excel 2007.
+
+```python
+def setOneColorGradient(self, color : Color, degree : float, style : int, variant : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | color | Color | One gradient color. |
 | degree | float | The gradient degree. Can be a value from 0.0 (dark) through 1.0 (light). |
-| style | int | A GradientStyleType value. Gradient shading style. |
+| style | int | GradientStyleType. Gradient shading style. |
 | variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
 
-### setTwoColorGradient(color1, color2, style, variant) (1 of 2) {#settwocolorgradient}
+**Returns:** None
+
+### setPattern(int) {#setpattern}
+
+Represents an area's display pattern. See FillPattern
+
+```python
+def setPattern(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPictureFormatType(int) {#setpictureformattype}
+
+Sets the picture format type. See FillPictureType
+
+```python
+def setPictureFormatType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPresetColorGradient(int, int, int) {#setpresetcolorgradient}
+
+Sets the specified fill to a preset-color gradient. Only applies for Excel 2007.
+
+```python
+def setPresetColorGradient(self, presetColor : int, style : int, variant : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| presetColor | int | GradientPresetType. Preset color type |
+| style | int | GradientStyleType. Gradient shading style. |
+| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
+
+**Returns:** None
+
+### setScale(float) {#setscale}
+
+Sets the picture format scale.
+
+```python
+def setScale(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSetType(int) {#setsettype}
+
+:deprecated: Use FillFormat.FillType instead.
+
+```python
+def setSetType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTexture(int) {#settexture}
+
+Represents the texture type for the specified fill. See TextureType
+
+```python
+def setTexture(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTransparency(float) {#settransparency}
+
+Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def setTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTwoColorGradient(Color, Color, int, int) {#settwocolorgradient}
 
 Sets the specified fill to a two-color gradient. Only applies for Excel 2007.
+
+```python
+def setTwoColorGradient(self, color1 : Color, color2 : Color, style : int, variant : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | color1 | Color | One gradient color. |
 | color2 | Color | Two gradient color. |
-| style | int | A GradientStyleType value. Gradient shading style. |
+| style | int | GradientStyleType. Gradient shading style. |
 | variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
 
----
+**Returns:** None
 
-### setTwoColorGradient(color1, transparency1, color2, transparency2, style, variant) (2 of 2) {#settwocolorgradient-1}
+### setTwoColorGradient(Color, float, Color, float, int, int) {#settwocolorgradient_1}
 
 Sets the specified fill to a two-color gradient. Only applies for Excel 2007.
+
+```python
+def setTwoColorGradient(self, color1 : Color, transparency1 : float, color2 : Color, transparency2 : float, style : int, variant : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -202,25 +456,27 @@ Sets the specified fill to a two-color gradient. Only applies for Excel 2007.
 | transparency1 | float | The degree of transparency of the color1 as a value from 0.0 (opaque) through 1.0 (clear). |
 | color2 | Color | Two gradient color. |
 | transparency2 | float | The degree of transparency of the color2 as a value from 0.0 (opaque) through 1.0 (clear). |
-| style | int | A GradientStyleType value. Gradient shading style. |
+| style | int | GradientStyleType. Gradient shading style. |
 | variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
 
-### setPresetColorGradient(presetColor, style, variant) {#setpresetcolorgradient}
+**Returns:** None
 
-Sets the specified fill to a preset-color gradient. Only applies for Excel 2007.
+### setType(int) {#settype}
+
+:deprecated: Use FillFormat.FillType  instead.
+
+```python
+def setType(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| presetColor | int | A GradientPresetType value. Preset color type |
-| style | int | A GradientStyleType value. Gradient shading style. |
-| variant | int | The gradient variant. Can be a value from 1 through 4, corresponding to one of the four variants on the Gradient tab in the Fill Effects dialog box. If style is GradientStyle.FromCenter, the Variant argument can only be 1 or 2. |
+| value | int |  |
 
-### equals(obj) {#equals}
+**Returns:** None
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object |  |
+### See Also
 
-### hashCode() {#hashcode}
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Gets the hash code.

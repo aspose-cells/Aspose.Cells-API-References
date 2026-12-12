@@ -2,67 +2,181 @@
 title: "LegendEntry Class"
 linktitle: "LegendEntry"
 articleTitle: "LegendEntry"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a legend entry in a chart legend."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LegendEntry class. Represents a legend entry in a chart legend."
 type: docs
-weight: 3260
-url: /python-java/asposecells.api/legendentry/
+weight: 3620
+url: "/python-java/asposecells.api/legendentry/"
+keywords: "LegendEntry, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## LegendEntry class
 
 Represents a legend entry in a chart legend.
 
-## Properties
+```python
+class LegendEntry
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsDeleted](#isdeleted) | boolean | Gets and sets whether the legend entry is deleted. |
-| [Font](#font) | Font | Gets a Font object of the specified ChartFrame object. |
-| [TextFont](#textfont) | Font | Gets a Font object of the specified LegendEntry object. NOTE: This member is now obsolete. Instead, please use LegendEnt |
-| [IsTextNoFill](#istextnofill) | boolean | Gets or sets no fill of the text. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [Background](#background) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: Thi |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
+## Methods
 
-### LegendEntry.IsDeleted property {#isdeleted}
+| Name | Description |
+| --- | --- |
+| [getAutoScaleFont](#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackground](#getbackground)() | :deprecated: Use LegendEntry.BackgroundMode property instead. |
+| [getBackgroundMode](#getbackgroundmode)() | Gets the display mode of the background See BackgroundMode |
+| [getFont](#getfont)() | Gets a LegendEntry.getFont() object of the specified ChartFrame object. |
+| [getTextFont](#gettextfont)() | :deprecated: Use LegendEntry.Font property instead. |
+| [isDeleted](#isdeleted)() | Gets whether the legend entry is deleted. |
+| [isTextNoFill](#istextnofill)() | Gets no fill of the text. |
+| [setAutoScaleFont](#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setBackground](#setbackground)(int) | :deprecated: Use LegendEntry.BackgroundMode property instead. |
+| [setBackgroundMode](#setbackgroundmode)(int) | Sets the display mode of the background See BackgroundMode |
+| [setDeleted](#setdeleted)(bool) | Sets whether the legend entry is deleted. |
+| [setTextNoFill](#settextnofill)(bool) | Sets no fill of the text. |
 
-Gets and sets whether the legend entry is deleted.
-
-**Type:** boolean
-
-### LegendEntry.Font property {#font}
-
-Gets a Font object of the specified ChartFrame object.
-
-**Type:** Font
-
-### LegendEntry.TextFont property {#textfont}
-
-Gets a Font object of the specified LegendEntry object. NOTE: This member is now obsolete. Instead, please use LegendEntry.Font property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** Font
-
-### LegendEntry.IsTextNoFill property {#istextnofill}
-
-Gets or sets no fill of the text.
-
-**Type:** boolean
-
-### LegendEntry.AutoScaleFont property {#autoscalefont}
+### getAutoScaleFont() {#getautoscalefont}
 
 True if the text in the object changes font size when the object size changes. The default value is True.
 
-**Type:** boolean
+```python
+def getAutoScaleFont(self) -> bool
+```
 
-### LegendEntry.Background property {#background}
+**Returns:** bool
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: This member is now obsolete. Instead, please use LegendEntry.BackgroundMode property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
+### getBackground() {#getbackground}
 
-**Type:** int
+:deprecated: Use LegendEntry.BackgroundMode property instead.
 
-### LegendEntry.BackgroundMode property {#backgroundmode}
+```python
+def getBackground(self) -> int
+```
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
+**Returns:** int
 
-**Type:** int
+### getBackgroundMode() {#getbackgroundmode}
+
+Gets the display mode of the background See BackgroundMode
+
+```python
+def getBackgroundMode(self) -> int
+```
+
+**Returns:** int
+
+### getFont() {#getfont}
+
+Gets a LegendEntry.getFont() object of the specified ChartFrame object.
+
+```python
+def getFont(self) -> Font
+```
+
+**Returns:** [Font](../../../asposecells.api/font/)
+
+### getTextFont() {#gettextfont}
+
+:deprecated: Use LegendEntry.Font property instead.
+
+```python
+def getTextFont(self) -> Font
+```
+
+**Returns:** [Font](../../../asposecells.api/font/)
+
+### isDeleted() {#isdeleted}
+
+Gets whether the legend entry is deleted.
+
+```python
+def isDeleted(self) -> bool
+```
+
+**Returns:** bool
+
+### isTextNoFill() {#istextnofill}
+
+Gets no fill of the text.
+
+```python
+def isTextNoFill(self) -> bool
+```
+
+**Returns:** bool
+
+### setAutoScaleFont(bool) {#setautoscalefont}
+
+True if the text in the object changes font size when the object size changes. The default value is True.
+
+```python
+def setAutoScaleFont(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setBackground(int) {#setbackground}
+
+:deprecated: Use LegendEntry.BackgroundMode property instead.
+
+```python
+def setBackground(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setBackgroundMode(int) {#setbackgroundmode}
+
+Sets the display mode of the background See BackgroundMode
+
+```python
+def setBackgroundMode(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDeleted(bool) {#setdeleted}
+
+Sets whether the legend entry is deleted.
+
+```python
+def setDeleted(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTextNoFill(bool) {#settextnofill}
+
+Sets no fill of the text.
+
+```python
+def setTextNoFill(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

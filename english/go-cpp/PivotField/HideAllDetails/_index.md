@@ -10,7 +10,7 @@ url: /go-cpp/pivotfield/hidealldetails/
 
 ## HideAllDetails function
 
-Hides all details
+Hides all details of each pivot item.
 
 ```go
 

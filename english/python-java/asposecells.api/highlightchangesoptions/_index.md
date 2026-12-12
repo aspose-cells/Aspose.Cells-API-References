@@ -2,28 +2,39 @@
 title: "HighlightChangesOptions Class"
 linktitle: "HighlightChangesOptions"
 articleTitle: "HighlightChangesOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents options of highlighting revsions or changes of shared Excel files."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HighlightChangesOptions class. Represents options of highlighting revsions or changes of shared Excel files."
 type: docs
-weight: 2820
-url: /python-java/asposecells.api/highlightchangesoptions/
+weight: 3050
+url: "/python-java/asposecells.api/highlightchangesoptions/"
+keywords: "HighlightChangesOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HighlightChangesOptions class
 
 Represents options of highlighting revsions or changes of shared Excel files.
+
+```python
+class HighlightChangesOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [HighlightChangesOptions](#constructor) | Represents options of highlighting revsions or changes of shared Excel files. |
+| [HighlightChangesOptions](#constructor)(bool, bool) | Initializes a new instance of the HighlightChangesOptions class. |
 
-### HighlightChangesOptions(highlightOnScreen, listOnNewSheet) {#constructor}
+### HighlightChangesOptions(bool, bool) {#constructor}
 
-Represents options of highlighting revsions or changes of shared Excel files.
+Initializes a new instance of the HighlightChangesOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| highlightOnScreen | boolean | Indicates whether highlighting changes on screen. |
-| listOnNewSheet | boolean | Indicates whether listing changes on a new worksheet. |
+| value | bool |  |
+| value2 | bool |  |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

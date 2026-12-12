@@ -2,49 +2,44 @@
 title: "GradientStopCollection Class"
 linktitle: "GradientStopCollection"
 articleTitle: "GradientStopCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the gradient stop collection."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.GradientStopCollection class. Represents the gradient stop collection."
 type: docs
-weight: 2730
-url: /python-java/asposecells.api/gradientstopcollection/
+weight: 2960
+url: "/python-java/asposecells.api/gradientstopcollection/"
+keywords: "GradientStopCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## GradientStopCollection class
 
 Represents the gradient stop collection.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | GradientStop | Gets the gradient stop by the index. |
+```python
+class GradientStopCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Add a gradient stop. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(float, CellsColor, int) | Add a gradient stop. |
+| [add](#add_1)(float, Color, int) | Add a gradient stop. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the gradient stop by the index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### GradientStopCollection.Count property {#count}
-
-**Type:** int
-
-### GradientStopCollection.Item (int) property {#itemint}
-
-Gets the gradient stop by the index.
-
-**Type:** GradientStop
-
-### add(position, color, alpha) (1 of 3) {#add}
+### add(float, CellsColor, int) {#add}
 
 Add a gradient stop.
+
+```python
+def add(self, position : float, color : CellsColor, alpha : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -52,11 +47,15 @@ Add a gradient stop.
 | color | CellsColor | The color of the stop. |
 | alpha | int | The alpha of the color. |
 
----
+**Returns:** None
 
-### add(position, color, alpha) (2 of 3) {#add-1}
+### add(float, Color, int) {#add_1}
 
 Add a gradient stop.
+
+```python
+def add(self, position : float, color : Color, alpha : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -64,26 +63,25 @@ Add a gradient stop.
 | color | Color | The color of the stop. |
 | alpha | int | The alpha of the color. |
 
----
+**Returns:** None
 
-### add(value) (3 of 3) {#add-2}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets the gradient stop by the index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> GradientStop
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### iterator() {#iterator}
+**Returns:** The gradient stop.
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

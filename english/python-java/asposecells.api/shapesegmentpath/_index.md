@@ -2,32 +2,51 @@
 title: "ShapeSegmentPath Class"
 linktitle: "ShapeSegmentPath"
 articleTitle: "ShapeSegmentPath"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a segment path in a path of the freeform."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapeSegmentPath class. Represents a segment path in a path of the freeform."
 type: docs
-weight: 5940
-url: /python-java/asposecells.api/shapesegmentpath/
+weight: 6530
+url: "/python-java/asposecells.api/shapesegmentpath/"
+keywords: "ShapeSegmentPath, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ShapeSegmentPath class
 
 Represents a segment path in a path of the freeform.
 
-## Properties
+```python
+class ShapeSegmentPath
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the path segment type The value of the property is ShapePathType integer constant. |
-| [Points](#points) | ShapePathPointCollection | Gets the points in path segment |
+## Methods
 
-### ShapeSegmentPath.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getPoints](#getpoints)() | Gets the points in path segment |
+| [getType](#gettype)() | Gets the path segment type See ShapePathType |
 
-Gets the path segment type The value of the property is ShapePathType integer constant.
-
-**Type:** int
-
-### ShapeSegmentPath.Points property {#points}
+### getPoints() {#getpoints}
 
 Gets the points in path segment
 
-**Type:** ShapePathPointCollection
+```python
+def getPoints(self) -> ShapePathPointCollection
+```
+
+**Returns:** [ShapePathPointCollection](../../../asposecells.api/shapepathpointcollection/)
+
+### getType() {#gettype}
+
+Gets the path segment type See ShapePathType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

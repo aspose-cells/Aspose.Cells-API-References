@@ -2,121 +2,294 @@
 title: "RenderingWatermark Class"
 linktitle: "RenderingWatermark"
 articleTitle: "RenderingWatermark"
-second_title: "Aspose.Cells for Python via Java"
-description: "Watermark for rendering."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RenderingWatermark class. Watermark for rendering."
 type: docs
-weight: 5380
-url: /python-java/asposecells.api/renderingwatermark/
+weight: 5930
+url: "/python-java/asposecells.api/renderingwatermark/"
+keywords: "RenderingWatermark, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RenderingWatermark class
 
 Watermark for rendering.
+
+```python
+class RenderingWatermark
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [RenderingWatermark](#constructor) | Creates instance of text watermark. |
-| [RenderingWatermark](#constructor) | Creates instance of image watermark. |
+| [RenderingWatermark](#constructor)(str, RenderingFont) | Initializes a new instance of the RenderingWatermark class. |
+| [RenderingWatermark](#constructor_1)(list[int]) | Initializes a new instance of the RenderingWatermark class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Rotation](#rotation) | float | Gets or sets roation of the watermark in degrees. |
-| [ScaleToPagePercent](#scaletopagepercent) | int | Gets or sets scale relative to target page in percent. |
-| [Opacity](#opacity) | float | Gets or sets opacity of the watermark in range [0, 1]. |
-| [IsBackground](#isbackground) | boolean | Indicates whether the watermark is placed behind page contents. |
-| [Text](#text) | String | Gets text of the watermark. |
-| [Font](#font) | RenderingFont | Gets font of the watermark. |
-| [Image](#image) | byte[] | Gets image of the watermark. |
-| [HAlignment](#halignment) | int | Gets or sets horizontal alignment of the watermark to the page. The value of the property is TextAlignmentType integer c |
-| [VAlignment](#valignment) | int | Gets or sets vertical alignment of the watermark to the page. The value of the property is TextAlignmentType integer con |
-| [OffsetX](#offsetx) | float | Gets or sets offset value to HAlignment |
-| [OffsetY](#offsety) | float | Gets or sets offset value to VAlignment |
+| Name | Description |
+| --- | --- |
+| [getFont](#getfont)() | Gets font of the watermark. |
+| [getHAlignment](#gethalignment)() | Gets horizontal alignment of the watermark to the page. See TextAlignmentType |
+| [getImage](#getimage)() | Gets image of the watermark. |
+| [getOffsetX](#getoffsetx)() | Gets offset value to RenderingWatermark.getHAlignment() |
+| [getOffsetY](#getoffsety)() | Gets offset value to RenderingWatermark.getVAlignment() |
+| [getOpacity](#getopacity)() | Gets opacity of the watermark in range [0, 1]. |
+| [getRotation](#getrotation)() | Gets roation of the watermark in degrees. |
+| [getScaleToPagePercent](#getscaletopagepercent)() | Gets scale relative to target page in percent. |
+| [getText](#gettext)() | Gets text of the watermark. |
+| [getVAlignment](#getvalignment)() | Gets vertical alignment of the watermark to the page. See TextAlignmentType |
+| [isBackground](#isbackground)() | Indicates whether the watermark is placed behind page contents. |
+| [setBackground](#setbackground)(bool) | Indicates whether the watermark is placed behind page contents. |
+| [setHAlignment](#sethalignment)(int) | Sets horizontal alignment of the watermark to the page. See TextAlignmentType |
+| [setOffsetX](#setoffsetx)(float) | Sets offset value to RenderingWatermark.getHAlignment() |
+| [setOffsetY](#setoffsety)(float) | Sets offset value to RenderingWatermark.getVAlignment() |
+| [setOpacity](#setopacity)(float) | Sets opacity of the watermark in range [0, 1]. |
+| [setRotation](#setrotation)(float) | Sets roation of the watermark in degrees. |
+| [setScaleToPagePercent](#setscaletopagepercent)(int) | Sets scale relative to target page in percent. |
+| [setVAlignment](#setvalignment)(int) | Sets vertical alignment of the watermark to the page. See TextAlignmentType |
 
-### RenderingWatermark(text, renderingFont) (1 of 2) {#constructor}
+### RenderingWatermark(str, RenderingFont) {#constructor}
 
-Creates instance of text watermark.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| text | String | watermark text |
-| renderingFont | RenderingFont | watermark font |
-
----
-
-### RenderingWatermark(imageData) (2 of 2) {#constructor-1}
-
-Creates instance of image watermark.
+Initializes a new instance of the RenderingWatermark class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| imageData | byte[] |  |
+| value | str |  |
+| renderingFont | RenderingFont |  |
 
-### RenderingWatermark.Rotation property {#rotation}
+### RenderingWatermark(list[int]) {#constructor_1}
 
-Gets or sets roation of the watermark in degrees.
+Initializes a new instance of the RenderingWatermark class.
 
-**Type:** float
+| Parameter | Type | Description |
+| --- | --- | --- |
+| values | list[int] |  |
 
-### RenderingWatermark.ScaleToPagePercent property {#scaletopagepercent}
-
-Gets or sets scale relative to target page in percent.
-
-**Type:** int
-
-### RenderingWatermark.Opacity property {#opacity}
-
-Gets or sets opacity of the watermark in range [0, 1].
-
-**Type:** float
-
-### RenderingWatermark.IsBackground property {#isbackground}
-
-Indicates whether the watermark is placed behind page contents.
-
-**Type:** boolean
-
-### RenderingWatermark.Text property {#text}
-
-Gets text of the watermark.
-
-**Type:** String
-
-### RenderingWatermark.Font property {#font}
+### getFont() {#getfont}
 
 Gets font of the watermark.
 
-**Type:** RenderingFont
+```python
+def getFont(self) -> RenderingFont
+```
 
-### RenderingWatermark.Image property {#image}
+**Returns:** [RenderingFont](../../../asposecells.api/renderingfont/)
+
+### getHAlignment() {#gethalignment}
+
+Gets horizontal alignment of the watermark to the page. See TextAlignmentType
+
+```python
+def getHAlignment(self) -> int
+```
+
+**Returns:** int
+
+### getImage() {#getimage}
 
 Gets image of the watermark.
 
-**Type:** byte[]
+```python
+def getImage(self) -> list[int]
+```
 
-### RenderingWatermark.HAlignment property {#halignment}
+**Returns:** list[int]
 
-Gets or sets horizontal alignment of the watermark to the page. The value of the property is TextAlignmentType integer constant. Only Left, Center, Right is valid. Default is Left.
+### getOffsetX() {#getoffsetx}
 
-**Type:** int
+Gets offset value to RenderingWatermark.getHAlignment()
 
-### RenderingWatermark.VAlignment property {#valignment}
+```python
+def getOffsetX(self) -> float
+```
 
-Gets or sets vertical alignment of the watermark to the page. The value of the property is TextAlignmentType integer constant. Only Top, Center, Bottom is valid. Default is Top.
+**Returns:** float
 
-**Type:** int
+### getOffsetY() {#getoffsety}
 
-### RenderingWatermark.OffsetX property {#offsetx}
+Gets offset value to RenderingWatermark.getVAlignment()
 
-Gets or sets offset value to HAlignment
+```python
+def getOffsetY(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### RenderingWatermark.OffsetY property {#offsety}
+### getOpacity() {#getopacity}
 
-Gets or sets offset value to VAlignment
+Gets opacity of the watermark in range [0, 1].
 
-**Type:** float
+```python
+def getOpacity(self) -> float
+```
+
+**Returns:** float
+
+### getRotation() {#getrotation}
+
+Gets roation of the watermark in degrees.
+
+```python
+def getRotation(self) -> float
+```
+
+**Returns:** float
+
+### getScaleToPagePercent() {#getscaletopagepercent}
+
+Gets scale relative to target page in percent.
+
+```python
+def getScaleToPagePercent(self) -> int
+```
+
+**Returns:** int
+
+### getText() {#gettext}
+
+Gets text of the watermark.
+
+```python
+def getText(self) -> str
+```
+
+**Returns:** str
+
+### getVAlignment() {#getvalignment}
+
+Gets vertical alignment of the watermark to the page. See TextAlignmentType
+
+```python
+def getVAlignment(self) -> int
+```
+
+**Returns:** int
+
+### isBackground() {#isbackground}
+
+Indicates whether the watermark is placed behind page contents.
+
+```python
+def isBackground(self) -> bool
+```
+
+**Returns:** bool
+
+### setBackground(bool) {#setbackground}
+
+Indicates whether the watermark is placed behind page contents.
+
+```python
+def setBackground(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHAlignment(int) {#sethalignment}
+
+Sets horizontal alignment of the watermark to the page. See TextAlignmentType
+
+```python
+def setHAlignment(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOffsetX(float) {#setoffsetx}
+
+Sets offset value to RenderingWatermark.getHAlignment()
+
+```python
+def setOffsetX(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setOffsetY(float) {#setoffsety}
+
+Sets offset value to RenderingWatermark.getVAlignment()
+
+```python
+def setOffsetY(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setOpacity(float) {#setopacity}
+
+Sets opacity of the watermark in range [0, 1].
+
+```python
+def setOpacity(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setRotation(float) {#setrotation}
+
+Sets roation of the watermark in degrees.
+
+```python
+def setRotation(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setScaleToPagePercent(int) {#setscaletopagepercent}
+
+Sets scale relative to target page in percent.
+
+```python
+def setScaleToPagePercent(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setVAlignment(int) {#setvalignment}
+
+Sets vertical alignment of the watermark to the page. See TextAlignmentType
+
+```python
+def setVAlignment(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

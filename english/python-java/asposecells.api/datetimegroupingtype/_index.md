@@ -2,24 +2,34 @@
 title: "DateTimeGroupingType Enum"
 linktitle: "DateTimeGroupingType"
 articleTitle: "DateTimeGroupingType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DateTimeGroupingType enum. Specifies how to group dateTime values."
 type: docs
-weight: 1660
-url: /python-java/asposecells.api/datetimegroupingtype/
+weight: 1800
+url: "/python-java/asposecells.api/datetimegroupingtype/"
+product_version: "26.11"
 ---
-
 ## DateTimeGroupingType enumeration
 
-Utility class containing constants. Specifies how to group dateTime values.
+Specifies how to group dateTime values.
 
-## Values
+```python
+enum DateTimeGroupingType
+```
 
-| Name | Description |
-| --- | --- |
-| DAY | Group by day. |
-| HOUR | Group by hour. |
-| MINUTE | Group by Minute. |
-| MONTH | Group by Month. |
-| SECOND | Group by Second. |
-| YEAR | Group by Year. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DAY |  | Group by day. |
+| HOUR |  | Group by hour. |
+| MINUTE |  | Group by Minute. |
+| MONTH |  | Group by Month. |
+| SECOND |  | Group by Second. |
+| YEAR |  | Group by Year. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

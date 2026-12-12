@@ -2,40 +2,77 @@
 title: "PictureBulletValue Class"
 linktitle: "PictureBulletValue"
 articleTitle: "PictureBulletValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the value of the image bullet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PictureBulletValue class. Represents the value of the image bullet."
 type: docs
-weight: 4410
-url: /python-java/asposecells.api/picturebulletvalue/
+weight: 4900
+url: "/python-java/asposecells.api/picturebulletvalue/"
+keywords: "PictureBulletValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PictureBulletValue class
 
 Represents the value of the image bullet.
+
+```python
+class PictureBulletValue : BulletValue
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PictureBulletValue](#constructor) |  |
+| [PictureBulletValue](#constructor)() | Initializes a new instance of the PictureBulletValue class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the bullet's value. The value of the property is BulletType integer constant. |
-| [ImageData](#imagedata) | byte[] | Gets and sets image data of the bullet. |
+| Name | Description |
+| --- | --- |
+| [getImageData](#getimagedata)() | Gets image data of the bullet. |
+| [getType](#gettype)() | Gets the type of the bullet's value. See BulletType |
+| [setImageData](#setimagedata)(list[int]) | Sets image data of the bullet. |
 
 ### PictureBulletValue() {#constructor}
 
-### PictureBulletValue.Type property {#type}
+Initializes a new instance of the PictureBulletValue class.
 
-Gets the type of the bullet's value. The value of the property is BulletType integer constant.
+### getImageData() {#getimagedata}
 
-**Type:** int
+Gets image data of the bullet.
 
-### PictureBulletValue.ImageData property {#imagedata}
+```python
+def getImageData(self) -> list[int]
+```
 
-Gets and sets image data of the bullet.
+**Returns:** list[int]
 
-**Type:** byte[]
+### getType() {#gettype}
+
+Gets the type of the bullet's value. See BulletType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setImageData(list[int]) {#setimagedata}
+
+Sets image data of the bullet.
+
+```python
+def setImageData(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### See Also
+
+* class [BulletValue](../bulletvalue/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

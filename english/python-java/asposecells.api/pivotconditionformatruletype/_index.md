@@ -2,22 +2,32 @@
 title: "PivotConditionFormatRuleType Enum"
 linktitle: "PivotConditionFormatRuleType"
 articleTitle: "PivotConditionFormatRuleType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotConditionFormatRuleType enum. Represents PivotTable condition formatting rule type."
 type: docs
-weight: 4500
-url: /python-java/asposecells.api/pivotconditionformatruletype/
+weight: 5020
+url: "/python-java/asposecells.api/pivotconditionformatruletype/"
+product_version: "26.11"
 ---
-
 ## PivotConditionFormatRuleType enumeration
 
-Utility class containing constants. Represents PivotTable condition formatting rule type.
+Represents PivotTable condition formatting rule type.
 
-## Values
+```python
+enum PivotConditionFormatRuleType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | Indicates that Top N conditional formatting is not evaluated |
-| ALL | Indicates that Top N conditional formatting is evaluated across the entire scope range. |
-| ROW | Indicates that Top N conditional formatting is evaluated for each row. |
-| COLUMN | Indicates that Top N conditional formatting is evaluated for each column. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Indicates that Top N conditional formatting is not evaluated |
+| ALL |  | Indicates that Top N conditional formatting is evaluated across the entire scope range. |
+| ROW |  | Indicates that Top N conditional formatting is evaluated for each row. |
+| COLUMN |  | Indicates that Top N conditional formatting is evaluated for each column. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

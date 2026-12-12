@@ -2,21 +2,31 @@
 title: "MetadataType Enum"
 linktitle: "MetadataType"
 articleTitle: "MetadataType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MetadataType enum. Represents the type of metadata."
 type: docs
-weight: 3660
-url: /python-java/asposecells.api/metadatatype/
+weight: 4140
+url: "/python-java/asposecells.api/metadatatype/"
+product_version: "26.11"
 ---
-
 ## MetadataType enumeration
 
-Utility class containing constants. Represents the type of metadata.
+Represents the type of metadata.
 
-## Values
+```python
+enum MetadataType
+```
 
-| Name | Description |
-| --- | --- |
-| ENCRYPTION | Encrypts the file. |
-| DECRYPTION | Decrypts the file. |
-| DOCUMENT_PROPERTIES | Load the properties of the file. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| ENCRYPTION |  | Encrypts the file. |
+| DECRYPTION |  | Decrypts the file. |
+| DOCUMENT_PROPERTIES |  | Load the properties of the file. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

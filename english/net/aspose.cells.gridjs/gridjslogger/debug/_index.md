@@ -13,6 +13,10 @@ Logs a debug level message.
 public static void Debug(string message)
 ```
 
+| Parameter | Type | Description |
+| --- | --- | --- |
+| message | String | The message to log. |
+
 ### See Also
 
 * class [GridJsLogger](../)

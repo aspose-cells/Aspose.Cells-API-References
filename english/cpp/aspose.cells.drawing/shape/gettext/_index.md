@@ -4,7 +4,7 @@ linktitle: GetText
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetText method. Gets and sets the text of this shape in C++.'
 type: docs
-weight: 15800
+weight: 16600
 url: /cpp/aspose.cells.drawing/shape/gettext/
 ---
 ## Shape::GetText method

@@ -2,47 +2,103 @@
 title: "AutoNumberedBulletValue Class"
 linktitle: "AutoNumberedBulletValue"
 articleTitle: "AutoNumberedBulletValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents automatic numbered bullet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AutoNumberedBulletValue class. Represents automatic numbered bullet."
 type: docs
-weight: 210
-url: /python-java/asposecells.api/autonumberedbulletvalue/
+weight: 280
+url: "/python-java/asposecells.api/autonumberedbulletvalue/"
+keywords: "AutoNumberedBulletValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AutoNumberedBulletValue class
 
 Represents automatic numbered bullet.
+
+```python
+class AutoNumberedBulletValue : BulletValue
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [AutoNumberedBulletValue](#constructor) |  |
+| [AutoNumberedBulletValue](#constructor)() | Initializes a new instance of the AutoNumberedBulletValue class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the bullet. The value of the property is BulletType integer constant. |
-| [StartAt](#startat) | int | Gets and sets the starting number of the bullet. |
-| [AutonumberScheme](#autonumberscheme) | int | Represents the scheme of automatic number. The value of the property is TextAutonumberScheme integer constant. |
+| Name | Description |
+| --- | --- |
+| [getAutonumberScheme](#getautonumberscheme)() | Represents the scheme of automatic number. See TextAutonumberScheme |
+| [getStartAt](#getstartat)() | Gets the starting number of the bullet. |
+| [getType](#gettype)() | Gets the type of the bullet. See BulletType |
+| [setAutonumberScheme](#setautonumberscheme)(int) | Represents the scheme of automatic number. See TextAutonumberScheme |
+| [setStartAt](#setstartat)(int) | Sets the starting number of the bullet. |
 
 ### AutoNumberedBulletValue() {#constructor}
 
-### AutoNumberedBulletValue.Type property {#type}
+Initializes a new instance of the AutoNumberedBulletValue class.
 
-Gets the type of the bullet. The value of the property is BulletType integer constant.
+### getAutonumberScheme() {#getautonumberscheme}
 
-**Type:** int
+Represents the scheme of automatic number. See TextAutonumberScheme
 
-### AutoNumberedBulletValue.StartAt property {#startat}
+```python
+def getAutonumberScheme(self) -> int
+```
 
-Gets and sets the starting number of the bullet.
+**Returns:** int
 
-**Type:** int
+### getStartAt() {#getstartat}
 
-### AutoNumberedBulletValue.AutonumberScheme property {#autonumberscheme}
+Gets the starting number of the bullet.
 
-Represents the scheme of automatic number. The value of the property is TextAutonumberScheme integer constant.
+```python
+def getStartAt(self) -> int
+```
 
-**Type:** int
+**Returns:** int
+
+### getType() {#gettype}
+
+Gets the type of the bullet. See BulletType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setAutonumberScheme(int) {#setautonumberscheme}
+
+Represents the scheme of automatic number. See TextAutonumberScheme
+
+```python
+def setAutonumberScheme(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setStartAt(int) {#setstartat}
+
+Sets the starting number of the bullet.
+
+```python
+def setStartAt(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [BulletValue](../bulletvalue/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

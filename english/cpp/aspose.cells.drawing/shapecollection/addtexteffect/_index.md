@@ -4,7 +4,7 @@ linktitle: AddTextEffect
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddTextEffect method. Inserts a WordArt object in C++.'
 type: docs
-weight: 2300
+weight: 2400
 url: /cpp/aspose.cells.drawing/shapecollection/addtexteffect/
 ---
 ## ShapeCollection::AddTextEffect(MsoPresetTextEffect, const U16String\&, const U16String\&, int32_t, bool, bool, int32_t, int32_t, int32_t, int32_t, int32_t, int32_t) method

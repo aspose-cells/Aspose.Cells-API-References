@@ -19,8 +19,10 @@ class TextBoxOptions;
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [verticalAlignment](#verticalAlignment--)| ShapeTextVerticalAlignmentType | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [shapeTextVerticalAlignment](#shapeTextVerticalAlignment--)| ShapeTextVerticalAlignmentType | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [resizeToFitText](#resizeToFitText--)| boolean | Indicates whether to resize the shape to fit the text |
+| [textDirection](#textDirection--)| TextVerticalType | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [shapeTextDirection](#shapeTextDirection--)| TextVerticalType | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [leftMarginPt](#leftMarginPt--)| number | Gets and sets the left margin in unit of Points. |
 | [rightMarginPt](#rightMarginPt--)| number | Gets and sets the right margin in unit of Points. |
@@ -28,6 +30,15 @@ class TextBoxOptions;
 | [bottomMarginPt](#bottomMarginPt--)| number | Returns the bottom margin in unit of Points |
 | [allowTextToOverflow](#allowTextToOverflow--)| boolean | Whether allow text to overflow shape. |
 | [wrapTextInShape](#wrapTextInShape--)| boolean | Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body. |
+
+
+### verticalAlignment {#verticalAlignment--}
+
+It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+```javascript
+verticalAlignment : ShapeTextVerticalAlignmentType;
+```
 
 
 ### shapeTextVerticalAlignment {#shapeTextVerticalAlignment--}
@@ -39,12 +50,25 @@ shapeTextVerticalAlignment : ShapeTextVerticalAlignmentType;
 ```
 
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 ### resizeToFitText {#resizeToFitText--}
 
 Indicates whether to resize the shape to fit the text
 
 ```javascript
 resizeToFitText : boolean;
+```
+
+
+### textDirection {#textDirection--}
+
+Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+```javascript
+textDirection : TextVerticalType;
 ```
 
 
@@ -56,6 +80,10 @@ Gets or sets the text display direction within a given text body. It corresponds
 shapeTextDirection : TextVerticalType;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### leftMarginPt {#leftMarginPt--}
 

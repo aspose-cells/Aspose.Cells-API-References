@@ -4,7 +4,7 @@ linktitle: GetPageChange
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ListBox::GetPageChange method. Specifies the amount by which the control''s value is changed when the user clicks on the scrollbar''s page up or page down region in C++.'
 type: docs
-weight: 1600
+weight: 1800
 url: /cpp/aspose.cells.drawing/listbox/getpagechange/
 ---
 ## ListBox::GetPageChange method

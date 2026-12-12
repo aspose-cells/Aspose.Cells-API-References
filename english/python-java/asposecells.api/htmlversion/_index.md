@@ -2,21 +2,31 @@
 title: "HtmlVersion Enum"
 linktitle: "HtmlVersion"
 articleTitle: "HtmlVersion"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlVersion enum. Indicates the version of HTML is used when saving to Html formats."
 type: docs
-weight: 3000
-url: /python-java/asposecells.api/htmlversion/
+weight: 3240
+url: "/python-java/asposecells.api/htmlversion/"
+product_version: "26.11"
 ---
-
 ## HtmlVersion enumeration
 
-Utility class containing constants.
+Indicates the version of HTML is used when saving to Html formats.
 
-## Values
+```python
+enum HtmlVersion
+```
 
-| Name | Description |
-| --- | --- |
-| DEFAULT |  |
-| X_HTML |  |
-| HTML_5 |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DEFAULT |  | Save the document in compliance with the MS Excel exporting HTML. |
+| X_HTML |  | Saves the document in compliance with the XHTML 1.0 Transitional standard. |
+| HTML_5 |  | Saves the document in compliance with the HTML 5 standard. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

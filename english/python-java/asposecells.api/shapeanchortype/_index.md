@@ -2,20 +2,30 @@
 title: "ShapeAnchorType Enum"
 linktitle: "ShapeAnchorType"
 articleTitle: "ShapeAnchorType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapeAnchorType enum. Represents the anchor type."
 type: docs
-weight: 5810
-url: /python-java/asposecells.api/shapeanchortype/
+weight: 6400
+url: "/python-java/asposecells.api/shapeanchortype/"
+product_version: "26.11"
 ---
-
 ## ShapeAnchorType enumeration
 
-Utility class containing constants. Represents the anchor type.
+Represents the anchor type.
 
-## Values
+```python
+enum ShapeAnchorType
+```
 
-| Name | Description |
-| --- | --- |
-| TWO_CELL_ANCHOR | Represents a two cell anchor placeholder |
-| ONE_CELL_ANCHOR | Represents a one cell anchor placeholder |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| TWO_CELL_ANCHOR |  | Represents a two cell anchor placeholder |
+| ONE_CELL_ANCHOR |  | Represents a one cell anchor placeholder |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -18,7 +18,7 @@ Specifies the log file rolling strategy.
 | Field | Description |
 | --- | --- |
 | [DAILY](#DAILY) | Roll by day, e.g. gridjs\_2026-07-27.log |
-| [MONTHLY](#MONTHLY) | Roll by week, e.g. gridjs\_2026-W30.log |
+| [MONTHLY](#MONTHLY) | Roll by month, e.g. gridjs\_2026-07.log |
 | [NONE](#NONE) | No rolling, single file. |
 ## Methods
 
@@ -47,7 +47,7 @@ public static final int MONTHLY
 ```
 
 
-Roll by week, e.g. gridjs\_2026-W30.log
+Roll by month, e.g. gridjs\_2026-07.log
 
 ### NONE {#NONE}
 ```

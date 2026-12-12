@@ -2,81 +2,211 @@
 title: "CellsColor Class"
 linktitle: "CellsColor"
 articleTitle: "CellsColor"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all types of color."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CellsColor class. Represents all types of color."
 type: docs
-weight: 630
-url: /python-java/asposecells.api/cellscolor/
+weight: 640
+url: "/python-java/asposecells.api/cellscolor/"
+keywords: "CellsColor, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CellsColor class
 
 Represents all types of color.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsShapeColor](#isshapecolor) | boolean | Gets and set the color which should apply to cell or shape. The expression of the color of the cell and the shape is dif |
-| [Type](#type) | int | The color type. The value of the property is ColorType integer constant. |
-| [ThemeColor](#themecolor) | ThemeColor | Gets the theme color. Only applies for theme color type. |
-| [ColorIndex](#colorindex) | int | Gets and sets the color index in the color palette. Only applies of indexed color. |
-| [Color](#color) | Color | Gets and sets the RGB color. |
-| [Argb](#argb) | int | Gets and sets the color from a 32-bit ARGB value. |
-| [Transparency](#transparency) | float | Gets and sets transparency as a value from 0.0 (opaque) through 1.0 (clear). |
+```python
+class CellsColor
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setTintOfShapeColor](#settintofshapecolor) | Set the tint of the shape color |
+| [getArgb](#getargb)() | Gets the color from a 32-bit ARGB value. |
+| [getColor](#getcolor)() | Gets the RGB color. |
+| [getColorIndex](#getcolorindex)() | Gets the color index in the color palette. Only applies of indexed color. |
+| [getThemeColor](#getthemecolor)() | Gets the theme color. Only applies for theme color type. |
+| [getTransparency](#gettransparency)() | Gets transparency as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getType](#gettype)() | The color type. See ColorType |
+| [isShapeColor](#isshapecolor)() | Gets the color which should apply to cell or shape. |
+| [setArgb](#setargb)(int) | Sets the color from a 32-bit ARGB value. |
+| [setColor](#setcolor)(Color) | Sets the RGB color. |
+| [setColorIndex](#setcolorindex)(int) | Sets the color index in the color palette. Only applies of indexed color. |
+| [setShapeColor](#setshapecolor)(bool) | Sets the color which should apply to cell or shape. |
+| [setThemeColor](#setthemecolor)(ThemeColor) | Gets the theme color. Only applies for theme color type. |
+| [setTintOfShapeColor](#settintofshapecolor)(float) | Set the tint of the shape color |
+| [setTransparency](#settransparency)(float) | Sets transparency as a value from 0.0 (opaque) through 1.0 (clear). |
 
-### CellsColor.IsShapeColor property {#isshapecolor}
+### getArgb() {#getargb}
 
-Gets and set the color which should apply to cell or shape. The expression of the color of the cell and the shape is different. For example: the theme color with same tint value will be not same in the cell and the shape.
+Gets the color from a 32-bit ARGB value.
 
-**Type:** boolean
+```python
+def getArgb(self) -> int
+```
 
-### CellsColor.Type property {#type}
+**Returns:** int
 
-The color type. The value of the property is ColorType integer constant.
+### getColor() {#getcolor}
 
-**Type:** int
+Gets the RGB color.
 
-### CellsColor.ThemeColor property {#themecolor}
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getColorIndex() {#getcolorindex}
+
+Gets the color index in the color palette. Only applies of indexed color.
+
+```python
+def getColorIndex(self) -> int
+```
+
+**Returns:** int
+
+### getThemeColor() {#getthemecolor}
 
 Gets the theme color. Only applies for theme color type.
 
-**Type:** ThemeColor
+```python
+def getThemeColor(self) -> ThemeColor
+```
 
-### CellsColor.ColorIndex property {#colorindex}
+**Returns:** [ThemeColor](../../../asposecells.api/themecolor/)
 
-Gets and sets the color index in the color palette. Only applies of indexed color.
+### getTransparency() {#gettransparency}
 
-**Type:** int
+Gets transparency as a value from 0.0 (opaque) through 1.0 (clear).
 
-### CellsColor.Color property {#color}
+```python
+def getTransparency(self) -> float
+```
 
-Gets and sets the RGB color.
+**Returns:** float
 
-**Type:** Color
+### getType() {#gettype}
 
-### CellsColor.Argb property {#argb}
+The color type. See ColorType
 
-Gets and sets the color from a 32-bit ARGB value.
+```python
+def getType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### CellsColor.Transparency property {#transparency}
+### isShapeColor() {#isshapecolor}
 
-Gets and sets transparency as a value from 0.0 (opaque) through 1.0 (clear).
+Gets the color which should apply to cell or shape.
 
-**Type:** float
+```python
+def isShapeColor(self) -> bool
+```
 
-### setTintOfShapeColor(tint) {#settintofshapecolor}
+**Returns:** bool
+
+### setArgb(int) {#setargb}
+
+Sets the color from a 32-bit ARGB value.
+
+```python
+def setArgb(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setColor(Color) {#setcolor}
+
+Sets the RGB color.
+
+```python
+def setColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setColorIndex(int) {#setcolorindex}
+
+Sets the color index in the color palette. Only applies of indexed color.
+
+```python
+def setColorIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setShapeColor(bool) {#setshapecolor}
+
+Sets the color which should apply to cell or shape.
+
+```python
+def setShapeColor(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setThemeColor(ThemeColor) {#setthemecolor}
+
+Gets the theme color. Only applies for theme color type.
+
+```python
+def setThemeColor(self, value : ThemeColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ThemeColor |  |
+
+**Returns:** None
+
+### setTintOfShapeColor(float) {#settintofshapecolor}
 
 Set the tint of the shape color
+
+```python
+def setTintOfShapeColor(self, tint : float) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | tint | float |  |
+
+**Returns:** None
+
+### setTransparency(float) {#settransparency}
+
+Sets transparency as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def setTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

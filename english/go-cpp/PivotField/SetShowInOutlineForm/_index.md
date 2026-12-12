@@ -10,7 +10,7 @@ url: /go-cpp/pivotfield/setshowinoutlineform/
 
 ## SetShowInOutlineForm function
 
-Indicates whether to layout this field in outline form on the Pivot Table view.
+Gets or sets a value indicating whether this row field uses outline layout.Only applies to row fields.
 
 ```go
 

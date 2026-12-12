@@ -2,462 +2,348 @@
 title: "Workbook Class"
 linktitle: "Workbook"
 articleTitle: "Workbook"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a root object to create an Excel spreadsheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Workbook class. Represents a root object to create an Excel spreadsheet."
 type: docs
-weight: 7540
-url: /python-java/asposecells.api/workbook/
+weight: 8210
+url: "/python-java/asposecells.api/workbook/"
+keywords: "Workbook, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Workbook class
 
 Represents a root object to create an Excel spreadsheet.
+
+```python
+class Workbook
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [Workbook](#constructor) | Initializes a new instance of the Workbook class. The default file format type is Xlsx. If you want to create other type |
-| [Workbook](#constructor) | Initializes a new instance of the Workbook class. The default file format type is Excel97To2003. |
-| [Workbook](#constructor) |  |
-| [Workbook](#constructor) | Initializes a new instance of the Workbook class and open a file. |
-| [Workbook](#constructor) | Initializes a new instance of the Workbook class and open a file. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Settings](#settings) | WorkbookSettings | Represents the workbook settings. |
-| [Worksheets](#worksheets) | WorksheetCollection | Gets the WorksheetCollection collection in the spreadsheet. |
-| [IsLicensed](#islicensed) | boolean | Indicates whether license is set. |
-| [Colors](#colors) | Color[] | Returns colors in the palette for the spreadsheet. The palette has 56 entries, each represented by an RGB value. |
-| [CountOfStylesInPool](#countofstylesinpool) | int | Gets number of the styles in the style pool. |
-| [DefaultStyle](#defaultstyle) | Style | Gets or sets the default Style object of the workbook. The DefaultStyle property is useful to implement a Style for the  |
-| [IsDigitallySigned](#isdigitallysigned) | boolean | Indicates if this spreadsheet is digitally signed. |
-| [IsWorkbookProtectedWithPassword](#isworkbookprotectedwithpassword) | boolean | Indicates whether structure or window is protected with password. |
-| [VbaProject](#vbaproject) | VbaProject | Gets the VbaProject in a spreadsheet. |
-| [HasMacro](#hasmacro) | boolean | Indicates if this spreadsheet contains macro/VBA. |
-| [HasRevisions](#hasrevisions) | boolean | Gets if the workbook has any tracked changes |
-| [FileName](#filename) | String | Gets and sets the current file name. If the file is opened by stream and there are some external formula references, ple |
-| [CellsDataTableFactory](#cellsdatatablefactory) | CellsDataTableFactory | Gets the factory for building ICellsDataTable from custom objects |
-| [DataSorter](#datasorter) | DataSorter | Gets a DataSorter object to sort data. |
-| [Theme](#theme) | String | Gets the theme name. |
-| [BuiltInDocumentProperties](#builtindocumentproperties) | BuiltInDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. A new pro |
-| [CustomDocumentProperties](#customdocumentproperties) | CustomDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
-| [FileFormat](#fileformat) | int | Gets and sets the file format. The value of the property is FileFormatType integer constant. |
-| [HasCustomFunction](#hascustomfunction) | boolean |  |
-| [InterruptMonitor](#interruptmonitor) | AbstractInterruptMonitor | Gets and sets the interrupt monitor. |
-| [ContentTypeProperties](#contenttypeproperties) | ContentTypePropertyCollection | Gets the list of ContentTypeProperty objects in the workbook. |
-| [CustomXmlParts](#customxmlparts) | CustomXmlPartCollection | Represents a Custom XML Data Storage Part (custom XML data within a package). |
-| [DataMashup](#datamashup) | DataMashup | Gets mashup data. |
-| [RibbonXml](#ribbonxml) | String | Gets and sets the XML file that defines the Ribbon UI. |
-| [AbsolutePath](#absolutepath) | String | Gets and sets the absolute path of the file. Only used for external links. |
-| [DataConnections](#dataconnections) | ExternalConnectionCollection | Gets the ExternalConnection collection. |
-| [DataModel](#datamodel) | DataModel |  |
+| [Workbook](#constructor)() | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_1)(int) | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_2)(LoadOptions) | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_3)(str) | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_4)(InputStream) | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_5)(str, LoadOptions) | Initializes a new instance of the Workbook class. |
+| [Workbook](#constructor_6)(InputStream, LoadOptions) | Initializes a new instance of the Workbook class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [addDigitalSignature](#adddigitalsignature) | Adds digital signature to an OOXML spreadsheet file (Excel2007 and later).
+| [acceptAllRevisions](#acceptallrevisions)() | Accepts all tracked changes in the workbook. |
+| [addDigitalSignature](#adddigitalsignature)(DigitalSignatureCollection) | Adds digital signature to an OOXML spreadsheet file (Excel2007 and later). |
+| [calculateFormula](#calculateformula)() | Calculates the result of formulas. |
+| [calculateFormula](#calculateformula_1)(bool) | Calculates the result of formulas. |
+| [calculateFormula](#calculateformula_2)(CalculationOptions) | Calculating formulas in this workbook. |
+| [changePalette](#changepalette)(Color, int) | Changes the palette for the spreadsheet in the specified index. |
+| [closeAccessCache](#closeaccesscache)(int) | Closes the session that uses caches to access data. |
+| [combine](#combine)(Workbook) | Combines another Workbook object. |
+| [copy](#copy)(Workbook, CopyOptions) | Copies another Workbook object. |
+| [copy](#copy_1)(Workbook) | Copies data from a source Workbook object. |
+| [copyTheme](#copytheme)(Workbook) | Copies the theme from another workbook. |
+| [createBuiltinStyle](#createbuiltinstyle)(int) | Creates built-in style by given type. |
+| [createCellsColor](#createcellscolor)() | Creates a CellsColor object. |
+| [createStyle](#createstyle)() | Creates a new style. |
+| [createStyle](#createstyle_1)(bool) | Creates a new style. |
+| [customTheme](#customtheme)(str, list[Color]) | Customs the theme. |
+| [dispose](#dispose)() | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
+| [exportXml](#exportxml)(str, str) | Export XML data linked by the specified XML map. The following code exported the data linked by the first XmlMap. |
+| [exportXml](#exportxml_1)(str, OutputStream) | Export XML data linked by the specified XML map. |
+| [getAbsolutePath](#getabsolutepath)() | Gets the absolute path of the file. |
+| [getBuiltInDocumentProperties](#getbuiltindocumentproperties)() | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. |
+| [getCellsDataTableFactory](#getcellsdatatablefactory)() | Gets the factory for building ICellsDataTable from custom objects |
+| [getColors](#getcolors)() | Returns colors in the palette for the spreadsheet. |
+| [getContentTypeProperties](#getcontenttypeproperties)() | Gets the list of ContentTypeProperty objects in the workbook. |
+| [getCountOfStylesInPool](#getcountofstylesinpool)() | Gets number of the styles in the style pool. |
+| [getCustomDocumentProperties](#getcustomdocumentproperties)() | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
+| [getCustomXmlParts](#getcustomxmlparts)() | Represents a Custom XML Data Storage Part (custom XML data within a package). |
+| [getDataConnections](#getdataconnections)() | Gets the ExternalConnection collection. |
+| [getDataMashup](#getdatamashup)() | Gets mashup data. |
+| [getDataModel](#getdatamodel)() | Gets data model in the workbook. |
+| [getDataSorter](#getdatasorter)() | Gets a DataSorter object to sort data. |
+| [getDefaultStyle](#getdefaultstyle)() | Gets the default Style object of the workbook. |
+| [getDigitalSignature](#getdigitalsignature)() | Gets digital signature from file. |
+| [getFileFormat](#getfileformat)() | Gets the file format. See FileFormatType |
+| [getFileName](#getfilename)() | Gets the current file name. |
+| [getFonts](#getfonts)() | Gets all fonts in the style pool. |
+| [getInterruptMonitor](#getinterruptmonitor)() | Gets the interrupt monitor. |
+| [getMatchingColor](#getmatchingcolor)(Color) | Find best matching Color in current palette. |
+| [getNamedStyle](#getnamedstyle)(str) | Gets the named style in the style pool. |
+| [getRibbonXml](#getribbonxml)() | Gets the XML file that defines the Ribbon UI. |
+| [getSettings](#getsettings)() | Represents the workbook settings. |
+| [getStyleInPool](#getstyleinpool)(int) | Gets the style in the style pool. All styles in the workbook will be gathered into a pool. There is only a simple reference index in the cells. |
+| [getTheme](#gettheme)() | Gets the theme name. |
+| [getThemeColor](#getthemecolor)(int) | Gets theme color. |
+| [getVbaProject](#getvbaproject)() | Gets the Workbook.getVbaProject() in a spreadsheet. |
+| [getWorksheets](#getworksheets)() | Gets the WorksheetCollection collection in the spreadsheet. |
+| [hasCustomFunction](#hascustomfunction)() | Detects whether there is custom function used in this workbook, such as in cell's formula, in defined names... |
+| [hasExernalLinks](#hasexernallinks)() | :deprecated: Use ExternalLinkCollection.Count property instead. |
+| [hasMacro](#hasmacro)() | Indicates if this spreadsheet contains macro/VBA. |
+| [hasRevisions](#hasrevisions)() | Gets if the workbook has any tracked changes |
+| [importXml](#importxml)(str, str, int, int) | Imports/Updates an XML data file into the workbook. The following code imports xml data into worksheet 'Sheet 1' at Cell A1. |
+| [importXml](#importxml_1)(InputStream, str, int, int) | Imports/Updates an XML data file into the workbook. |
+| [isColorInPalette](#iscolorinpalette)(Color) | Checks if a color is in the palette for the spreadsheet. |
+| [isDigitallySigned](#isdigitallysigned)() | Indicates if this spreadsheet is digitally signed. |
+| [isLicensed](#islicensed)() | Indicates whether license is set. |
+| [isWorkbookProtectedWithPassword](#isworkbookprotectedwithpassword)() | Indicates whether structure or window is protected with password. |
+| [mergeNamedStyles](#mergenamedstyles)(Workbook) | Merges named styles from the other Excel file. |
+| [parseFormulas](#parseformulas)(bool) | Parses all formulas which have not been parsed when they were loaded from template file or set to a cell. |
+| [protect](#protect)(int, str) | Protects a workbook. |
+| [protectSharedWorkbook](#protectsharedworkbook)(str) | Protects a shared workbook. |
+| [refreshAll](#refreshall)() | Refresh linked shapes, all pivot tables and charts with pivot source. |
+| [refreshDynamicArrayFormulas](#refreshdynamicarrayformulas)(bool) | Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data) Other formulas in the workbook will not be calculated recursively even if they were used by dynamic array formulas. |
+| [refreshDynamicArrayFormulas](#refreshdynamicarrayformulas_1)(bool, CalculationOptions) | Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data) |
+| [removeDigitalSignature](#removedigitalsignature)() | Removes digital signature from this spreadsheet. |
+| [removeExternalLinks](#removeexternallinks)() | :deprecated: Use ExternalLinkCollection.Clear() method instead. |
+| [removeMacro](#removemacro)() | Removes VBA/macro from this spreadsheet. |
+| [removePersonalInformation](#removepersonalinformation)() | Removes personal information. |
+| [removeUnusedStyles](#removeunusedstyles)() | Remove all unused styles. |
+| [replace](#replace)(str, str) | Replaces a cell's value with a new string. |
+| [replace](#replace_1)(str, int) | Replaces a cell's value with a new integer. |
+| [replace](#replace_2)(str, float) | Replaces a cell's value with a new double. |
+| [replace](#replace_3)(str, list[str], bool) | Replaces a cell's value with a new string array. |
+| [replace](#replace_4)(str, list[int], bool) | Replaces cells' values with an integer array. |
+| [replace](#replace_5)(str, list[float], bool) | Replaces cells' values with a double array. |
+| [replace](#replace_6)(bool, Any) | Replaces cells' values with new data. |
+| [replace](#replace_7)(int, Any) | Replaces cells' values with new data. |
+| [replace](#replace_8)(str, str, ReplaceOptions) | Replaces a cell's value with a new string. |
+| [save](#save)(str, int) | Saves the workbook to the disk. |
+| [save](#save_1)(str) | Save the workbook to the disk. |
+| [save](#save_2)(str, SaveOptions) | Saves the workbook to the disk. |
+| [save](#save_3)(OutputStream, SaveOptions) | Save the workbook to the stream. |
+| [save](#save_4)(OutputStream, int) | Save the workbook to the stream. |
+| [setAbsolutePath](#setabsolutepath)(str) | Sets the absolute path of the file. |
+| [setDefaultStyle](#setdefaultstyle)(Style) | Sets the default Style object of the workbook. |
+| [setDigitalSignature](#setdigitalsignature)(DigitalSignatureCollection) | Sets digital signature to an spreadsheet file (Excel2007 and later). |
+| [setEncryptionOptions](#setencryptionoptions)(int, int) | Set Encryption Options. |
+| [setFileFormat](#setfileformat)(int) | Sets the file format. See FileFormatType |
+| [setFileName](#setfilename)(str) | Sets the current file name. |
+| [setInterruptMonitor](#setinterruptmonitor)(AbstractInterruptMonitor) | Sets the interrupt monitor. |
+| [setRibbonXml](#setribbonxml)(str) | Sets the XML file that defines the Ribbon UI. |
+| [setThemeColor](#setthemecolor)(int, Color) | Sets the theme color |
+| [startAccessCache](#startaccesscache)(int) | Starts the session that uses caches to access data. |
+| [unprotect](#unprotect)(str) | Unprotects a workbook. |
+| [unprotectSharedWorkbook](#unprotectsharedworkbook)(str) | Unprotects a shared workbook. |
+| [updateCustomFunctionDefinition](#updatecustomfunctiondefinition)(CustomFunctionDefinition) | Updates definition of custom functions. |
+| [updateLinkedDataSource](#updatelinkeddatasource)(list[Workbook]) | If this workbook contains external links to other data source, Aspose.Cells will attempt to retrieve the latest data from give sources. |
 
-Only support adding Xmldsig Digital Signatur |
-| [getDigitalSignature](#getdigitalsignature) | Gets digital signature from file. |
-| [removePersonalInformation](#removepersonalinformation) | Removes personal information. |
-| [refreshAll](#refreshall) |  |
-| [dispose](#dispose) | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
-| [parseFormulas](#parseformulas) | Parses all formulas which have not been parsed when they were loaded from template file or set to a cell. |
-| [startAccessCache](#startaccesscache) | Starts the session that uses caches to access data.
+### Workbook() {#constructor}
 
-If the cache of specified data access requires some data models in  |
-| [closeAccessCache](#closeaccesscache) | Closes the session that uses caches to access data. |
-| [save](#save) | Saves the workbook to the disk. |
-| [removeUnusedStyles](#removeunusedstyles) | Remove all unused styles. |
-| [createStyle](#createstyle) | Creates a new style. |
-| [createBuiltinStyle](#createbuiltinstyle) | Creates built-in style by given type. |
-| [createCellsColor](#createcellscolor) | Creates a CellsColor object. |
-| [replace](#replace) | Replaces a cell's value with a new string. |
-| [copy](#copy) | Copies another Workbook object.
+Initializes a new instance of the Workbook class.
 
-It's very simple to clone an Excel file. |
-| [combine](#combine) | Combines another Workbook object.
+### Workbook(int) {#constructor_1}
 
-Merge Excel, ODS , CSV and other files to one file. |
-| [getStyleInPool](#getstyleinpool) | Gets the style in the style pool. All styles in the workbook will be gathered into a pool. There is only a simple refere |
-| [getFonts](#getfonts) | Gets all fonts in the style pool. |
-| [getNamedStyle](#getnamedstyle) | Gets the named style in the style pool. |
-| [mergeNamedStyles](#mergenamedstyles) |  |
-| [changePalette](#changepalette) | Changes the palette for the spreadsheet in the specified index.
+Initializes a new instance of the Workbook class.
 
-The palette has 56 entries, each represented by an RGB  |
-| [isColorInPalette](#iscolorinpalette) | Checks if a color is in the palette for the spreadsheet. |
-| [calculateFormula](#calculateformula) | Calculates the result of formulas.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-For all supported formulas, please see the list at https://docs.aspose.com/display/c |
-| [refreshDynamicArrayFormulas](#refreshdynamicarrayformulas) | Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data) Other formulas in  |
-| [getMatchingColor](#getmatchingcolor) | Find best matching Color in current palette. |
-| [setEncryptionOptions](#setencryptionoptions) | Set Encryption Options. |
-| [protect](#protect) | Protects a workbook. |
-| [protectSharedWorkbook](#protectsharedworkbook) | Protects a shared workbook. |
-| [unprotect](#unprotect) | Unprotects a workbook. |
-| [unprotectSharedWorkbook](#unprotectsharedworkbook) | Unprotects a shared workbook. |
-| [removeMacro](#removemacro) | Removes VBA/macro from this spreadsheet. |
-| [removeDigitalSignature](#removedigitalsignature) | Removes digital signature from this spreadsheet. |
-| [acceptAllRevisions](#acceptallrevisions) | Accepts all tracked changes in the workbook. |
-| [removeExternalLinks](#removeexternallinks) | Removes all external links in the workbook.
+### Workbook(LoadOptions) {#constructor_2}
 
-NOTE: This member is now obsolete. Instead, please use ExternalLinkCollecti |
-| [getThemeColor](#getthemecolor) | Gets theme color. |
-| [setThemeColor](#setthemecolor) | Sets the theme color |
-| [customTheme](#customtheme) | Customs the theme.
+Initializes a new instance of the Workbook class.
 
-The length of colors should be 12. Array index Theme type 0 Backgournd1 1 Text1 2 Backgournd2 3 Text |
-| [copyTheme](#copytheme) | Copies the theme from another workbook. |
-| [hasExernalLinks](#hasexernallinks) | Indicates whether this workbook contains external links to other data sources.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| loadOptions | LoadOptions |  |
 
-NOTE: This member is now obsolete. Inste |
-| [updateCustomFunctionDefinition](#updatecustomfunctiondefinition) | Updates definition of custom functions.
+### Workbook(str) {#constructor_3}
 
-This method can be used for some special scenarios. For example, if user needs  |
-| [updateLinkedDataSource](#updatelinkeddatasource) | If this workbook contains external links to other data source, Aspose.Cells will attempt to retrieve the latest data fro |
-| [importXml](#importxml) | Imports/Updates an XML data file into the workbook. |
-| [exportXml](#exportxml) | Export XML data linked by the specified XML map. |
-| [setDigitalSignature](#setdigitalsignature) | Sets digital signature to an spreadsheet file (Excel2007 and later).
+Initializes a new instance of the Workbook class.
 
-Only support adding Xmldsig Digital Signature |
-| [createWorkbookFromBytes](#createworkbookfrombytes) | Initializes a new instance of the Workbook class and open a byte array. |
-| [saveToBytes](#savetobytes) | Save the workbook to a byte array. |
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
 
-### Workbook() (1 of 5) {#constructor}
+### Workbook(InputStream) {#constructor_4}
 
-Initializes a new instance of the Workbook class. The default file format type is Xlsx. If you want to create other types of files, please use Workbook(FileFormatType).
+Initializes a new instance of the Workbook class.
 
-**Example:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| inputStream | InputStream |  |
+
+### Workbook(str, LoadOptions) {#constructor_5}
+
+Initializes a new instance of the Workbook class.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+| loadOptions | LoadOptions |  |
+
+### Workbook(InputStream, LoadOptions) {#constructor_6}
+
+Initializes a new instance of the Workbook class.
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| inputStream | InputStream |  |
+| loadOptions | LoadOptions |  |
+
+### acceptAllRevisions() {#acceptallrevisions}
+
+Accepts all tracked changes in the workbook.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-workbook = Workbook()
+def acceptAllRevisions(self) -> None
 ```
 
----
+**Returns:** None
 
-### Workbook(fileFormatType) (2 of 5) {#constructor-1}
-
-Initializes a new instance of the Workbook class. The default file format type is Excel97To2003.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fileFormatType | int | A FileFormatType value. The new file format. |
-
-**Example:**
-
-```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-workbook = Workbook(FileFormatType.XLSX)
-```
-
----
-
-### Workbook(loadOptions) (3 of 5) {#constructor-2}
-
----
-
-### Workbook(file) (4 of 5) {#constructor-3}
-
-Initializes a new instance of the Workbook class and open a file.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| file | String | The file name. |
-
----
-
-### Workbook(file, loadOptions) (5 of 5) {#constructor-4}
-
-Initializes a new instance of the Workbook class and open a file.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| file | String | The file name. |
-| loadOptions | LoadOptions | The load options |
-
-### Workbook.Settings property {#settings}
-
-Represents the workbook settings.
-
-**Type:** WorkbookSettings
-
-### Workbook.Worksheets property {#worksheets}
-
-Gets the WorksheetCollection collection in the spreadsheet.
-
-**Type:** WorksheetCollection
-
-### Workbook.IsLicensed property {#islicensed}
-
-Indicates whether license is set.
-
-**Type:** boolean
-
-### Workbook.Colors property {#colors}
-
-Returns colors in the palette for the spreadsheet. The palette has 56 entries, each represented by an RGB value.
-
-**Type:** Color[]
-
-### Workbook.CountOfStylesInPool property {#countofstylesinpool}
-
-Gets number of the styles in the style pool.
-
-**Type:** int
-
-### Workbook.DefaultStyle property {#defaultstyle}
-
-Gets or sets the default Style object of the workbook. The DefaultStyle property is useful to implement a Style for the whole Workbook.
-
-**Type:** Style
-
-### Workbook.IsDigitallySigned property {#isdigitallysigned}
-
-Indicates if this spreadsheet is digitally signed.
-
-**Type:** boolean
-
-### Workbook.IsWorkbookProtectedWithPassword property {#isworkbookprotectedwithpassword}
-
-Indicates whether structure or window is protected with password.
-
-**Type:** boolean
-
-### Workbook.VbaProject property {#vbaproject}
-
-Gets the VbaProject in a spreadsheet.
-
-**Type:** VbaProject
-
-### Workbook.HasMacro property {#hasmacro}
-
-Indicates if this spreadsheet contains macro/VBA.
-
-**Type:** boolean
-
-### Workbook.HasRevisions property {#hasrevisions}
-
-Gets if the workbook has any tracked changes
-
-**Type:** boolean
-
-### Workbook.FileName property {#filename}
-
-Gets and sets the current file name. If the file is opened by stream and there are some external formula references, please set the file name.
-
-**Type:** String
-
-### Workbook.CellsDataTableFactory property {#cellsdatatablefactory}
-
-Gets the factory for building ICellsDataTable from custom objects
-
-**Type:** CellsDataTableFactory
-
-### Workbook.DataSorter property {#datasorter}
-
-Gets a DataSorter object to sort data.
-
-**Type:** DataSorter
-
-### Workbook.Theme property {#theme}
-
-Gets the theme name.
-
-**Type:** String
-
-### Workbook.BuiltInDocumentProperties property {#builtindocumentproperties}
-
-Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. A new property cannot be added to built-in document properties list. You can only get a built-in property and change its value. The following is the built-in properties name list: Title Subject Author Keywords Comments Template Last Author Revision Number Application Name Last Print Date Creation Date Last Save Time Total Editing Time Number of Pages Number of Words Number of Characters Security Category Format Manager Company Number of Bytes Number of Lines Number of Paragraphs Number of Slides Number of Notes Number of Hidden Slides Number of Multimedia Clips
-
-**Type:** BuiltInDocumentPropertyCollection
-
-### Workbook.CustomDocumentProperties property {#customdocumentproperties}
-
-Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet.
-
-**Type:** CustomDocumentPropertyCollection
-
-### Workbook.FileFormat property {#fileformat}
-
-Gets and sets the file format. The value of the property is FileFormatType integer constant.
-
-**Type:** int
-
-### Workbook.HasCustomFunction property {#hascustomfunction}
-
-**Type:** boolean
-
-### Workbook.InterruptMonitor property {#interruptmonitor}
-
-Gets and sets the interrupt monitor.
-
-**Type:** AbstractInterruptMonitor
-
-### Workbook.ContentTypeProperties property {#contenttypeproperties}
-
-Gets the list of ContentTypeProperty objects in the workbook.
-
-**Type:** ContentTypePropertyCollection
-
-### Workbook.CustomXmlParts property {#customxmlparts}
-
-Represents a Custom XML Data Storage Part (custom XML data within a package).
-
-**Type:** CustomXmlPartCollection
-
-### Workbook.DataMashup property {#datamashup}
-
-Gets mashup data.
-
-**Type:** DataMashup
-
-### Workbook.RibbonXml property {#ribbonxml}
-
-Gets and sets the XML file that defines the Ribbon UI.
-
-**Type:** String
-
-### Workbook.AbsolutePath property {#absolutepath}
-
-Gets and sets the absolute path of the file. Only used for external links.
-
-**Type:** String
-
-### Workbook.DataConnections property {#dataconnections}
-
-Gets the ExternalConnection collection.
-
-**Type:** ExternalConnectionCollection
-
-### Workbook.DataModel property {#datamodel}
-
-**Type:** DataModel
-
-### addDigitalSignature(digitalSignatureCollection) {#adddigitalsignature}
+### addDigitalSignature(DigitalSignatureCollection) {#adddigitalsignature}
 
 Adds digital signature to an OOXML spreadsheet file (Excel2007 and later).
 
-Only support adding Xmldsig Digital Signature to an OOXML spreadsheet file
+```python
+def addDigitalSignature(self, digitalSignatureCollection : DigitalSignatureCollection) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | digitalSignatureCollection | DigitalSignatureCollection |  |
 
-### getDigitalSignature() {#getdigitalsignature}
+**Returns:** None
 
-Gets digital signature from file.
+### calculateFormula() {#calculateformula}
 
-### removePersonalInformation() {#removepersonalinformation}
+Calculates the result of formulas.
 
-Removes personal information.
+```python
+def calculateFormula(self) -> None
+```
 
-### refreshAll() {#refreshall}
+**Returns:** None
 
-### dispose() {#dispose}
+### calculateFormula(bool) {#calculateformula_1}
 
-Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+Calculates the result of formulas.
 
-### parseFormulas(ignoreError) {#parseformulas}
-
-Parses all formulas which have not been parsed when they were loaded from template file or set to a cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| ignoreError | boolean | Whether ignore error for invalid formula. For one invalid formula, if ignore error then this formula will be ignored and the process will continue to parse other formulas, otherwise exception will be thrown. |
-
-### startAccessCache(opts) {#startaccesscache}
-
-Starts the session that uses caches to access data.
-
-If the cache of specified data access requires some data models in worksheet to be "read-only", then corresponding data models in every worksheet in this workbook will be taken as "read-only" and user should not change any of them. After finishing the access to the data, closeAccessCache(int) should be invoked with same options to clear all caches and recover normal access mode.
+```python
+def calculateFormula(self, ignoreError : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| opts | int | A AccessCacheOptions value. options of data access |
+| ignoreError | bool | Indicates if hide the error in calculating formulas. The error may be unsupported function, external links, etc. |
 
-### closeAccessCache(opts) {#closeaccesscache}
+**Returns:** None
+
+### calculateFormula(CalculationOptions) {#calculateformula_2}
+
+Calculating formulas in this workbook.
+
+```python
+def calculateFormula(self, options : CalculationOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | CalculationOptions | Options for calculation |
+
+**Returns:** None
+
+### changePalette(Color, int) {#changepalette}
+
+Changes the palette for the spreadsheet in the specified index.
+
+```python
+def changePalette(self, color : Color, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| color | Color | Color structure. |
+| index | int | Palette index, 0 - 55. |
+
+**Returns:** None
+
+### closeAccessCache(int) {#closeaccesscache}
 
 Closes the session that uses caches to access data.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| opts | int | A AccessCacheOptions value. options of data access |
-
-### save(fileName, saveFormat) (1 of 3) {#save}
-
-Saves the workbook to the disk.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| fileName | String | The file name. |
-| saveFormat | int | A SaveFormat value. The save format type. |
-
-**Example:**
-
 ```python
-workbook = Workbook()
-sheets = workbook.getWorksheets()
-cells = sheets.get(0).getCells()
-cells.get("A1").putValue("Hello world!")
-workbook.save("Book1.xls", SaveFormat.EXCEL_97_TO_2003)
+def closeAccessCache(self, opts : int) -> None
 ```
 
----
+| Parameter | Type | Description |
+| --- | --- | --- |
+| opts | int | AccessCacheOptions. options of data access |
 
-### save(fileName) (2 of 3) {#save-1}
+**Returns:** None
 
-Save the workbook to the disk.
+### combine(Workbook) {#combine}
+
+Combines another Workbook object.
+
+```python
+def combine(self, secondWorkbook : Workbook) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | String |  |
+| secondWorkbook | Workbook | Another Workbook object. |
 
----
+**Returns:** None
 
-### save(fileName, saveOptions) (3 of 3) {#save-2}
+### copy(Workbook, CopyOptions) {#copy}
 
-Saves the workbook to the disk.
+Copies another Workbook object.
+
+```python
+def copy(self, source : Workbook, copyOptions : CopyOptions) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | String | The file name. |
-| saveOptions | SaveOptions | The save options. |
+| source | Workbook | Source Workbook object. |
+| copyOptions | CopyOptions | The options of copying other workbook. |
 
-### removeUnusedStyles() {#removeunusedstyles}
+**Returns:** None
 
-Remove all unused styles.
+### copy(Workbook) {#copy_1}
 
-### createStyle() (1 of 2) {#createstyle}
+Copies data from a source Workbook object.
 
-Creates a new style.
+```python
+def copy(self, source : Workbook) -> None
+```
 
-**Returns:** Returns a style object.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | Workbook | Source Workbook object. |
 
----
+**Returns:** None
 
-### createStyle(cloneDefaultStyle) (2 of 2) {#createstyle-1}
+### copyTheme(Workbook) {#copytheme}
 
-### createBuiltinStyle(type) {#createbuiltinstyle}
+Copies the theme from another workbook.
+
+```python
+def copyTheme(self, source : Workbook) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | Workbook | Source workbook. |
+
+**Returns:** None
+
+### createBuiltinStyle(int) {#createbuiltinstyle}
 
 Creates built-in style by given type.
 
+```python
+def createBuiltinStyle(self, type : int) -> Style
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A BuiltinStyleType value. The builtin style stype. |
+| type | int | BuiltinStyleType. The builtin style stype. |
 
 **Returns:** Style object
 
@@ -465,228 +351,278 @@ Creates built-in style by given type.
 
 Creates a CellsColor object.
 
-**Returns:** Returns a CellsColor object.
-
-### replace(placeHolder, newValue) (1 of 5) {#replace}
-
-Replaces a cell's value with a new string.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValue | String | String value to replace |
-
-**Example:**
-
 ```python
-workbook = Workbook()
-workbook.replace("AnOldValue", "NewValue")
+def createCellsColor(self) -> CellsColor
 ```
 
----
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
-### replace(placeHolder, newValue) (2 of 5) {#replace-1}
+### createStyle() {#createstyle}
 
-Replaces a cell's value with a new integer.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValue | int | Integer value to replace |
-
-**Example:**
+Creates a new style.
 
 ```python
-workbook = Workbook()
-newValue = 100
-workbook.replace("AnOldValue", newValue)
+def createStyle(self) -> Style
 ```
 
----
+**Returns:** [Style](../../../asposecells.api/style/)
 
-### replace(placeHolder, newValue) (3 of 5) {#replace-2}
+### createStyle(bool) {#createstyle_1}
 
-Replaces a cell's value with a new double.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValue | float | Double value to replace |
-
-**Example:**
+Creates a new style.
 
 ```python
-workbook = Workbook()
-newValue = 100.0
-workbook.replace("AnOldValue", newValue)
+def createStyle(self, cloneDefaultStyle : bool) -> Style
 ```
-
----
-
-### replace(placeHolder, newValues, isVertical) (4 of 5) {#replace-3}
-
-Replaces a cell's value with a new string array.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValues | String[] | String array to replace |
-| isVertical | boolean | True - Vertical, False - Horizontal |
+| cloneDefaultStyle | bool | Incidates whether clones the default style |
 
-**Example:**
+**Returns:** Returns a style object.
+
+### customTheme(str, list[Color]) {#customtheme}
+
+Customs the theme.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-workbook = Workbook("Book2.xlsx")
-workbook.replace("OldString", ["Tom", "Alice", "Jerry"], True)
+def customTheme(self, themeName : str, colors : list[Color]) -> None
 ```
 
----
+| Parameter | Type | Description |
+| --- | --- | --- |
+| themeName | str | The theme name |
+| colors | list[Color] | The theme colors |
 
-### replace(placeHolder, newValue, options) (5 of 5) {#replace-4}
+**Returns:** None
 
-Replaces a cell's value with a new string.
+### dispose() {#dispose}
+
+Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
+
+```python
+def dispose(self) -> None
+```
+
+**Returns:** None
+
+### exportXml(str, str) {#exportxml}
+
+Export XML data linked by the specified XML map. The following code exported the data linked by the first XmlMap.
+
+```python
+def exportXml(self, mapName : str, path : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| placeHolder | String | Cell placeholder |
-| newValue | String | String value to replace |
-| options | ReplaceOptions | The replace options |
+| mapName | str | name of the XML map that need to be exported |
+| path | str | the export path |
 
-### copy(source, copyOptions) (1 of 2) {#copy}
+**Returns:** None
 
-Copies another Workbook object.
+### exportXml(str, OutputStream) {#exportxml_1}
 
-It's very simple to clone an Excel file.
+Export XML data linked by the specified XML map.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| source | Workbook | Source Workbook object. |
-| copyOptions | CopyOptions | The options of copying other workbook. |
-
----
-
-### copy(source) (2 of 2) {#copy-1}
-
-Copies data from a source Workbook object.
+```python
+def exportXml(self, mapName : str, stream : OutputStream) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| source | Workbook | Source Workbook object. |
+| mapName | str | name of the XML map that need to be exported |
+| stream | OutputStream | the export stream |
 
-### combine(secondWorkbook) {#combine}
+**Returns:** None
 
-Combines another Workbook object.
+### getAbsolutePath() {#getabsolutepath}
 
-Merge Excel, ODS , CSV and other files to one file.
+Gets the absolute path of the file.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| secondWorkbook | Workbook | Another Workbook object. |
+```python
+def getAbsolutePath(self) -> str
+```
 
-### getStyleInPool(index) {#getstyleinpool}
+**Returns:** str
 
-Gets the style in the style pool. All styles in the workbook will be gathered into a pool. There is only a simple reference index in the cells.
+### getBuiltInDocumentProperties() {#getbuiltindocumentproperties}
 
-If the returned style is changed, the style of all cells(which refers to this style) will be changed.
+Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | The index. |
+```python
+def getBuiltInDocumentProperties(self) -> BuiltInDocumentPropertyCollection
+```
 
-**Returns:** The style in the pool corresponds to given index, may be null.
+**Returns:** [BuiltInDocumentPropertyCollection](../../../asposecells.api/builtindocumentpropertycollection/)
+
+### getCellsDataTableFactory() {#getcellsdatatablefactory}
+
+Gets the factory for building ICellsDataTable from custom objects
+
+```python
+def getCellsDataTableFactory(self) -> CellsDataTableFactory
+```
+
+**Returns:** [CellsDataTableFactory](../../../asposecells.api/cellsdatatablefactory/)
+
+### getColors() {#getcolors}
+
+Returns colors in the palette for the spreadsheet.
+
+```python
+def getColors(self) -> list[Color]
+```
+
+**Returns:** list[Color]
+
+### getContentTypeProperties() {#getcontenttypeproperties}
+
+Gets the list of  ContentTypeProperty objects in the workbook.
+
+```python
+def getContentTypeProperties(self) -> ContentTypePropertyCollection
+```
+
+**Returns:** [ContentTypePropertyCollection](../../../asposecells.api/contenttypepropertycollection/)
+
+### getCountOfStylesInPool() {#getcountofstylesinpool}
+
+Gets number of the styles in the style pool.
+
+```python
+def getCountOfStylesInPool(self) -> int
+```
+
+**Returns:** int
+
+### getCustomDocumentProperties() {#getcustomdocumentproperties}
+
+Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet.
+
+```python
+def getCustomDocumentProperties(self) -> CustomDocumentPropertyCollection
+```
+
+**Returns:** [CustomDocumentPropertyCollection](../../../asposecells.api/customdocumentpropertycollection/)
+
+### getCustomXmlParts() {#getcustomxmlparts}
+
+Represents a Custom XML Data Storage Part (custom XML data within a package).
+
+```python
+def getCustomXmlParts(self) -> CustomXmlPartCollection
+```
+
+**Returns:** [CustomXmlPartCollection](../../../asposecells.api/customxmlpartcollection/)
+
+### getDataConnections() {#getdataconnections}
+
+Gets the ExternalConnection collection.
+
+```python
+def getDataConnections(self) -> ExternalConnectionCollection
+```
+
+**Returns:** [ExternalConnectionCollection](../../../asposecells.api/externalconnectioncollection/)
+
+### getDataMashup() {#getdatamashup}
+
+Gets mashup data.
+
+```python
+def getDataMashup(self) -> DataMashup
+```
+
+**Returns:** [DataMashup](../../../asposecells.api/datamashup/)
+
+### getDataModel() {#getdatamodel}
+
+Gets data model in the workbook.
+
+```python
+def getDataModel(self) -> DataModel
+```
+
+**Returns:** [DataModel](../../../asposecells.api/datamodel/)
+
+### getDataSorter() {#getdatasorter}
+
+Gets a DataSorter object to sort data.
+
+```python
+def getDataSorter(self) -> DataSorter
+```
+
+**Returns:** [DataSorter](../../../asposecells.api/datasorter/)
+
+### getDefaultStyle() {#getdefaultstyle}
+
+Gets the default Style object of the workbook.
+
+```python
+def getDefaultStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### getDigitalSignature() {#getdigitalsignature}
+
+Gets digital signature from file.
+
+```python
+def getDigitalSignature(self) -> DigitalSignatureCollection
+```
+
+**Returns:** [DigitalSignatureCollection](../../../asposecells.api/digitalsignaturecollection/)
+
+### getFileFormat() {#getfileformat}
+
+Gets the file format. See FileFormatType
+
+```python
+def getFileFormat(self) -> int
+```
+
+**Returns:** int
+
+### getFileName() {#getfilename}
+
+Gets the current file name.
+
+```python
+def getFileName(self) -> str
+```
+
+**Returns:** str
 
 ### getFonts() {#getfonts}
 
 Gets all fonts in the style pool.
 
-### getNamedStyle(name) {#getnamedstyle}
+```python
+def getFonts(self) -> list[Font]
+```
 
-Gets the named style in the style pool.
+**Returns:** list[Font]
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| name | String | name of the style |
+### getInterruptMonitor() {#getinterruptmonitor}
 
-**Returns:** named style, maybe null.
+Gets the interrupt monitor.
 
-### mergeNamedStyles(source) {#mergenamedstyles}
+```python
+def getInterruptMonitor(self) -> AbstractInterruptMonitor
+```
 
-### changePalette(color, index) {#changepalette}
+**Returns:** [AbstractInterruptMonitor](../../../asposecells.api/abstractinterruptmonitor/)
 
-Changes the palette for the spreadsheet in the specified index.
-
-The palette has 56 entries, each represented by an RGB value. If you set a color which is not in the palette, it will not take effect. So if you want to set a custom color, please change the palette at first. The following is the standard color palette. Color Red Green Blue Black 0 0 0 White 255 255 255 Red 255 0 0 Lime 0 255 0 Blue 0 0 255 Yellow 255 255 0 Magenta 255 0 255 Cyan 0 255 255 Maroon 128 0 0 Green 0 128 0 Navy 0 0 128 Olive 128 128 0 Purple 128 0 128 Teal 0 128 128 Silver 192 192 192 Gray 128 128 128 Color17 153 153 255 Color18 153 51 102 Color19 255 255 204 Color20 204 255 255 Color21 102 0 102 Color22 255 128 128 Color23 0 102 204 Color24 204 204 255 Color25 0 0 128 Color26 255 0 255 Color27 255 255 0 Color28 0 255 255 Color29 128 0 128 Color30 128 0 0 Color31 0 128 128 Color32 0 0 255 Color33 0 204 255 Color34 204 255 255 Color35 204 255 204 Color36 255 255 153 Color37 153 204 255 Color38 255 153 204 Color39 204 153 255 Color40 255 204 153 Color41 51 102 255 Color42 51 204 204 Color43 153 204 0 Color44 255 204 0 Color45 255 153 0 Color46 255 102 0 Color47 102 102 153 Color48 150 150 150 Color49 0 51 102 Color50 51 153 102 Color51 0 51 0 Color52 51 51 0 Color53 153 51 0 Color54 153 51 102 Color55 51 51 153 Color56 51 51 51
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| color | Color | Color structure. |
-| index | int | Palette index, 0 - 55. |
-
-### isColorInPalette(color) {#iscolorinpalette}
-
-Checks if a color is in the palette for the spreadsheet.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| color | Color | Color structure. |
-
-**Returns:** Returns true if this color is in the palette. Otherwise, returns false
-
-### calculateFormula() (1 of 3) {#calculateformula}
-
-Calculates the result of formulas.
-
-For all supported formulas, please see the list at https://docs.aspose.com/display/cellsnet/Supported+Formula+Functions
-
----
-
-### calculateFormula(ignoreError) (2 of 3) {#calculateformula-1}
-
-Calculates the result of formulas.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| ignoreError | boolean | Indicates if hide the error in calculating formulas. The error may be unsupported function, external links, etc. |
-
----
-
-### calculateFormula(options) (3 of 3) {#calculateformula-2}
-
-Calculating formulas in this workbook.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| options | CalculationOptions | Options for calculation |
-
-### refreshDynamicArrayFormulas(calculate) (1 of 2) {#refreshdynamicarrayformulas}
-
-Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data) Other formulas in the workbook will not be calculated recursively even if they were used by dynamic array formulas.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| calculate | boolean | Whether calculates and updates cell values for those dynamic array formulas |
-
----
-
-### refreshDynamicArrayFormulas(calculate, copts) (2 of 2) {#refreshdynamicarrayformulas-1}
-
-Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data)
-
-For performance consideration, we do not refresh all dynamic array formulas automatically when the formula itself or the data it references to changed. So user need to call this method manually after those operations which may influence dynamic array formulas, such as importing/setting cell values, inserting/deleting rows/columns/ranges, ...etc. For most formulas with functions, calculating the spill range also needs to calculating the formula, so in general true value for "calculate" flag is preferred. If the formula is simple, such as a range reference or array(for example "=C1:E5", "={1,2;3,4}", ...), simple function on a range or array(for example "=ABS(C1:E5)", "=1+{1,2;3,4}", ...), and all formulas will be calculated later(such as by calculateFormula(com.aspose.cells.CalculationOptions) ), then using false vlaue for "calculate" flag may avoid the duplicated calculation for the benefit of performance.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| calculate | boolean | Whether calculates and updates cell values for those dynamic array formulas |
-| copts | CalculationOptions | The options for calculating formulas |
-
-### getMatchingColor(rawColor) {#getmatchingcolor}
+### getMatchingColor(Color) {#getmatchingcolor}
 
 Find best matching Color in current palette.
+
+```python
+def getMatchingColor(self, rawColor : Color) -> Color
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -694,287 +630,775 @@ Find best matching Color in current palette.
 
 **Returns:** Best matching color.
 
-### setEncryptionOptions(encryptionType, keyLength) {#setencryptionoptions}
+### getNamedStyle(str) {#getnamedstyle}
 
-Set Encryption Options.
+Gets the named style in the style pool.
+
+```python
+def getNamedStyle(self, name : str) -> Style
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| encryptionType | int | A EncryptionType value. The encryption type. |
-| keyLength | int | The key length. |
+| name | str | name of the style |
 
-### protect(protectionType, password) {#protect}
+**Returns:** named style, maybe null.
+
+### getRibbonXml() {#getribbonxml}
+
+Gets the XML file that defines the Ribbon UI.
+
+```python
+def getRibbonXml(self) -> str
+```
+
+**Returns:** str
+
+### getSettings() {#getsettings}
+
+Represents the workbook settings.
+
+```python
+def getSettings(self) -> WorkbookSettings
+```
+
+**Returns:** [WorkbookSettings](../../../asposecells.api/workbooksettings/)
+
+### getStyleInPool(int) {#getstyleinpool}
+
+Gets the style in the style pool. All styles in the workbook will be gathered into a pool. There is only a simple reference index in the cells.
+
+```python
+def getStyleInPool(self, index : int) -> Style
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
+**Returns:** The style in the pool corresponds to given index, may be null.
+
+### getTheme() {#gettheme}
+
+Gets the theme name.
+
+```python
+def getTheme(self) -> str
+```
+
+**Returns:** str
+
+### getThemeColor(int) {#getthemecolor}
+
+Gets theme color.
+
+```python
+def getThemeColor(self, type : int) -> Color
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | ThemeColorType. The theme color type. |
+
+**Returns:** The theme color.
+
+### getVbaProject() {#getvbaproject}
+
+Gets the Workbook.getVbaProject() in a spreadsheet.
+
+```python
+def getVbaProject(self) -> VbaProject
+```
+
+**Returns:** [VbaProject](../../../asposecells.api/vbaproject/)
+
+### getWorksheets() {#getworksheets}
+
+Gets the WorksheetCollection collection in the spreadsheet.
+
+```python
+def getWorksheets(self) -> WorksheetCollection
+```
+
+**Returns:** [WorksheetCollection](../../../asposecells.api/worksheetcollection/)
+
+### hasCustomFunction() {#hascustomfunction}
+
+Detects whether there is custom function used in this workbook, such as in cell's formula, in defined names...
+
+```python
+def hasCustomFunction(self) -> bool
+```
+
+**Returns:** bool
+
+### hasExernalLinks() {#hasexernallinks}
+
+:deprecated: Use ExternalLinkCollection.Count property instead.
+
+```python
+def hasExernalLinks(self) -> bool
+```
+
+**Returns:** bool
+
+### hasMacro() {#hasmacro}
+
+Indicates if this spreadsheet contains macro/VBA.
+
+```python
+def hasMacro(self) -> bool
+```
+
+**Returns:** bool
+
+### hasRevisions() {#hasrevisions}
+
+Gets if the workbook has any tracked changes
+
+```python
+def hasRevisions(self) -> bool
+```
+
+**Returns:** bool
+
+### importXml(str, str, int, int) {#importxml}
+
+Imports/Updates an XML data file into the workbook. The following code imports xml data into worksheet 'Sheet 1' at Cell A1.
+
+```python
+def importXml(self, url : str, sheetName : str, row : int, col : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| url | str | the url/path of the xml file. |
+| sheetName | str | the destination sheet name. |
+| row | int | the destination row |
+| col | int | the destination column |
+
+**Returns:** None
+
+### importXml(InputStream, str, int, int) {#importxml_1}
+
+Imports/Updates an XML data file into the workbook.
+
+```python
+def importXml(self, stream : InputStream, sheetName : str, row : int, col : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream | the xml file stream. |
+| sheetName | str | the destination sheet name. |
+| row | int | the destination row. |
+| col | int | the destination column. |
+
+**Returns:** None
+
+### isColorInPalette(Color) {#iscolorinpalette}
+
+Checks if a color is in the palette for the spreadsheet.
+
+```python
+def isColorInPalette(self, color : Color) -> bool
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| color | Color | Color structure. |
+
+**Returns:** Returns true if this color is in the palette. Otherwise, returns false
+
+### isDigitallySigned() {#isdigitallysigned}
+
+Indicates if this spreadsheet is digitally signed.
+
+```python
+def isDigitallySigned(self) -> bool
+```
+
+**Returns:** bool
+
+### isLicensed() {#islicensed}
+
+Indicates whether license is set.
+
+```python
+def isLicensed(self) -> bool
+```
+
+**Returns:** bool
+
+### isWorkbookProtectedWithPassword() {#isworkbookprotectedwithpassword}
+
+Indicates whether structure or window is protected with password.
+
+```python
+def isWorkbookProtectedWithPassword(self) -> bool
+```
+
+**Returns:** bool
+
+### mergeNamedStyles(Workbook) {#mergenamedstyles}
+
+Merges named styles from the other Excel file.
+
+```python
+def mergeNamedStyles(self, source : Workbook) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | Workbook | The other file |
+
+**Returns:** None
+
+### parseFormulas(bool) {#parseformulas}
+
+Parses all formulas which have not been parsed when they were loaded from template file or set to a cell.
+
+```python
+def parseFormulas(self, ignoreError : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ignoreError | bool | Whether ignore error for invalid formula. |
+
+**Returns:** None
+
+### protect(int, str) {#protect}
 
 Protects a workbook.
 
+```python
+def protect(self, protectionType : int, password : str) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| protectionType | int | A ProtectionType value. Protection type. |
-| password | String | Password to protect the workbook. |
+| protectionType | int | ProtectionType. Protection type. |
+| password | str | Password to protect the workbook. |
 
-### protectSharedWorkbook(password) {#protectsharedworkbook}
+**Returns:** None
+
+### protectSharedWorkbook(str) {#protectsharedworkbook}
 
 Protects a shared workbook.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| password | String | Password to protect the workbook. |
-
-### unprotect(password) {#unprotect}
-
-Unprotects a workbook.
+```python
+def protectSharedWorkbook(self, password : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| password | String | Password to unprotect the workbook. |
+| password | str | Password to protect the workbook. |
 
-### unprotectSharedWorkbook(password) {#unprotectsharedworkbook}
+**Returns:** None
 
-Unprotects a shared workbook.
+### refreshAll() {#refreshall}
+
+Refresh linked shapes, all pivot tables and charts with pivot source.
+
+```python
+def refreshAll(self) -> None
+```
+
+**Returns:** None
+
+### refreshDynamicArrayFormulas(bool) {#refreshdynamicarrayformulas}
+
+Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data) Other formulas in the workbook will not be calculated recursively even if they were used by dynamic array formulas.
+
+```python
+def refreshDynamicArrayFormulas(self, calculate : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| password | String | Password to unprotect the workbook. |
+| calculate | bool | Whether calculates and updates cell values for those dynamic array formulas |
 
-### removeMacro() {#removemacro}
+**Returns:** None
 
-Removes VBA/macro from this spreadsheet.
+### refreshDynamicArrayFormulas(bool, CalculationOptions) {#refreshdynamicarrayformulas_1}
+
+Refreshes dynamic array formulas(spill into new range of neighboring cells according to current data)
+
+```python
+def refreshDynamicArrayFormulas(self, calculate : bool, copts : CalculationOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| calculate | bool | Whether calculates and updates cell values for those dynamic array formulas |
+| copts | CalculationOptions | The options for calculating formulas |
+
+**Returns:** None
 
 ### removeDigitalSignature() {#removedigitalsignature}
 
 Removes digital signature from this spreadsheet.
 
-### acceptAllRevisions() {#acceptallrevisions}
+```python
+def removeDigitalSignature(self) -> None
+```
 
-Accepts all tracked changes in the workbook.
+**Returns:** None
 
 ### removeExternalLinks() {#removeexternallinks}
 
-Removes all external links in the workbook.
+:deprecated: Use ExternalLinkCollection.Clear() method instead.
 
-NOTE: This member is now obsolete. Instead, please use ExternalLinkCollection.Clear() method. This method will be removed 12 months later since December 2021. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def removeExternalLinks(self) -> None
+```
 
-### getThemeColor(type) {#getthemecolor}
+**Returns:** None
 
-Gets theme color.
+### removeMacro() {#removemacro}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ThemeColorType value. The theme color type. |
+Removes VBA/macro from this spreadsheet.
 
-**Returns:** The theme color.
+```python
+def removeMacro(self) -> None
+```
 
-### setThemeColor(type, color) {#setthemecolor}
+**Returns:** None
 
-Sets the theme color
+### removePersonalInformation() {#removepersonalinformation}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ThemeColorType value. The theme color type. |
-| color | Color | the theme color |
+Removes personal information.
 
-### customTheme(themeName, colors) {#customtheme}
+```python
+def removePersonalInformation(self) -> None
+```
 
-Customs the theme.
+**Returns:** None
 
-The length of colors should be 12. Array index Theme type 0 Backgournd1 1 Text1 2 Backgournd2 3 Text2 4 Accent1 5 Accent2 6 Accent3 7 Accent4 8 Accent5 9 Accent6 10 Hyperlink 11 Followed Hyperlink
+### removeUnusedStyles() {#removeunusedstyles}
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| themeName | String | The theme name |
-| colors | Color[] | The theme colors |
+Remove all unused styles.
 
-### copyTheme(source) {#copytheme}
+```python
+def removeUnusedStyles(self) -> None
+```
 
-Copies the theme from another workbook.
+**Returns:** None
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| source | Workbook | Source workbook. |
+### replace(str, str) {#replace}
 
-### hasExernalLinks() {#hasexernallinks}
+Replaces a cell's value with a new string.
 
-Indicates whether this workbook contains external links to other data sources.
-
-NOTE: This member is now obsolete. Instead, please use ExternalLinkCollection.Count to check whether there are external links in this workbook. This method will be removed 12 months later since December 2021. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** Whether this workbook contains external links to other data sources.
-
-### updateCustomFunctionDefinition(definition) {#updatecustomfunctiondefinition}
-
-Updates definition of custom functions.
-
-This method can be used for some special scenarios. For example, if user needs some parameters of some custom functions be calculated in array mode, then user may provide their own definition with implemented CustomFunctionDefinition.getArrayModeParameters(java.lang.String) for those functions. After the data of formulas being updated, those specified parameters will be calculated in array mode automatically when calculating corresponding custom functions.
+```python
+def replace(self, placeHolder : str, newValue : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| definition | CustomFunctionDefinition | Special definition of custom functions for user's special requirement. |
+| placeHolder | str | Cell placeholder |
+| newValue | str | String value to replace |
 
-### updateLinkedDataSource(externalWorkbooks) {#updatelinkeddatasource}
+**Returns:** int
 
-If this workbook contains external links to other data source, Aspose.Cells will attempt to retrieve the latest data from give sources.
+### replace(str, int) {#replace_1}
 
-If corresponding external link cannot be found for one workbook, then this workbook will be ignored. So when you set a formula later with one new external link which you intend to make the ignored workbook be linked to it, the link cannot be performed until you call this this method again with those workbooks.
+Replaces a cell's value with a new integer.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| externalWorkbooks | Workbook[] | Workbooks that will be used to update data of external links referenced by this workbook. The match of those workbooks with external links is determined by FileName and ExternalLink.DataSource . So please make sure FileName has been specified with the proper value for every workbook so they can be linked to corresponding external link. |
-
-### importXml(url, sheetName, row, col) (1 of 2) {#importxml}
-
-Imports/Updates an XML data file into the workbook.
+```python
+def replace(self, placeHolder : str, newValue : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| url | String | the url/path of the xml file. |
-| sheetName | String | the destination sheet name. |
-| row | int | the destination row |
-| col | int | the destination column |
+| placeHolder | str | Cell placeholder |
+| newValue | int | Integer value to replace |
 
----
+**Returns:** int
 
-### importXml(stream, sheetName, row, col) (2 of 2) {#importxml-1}
+### replace(str, float) {#replace_2}
 
-Imports/Updates an XML data file into the workbook.
+Replaces a cell's value with a new double.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stream | InputStream | the xml file stream. |
-| sheetName | String | the destination sheet name. |
-| row | int | the destination row. |
-| col | int | the destination column. |
-
-### exportXml(mapName, path) (1 of 2) {#exportxml}
-
-Export XML data linked by the specified XML map.
+```python
+def replace(self, placeHolder : str, newValue : float) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| mapName | String | name of the XML map that need to be exported |
-| path | String | the export path |
+| placeHolder | str | Cell placeholder |
+| newValue | float | Double value to replace |
 
----
+**Returns:** int
 
-### exportXml(mapName, stream) (2 of 2) {#exportxml-1}
+### replace(str, list[str], bool) {#replace_3}
 
-Export XML data linked by the specified XML map.
+Replaces a cell's value with a new string array.
+
+```python
+def replace(self, placeHolder : str, newValues : list[str], isVertical : bool) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| mapName | String | name of the XML map that need to be exported |
-| stream | OutputStream | the export stream |
+| placeHolder | str | Cell placeholder |
+| newValues | list[str] | String array to replace |
+| isVertical | bool | True - Vertical, False - Horizontal |
 
-### setDigitalSignature(digitalSignatureCollection) {#setdigitalsignature}
+**Returns:** int
+
+### replace(str, list[int], bool) {#replace_4}
+
+Replaces cells' values with an integer array.
+
+```python
+def replace(self, placeHolder : str, newValues : list[int], isVertical : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| placeHolder | str | Cell placeholder |
+| newValues | list[int] | Integer array to replace |
+| isVertical | bool | True - Vertical, False - Horizontal |
+
+**Returns:** int
+
+### replace(str, list[float], bool) {#replace_5}
+
+Replaces cells' values with a double array.
+
+```python
+def replace(self, placeHolder : str, newValues : list[float], isVertical : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| placeHolder | str | Cell placeholder |
+| newValues | list[float] | Double array to replace |
+| isVertical | bool | True - Vertical, False - Horizontal |
+
+**Returns:** int
+
+### replace(bool, Any) {#replace_6}
+
+Replaces cells' values with new data.
+
+```python
+def replace(self, boolValue : bool, newValue : Any) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| boolValue | bool | The boolean value to be replaced. |
+| newValue | Any | New value. Can be string, integer, double or DateTime value. |
+
+**Returns:** int
+
+### replace(int, Any) {#replace_7}
+
+Replaces cells' values with new data.
+
+```python
+def replace(self, intValue : int, newValue : Any) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| intValue | int | The integer value to be replaced. |
+| newValue | Any | New value. Can be string, integer, double or DateTime value. |
+
+**Returns:** int
+
+### replace(str, str, ReplaceOptions) {#replace_8}
+
+Replaces a cell's value with a new string.
+
+```python
+def replace(self, placeHolder : str, newValue : str, options : ReplaceOptions) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| placeHolder | str | Cell placeholder |
+| newValue | str | String value to replace |
+| options | ReplaceOptions | The replace options |
+
+**Returns:** int
+
+### save(str, int) {#save}
+
+Saves the workbook to the disk.
+
+```python
+def save(self, fileName : str, saveFormat : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileName | str | The file name. |
+| saveFormat | int | SaveFormat. The save format type. |
+
+**Returns:** None
+
+### save(str) {#save_1}
+
+Save the workbook to the disk.
+
+```python
+def save(self, fileName : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileName | str |  |
+
+**Returns:** None
+
+### save(str, SaveOptions) {#save_2}
+
+Saves the workbook to the disk.
+
+```python
+def save(self, fileName : str, saveOptions : SaveOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| fileName | str | The file name. |
+| saveOptions | SaveOptions | The save options. |
+
+**Returns:** None
+
+### save(OutputStream, SaveOptions) {#save_3}
+
+Save the workbook to the stream.
+
+```python
+def save(self, stream : OutputStream, saveOptions : SaveOptions) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | OutputStream | The file stream. |
+| saveOptions | SaveOptions | The save options. |
+
+**Returns:** None
+
+### save(OutputStream, int) {#save_4}
+
+Save the workbook to the stream.
+
+```python
+def save(self, stream : OutputStream, saveFormat : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | OutputStream | The file stream. |
+| saveFormat | int | SaveFormat. The save file format type. |
+
+**Returns:** None
+
+### setAbsolutePath(str) {#setabsolutepath}
+
+Sets the absolute path of the file.
+
+```python
+def setAbsolutePath(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setDefaultStyle(Style) {#setdefaultstyle}
+
+Sets the default Style object of the workbook.
+
+```python
+def setDefaultStyle(self, value : Style) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Style |  |
+
+**Returns:** None
+
+### setDigitalSignature(DigitalSignatureCollection) {#setdigitalsignature}
 
 Sets digital signature to an spreadsheet file (Excel2007 and later).
 
-Only support adding Xmldsig Digital Signature
+```python
+def setDigitalSignature(self, digitalSignatureCollection : DigitalSignatureCollection) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | digitalSignatureCollection | DigitalSignatureCollection |  |
 
-### createWorkbookFromBytes(byte_array) (1 of 2) {#createworkbookfrombytes}
+**Returns:** None
 
-Initializes a new instance of the Workbook class and open a byte array.
+### setEncryptionOptions(int, int) {#setencryptionoptions}
+
+Set Encryption Options.
+
+```python
+def setEncryptionOptions(self, encryptionType : int, keyLength : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| byte_array | bytes | The byte array |
+| encryptionType | int | EncryptionType. The encryption type. |
+| keyLength | int | The key length. |
 
-**Example:**
+**Returns:** None
+
+### setFileFormat(int) {#setfileformat}
+
+Sets the file format. See FileFormatType
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-with open('Book2.xlsx', 'rb') as f:
-    wb = Workbook.createWorkbookFromBytes(f.read())
-    wb.save('result.xlsx')
-
-jpype.shutdownJVM()
+def setFileFormat(self, value : int) -> None
 ```
-
----
-
-### createWorkbookFromBytes(byte_array, loadOptions) (2 of 2) {#createworkbookfrombytes-1}
-
-Initializes a new instance of the Workbook class and open a byte array.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| byte_array | bytes | The byte array |
-| loadOptions | LoadOptions | The load options |
+| value | int |  |
 
-**Example:**
+**Returns:** None
+
+### setFileName(str) {#setfilename}
+
+Sets the current file name.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-loadOptions = LoadOptions()
-with open('Book2.xlsx', 'rb') as f:
-    wb = Workbook.createWorkbookFromBytes(f.read(), loadOptions=loadOptions)
-    wb.save('result.xlsx')
-
-jpype.shutdownJVM()
+def setFileName(self, value : str) -> None
 ```
-
-### saveToBytes(saveOptions) (1 of 2) {#savetobytes}
-
-Save the workbook to a byte array.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveOptions | SaveOptions | The save options |
+| value | str |  |
 
-**Returns:** A byte array.
+**Returns:** None
 
-**Example:**
+### setInterruptMonitor(AbstractInterruptMonitor) {#setinterruptmonitor}
+
+Sets the interrupt monitor.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-wb = Workbook("Book2.xlsx")
-saveOptions = XlsSaveOptions()
-with open("wb.xls", "wb") as w:
-    byte_array = wb.saveToBytes(saveOptions)
-    w.write(byte_array)
-
-jpype.shutdownJVM()
+def setInterruptMonitor(self, value : AbstractInterruptMonitor) -> None
 ```
-
----
-
-### saveToBytes(saveFormat) (2 of 2) {#savetobytes-1}
-
-Save the workbook to a byte array.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | The save file format type |
+| value | AbstractInterruptMonitor |  |
 
-**Returns:** A byte array.
+**Returns:** None
 
-**Example:**
+### setRibbonXml(str) {#setribbonxml}
+
+Sets the XML file that defines the Ribbon UI.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-wb = Workbook("Book2.xlsx")
-with open("wb.xlsx", "wb") as w:
-    byte_array = wb.saveToBytes(SaveFormat.XLSX)
-    w.write(byte_array)
-
-jpype.shutdownJVM()
+def setRibbonXml(self, value : str) -> None
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setThemeColor(int, Color) {#setthemecolor}
+
+Sets the theme color
+
+```python
+def setThemeColor(self, type : int, color : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | ThemeColorType. The theme color type. |
+| color | Color | the theme color |
+
+**Returns:** None
+
+### startAccessCache(int) {#startaccesscache}
+
+Starts the session that uses caches to access data.
+
+```python
+def startAccessCache(self, opts : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| opts | int | AccessCacheOptions. options of data access |
+
+**Returns:** None
+
+### unprotect(str) {#unprotect}
+
+Unprotects a workbook.
+
+```python
+def unprotect(self, password : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| password | str | Password to unprotect the workbook. |
+
+**Returns:** None
+
+### unprotectSharedWorkbook(str) {#unprotectsharedworkbook}
+
+Unprotects a shared workbook.
+
+```python
+def unprotectSharedWorkbook(self, password : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| password | str | Password to unprotect the workbook. |
+
+**Returns:** None
+
+### updateCustomFunctionDefinition(CustomFunctionDefinition) {#updatecustomfunctiondefinition}
+
+Updates definition of custom functions.
+
+```python
+def updateCustomFunctionDefinition(self, definition : CustomFunctionDefinition) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| definition | CustomFunctionDefinition | Special definition of custom functions for user's special requirement. |
+
+**Returns:** None
+
+### updateLinkedDataSource(list[Workbook]) {#updatelinkeddatasource}
+
+If this workbook contains external links to other data source, Aspose.Cells will attempt to retrieve the latest data from give sources.
+
+```python
+def updateLinkedDataSource(self, externalWorkbooks : list[Workbook]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| externalWorkbooks | list[Workbook] |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

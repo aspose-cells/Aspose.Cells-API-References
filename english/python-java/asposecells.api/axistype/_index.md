@@ -2,21 +2,31 @@
 title: "AxisType Enum"
 linktitle: "AxisType"
 articleTitle: "AxisType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AxisType enum. Represents the axis type."
 type: docs
-weight: 260
-url: /python-java/asposecells.api/axistype/
+weight: 320
+url: "/python-java/asposecells.api/axistype/"
+product_version: "26.11"
 ---
-
 ## AxisType enumeration
 
-Utility class containing constants. Represents the axis type.
+Represents the axis type.
 
-## Values
+```python
+enum AxisType
+```
 
-| Name | Description |
-| --- | --- |
-| CATEGORY | Category axis |
-| VALUE | Value axis |
-| SERIES | Series axis |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| CATEGORY |  | Category axis |
+| VALUE |  | Value axis |
+| SERIES |  | Series axis |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

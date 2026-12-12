@@ -4,7 +4,7 @@ linktitle: SetCurrentPageItemText
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotField::SetCurrentPageItemText method. Gets the display text of the current page item for this pivot field (page field only) in C++.'
 type: docs
-weight: 9400
+weight: 9200
 url: /cpp/aspose.cells.pivot/pivotfield/setcurrentpageitemtext/
 ---
 ## PivotField::SetCurrentPageItemText(const U16String\&) method
@@ -19,7 +19,7 @@ void Aspose::Cells::Pivot::PivotField::SetCurrentPageItemText(const U16String &v
 ## Remarks
 
 
-Returns "(All)" when CurrentPageItem equals PivotItem.AllPageItemsIndex. For other values, returns the string representation of the item index. 
+Only for page (filter) fields. For other values, returns the string representation of the item index. 
 ## See Also
 
 * Class [Vector](../../../aspose.cells/vector/)
@@ -39,7 +39,7 @@ void Aspose::Cells::Pivot::PivotField::SetCurrentPageItemText(const char16_t *va
 ## Remarks
 
 
-Returns "(All)" when CurrentPageItem equals PivotItem.AllPageItemsIndex. For other values, returns the string representation of the item index. 
+Only for page (filter) fields. For other values, returns the string representation of the item index. 
 ## See Also
 
 * Class [Vector](../../../aspose.cells/vector/)

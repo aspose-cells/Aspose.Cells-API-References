@@ -4,7 +4,7 @@ linktitle: GetMissingItemsLimit
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotCache::GetMissingItemsLimit method. Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. PivotCacheMissingItemsLimitConst; in C++.'
 type: docs
-weight: 600
+weight: 1000
 url: /cpp/aspose.cells.pivot/pivotcache/getmissingitemslimit/
 ---
 ## PivotCache::GetMissingItemsLimit method

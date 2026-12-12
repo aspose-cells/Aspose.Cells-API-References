@@ -253,6 +253,7 @@ url: /cpp/aspose.cells/
 | [FormatConditionValueType](./formatconditionvaluetype/) | Condition value type. |
 | [GridlineType](./gridlinetype/) | Enumerates grid line Type. |
 | [HeaderFooterCommandType](./headerfootercommandtype/) | Represents the command type of header and footer. |
+| [HeaderFooterType](./headerfootertype/) | Represents Header and footer types. |
 | [HtmlCrossType](./htmlcrosstype/) | Represents five types of html cross string. |
 | [HtmlExportDataOptions](./htmlexportdataoptions/) | Represents the options for exporting html data. |
 | [HtmlHiddenColDisplayType](./htmlhiddencoldisplaytype/) | Represents two types of showing the hidden columns in html. |

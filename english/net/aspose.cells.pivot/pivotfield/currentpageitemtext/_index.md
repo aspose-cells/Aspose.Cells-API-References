@@ -15,7 +15,7 @@ public string CurrentPageItemText { get; set; }
 
 ### Remarks
 
-Returns "(All)" when [`CurrentPageItem`](../currentpageitem/) equals [`AllPageItemsIndex`](../../pivotitem/allpageitemsindex/). For other values, returns the string representation of the item index.
+Only for page (filter) fields. For other values, returns the string representation of the item index.
 
 ### See Also
 

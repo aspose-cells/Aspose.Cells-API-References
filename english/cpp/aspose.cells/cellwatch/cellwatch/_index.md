@@ -2,25 +2,11 @@
 title: Aspose::Cells::CellWatch::CellWatch constructor
 linktitle: CellWatch
 second_title: Aspose.Cells for C++ API Reference
-description: 'Aspose::Cells::CellWatch::CellWatch constructor. Default constructor in C++.'
+description: 'Aspose::Cells::CellWatch::CellWatch constructor. Constructs from an implementation object in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.cells/cellwatch/cellwatch/
 ---
-## CellWatch::CellWatch() constructor
-
-
-Default constructor.
-
-```cpp
-Aspose::Cells::CellWatch::CellWatch()
-```
-
-## See Also
-
-* Class [CellWatch](../)
-* Namespace [Aspose::Cells](../../)
-* Library [Aspose.Cells for C++](../../../)
 ## CellWatch::CellWatch(CellWatch_Impl*) constructor
 
 

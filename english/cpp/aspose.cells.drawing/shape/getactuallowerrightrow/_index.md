@@ -4,7 +4,7 @@ linktitle: GetActualLowerRightRow
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetActualLowerRightRow method. Get the actual bottom row in C++.'
 type: docs
-weight: 14000
+weight: 14800
 url: /cpp/aspose.cells.drawing/shape/getactuallowerrightrow/
 ---
 ## Shape::GetActualLowerRightRow method

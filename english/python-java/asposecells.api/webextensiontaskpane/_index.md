@@ -2,60 +2,185 @@
 title: "WebExtensionTaskPane Class"
 linktitle: "WebExtensionTaskPane"
 articleTitle: "WebExtensionTaskPane"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a persisted taskpane object."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebExtensionTaskPane class. Represents a persisted taskpane object."
 type: docs
-weight: 7500
-url: /python-java/asposecells.api/webextensiontaskpane/
+weight: 8170
+url: "/python-java/asposecells.api/webextensiontaskpane/"
+keywords: "WebExtensionTaskPane, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebExtensionTaskPane class
 
 Represents a persisted taskpane object.
 
-## Properties
+```python
+class WebExtensionTaskPane
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [WebExtension](#webextension) | WebExtension | Gets and sets the web extension part associated with the taskpane instance |
-| [DockState](#dockstate) | String | Gets and sets the last-docked location of this taskpane object. |
-| [IsVisible](#isvisible) | boolean | Indicates whether the Task Pane shows as visible by default when the document opens. |
-| [IsLocked](#islocked) | boolean | Indicates whether the taskpane is locked to the document in the UI and cannot be closed by the user. |
-| [Width](#width) | float | Gets and sets the default width value for this taskpane instance. |
-| [Row](#row) | int | Gets and sets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes do |
+## Methods
 
-### WebExtensionTaskPane.WebExtension property {#webextension}
+| Name | Description |
+| --- | --- |
+| [getDockState](#getdockstate)() | Gets the last-docked location of this taskpane object. |
+| [getRow](#getrow)() | Gets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes docked in the same default location. |
+| [getWebExtension](#getwebextension)() | Gets the web extension part associated with the taskpane instance |
+| [getWidth](#getwidth)() | Gets the default width value for this taskpane instance. |
+| [isLocked](#islocked)() | Indicates whether the taskpane is locked to the document in the UI and cannot be closed by the user. |
+| [isVisible](#isvisible)() | Indicates whether the Task Pane shows as visible by default when the document opens. |
+| [setDockState](#setdockstate)(str) | Sets the last-docked location of this taskpane object. |
+| [setLocked](#setlocked)(bool) | Indicates whether the taskpane is locked to the document in the UI and cannot be closed by the user. |
+| [setRow](#setrow)(int) | Sets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes docked in the same default location. |
+| [setVisible](#setvisible)(bool) | Indicates whether the Task Pane shows as visible by default when the document opens. |
+| [setWebExtension](#setwebextension)(WebExtension) | Sets the web extension part associated with the taskpane instance |
+| [setWidth](#setwidth)(float) | Sets the default width value for this taskpane instance. |
 
-Gets and sets the web extension part associated with the taskpane instance
+### getDockState() {#getdockstate}
 
-**Type:** WebExtension
+Gets the last-docked location of this taskpane object.
 
-### WebExtensionTaskPane.DockState property {#dockstate}
+```python
+def getDockState(self) -> str
+```
 
-Gets and sets the last-docked location of this taskpane object.
+**Returns:** str
 
-**Type:** String
+### getRow() {#getrow}
 
-### WebExtensionTaskPane.IsVisible property {#isvisible}
+Gets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes docked in the same default location.
 
-Indicates whether the Task Pane shows as visible by default when the document opens.
+```python
+def getRow(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### WebExtensionTaskPane.IsLocked property {#islocked}
+### getWebExtension() {#getwebextension}
+
+Gets the web extension part associated with the taskpane instance
+
+```python
+def getWebExtension(self) -> WebExtension
+```
+
+**Returns:** [WebExtension](../../../asposecells.api/webextension/)
+
+### getWidth() {#getwidth}
+
+Gets the default width value for this taskpane instance.
+
+```python
+def getWidth(self) -> float
+```
+
+**Returns:** float
+
+### isLocked() {#islocked}
 
 Indicates whether the taskpane is locked to the document in the UI and cannot be closed by the user.
 
-**Type:** boolean
+```python
+def isLocked(self) -> bool
+```
 
-### WebExtensionTaskPane.Width property {#width}
+**Returns:** bool
 
-Gets and sets the default width value for this taskpane instance.
+### isVisible() {#isvisible}
 
-**Type:** float
+Indicates whether the Task Pane shows as visible by default when the document opens.
 
-### WebExtensionTaskPane.Row property {#row}
+```python
+def isVisible(self) -> bool
+```
 
-Gets and sets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes docked in the same default location.
+**Returns:** bool
 
-**Type:** int
+### setDockState(str) {#setdockstate}
+
+Sets the last-docked location of this taskpane object.
+
+```python
+def setDockState(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLocked(bool) {#setlocked}
+
+Indicates whether the taskpane is locked to the document in the UI and cannot be closed by the user.
+
+```python
+def setLocked(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setRow(int) {#setrow}
+
+Sets the index, enumerating from the outside to the inside, of this taskpane among other persisted taskpanes docked in the same default location.
+
+```python
+def setRow(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setVisible(bool) {#setvisible}
+
+Indicates whether the Task Pane shows as visible by default when the document opens.
+
+```python
+def setVisible(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setWebExtension(WebExtension) {#setwebextension}
+
+Sets the web extension part associated with the taskpane instance
+
+```python
+def setWebExtension(self, value : WebExtension) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | WebExtension |  |
+
+**Returns:** None
+
+### setWidth(float) {#setwidth}
+
+Sets the default width value for this taskpane instance.
+
+```python
+def setWidth(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

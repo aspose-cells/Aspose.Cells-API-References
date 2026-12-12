@@ -36,3 +36,5 @@ type PivotTableRefreshOption struct  {
 |[SetIsKeepOriginalOrder](./setiskeeporiginalorder/) | Indicates whether to keep pivot items' original order as old data source. | 
 |[GetKeepCachedLocalGroupData](./getkeepcachedlocalgroupdata/) | Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged.The default value is false which means refreshing group with local setting. | 
 |[SetKeepCachedLocalGroupData](./setkeepcachedlocalgroupdata/) | Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged.The default value is false which means refreshing group with local setting. | 
+|[GetSignificantDigitsType](./getsignificantdigitstype/) | Gets and sets the type of significant digits for outputting numericvalues in this workbook. Default value is CellsHelper.SignificantDigitsType. | 
+|[SetSignificantDigitsType](./setsignificantdigitstype/) | Gets and sets the type of significant digits for outputting numericvalues in this workbook. Default value is CellsHelper.SignificantDigitsType. | 

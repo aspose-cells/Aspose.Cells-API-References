@@ -2,50 +2,95 @@
 title: "ChartDataValue Class"
 linktitle: "ChartDataValue"
 articleTitle: "ChartDataValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates chart data value"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ChartDataValue class. Encapsulates chart data value"
 type: docs
-weight: 770
-url: /python-java/asposecells.api/chartdatavalue/
+weight: 830
+url: "/python-java/asposecells.api/chartdatavalue/"
+keywords: "ChartDataValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ChartDataValue class
 
 Encapsulates chart data value
 
-## Properties
+```python
+class ChartDataValue
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ValueType](#valuetype) | int | The value of the property is CellValueType integer constant. |
-| [StringValue](#stringvalue) | String |  |
-| [IntValue](#intvalue) | int |  |
-| [DoubleValue](#doublevalue) | float |  |
-| [DateTimeValue](#datetimevalue) | DateTime |  |
-| [BoolValue](#boolvalue) | boolean |  |
+## Methods
 
-### ChartDataValue.ValueType property {#valuetype}
+| Name | Description |
+| --- | --- |
+| [getBoolValue](#getboolvalue)() | Gets the boolean value of the chart data. |
+| [getDateTimeValue](#getdatetimevalue)() | Gets the DateTime value of the chart data. |
+| [getDoubleValue](#getdoublevalue)() | Gets the double value of the chart data. |
+| [getIntValue](#getintvalue)() | Gets the Int value of the chart data. |
+| [getStringValue](#getstringvalue)() | Gets the string value of the chart data. |
+| [getValueType](#getvaluetype)() | Gets the value type of the chart data. See CellValueType |
 
-The value of the property is CellValueType integer constant.
+### getBoolValue() {#getboolvalue}
 
-**Type:** int
+Gets the boolean value of the chart data.
 
-### ChartDataValue.StringValue property {#stringvalue}
+```python
+def getBoolValue(self) -> bool
+```
 
-**Type:** String
+**Returns:** bool
 
-### ChartDataValue.IntValue property {#intvalue}
+### getDateTimeValue() {#getdatetimevalue}
 
-**Type:** int
+Gets the DateTime value of the chart data.
 
-### ChartDataValue.DoubleValue property {#doublevalue}
+```python
+def getDateTimeValue(self) -> DateTime
+```
 
-**Type:** float
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
 
-### ChartDataValue.DateTimeValue property {#datetimevalue}
+### getDoubleValue() {#getdoublevalue}
 
-**Type:** DateTime
+Gets the double value of the chart data.
 
-### ChartDataValue.BoolValue property {#boolvalue}
+```python
+def getDoubleValue(self) -> float
+```
 
-**Type:** boolean
+**Returns:** float
+
+### getIntValue() {#getintvalue}
+
+Gets the Int value of the chart data.
+
+```python
+def getIntValue(self) -> int
+```
+
+**Returns:** int
+
+### getStringValue() {#getstringvalue}
+
+Gets the string value of the chart data.
+
+```python
+def getStringValue(self) -> str
+```
+
+**Returns:** str
+
+### getValueType() {#getvaluetype}
+
+Gets the value type of the chart data. See CellValueType
+
+```python
+def getValueType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

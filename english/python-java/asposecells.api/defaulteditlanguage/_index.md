@@ -2,21 +2,31 @@
 title: "DefaultEditLanguage Enum"
 linktitle: "DefaultEditLanguage"
 articleTitle: "DefaultEditLanguage"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DefaultEditLanguage enum. Represents the default edit language."
 type: docs
-weight: 1690
-url: /python-java/asposecells.api/defaulteditlanguage/
+weight: 1850
+url: "/python-java/asposecells.api/defaulteditlanguage/"
+product_version: "26.11"
 ---
-
 ## DefaultEditLanguage enumeration
 
-Utility class containing constants. Represents the default edit language.
+Represents the default edit language.
 
-## Values
+```python
+enum DefaultEditLanguage
+```
 
-| Name | Description |
-| --- | --- |
-| AUTO | Represents auto detecting edit language according to the text itself. |
-| ENGLISH | Represents English language. |
-| CJK | Represents Chinese, Japanese, Korean language. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTO |  | Represents auto detecting edit language according to the text itself. |
+| ENGLISH |  | Represents English language. |
+| CJK |  | Represents Chinese, Japanese, and Korean languages. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

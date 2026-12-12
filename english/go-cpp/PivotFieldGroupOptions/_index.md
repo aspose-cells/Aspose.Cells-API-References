@@ -46,6 +46,8 @@ type PivotFieldGroupOptions struct  {
 |[SetInterval](./setinterval/) | Gets or sets the interval size for each group. | 
 |[GetGroupType](./getgrouptype/) | Gets or sets the grouping type for pivot field.Only for grouping date time pivot field. | 
 |[SetGroupType](./setgrouptype/) | Gets or sets the grouping type for pivot field.Only for grouping date time pivot field. | 
+|[GetDiscreteGroupItems](./getdiscretegroupitems/) | Gets and sets discrete group items. | 
+|[SetDiscreteGroupItems](./setdiscretegroupitems/) | Gets and sets discrete group items. | 
 |[GetGroupTypes](./getgrouptypes/) | Gets or sets the grouping type for pivot field. | 
 |[SetGroupTypes](./setgrouptypes/) | Gets or sets the grouping type for pivot field. | 
 |[GetNewPivotField](./getnewpivotfield/) | Gets or sets a value indicating whether new pivot fields should be created after grouping. | 

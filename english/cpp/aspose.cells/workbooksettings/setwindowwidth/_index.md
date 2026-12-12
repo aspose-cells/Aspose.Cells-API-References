@@ -4,7 +4,7 @@ linktitle: SetWindowWidth
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetWindowWidth method. The width of the window, in unit of point in C++.'
 type: docs
-weight: 8000
+weight: 8200
 url: /cpp/aspose.cells/workbooksettings/setwindowwidth/
 ---
 ## WorkbookSettings::SetWindowWidth method

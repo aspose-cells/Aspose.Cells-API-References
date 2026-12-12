@@ -10,12 +10,14 @@ url: /net/aspose.cells.pivot/pivotfield/ismultipleitemselectionallowed/
 Indicates whether multiple items could be selected in the page field. The default value is false.
 
 ```csharp
+[Obsolete("Use PivotField.IsMultipleItemSelection property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool IsMultipleItemSelectionAllowed { get; set; }
 ```
 
 ### Remarks
 
-Only for page (filter) fields.
+Only for page (filter) fields. NOTE: This property is now obsolete. Instead, please use PivotField.IsMultipleItemSelection property instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

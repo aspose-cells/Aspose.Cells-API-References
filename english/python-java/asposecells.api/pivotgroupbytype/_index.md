@@ -2,27 +2,38 @@
 title: "PivotGroupByType Enum"
 linktitle: "PivotGroupByType"
 articleTitle: "PivotGroupByType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotGroupByType enum. Represents group by type."
 type: docs
-weight: 4700
-url: /python-java/asposecells.api/pivotgroupbytype/
+weight: 5220
+url: "/python-java/asposecells.api/pivotgroupbytype/"
+product_version: "26.11"
 ---
-
 ## PivotGroupByType enumeration
 
-Utility class containing constants. Represents group by type.
+Represents group by type.
 
-## Values
+```python
+enum PivotGroupByType
+```
 
-| Name | Description |
-| --- | --- |
-| RANGE_OF_VALUES | Group by numbers. NOTE: This method is now obsolete. Instead, please use PivotGroupByType.Numbers enum. This method will be removed 12 months later since October 2023. Aspose apologizes for any inconvenience you may have experienced. |
-| NUMBERS | Group by numbers. |
-| SECONDS | Presents Seconds groupby type. |
-| MINUTES | Presents Minutes groupby type. |
-| HOURS | Presents Hours groupby type. |
-| DAYS | Presents Days groupby type. |
-| MONTHS | Presents Months groupby type. |
-| QUARTERS | Presents Quarters groupby type. |
-| YEARS | Presents Years groupby type. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| RANGE_OF_VALUES |  | Group by numbers. |
+| NUMBERS |  | Group by numbers. |
+| SECONDS |  | Presents Seconds groupby type. |
+| MINUTES |  | Presents Minutes groupby type. |
+| HOURS |  | Presents Hours groupby type. |
+| DAYS |  | Presents Days groupby type. |
+| MONTHS |  | Presents Months groupby type. |
+| QUARTERS |  | Presents Quarters groupby type. |
+| YEARS |  | Presents Years groupby type. |
+| DATE_TIMES |  | Presents all group type of date times. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -10,7 +10,7 @@ url: /go-cpp/pivotfield/setshowsubtotalattop/
 
 ## SetShowSubtotalAtTop function
 
-Indicates whether to display subtotals at the top or bottom of items when ShowInOutlineForm is true, then
+Indicates whether to display subtotals at the top or bottom of items.
 
 ```go
 

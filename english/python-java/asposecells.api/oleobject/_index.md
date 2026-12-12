@@ -2,1082 +2,641 @@
 title: "OleObject Class"
 linktitle: "OleObject"
 articleTitle: "OleObject"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents an OleObject in a worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OleObject class. Represents an OleObject in a worksheet."
 type: docs
-weight: 4050
-url: /python-java/asposecells.api/oleobject/
+weight: 4530
+url: "/python-java/asposecells.api/oleobject/"
+keywords: "OleObject, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## OleObject class
 
 Represents an OleObject in a worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsAutoSize](#isautosize) | boolean | True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when |
-| [IsLink](#islink) | boolean | Returns true if the OleObject links to the file. |
-| [DisplayAsIcon](#displayasicon) | boolean | True if the specified object is displayed as an icon and the image will not be auto changed. |
-| [ImageData](#imagedata) | byte[] | Represents image of ole object as byte array. |
-| [ObjectData](#objectdata) | byte[] | Represents embedded ole object data as byte array. |
-| [FullObjectBin](#fullobjectbin) | byte[] | Gets the full embedded ole object binary data in the template file. |
-| [ImageSourceFullName](#imagesourcefullname) | String | Gets or sets the path and name of the source file for the linked image. The default value is an empty string. If SourceF |
-| [ProgID](#progid) | String | Gets or sets the ProgID of the OLE object. |
-| [FileFormatType](#fileformattype) | int | Gets and sets the file type of the embedded ole object data The value of the property is FileFormatType integer constant |
-| [ObjectSourceFullName](#objectsourcefullname) | String | Returns the source full name of the source file for the linked OLE object. Only supports setting the source full name wh |
-| [Label](#label) | String | Gets and sets the display label of the linked ole object. |
-| [AutoUpdate](#autoupdate) | boolean | Specifies whether the link to the OleObject is automatically updated or not. |
-| [AutoLoad](#autoload) | boolean | Specifies whether the host application for the embedded object shall be called to load the object data automatically whe |
-| [ClassIdentifier](#classidentifier) | byte[] | Gets and sets the class identifier of the embedded object. It means which application opens the embedded file. |
-| [ImageType](#imagetype) | int | Gets the image format of the ole object. The value of the property is ImageType integer constant. |
-| [MacroName](#macroname) | String | Gets and sets the name of macro. |
-| [IsEquation](#isequation) | boolean | Indicates whether the shape only contains an equation. |
-| [IsSmartArt](#issmartart) | boolean | Indicates whether the shape is a smart art. Only for ooxml file. |
-| [ZOrderPosition](#zorderposition) | int | Returns the position of a shape in the z-order. |
-| [Name](#name) | String | Gets and sets the name of the shape. |
-| [AlternativeText](#alternativetext) | String | Returns or sets the descriptive (alternative) text string of the Shape object. |
-| [Title](#title) | String | Specifies the title (caption) of the current shape object. |
-| [LineFormat](#lineformat) | MsoLineFormat | Returns a MsoLineFormat object that contains line formatting properties for the specified shape. NOTE: This member is no |
-| [FillFormat](#fillformat) | MsoFillFormat | Returns a MsoFillFormat object that contains fill formatting properties for the specified shape. NOTE: This member is no |
-| [Line](#line) | LineFormat | Gets line style |
-| [Fill](#fill) | FillFormat | Returns a FillFormat object that contains fill formatting properties for the specified shape. |
-| [ShadowEffect](#shadoweffect) | ShadowEffect | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
-| [Reflection](#reflection) | ReflectionEffect | Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape. |
-| [Glow](#glow) | GlowEffect | Represents a GlowEffect object that specifies glow effect for the chart element or shape. |
-| [SoftEdges](#softedges) | float | Gets and sets the radius of blur to apply to the edges, in unit of points. |
-| [ThreeDFormat](#threedformat) | ThreeDFormat | Gets and sets 3d format of the shape. |
-| [FormatPicture](#formatpicture) | MsoFormatPicture | Gets and sets the options of the picture format. |
-| [IsHidden](#ishidden) | boolean | Indicates whether the object is visible. |
-| [IsLockAspectRatio](#islockaspectratio) | boolean | True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. NOTE: This member is now obsolet |
-| [IsAspectRatioLocked](#isaspectratiolocked) | boolean | True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. |
-| [RotationAngle](#rotationangle) | float | Gets and sets the rotation of the shape. |
-| [Hyperlink](#hyperlink) | Hyperlink | Gets the hyperlink of the shape. |
-| [Id](#id) | int | Gets the identifier of this shape. |
-| [Spid](#spid) | String | Specifies an optional string identifier that an application can use to identify the particular shape. |
-| [Spt](#spt) | int | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
-| [Worksheet](#worksheet) | Worksheet | Gets the Worksheet object which contains this shape. |
-| [IsGroup](#isgroup) | boolean | Indicates whether this shape is a group shape. |
-| [IsInGroup](#isingroup) | boolean | Indicates whether the shape is grouped. |
-| [IsWordArt](#iswordart) | boolean | Indicates whether this shape is a word art. Only for the Legacy Shape of xls file. |
-| [TextEffect](#texteffect) | TextEffectFormat | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Sh |
-| [IsLocked](#islocked) | boolean | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the wo |
-| [IsPrintable](#isprintable) | boolean | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
-| [MsoDrawingType](#msodrawingtype) | int | Gets drawing type. The value of the property is MsoDrawingType integer constant. |
-| [AutoShapeType](#autoshapetype) | int | Gets and sets the auto shape type. The value of the property is AutoShapeType integer constant. |
-| [AnchorType](#anchortype) | int | Gets and set the type of the shape anchor placeholder. The value of the property is ShapeAnchorType integer constant. |
-| [Placement](#placement) | int | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an objec |
-| [UpperLeftRow](#upperleftrow) | int | Represents the top row index. If the shape is in the shape or in the group , UpperLeftRow will be ignored. |
-| [UpperDeltaY](#upperdeltay) | int | Gets or sets the shape's vertical offset from its upper left corner row. The range of value is 0 to 256. |
-| [UpperLeftColumn](#upperleftcolumn) | int | Represents upper left corner column index. |
-| [UpperDeltaX](#upperdeltax) | int | Gets or sets the shape's horizontal offset from its upper left corner column. The range of value is 0 to 1024. |
-| [LowerRightRow](#lowerrightrow) | int | Represents lower right corner row index. |
-| [LowerDeltaY](#lowerdeltay) | int | Gets or sets the shape's vertical offset from its lower right corner row. The range of value is 0 to 256. |
-| [LowerRightColumn](#lowerrightcolumn) | int | Represents lower right corner column index. |
-| [LowerDeltaX](#lowerdeltax) | int | Gets or sets the shape's horizontal offset from its lower right corner column. The range of value is 0 to 1024. |
-| [Right](#right) | int | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
-| [Bottom](#bottom) | int | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
-| [Width](#width) | int | Represents the width of shape, in unit of pixels. |
-| [WidthInch](#widthinch) | float | Represents the width of the shape, in unit of inch. |
-| [WidthPt](#widthpt) | float | Represents the width of the shape, in unit of point. |
-| [WidthCM](#widthcm) | float | Represents the width of the shape, in unit of centimeters. |
-| [Height](#height) | int | Represents the height of shape, in unit of pixel. |
-| [HeightInch](#heightinch) | float | Represents the height of the shape, in unit of inches. |
-| [HeightPt](#heightpt) | float | Represents the height of the shape, in unit of points. |
-| [HeightCM](#heightcm) | float | Represents the height of the shape, in unit of centimeters. |
-| [Left](#left) | int | Represents the horizontal offset of shape from its left column, in unit of pixels. |
-| [LeftInch](#leftinch) | float | Represents the horizontal offset of shape from its left column, in unit of inches. |
-| [LeftCM](#leftcm) | float | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
-| [Top](#top) | int | Represents the vertical offset of shape from its top row, in unit of pixels. If the shape is in the chart, represents th |
-| [TopInch](#topinch) | float | Represents the vertical offset of shape from its top row, in unit of inches. |
-| [TopCM](#topcm) | float | Represents the vertical offset of shape from its top row, in unit of centimeters. |
-| [TopToCorner](#toptocorner) | int | Gets and sets the vertical offset of shape from worksheet top border, in unit of pixels. |
-| [LeftToCorner](#lefttocorner) | int | Gets and sets the horizonal offset of shape from worksheet left border. |
-| [X](#x) | int | Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
-| [Y](#y) | int | Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels. |
-| [WidthScale](#widthscale) | int | Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthS |
-| [HeightScale](#heightscale) | int | Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the Heigh |
-| [TopInShape](#topinshape) | int | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the pare |
-| [LeftInShape](#leftinshape) | int | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the pa |
-| [WidthInShape](#widthinshape) | int | Represents the width of the shape, in unit of 1/4000 of the parent shape. Only Applies when this shape in the group or c |
-| [HeightInShape](#heightinshape) | int | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the pare |
-| [Group](#group) | GroupShape | Gets the group shape which contains this shape. |
-| [Type](#type) | int | Gets the auto shape type. The value of the property is AutoShapeType integer constant. |
-| [HasLine](#hasline) | boolean | Gets and sets the line border of the shape is visible. |
-| [IsFilled](#isfilled) | boolean | Indicates whether the fill format is visible. |
-| [IsFlippedHorizontally](#isflippedhorizontally) | boolean | Gets and sets whether shape is horizontally flipped . |
-| [IsFlippedVertically](#isflippedvertically) | boolean | Gets and sets whether shape is vertically flipped . |
-| [ActualLowerRightRow](#actuallowerrightrow) | int | Get the actual bottom row. |
-| [RelativeToOriginalPictureSize](#relativetooriginalpicturesize) | boolean | Indicates whether shape is relative to original picture size. |
-| [LinkedCell](#linkedcell) | String | Gets or sets the worksheet range linked to the control's value. |
-| [InputRange](#inputrange) | String | Gets or sets the worksheet range used to fill the specified combo box. |
-| [TextShapeType](#textshapetype) | int | Gets and sets the preset text shape type. The value of the property is AutoShapeType integer constant. |
-| [TextBody](#textbody) | FontSettingCollection | Gets and sets the setting of the shape's text. |
-| [Font](#font) | Font | Represents the font of shape. |
-| [TextOptions](#textoptions) | TextOptions | Represents the text options of the shape. |
-| [Text](#text) | String | Gets and sets the text of this shape. |
-| [IsRichText](#isrichtext) | boolean | Whether or not the text is rich text. |
-| [HtmlText](#htmltext) | String | Gets and sets the html string which contains data and some formats in this textbox. |
-| [TextVerticalOverflow](#textverticaloverflow) | int | Gets and sets the text vertical overflow type of the shape which contains text. The value of the property is TextOverflo |
-| [TextHorizontalOverflow](#texthorizontaloverflow) | int | Gets and sets the text horizontal overflow type of the shape which contains text. The value of the property is TextOverf |
-| [IsTextWrapped](#istextwrapped) | boolean | Gets and sets the text wrapped type of the shape which contains text. |
-| [TextOrientationType](#textorientationtype) | int | Gets and sets the text orientation type of the shape. The value of the property is TextOrientationType integer constant. |
-| [TextHorizontalAlignment](#texthorizontalalignment) | int | Gets and sets the text horizontal alignment type of the shape. The value of the property is TextAlignmentType integer co |
-| [TextVerticalAlignment](#textverticalalignment) | int | Gets and sets the text vertical alignment type of the shape. The value of the property is TextAlignmentType integer cons |
-| [TextDirection](#textdirection) | int | Gets/Sets the direction of the text flow for this object. The value of the property is TextDirectionType integer constan |
-| [TextBoxOptions](#textboxoptions) | TextBoxOptions |  |
-| [ControlData](#controldata) | byte[] | Gets the data of control. |
-| [Paths](#paths) | ShapePathCollection | Gets the paths of a custom geometric shape. |
-| [Geometry](#geometry) | Geometry | Gets the geometry |
-| [CreateId](#createid) | UUID | Gets and sets create id for this shape. |
-| [IsDecorative](#isdecorative) | boolean | Indicates whether the object is decorative. |
+```python
+class OleObject : Shape
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setEmbeddedObject](#setembeddedobject) | Sets embedded object data. |
-| [setNativeSourceFullName](#setnativesourcefullname) | Sets the ole native source full file name with path. |
-| [getLinkedCell](#getlinkedcell) | Gets the range linked to the control's value. |
-| [setLinkedCell](#setlinkedcell) | Sets the range linked to the control's value. |
-| [getInputRange](#getinputrange) | Gets the range used to fill the control. |
-| [setInputRange](#setinputrange) | Sets the range used to fill the control. |
-| [updateSelectedValue](#updateselectedvalue) | Update the selected value by the value of the linked cell. |
-| [calculateTextSize](#calculatetextsize) | Recalculate the text area |
-| [formatCharacters](#formatcharacters) | Formats some characters with the font setting. |
-| [characters](#characters) | Returns a Characters object that represents a range of characters within the text.
+| [addHyperlink](../../asposecells.api/shape/#addhyperlink)(str) | Adds a hyperlink to the shape. |
+| [alignTopRightCorner](../../asposecells.api/shape/#aligntoprightcorner)(int, int) | Moves the picture to the top-right corner. |
+| [calculateTextSize](../../asposecells.api/shape/#calculatetextsize)() | Recalculate the text area |
+| [characters](../../asposecells.api/shape/#characters)(int, int) | Returns a Characters object that represents a range of characters within the text. |
+| [fitToTextSize](../../asposecells.api/shape/#fittotextsize)() | Recalculate a text area suitable for displaying all text content. |
+| [formatCharacters](../../asposecells.api/shape/#formatcharacters)(int, int, Font, StyleFlag) | Formats some characters with the font setting. |
+| [getActiveXControl](../../asposecells.api/shape/#getactivexcontrol)() | Gets the ActiveX control. |
+| [getActualBox](../../asposecells.api/shape/#getactualbox)() | Get the actual position and size of the shape (after applying rotation, flip, etc.) |
+| [getActualLowerRightRow](../../asposecells.api/shape/#getactuallowerrightrow)() | Get the actual bottom row. |
+| [getAlternativeText](../../asposecells.api/shape/#getalternativetext)() | Returns or sets the descriptive (alternative) text string of the Shape object. |
+| [getAnchorType](../../asposecells.api/shape/#getanchortype)() | Gets the type of the shape anchor placeholder. See ShapeAnchorType |
+| [getAutoLoad](#getautoload)() | Specifies whether the host application for the embedded object shall be called to load the object data automatically when the parent workbook is opened. |
+| [getAutoShapeType](../../asposecells.api/shape/#getautoshapetype)() | Gets the auto shape type. See AutoShapeType |
+| [getAutoUpdate](#getautoupdate)() | Specifies whether the link to the OleObject is automatically updated or not. |
+| [getBottom](../../asposecells.api/shape/#getbottom)() | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
+| [getCharacters](../../asposecells.api/shape/#getcharacters)() | :deprecated: Use Shape.GetRichFormattings() instead. |
+| [getClassIdentifier](#getclassidentifier)() | Gets the class identifier of the embedded object. It means which application opens the embedded file. |
+| [getConnectionPoints](../../asposecells.api/shape/#getconnectionpoints)() | Get the connection points |
+| [getControlData](../../asposecells.api/shape/#getcontroldata)() | Gets the data of control. |
+| [getCreateId](../../asposecells.api/shape/#getcreateid)() | Gets create id for this shape. |
+| [getDisplayAsIcon](#getdisplayasicon)() | True if the specified object is displayed as an icon and the image will not be auto changed. |
+| [getFileFormatType](#getfileformattype)() | Gets the file type of the embedded ole object data See FileFormatType |
+| [getFill](../../asposecells.api/shape/#getfill)() | Returns a Shape.getFillFormat() object that contains fill formatting properties for the specified shape. |
+| [getFillFormat](../../asposecells.api/shape/#getfillformat)() | :deprecated: Use Shape.Fill property instead. |
+| [getFont](../../asposecells.api/shape/#getfont)() | Represents the font of shape. |
+| [getFormatPicture](../../asposecells.api/shape/#getformatpicture)() | Gets the options of the picture format. |
+| [getFullObjectBin](#getfullobjectbin)() | Gets the full embedded ole object binary data in the template file. |
+| [getGeometry](../../asposecells.api/shape/#getgeometry)() | Gets the geometry |
+| [getGlow](../../asposecells.api/shape/#getglow)() | Represents a GlowEffect object that specifies glow effect for the chart element or shape. |
+| [getGroup](../../asposecells.api/shape/#getgroup)() | Gets the group shape which contains this shape. |
+| [getHeight](../../asposecells.api/shape/#getheight)() | Represents the height of shape, in unit of pixel. |
+| [getHeightCM](../../asposecells.api/shape/#getheightcm)() | Represents the height of the shape, in unit of centimeters. |
+| [getHeightInShape](../../asposecells.api/shape/#getheightinshape)() | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
+| [getHeightInch](../../asposecells.api/shape/#getheightinch)() | Represents the height of the shape, in unit of inches. |
+| [getHeightPt](../../asposecells.api/shape/#getheightpt)() | Represents the height of the shape, in unit of points. |
+| [getHeightScale](../../asposecells.api/shape/#getheightscale)() | Gets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
+| [getHtmlText](../../asposecells.api/shape/#gethtmltext)() | Gets the html string which contains data and some formats in this textbox. |
+| [getHyperlink](../../asposecells.api/shape/#gethyperlink)() | Gets the hyperlink of the shape. |
+| [getId](../../asposecells.api/shape/#getid)() | Gets the identifier of this shape. |
+| [getImageData](#getimagedata)() | Represents image of ole object as byte array. |
+| [getImageSourceFullName](#getimagesourcefullname)() | Gets the path and name of the source file for the linked image. |
+| [getImageType](#getimagetype)() | Gets the image format of the ole object. See ImageType |
+| [getInputRange](../../asposecells.api/shape/#getinputrange)() | Gets the worksheet range used to fill the specified combo box. |
+| [getInputRange](../../asposecells.api/shape/#getinputrange)(bool, bool) | Gets the range used to fill the control. |
+| [getLabel](#getlabel)() | Gets the display label of the linked ole object. |
+| [getLeft](../../asposecells.api/shape/#getleft)() | Represents the horizontal offset of shape from its left column, in unit of pixels. |
+| [getLeftCM](../../asposecells.api/shape/#getleftcm)() | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
+| [getLeftInShape](../../asposecells.api/shape/#getleftinshape)() | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
+| [getLeftInch](../../asposecells.api/shape/#getleftinch)() | Represents the horizontal offset of shape from its left column, in unit of inches. |
+| [getLeftToCorner](../../asposecells.api/shape/#getlefttocorner)() | Gets the horizonal offset of shape from worksheet left border. |
+| [getLine](../../asposecells.api/shape/#getline)() | Gets line style |
+| [getLineFormat](../../asposecells.api/shape/#getlineformat)() | :deprecated: Use Shape.Line property instead. |
+| [getLinkedCell](../../asposecells.api/shape/#getlinkedcell)() | Gets the worksheet range linked to the control's value. |
+| [getLinkedCell](../../asposecells.api/shape/#getlinkedcell)(bool, bool) | Gets the range linked to the control's value. |
+| [getLockedProperty](../../asposecells.api/shape/#getlockedproperty)(int) | Gets the value of locked property. |
+| [getLowerDeltaX](../../asposecells.api/shape/#getlowerdeltax)() | Gets the shape's horizontal offset from its lower right corner column. |
+| [getLowerDeltaY](../../asposecells.api/shape/#getlowerdeltay)() | Gets the shape's vertical offset from its lower right corner row. |
+| [getLowerRightColumn](../../asposecells.api/shape/#getlowerrightcolumn)() | Represents lower right corner column index. |
+| [getLowerRightRow](../../asposecells.api/shape/#getlowerrightrow)() | Represents lower right corner row index. |
+| [getMacroName](../../asposecells.api/shape/#getmacroname)() | Gets the name of macro. |
+| [getMsoDrawingType](../../asposecells.api/shape/#getmsodrawingtype)() | Gets drawing type. See MsoDrawingType |
+| [getName](../../asposecells.api/shape/#getname)() | Gets the name of the shape. |
+| [getObjectData](#getobjectdata)() | Represents embedded ole object data as byte array. |
+| [getObjectSourceFullName](#getobjectsourcefullname)() | Returns the source full name of the source file for the linked OLE object. |
+| [getPaths](../../asposecells.api/shape/#getpaths)() | Gets the paths of a custom geometric shape. |
+| [getPlacement](../../asposecells.api/shape/#getplacement)() | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. See PlacementType |
+| [getProgID](#getprogid)() | Gets the ProgID of the OLE object. |
+| [getReflection](../../asposecells.api/shape/#getreflection)() | Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape. |
+| [getRelativeToOriginalPictureSize](../../asposecells.api/shape/#getrelativetooriginalpicturesize)() | Indicates whether shape is relative to original picture size. |
+| [getResultOfSmartArt](../../asposecells.api/shape/#getresultofsmartart)() | Converting smart art to grouped shapes. |
+| [getRichFormattings](../../asposecells.api/shape/#getrichformattings)() | Returns all Characters objects that represents a range of characters within the text . |
+| [getRight](../../asposecells.api/shape/#getright)() | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [getRotationAngle](../../asposecells.api/shape/#getrotationangle)() | Gets the rotation of the shape. |
+| [getShadowEffect](../../asposecells.api/shape/#getshadoweffect)() | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
+| [getSoftEdges](../../asposecells.api/shape/#getsoftedges)() | Gets the radius of blur to apply to the edges, in unit of points. |
+| [getSpid](../../asposecells.api/shape/#getspid)() | Specifies an optional string identifier that an application can use to identify the particular shape. |
+| [getSpt](../../asposecells.api/shape/#getspt)() | Specifies an optional number that an application can use to associate the particular shape with a defined shape type. |
+| [getText](../../asposecells.api/shape/#gettext)() | Gets the text of this shape. |
+| [getTextBody](../../asposecells.api/shape/#gettextbody)() | Gets the setting of the shape's text. |
+| [getTextBoxOptions](../../asposecells.api/shape/#gettextboxoptions)() | Gets the text information in the shape |
+| [getTextDirection](../../asposecells.api/shape/#gettextdirection)() | Gets the direction of the text flow for this object. See TextDirectionType |
+| [getTextEffect](../../asposecells.api/shape/#gettexteffect)() | Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt. |
+| [getTextHorizontalAlignment](../../asposecells.api/shape/#gettexthorizontalalignment)() | Gets the text horizontal alignment type of the shape. See TextAlignmentType |
+| [getTextHorizontalOverflow](../../asposecells.api/shape/#gettexthorizontaloverflow)() | Gets the text horizontal overflow type of the shape which contains text. See TextOverflowType |
+| [getTextOptions](../../asposecells.api/shape/#gettextoptions)() | Represents the text options of the shape. |
+| [getTextOrientationType](../../asposecells.api/shape/#gettextorientationtype)() | Gets the text orientation type of the shape. See TextOrientationType |
+| [getTextShapeType](../../asposecells.api/shape/#gettextshapetype)() | Gets the preset text shape type. See AutoShapeType |
+| [getTextVerticalAlignment](../../asposecells.api/shape/#gettextverticalalignment)() | Gets the text vertical alignment type of the shape. See TextAlignmentType |
+| [getTextVerticalOverflow](../../asposecells.api/shape/#gettextverticaloverflow)() | Gets the text vertical overflow type of the shape which contains text. See TextOverflowType |
+| [getThreeDFormat](../../asposecells.api/shape/#getthreedformat)() | Gets 3d format of the shape. |
+| [getTitle](../../asposecells.api/shape/#gettitle)() | Specifies the title (caption) of the current shape object. |
+| [getTop](../../asposecells.api/shape/#gettop)() | Represents the vertical offset of shape from its top row, in unit of pixels. |
+| [getTopCM](../../asposecells.api/shape/#gettopcm)() | Represents the vertical offset of shape from its top row, in unit of centimeters. |
+| [getTopInShape](../../asposecells.api/shape/#gettopinshape)() | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
+| [getTopInch](../../asposecells.api/shape/#gettopinch)() | Represents the vertical offset of shape from its top row, in unit of inches. |
+| [getTopToCorner](../../asposecells.api/shape/#gettoptocorner)() | Gets the vertical offset of shape from worksheet top border, in unit of pixels. |
+| [getType](../../asposecells.api/shape/#gettype)() | Gets the auto shape type. See AutoShapeType |
+| [getUpperDeltaX](../../asposecells.api/shape/#getupperdeltax)() | Gets the shape's horizontal offset from its upper left corner column. |
+| [getUpperDeltaY](../../asposecells.api/shape/#getupperdeltay)() | Gets the shape's vertical offset from its upper left corner row. |
+| [getUpperLeftColumn](../../asposecells.api/shape/#getupperleftcolumn)() | Represents upper left corner column index. |
+| [getUpperLeftRow](../../asposecells.api/shape/#getupperleftrow)() | Represents the top row index. |
+| [getWidth](../../asposecells.api/shape/#getwidth)() | Represents the width of shape, in unit of pixels. |
+| [getWidthCM](../../asposecells.api/shape/#getwidthcm)() | Represents the width of the shape, in unit of centimeters. |
+| [getWidthInShape](../../asposecells.api/shape/#getwidthinshape)() | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
+| [getWidthInch](../../asposecells.api/shape/#getwidthinch)() | Represents the width of the shape, in unit of inch. |
+| [getWidthPt](../../asposecells.api/shape/#getwidthpt)() | Represents the width of the shape, in unit of point. |
+| [getWidthScale](../../asposecells.api/shape/#getwidthscale)() | Gets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [getWorksheet](../../asposecells.api/shape/#getworksheet)() | Gets the Worksheet object which contains this shape. |
+| [getX](../../asposecells.api/shape/#getx)() | Gets the horizontal offset of shape from worksheet left border,in unit of pixels. |
+| [getY](../../asposecells.api/shape/#gety)() | Gets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [getZOrderPosition](../../asposecells.api/shape/#getzorderposition)() | Returns the position of a shape in the z-order. |
+| [hasLine](../../asposecells.api/shape/#hasline)() | Gets the line border of the shape is visible. |
+| [isAspectRatioLocked](../../asposecells.api/shape/#isaspectratiolocked)() | True means that aspect ratio of the shape is locked. |
+| [isAutoSize](#isautosize)() | True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when the ole object is activated. |
+| [isDecorative](../../asposecells.api/shape/#isdecorative)() | Indicates whether the object is decorative. |
+| [isEquation](../../asposecells.api/shape/#isequation)() | Indicates whether the shape only contains an equation. |
+| [isFilled](../../asposecells.api/shape/#isfilled)() | Indicates whether the fill format is visible. |
+| [isFlippedHorizontally](../../asposecells.api/shape/#isflippedhorizontally)() | Gets whether shape is horizontally flipped . |
+| [isFlippedVertically](../../asposecells.api/shape/#isflippedvertically)() | Gets whether shape is vertically flipped . |
+| [isGroup](../../asposecells.api/shape/#isgroup)() | Indicates whether this shape is a group shape. |
+| [isHidden](../../asposecells.api/shape/#ishidden)() | Indicates whether the object is visible. |
+| [isInGroup](../../asposecells.api/shape/#isingroup)() | Indicates whether the shape is grouped. |
+| [isLink](#islink)() | Returns true if the OleObject links to the file. |
+| [isLockAspectRatio](../../asposecells.api/shape/#islockaspectratio)() | :deprecated: Use Shape.IsAspectRatioLocked property instead. |
+| [isLocked](../../asposecells.api/shape/#islocked)() | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [isPrintable](../../asposecells.api/shape/#isprintable)() | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
+| [isRichText](../../asposecells.api/shape/#isrichtext)() | Whether or not the text is rich text. |
+| [isSameSetting](../../asposecells.api/shape/#issamesetting)(Any) | Returns whether the shape is same. |
+| [isSmartArt](../../asposecells.api/shape/#issmartart)() | Indicates whether the shape is a smart art. |
+| [isTextWrapped](../../asposecells.api/shape/#istextwrapped)() | Gets the text wrapped type of the shape which contains text. |
+| [isWordArt](../../asposecells.api/shape/#iswordart)() | Indicates whether this shape is a word art. |
+| [moveToRange](../../asposecells.api/shape/#movetorange)(int, int, int, int) | Moves the shape to a specified range. |
+| [removeActiveXControl](../../asposecells.api/shape/#removeactivexcontrol)() | Remove activeX control. |
+| [removeHyperlink](../../asposecells.api/shape/#removehyperlink)() | Removes the hyperlink of the shape. |
+| [setAlternativeText](../../asposecells.api/shape/#setalternativetext)(str) | Returns or sets the descriptive (alternative) text string of the Shape object. |
+| [setAnchorType](../../asposecells.api/shape/#setanchortype)(int) | Sets the type of the shape anchor placeholder. See ShapeAnchorType |
+| [setAspectRatioLocked](../../asposecells.api/shape/#setaspectratiolocked)(bool) | True means that aspect ratio of the shape is locked. |
+| [setAutoLoad](#setautoload)(bool) | Specifies whether the host application for the embedded object shall be called to load the object data automatically when the parent workbook is opened. |
+| [setAutoShapeType](../../asposecells.api/shape/#setautoshapetype)(int) | Sets the auto shape type. See AutoShapeType |
+| [setAutoSize](#setautosize)(bool) | True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when the ole object is activated. |
+| [setAutoUpdate](#setautoupdate)(bool) | Specifies whether the link to the OleObject is automatically updated or not. |
+| [setBottom](../../asposecells.api/shape/#setbottom)(int) | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
+| [setClassIdentifier](#setclassidentifier)(list[int]) | Sets the class identifier of the embedded object. It means which application opens the embedded file. |
+| [setCreateId](../../asposecells.api/shape/#setcreateid)(UUID) | Sets create id for this shape. |
+| [setDecorative](../../asposecells.api/shape/#setdecorative)(bool) | Indicates whether the object is decorative. |
+| [setDisplayAsIcon](#setdisplayasicon)(bool) | True if the specified object is displayed as an icon and the image will not be auto changed. |
+| [setEmbeddedObject](#setembeddedobject)(bool, list[int], str, bool, str) | Sets embedded object data. |
+| [setEmbeddedObject](#setembeddedobject_1)(bool, list[int], str, bool, str, bool) | Sets embedded object data. |
+| [setFileFormatType](#setfileformattype)(int) | Sets the file type of the embedded ole object data See FileFormatType |
+| [setFilled](../../asposecells.api/shape/#setfilled)(bool) | Indicates whether the fill format is visible. |
+| [setFlippedHorizontally](../../asposecells.api/shape/#setflippedhorizontally)(bool) | Sets whether shape is horizontally flipped . |
+| [setFlippedVertically](../../asposecells.api/shape/#setflippedvertically)(bool) | Sets whether shape is vertically flipped . |
+| [setFont](../../asposecells.api/shape/#setfont)(Font) | Represents the font of shape. |
+| [setHasLine](../../asposecells.api/shape/#sethasline)(bool) | Sets the line border of the shape is visible. |
+| [setHeight](../../asposecells.api/shape/#setheight)(int) | Represents the height of shape, in unit of pixel. |
+| [setHeightCM](../../asposecells.api/shape/#setheightcm)(float) | Represents the height of the shape, in unit of centimeters. |
+| [setHeightInShape](../../asposecells.api/shape/#setheightinshape)(int) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. |
+| [setHeightInch](../../asposecells.api/shape/#setheightinch)(float) | Represents the height of the shape, in unit of inches. |
+| [setHeightPt](../../asposecells.api/shape/#setheightpt)(float) | Represents the height of the shape, in unit of points. |
+| [setHeightScale](../../asposecells.api/shape/#setheightscale)(int) | Sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100; |
+| [setHidden](../../asposecells.api/shape/#sethidden)(bool) | Indicates whether the object is visible. |
+| [setHtmlText](../../asposecells.api/shape/#sethtmltext)(str) | Sets the html string which contains data and some formats in this textbox. |
+| [setImageData](#setimagedata)(list[int]) | Represents image of ole object as byte array. |
+| [setImageSourceFullName](#setimagesourcefullname)(str) | Sets the path and name of the source file for the linked image. |
+| [setInputRange](../../asposecells.api/shape/#setinputrange)(str) | Sets the worksheet range used to fill the specified combo box. |
+| [setInputRange](../../asposecells.api/shape/#setinputrange)(str, bool, bool) | Sets the range used to fill the control. |
+| [setLabel](#setlabel)(str) | Sets the display label of the linked ole object. |
+| [setLeft](../../asposecells.api/shape/#setleft)(int) | Represents the horizontal offset of shape from its left column, in unit of pixels. |
+| [setLeftCM](../../asposecells.api/shape/#setleftcm)(float) | Represents the horizontal offset of shape from its left column, in unit of centimeters. |
+| [setLeftInShape](../../asposecells.api/shape/#setleftinshape)(int) | Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. |
+| [setLeftInch](../../asposecells.api/shape/#setleftinch)(float) | Represents the horizontal offset of shape from its left column, in unit of inches. |
+| [setLeftToCorner](../../asposecells.api/shape/#setlefttocorner)(int) | Sets the horizonal offset of shape from worksheet left border. |
+| [setLink](#setlink)(bool) | Returns true if the OleObject links to the file. |
+| [setLinkedCell](../../asposecells.api/shape/#setlinkedcell)(str) | Sets the worksheet range linked to the control's value. |
+| [setLinkedCell](../../asposecells.api/shape/#setlinkedcell)(str, bool, bool) | Sets the range linked to the control's value. |
+| [setLockAspectRatio](../../asposecells.api/shape/#setlockaspectratio)(bool) | :deprecated: Use Shape.IsAspectRatioLocked property instead. |
+| [setLocked](../../asposecells.api/shape/#setlocked)(bool) | True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected. |
+| [setLockedProperty](../../asposecells.api/shape/#setlockedproperty)(int, bool) | Set the locked property. |
+| [setLowerDeltaX](../../asposecells.api/shape/#setlowerdeltax)(int) | Sets the shape's horizontal offset from its lower right corner column. |
+| [setLowerDeltaY](../../asposecells.api/shape/#setlowerdeltay)(int) | Sets the shape's vertical offset from its lower right corner row. |
+| [setLowerRightColumn](../../asposecells.api/shape/#setlowerrightcolumn)(int) | Represents lower right corner column index. |
+| [setLowerRightRow](../../asposecells.api/shape/#setlowerrightrow)(int) | Represents lower right corner row index. |
+| [setMacroName](../../asposecells.api/shape/#setmacroname)(str) | Sets the name of macro. |
+| [setName](../../asposecells.api/shape/#setname)(str) | Sets the name of the shape. |
+| [setNativeSourceFullName](#setnativesourcefullname)(str) | Sets the ole native source full file name with path. |
+| [setObjectData](#setobjectdata)(list[int]) | Represents embedded ole object data as byte array. |
+| [setObjectSourceFullName](#setobjectsourcefullname)(str) | Returns the source full name of the source file for the linked OLE object. |
+| [setPlacement](../../asposecells.api/shape/#setplacement)(int) | Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. See PlacementType |
+| [setPrintable](../../asposecells.api/shape/#setprintable)(bool) | Indicates whether the object is printable. If False, this shape will not be printed when printing. |
+| [setProgID](#setprogid)(str) | Sets the ProgID of the OLE object. |
+| [setRelativeToOriginalPictureSize](../../asposecells.api/shape/#setrelativetooriginalpicturesize)(bool) | Indicates whether shape is relative to original picture size. |
+| [setRight](../../asposecells.api/shape/#setright)(int) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [setRotationAngle](../../asposecells.api/shape/#setrotationangle)(float) | Sets the rotation of the shape. |
+| [setSoftEdges](../../asposecells.api/shape/#setsoftedges)(float) | Sets the radius of blur to apply to the edges, in unit of points. |
+| [setText](../../asposecells.api/shape/#settext)(str) | Sets the text of this shape. |
+| [setTextDirection](../../asposecells.api/shape/#settextdirection)(int) | Sets the direction of the text flow for this object. See TextDirectionType |
+| [setTextHorizontalAlignment](../../asposecells.api/shape/#settexthorizontalalignment)(int) | Sets the text horizontal alignment type of the shape. See TextAlignmentType |
+| [setTextHorizontalOverflow](../../asposecells.api/shape/#settexthorizontaloverflow)(int) | Sets the text horizontal overflow type of the shape which contains text. See TextOverflowType |
+| [setTextOptions](../../asposecells.api/shape/#settextoptions)(TextOptions) | Represents the text options of the shape. |
+| [setTextOrientationType](../../asposecells.api/shape/#settextorientationtype)(int) | Sets the text orientation type of the shape. See TextOrientationType |
+| [setTextShapeType](../../asposecells.api/shape/#settextshapetype)(int) | Sets the preset text shape type. See AutoShapeType |
+| [setTextVerticalAlignment](../../asposecells.api/shape/#settextverticalalignment)(int) | Sets the text vertical alignment type of the shape. See TextAlignmentType |
+| [setTextVerticalOverflow](../../asposecells.api/shape/#settextverticaloverflow)(int) | Sets the text vertical overflow type of the shape which contains text. See TextOverflowType |
+| [setTextWrapped](../../asposecells.api/shape/#settextwrapped)(bool) | Sets the text wrapped type of the shape which contains text. |
+| [setTitle](../../asposecells.api/shape/#settitle)(str) | Specifies the title (caption) of the current shape object. |
+| [setTop](../../asposecells.api/shape/#settop)(int) | Represents the vertical offset of shape from its top row, in unit of pixels. |
+| [setTopCM](../../asposecells.api/shape/#settopcm)(float) | Represents the vertical offset of shape from its top row, in unit of centimeters. |
+| [setTopInShape](../../asposecells.api/shape/#settopinshape)(int) | Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. |
+| [setTopInch](../../asposecells.api/shape/#settopinch)(float) | Represents the vertical offset of shape from its top row, in unit of inches. |
+| [setTopToCorner](../../asposecells.api/shape/#settoptocorner)(int) | Sets the vertical offset of shape from worksheet top border, in unit of pixels. |
+| [setUpperDeltaX](../../asposecells.api/shape/#setupperdeltax)(int) | Sets the shape's horizontal offset from its upper left corner column. |
+| [setUpperDeltaY](../../asposecells.api/shape/#setupperdeltay)(int) | Sets the shape's vertical offset from its upper left corner row. |
+| [setUpperLeftColumn](../../asposecells.api/shape/#setupperleftcolumn)(int) | Represents upper left corner column index. |
+| [setUpperLeftRow](../../asposecells.api/shape/#setupperleftrow)(int) | Represents the top row index. |
+| [setWidth](../../asposecells.api/shape/#setwidth)(int) | Represents the width of shape, in unit of pixels. |
+| [setWidthCM](../../asposecells.api/shape/#setwidthcm)(float) | Represents the width of the shape, in unit of centimeters. |
+| [setWidthInShape](../../asposecells.api/shape/#setwidthinshape)(int) | Represents the width of the shape, in unit of 1/4000 of the parent shape. |
+| [setWidthInch](../../asposecells.api/shape/#setwidthinch)(float) | Represents the width of the shape, in unit of inch. |
+| [setWidthPt](../../asposecells.api/shape/#setwidthpt)(float) | Represents the width of the shape, in unit of point. |
+| [setWidthScale](../../asposecells.api/shape/#setwidthscale)(int) | Sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100; |
+| [setX](../../asposecells.api/shape/#setx)(int) | Sets the horizontal offset of shape from worksheet left border,in unit of pixels. |
+| [setY](../../asposecells.api/shape/#sety)(int) | Sets the vertical offset of shape from worksheet top border,in unit of pixels. |
+| [setZOrderPosition](../../asposecells.api/shape/#setzorderposition)(int) | Returns the position of a shape in the z-order. |
+| [toFrontOrBack](../../asposecells.api/shape/#tofrontorback)(int) | Brings the shape to the front or sends the shape to back. |
+| [toImage](../../asposecells.api/shape/#toimage)(OutputStream, ImageFormat) | Creates the shape image and saves it to a stream in the specified format. |
+| [toImage](../../asposecells.api/shape/#toimage)(str, ImageOrPrintOptions) | Saves the shape to a file. |
+| [toImage](../../asposecells.api/shape/#toimage)(OutputStream, ImageOrPrintOptions) | Saves the shape to a stream. |
+| [updateSelectedValue](../../asposecells.api/shape/#updateselectedvalue)() | Update the selected value by the value of the linked cell. |
 
-This method only works on shape with |
-| [getCharacters](#getcharacters) | Returns all Characters objects that represents a range of characters within the text .
-
-NOTE: This method is now obsolet |
-| [getRichFormattings](#getrichformattings) | Returns all Characters objects that represents a range of characters within the text . |
-| [removeActiveXControl](#removeactivexcontrol) | Remove activeX control. |
-| [isSameSetting](#issamesetting) | Returns whether the shape is same. |
-| [getActualBox](#getactualbox) | Get the actual position and size of the shape (after applying rotation, flip, etc.)
-
-Note:The interface is not fully fun |
-| [fitToTextSize](#fittotextsize) |  |
-| [getConnectionPoints](#getconnectionpoints) | Get the connection points |
-| [toImage](#toimage) | Saves the shape to a file. |
-| [getResultOfSmartArt](#getresultofsmartart) | Converting smart art to grouped shapes. |
-| [toFrontOrBack](#tofrontorback) | Brings the shape to the front or sends the shape to back. |
-| [getLockedProperty](#getlockedproperty) | Gets the value of locked property. |
-| [setLockedProperty](#setlockedproperty) | Set the locked property. |
-| [addHyperlink](#addhyperlink) | Adds a hyperlink to the shape. |
-| [removeHyperlink](#removehyperlink) | Removes the hyperlink of the shape. |
-| [moveToRange](#movetorange) | Moves the shape to a specified range. |
-| [alignTopRightCorner](#aligntoprightcorner) | Moves the picture to the top-right corner. |
-
-### OleObject.IsAutoSize property {#isautosize}
-
-True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when the ole object is activated.
-
-**Type:** boolean
-
-### OleObject.IsLink property {#islink}
-
-Returns true if the OleObject links to the file.
-
-**Type:** boolean
-
-### OleObject.DisplayAsIcon property {#displayasicon}
-
-True if the specified object is displayed as an icon and the image will not be auto changed.
-
-**Type:** boolean
-
-### OleObject.ImageData property {#imagedata}
-
-Represents image of ole object as byte array.
-
-**Type:** byte[]
-
-### OleObject.ObjectData property {#objectdata}
-
-Represents embedded ole object data as byte array.
-
-**Type:** byte[]
-
-### OleObject.FullObjectBin property {#fullobjectbin}
-
-Gets the full embedded ole object binary data in the template file.
-
-**Type:** byte[]
-
-### OleObject.ImageSourceFullName property {#imagesourcefullname}
-
-Gets or sets the path and name of the source file for the linked image. The default value is an empty string. If SourceFullName is not an empty string, the image is linked. If SourceFullName is not an empty string, but Data is null, then the image is linked and not stored in the file.
-
-**Type:** String
-
-### OleObject.ProgID property {#progid}
-
-Gets or sets the ProgID of the OLE object.
-
-**Type:** String
-
-### OleObject.FileFormatType property {#fileformattype}
-
-Gets and sets the file type of the embedded ole object data The value of the property is FileFormatType integer constant.
-
-**Type:** int
-
-### OleObject.ObjectSourceFullName property {#objectsourcefullname}
-
-Returns the source full name of the source file for the linked OLE object. Only supports setting the source full name when the file type is OleFileType.Unknown. Such as wav file ,avi file..etc..
-
-**Type:** String
-
-### OleObject.Label property {#label}
-
-Gets and sets the display label of the linked ole object.
-
-**Type:** String
-
-### OleObject.AutoUpdate property {#autoupdate}
-
-Specifies whether the link to the OleObject is automatically updated or not.
-
-**Type:** boolean
-
-### OleObject.AutoLoad property {#autoload}
+### getAutoLoad() {#getautoload}
 
 Specifies whether the host application for the embedded object shall be called to load the object data automatically when the parent workbook is opened.
 
-**Type:** boolean
+```python
+def getAutoLoad(self) -> bool
+```
 
-### OleObject.ClassIdentifier property {#classidentifier}
+**Returns:** bool
 
-Gets and sets the class identifier of the embedded object. It means which application opens the embedded file.
+### getAutoUpdate() {#getautoupdate}
 
-**Type:** byte[]
+Specifies whether the link to the OleObject is automatically updated or not.
 
-### OleObject.ImageType property {#imagetype}
+```python
+def getAutoUpdate(self) -> bool
+```
 
-Gets the image format of the ole object. The value of the property is ImageType integer constant.
+**Returns:** bool
 
-**Type:** int
+### getClassIdentifier() {#getclassidentifier}
 
-### OleObject.MacroName property {#macroname}
+Gets the class identifier of the embedded object. It means which application opens the embedded file.
 
-Gets and sets the name of macro.
+```python
+def getClassIdentifier(self) -> list[int]
+```
 
-**Type:** String
+**Returns:** list[int]
 
-### OleObject.IsEquation property {#isequation}
+### getDisplayAsIcon() {#getdisplayasicon}
 
-Indicates whether the shape only contains an equation.
+True if the specified object is displayed as an icon and the image will not be auto changed.
 
-**Type:** boolean
+```python
+def getDisplayAsIcon(self) -> bool
+```
 
-### OleObject.IsSmartArt property {#issmartart}
+**Returns:** bool
 
-Indicates whether the shape is a smart art. Only for ooxml file.
+### getFileFormatType() {#getfileformattype}
 
-**Type:** boolean
+Gets the file type of the embedded ole object data See FileFormatType
 
-### OleObject.ZOrderPosition property {#zorderposition}
+```python
+def getFileFormatType(self) -> int
+```
 
-Returns the position of a shape in the z-order.
+**Returns:** int
 
-**Type:** int
+### getFullObjectBin() {#getfullobjectbin}
 
-### OleObject.Name property {#name}
+Gets the full embedded ole object binary data in the template file.
 
-Gets and sets the name of the shape.
+```python
+def getFullObjectBin(self) -> list[int]
+```
 
-**Type:** String
+**Returns:** list[int]
 
-### OleObject.AlternativeText property {#alternativetext}
+### getImageData() {#getimagedata}
 
-Returns or sets the descriptive (alternative) text string of the Shape object.
+Represents image of ole object as byte array.
 
-**Type:** String
+```python
+def getImageData(self) -> list[int]
+```
 
-### OleObject.Title property {#title}
+**Returns:** list[int]
 
-Specifies the title (caption) of the current shape object.
+### getImageSourceFullName() {#getimagesourcefullname}
 
-**Type:** String
+Gets the path and name of the source file for the linked image.
 
-### OleObject.LineFormat property {#lineformat}
+```python
+def getImageSourceFullName(self) -> str
+```
 
-Returns a MsoLineFormat object that contains line formatting properties for the specified shape. NOTE: This member is now obsolete. Instead, please use Shape.Line property. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** str
 
-**Type:** MsoLineFormat
+### getImageType() {#getimagetype}
 
-### OleObject.FillFormat property {#fillformat}
+Gets the image format of the ole object. See ImageType
 
-Returns a MsoFillFormat object that contains fill formatting properties for the specified shape. NOTE: This member is now obsolete. Instead, please use Shape.Fill property. This property will be removed 12 months later since July 2016. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getImageType(self) -> int
+```
 
-**Type:** MsoFillFormat
+**Returns:** int
 
-### OleObject.Line property {#line}
+### getLabel() {#getlabel}
 
-Gets line style
+Gets the display label of the linked ole object.
 
-**Type:** LineFormat
+```python
+def getLabel(self) -> str
+```
 
-### OleObject.Fill property {#fill}
+**Returns:** str
 
-Returns a FillFormat object that contains fill formatting properties for the specified shape.
+### getObjectData() {#getobjectdata}
 
-**Type:** FillFormat
+Represents embedded ole object data as byte array.
 
-### OleObject.ShadowEffect property {#shadoweffect}
+```python
+def getObjectData(self) -> list[int]
+```
 
-Represents a ShadowEffect object that specifies shadow effect for the chart element or shape.
+**Returns:** list[int]
 
-**Type:** ShadowEffect
+### getObjectSourceFullName() {#getobjectsourcefullname}
 
-### OleObject.Reflection property {#reflection}
+Returns the source full name of the source file for the linked OLE object.
 
-Represents a ReflectionEffect object that specifies reflection effect for the chart element or shape.
+```python
+def getObjectSourceFullName(self) -> str
+```
 
-**Type:** ReflectionEffect
+**Returns:** str
 
-### OleObject.Glow property {#glow}
+### getProgID() {#getprogid}
 
-Represents a GlowEffect object that specifies glow effect for the chart element or shape.
+Gets the ProgID of the OLE object.
 
-**Type:** GlowEffect
+```python
+def getProgID(self) -> str
+```
 
-### OleObject.SoftEdges property {#softedges}
+**Returns:** str
 
-Gets and sets the radius of blur to apply to the edges, in unit of points.
+### isAutoSize() {#isautosize}
 
-**Type:** float
+True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when the ole object is activated.
 
-### OleObject.ThreeDFormat property {#threedformat}
+```python
+def isAutoSize(self) -> bool
+```
 
-Gets and sets 3d format of the shape.
+**Returns:** bool
 
-**Type:** ThreeDFormat
+### isLink() {#islink}
 
-### OleObject.FormatPicture property {#formatpicture}
+Returns true if the OleObject links to the file.
 
-Gets and sets the options of the picture format.
+```python
+def isLink(self) -> bool
+```
 
-**Type:** MsoFormatPicture
+**Returns:** bool
 
-### OleObject.IsHidden property {#ishidden}
+### setAutoLoad(bool) {#setautoload}
 
-Indicates whether the object is visible.
+Specifies whether the host application for the embedded object shall be called to load the object data automatically when the parent workbook is opened.
 
-**Type:** boolean
-
-### OleObject.IsLockAspectRatio property {#islockaspectratio}
-
-True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects. NOTE: This member is now obsolete. Instead, please use Shape.IsAspectRatioLocked property. This property will be removed 12 months later since July 2024. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### OleObject.IsAspectRatioLocked property {#isaspectratiolocked}
-
-True means that aspect ratio of the shape is locked. Only for pictures and Ole Objects.
-
-**Type:** boolean
-
-### OleObject.RotationAngle property {#rotationangle}
-
-Gets and sets the rotation of the shape.
-
-**Type:** float
-
-### OleObject.Hyperlink property {#hyperlink}
-
-Gets the hyperlink of the shape.
-
-**Type:** Hyperlink
-
-### OleObject.Id property {#id}
-
-Gets the identifier of this shape.
-
-**Type:** int
-
-### OleObject.Spid property {#spid}
-
-Specifies an optional string identifier that an application can use to identify the particular shape.
-
-**Type:** String
-
-### OleObject.Spt property {#spt}
-
-Specifies an optional number that an application can use to associate the particular shape with a defined shape type.
-
-**Type:** int
-
-### OleObject.Worksheet property {#worksheet}
-
-Gets the Worksheet object which contains this shape.
-
-**Type:** Worksheet
-
-### OleObject.IsGroup property {#isgroup}
-
-Indicates whether this shape is a group shape.
-
-**Type:** boolean
-
-### OleObject.IsInGroup property {#isingroup}
-
-Indicates whether the shape is grouped.
-
-**Type:** boolean
-
-### OleObject.IsWordArt property {#iswordart}
-
-Indicates whether this shape is a word art. Only for the Legacy Shape of xls file.
-
-**Type:** boolean
-
-### OleObject.TextEffect property {#texteffect}
-
-Returns a TextEffectFormat object that contains text-effect formatting properties for the specified shape. Applies to Shape objects that represent WordArt.
-
-**Type:** TextEffectFormat
-
-### OleObject.IsLocked property {#islocked}
-
-True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
-
-**Type:** boolean
-
-### OleObject.IsPrintable property {#isprintable}
-
-Indicates whether the object is printable. If False, this shape will not be printed when printing.
-
-**Type:** boolean
-
-### OleObject.MsoDrawingType property {#msodrawingtype}
-
-Gets drawing type. The value of the property is MsoDrawingType integer constant.
-
-**Type:** int
-
-### OleObject.AutoShapeType property {#autoshapetype}
-
-Gets and sets the auto shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### OleObject.AnchorType property {#anchortype}
-
-Gets and set the type of the shape anchor placeholder. The value of the property is ShapeAnchorType integer constant.
-
-**Type:** int
-
-### OleObject.Placement property {#placement}
-
-Represents the way the drawing object is attached to the cells below it. The property controls the placement of an object on a worksheet. The value of the property is PlacementType integer constant.
-
-**Type:** int
-
-### OleObject.UpperLeftRow property {#upperleftrow}
-
-Represents the top row index. If the shape is in the shape or in the group , UpperLeftRow will be ignored.
-
-**Type:** int
-
-### OleObject.UpperDeltaY property {#upperdeltay}
-
-Gets or sets the shape's vertical offset from its upper left corner row. The range of value is 0 to 256.
-
-**Type:** int
-
-### OleObject.UpperLeftColumn property {#upperleftcolumn}
-
-Represents upper left corner column index.
-
-**Type:** int
-
-### OleObject.UpperDeltaX property {#upperdeltax}
-
-Gets or sets the shape's horizontal offset from its upper left corner column. The range of value is 0 to 1024.
-
-**Type:** int
-
-### OleObject.LowerRightRow property {#lowerrightrow}
-
-Represents lower right corner row index.
-
-**Type:** int
-
-### OleObject.LowerDeltaY property {#lowerdeltay}
-
-Gets or sets the shape's vertical offset from its lower right corner row. The range of value is 0 to 256.
-
-**Type:** int
-
-### OleObject.LowerRightColumn property {#lowerrightcolumn}
-
-Represents lower right corner column index.
-
-**Type:** int
-
-### OleObject.LowerDeltaX property {#lowerdeltax}
-
-Gets or sets the shape's horizontal offset from its lower right corner column. The range of value is 0 to 1024.
-
-**Type:** int
-
-### OleObject.Right property {#right}
-
-Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels.
-
-**Type:** int
-
-### OleObject.Bottom property {#bottom}
-
-Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels.
-
-**Type:** int
-
-### OleObject.Width property {#width}
-
-Represents the width of shape, in unit of pixels.
-
-**Type:** int
-
-### OleObject.WidthInch property {#widthinch}
-
-Represents the width of the shape, in unit of inch.
-
-**Type:** float
-
-### OleObject.WidthPt property {#widthpt}
-
-Represents the width of the shape, in unit of point.
-
-**Type:** float
-
-### OleObject.WidthCM property {#widthcm}
-
-Represents the width of the shape, in unit of centimeters.
-
-**Type:** float
-
-### OleObject.Height property {#height}
-
-Represents the height of shape, in unit of pixel.
-
-**Type:** int
-
-### OleObject.HeightInch property {#heightinch}
-
-Represents the height of the shape, in unit of inches.
-
-**Type:** float
-
-### OleObject.HeightPt property {#heightpt}
-
-Represents the height of the shape, in unit of points.
-
-**Type:** float
-
-### OleObject.HeightCM property {#heightcm}
-
-Represents the height of the shape, in unit of centimeters.
-
-**Type:** float
-
-### OleObject.Left property {#left}
-
-Represents the horizontal offset of shape from its left column, in unit of pixels.
-
-**Type:** int
-
-### OleObject.LeftInch property {#leftinch}
-
-Represents the horizontal offset of shape from its left column, in unit of inches.
-
-**Type:** float
-
-### OleObject.LeftCM property {#leftcm}
-
-Represents the horizontal offset of shape from its left column, in unit of centimeters.
-
-**Type:** float
-
-### OleObject.Top property {#top}
-
-Represents the vertical offset of shape from its top row, in unit of pixels. If the shape is in the chart, represents the vertical offset of shape from its top border.
-
-**Type:** int
-
-### OleObject.TopInch property {#topinch}
-
-Represents the vertical offset of shape from its top row, in unit of inches.
-
-**Type:** float
-
-### OleObject.TopCM property {#topcm}
-
-Represents the vertical offset of shape from its top row, in unit of centimeters.
-
-**Type:** float
-
-### OleObject.TopToCorner property {#toptocorner}
-
-Gets and sets the vertical offset of shape from worksheet top border, in unit of pixels.
-
-**Type:** int
-
-### OleObject.LeftToCorner property {#lefttocorner}
-
-Gets and sets the horizonal offset of shape from worksheet left border.
-
-**Type:** int
-
-### OleObject.X property {#x}
-
-Gets and sets the horizontal offset of shape from worksheet left border,in unit of pixels.
-
-**Type:** int
-
-### OleObject.Y property {#y}
-
-Gets and sets the vertical offset of shape from worksheet top border,in unit of pixels.
-
-**Type:** int
-
-### OleObject.WidthScale property {#widthscale}
-
-Gets and sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
-
-**Type:** int
-
-### OleObject.HeightScale property {#heightscale}
-
-Gets and sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
-
-**Type:** int
-
-### OleObject.TopInShape property {#topinshape}
-
-Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### OleObject.LeftInShape property {#leftinshape}
-
-Represents the horizontal offset of shape from the left border of the parent shape, in unit of 1/4000 of width of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### OleObject.WidthInShape property {#widthinshape}
-
-Represents the width of the shape, in unit of 1/4000 of the parent shape. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### OleObject.HeightInShape property {#heightinshape}
-
-Represents the vertical offset of shape from the top border of the parent shape, in unit of 1/4000 of height of the parent shape.. Only Applies when this shape in the group or chart.
-
-**Type:** int
-
-### OleObject.Group property {#group}
-
-Gets the group shape which contains this shape.
-
-**Type:** GroupShape
-
-### OleObject.Type property {#type}
-
-Gets the auto shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### OleObject.HasLine property {#hasline}
-
-Gets and sets the line border of the shape is visible.
-
-**Type:** boolean
-
-### OleObject.IsFilled property {#isfilled}
-
-Indicates whether the fill format is visible.
-
-**Type:** boolean
-
-### OleObject.IsFlippedHorizontally property {#isflippedhorizontally}
-
-Gets and sets whether shape is horizontally flipped .
-
-**Type:** boolean
-
-### OleObject.IsFlippedVertically property {#isflippedvertically}
-
-Gets and sets whether shape is vertically flipped .
-
-**Type:** boolean
-
-### OleObject.ActualLowerRightRow property {#actuallowerrightrow}
-
-Get the actual bottom row.
-
-**Type:** int
-
-### OleObject.RelativeToOriginalPictureSize property {#relativetooriginalpicturesize}
-
-Indicates whether shape is relative to original picture size.
-
-**Type:** boolean
-
-### OleObject.LinkedCell property {#linkedcell}
-
-Gets or sets the worksheet range linked to the control's value.
-
-**Type:** String
-
-### OleObject.InputRange property {#inputrange}
-
-Gets or sets the worksheet range used to fill the specified combo box.
-
-**Type:** String
-
-### OleObject.TextShapeType property {#textshapetype}
-
-Gets and sets the preset text shape type. The value of the property is AutoShapeType integer constant.
-
-**Type:** int
-
-### OleObject.TextBody property {#textbody}
-
-Gets and sets the setting of the shape's text.
-
-**Type:** FontSettingCollection
-
-### OleObject.Font property {#font}
-
-Represents the font of shape.
-
-**Type:** Font
-
-### OleObject.TextOptions property {#textoptions}
-
-Represents the text options of the shape.
-
-**Type:** TextOptions
-
-### OleObject.Text property {#text}
-
-Gets and sets the text of this shape.
-
-**Type:** String
-
-### OleObject.IsRichText property {#isrichtext}
-
-Whether or not the text is rich text.
-
-**Type:** boolean
-
-### OleObject.HtmlText property {#htmltext}
-
-Gets and sets the html string which contains data and some formats in this textbox.
-
-**Type:** String
-
-### OleObject.TextVerticalOverflow property {#textverticaloverflow}
-
-Gets and sets the text vertical overflow type of the shape which contains text. The value of the property is TextOverflowType integer constant.
-
-**Type:** int
-
-### OleObject.TextHorizontalOverflow property {#texthorizontaloverflow}
-
-Gets and sets the text horizontal overflow type of the shape which contains text. The value of the property is TextOverflowType integer constant.
-
-**Type:** int
-
-### OleObject.IsTextWrapped property {#istextwrapped}
-
-Gets and sets the text wrapped type of the shape which contains text.
-
-**Type:** boolean
-
-### OleObject.TextOrientationType property {#textorientationtype}
-
-Gets and sets the text orientation type of the shape. The value of the property is TextOrientationType integer constant.
-
-**Type:** int
-
-### OleObject.TextHorizontalAlignment property {#texthorizontalalignment}
-
-Gets and sets the text horizontal alignment type of the shape. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### OleObject.TextVerticalAlignment property {#textverticalalignment}
-
-Gets and sets the text vertical alignment type of the shape. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### OleObject.TextDirection property {#textdirection}
-
-Gets/Sets the direction of the text flow for this object. The value of the property is TextDirectionType integer constant.
-
-**Type:** int
-
-### OleObject.TextBoxOptions property {#textboxoptions}
-
-**Type:** TextBoxOptions
-
-### OleObject.ControlData property {#controldata}
-
-Gets the data of control.
-
-**Type:** byte[]
-
-### OleObject.Paths property {#paths}
-
-Gets the paths of a custom geometric shape.
-
-**Type:** ShapePathCollection
-
-### OleObject.Geometry property {#geometry}
-
-Gets the geometry
-
-**Type:** Geometry
-
-### OleObject.CreateId property {#createid}
-
-Gets and sets create id for this shape.
-
-**Type:** UUID
-
-### OleObject.IsDecorative property {#isdecorative}
-
-Indicates whether the object is decorative.
-
-**Type:** boolean
-
-### setEmbeddedObject(linkToFile, objectData, sourceFileName, displayAsIcon, label) (1 of 2) {#setembeddedobject}
-
-Sets embedded object data.
+```python
+def setAutoLoad(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| linkToFile | boolean | Indicates whether the object links to the file. If true, the parameter objectData is ignored. |
-| objectData | byte[] | The embedded object data. |
-| sourceFileName | String | The file name. |
-| displayAsIcon | boolean | Indicates whether diplaying object as an icon. If true, the orginal image data will be covered by icon. |
-| label | String | The icon label. Only works when displayAsIcon as true. |
+| value | bool |  |
 
----
+**Returns:** None
 
-### setEmbeddedObject(linkToFile, objectData, sourceFileName, displayAsIcon, label, updateIcon) (2 of 2) {#setembeddedobject-1}
+### setAutoSize(bool) {#setautosize}
 
-Sets embedded object data.
+True indicates that the size of the ole object will be auto changed as the size of snapshot of the embedded content when the ole object is activated.
 
-As Aspose can update embedd all file icons, so it's better that you can add correct icon with updateIcon as false.
+```python
+def setAutoSize(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| linkToFile | boolean | Indicates whether the object links to the file. If true, the parameter objectData is ignored. |
-| objectData | byte[] | The embedded object data. |
-| sourceFileName | String | The file name. |
-| displayAsIcon | boolean | Indicates whether diplaying object as an icon. If true, the orginal image data will be covered by icon. |
-| label | String | The icon label. Only works when displayAsIcon as true. |
-| updateIcon | boolean | Indicates whether automatically updating icon. |
+| value | bool |  |
 
-### setNativeSourceFullName(sourceFullName) {#setnativesourcefullname}
+**Returns:** None
+
+### setAutoUpdate(bool) {#setautoupdate}
+
+Specifies whether the link to the OleObject is automatically updated or not.
+
+```python
+def setAutoUpdate(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setClassIdentifier(list[int]) {#setclassidentifier}
+
+Sets the class identifier of the embedded object. It means which application opens the embedded file.
+
+```python
+def setClassIdentifier(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setDisplayAsIcon(bool) {#setdisplayasicon}
+
+True if the specified object is displayed as an icon and the image will not be auto changed.
+
+```python
+def setDisplayAsIcon(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEmbeddedObject(bool, list[int], str, bool, str) {#setembeddedobject}
+
+Sets embedded object data.
+
+```python
+def setEmbeddedObject(self, linkToFile : bool, objectData : list[int], sourceFileName : str, displayAsIcon : bool, label : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| linkToFile | bool | Indicates whether the object links to the file. If true, the parameter objectData is ignored. |
+| objectData | list[int] | The embedded object data. |
+| sourceFileName | str | The file name. |
+| displayAsIcon | bool | Indicates whether diplaying object as an icon. |
+| label | str | The icon label. Only works when displayAsIcon as true. |
+
+**Returns:** None
+
+### setEmbeddedObject(bool, list[int], str, bool, str, bool) {#setembeddedobject_1}
+
+Sets embedded object data.
+
+```python
+def setEmbeddedObject(self, linkToFile : bool, objectData : list[int], sourceFileName : str, displayAsIcon : bool, label : str, updateIcon : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| linkToFile | bool | Indicates whether the object links to the file. If true, the parameter objectData is ignored. |
+| objectData | list[int] | The embedded object data. |
+| sourceFileName | str | The file name. |
+| displayAsIcon | bool | Indicates whether diplaying object as an icon. |
+| label | str | The icon label. Only works when displayAsIcon as true. |
+| updateIcon | bool | Indicates whether automatically updating icon. |
+
+**Returns:** None
+
+### setFileFormatType(int) {#setfileformattype}
+
+Sets the file type of the embedded ole object data See FileFormatType
+
+```python
+def setFileFormatType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setImageData(list[int]) {#setimagedata}
+
+Represents image of ole object as byte array.
+
+```python
+def setImageData(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setImageSourceFullName(str) {#setimagesourcefullname}
+
+Sets the path and name of the source file for the linked image.
+
+```python
+def setImageSourceFullName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLabel(str) {#setlabel}
+
+Sets the display label of the linked ole object.
+
+```python
+def setLabel(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setLink(bool) {#setlink}
+
+Returns true if the OleObject links to the file.
+
+```python
+def setLink(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setNativeSourceFullName(str) {#setnativesourcefullname}
 
 Sets the ole native source full file name with path.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sourceFullName | String | the ole native source full file name |
-
-### getLinkedCell(isR1C1, isLocal) {#getlinkedcell}
-
-Gets the range linked to the control's value.
+```python
+def setNativeSourceFullName(self, sourceFullName : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| sourceFullName | str | the ole native source full file name |
 
-**Returns:** The range linked to the control's value.
+**Returns:** None
 
-### setLinkedCell(formula, isR1C1, isLocal) {#setlinkedcell}
+### setObjectData(list[int]) {#setobjectdata}
 
-Sets the range linked to the control's value.
+Represents embedded ole object data as byte array.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The range linked to the control's value. |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
-
-### getInputRange(isR1C1, isLocal) {#getinputrange}
-
-Gets the range used to fill the control.
+```python
+def setObjectData(self, value : list[int]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
+| value | list[int] |  |
 
-**Returns:** The range used to fill the control.
+**Returns:** None
 
-### setInputRange(formula, isR1C1, isLocal) {#setinputrange}
+### setObjectSourceFullName(str) {#setobjectsourcefullname}
 
-Sets the range used to fill the control.
+Returns the source full name of the source file for the linked OLE object.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| formula | String | The range used to fill the control. |
-| isR1C1 | boolean | Whether the formula needs to be formatted as R1C1. |
-| isLocal | boolean | Whether the formula needs to be formatted by locale. |
-
-### updateSelectedValue() {#updateselectedvalue}
-
-Update the selected value by the value of the linked cell.
-
-### calculateTextSize() {#calculatetextsize}
-
-Recalculate the text area
-
-**Returns:** Text's Size in an array(width and height).
-
-### formatCharacters(startIndex, length, font, flag) {#formatcharacters}
-
-Formats some characters with the font setting.
+```python
+def setObjectSourceFullName(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| startIndex | int | The start index. |
-| length | int | The length. |
-| font | Font | The font setting. |
-| flag | StyleFlag | The flag of the font setting. |
+| value | str |  |
 
-### characters(startIndex, length) {#characters}
+**Returns:** None
 
-Returns a Characters object that represents a range of characters within the text.
+### setProgID(str) {#setprogid}
 
-This method only works on shape with title.
+Sets the ProgID of the OLE object.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| startIndex | int | The index of the start of the character. |
-| length | int | The number of characters. |
-
-**Returns:** Characters object.
-
-### getCharacters() {#getcharacters}
-
-Returns all Characters objects that represents a range of characters within the text .
-
-NOTE: This method is now obsolete. Instead, please use Shape.GetRichFormattings() method. This method will be removed 12 months later since November 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** All Characters objects
-
-### getRichFormattings() {#getrichformattings}
-
-Returns all Characters objects that represents a range of characters within the text .
-
-**Returns:** All Characters objects
-
-### removeActiveXControl() {#removeactivexcontrol}
-
-Remove activeX control.
-
-### isSameSetting(obj) {#issamesetting}
-
-Returns whether the shape is same.
+```python
+def setProgID(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object |  |
+| value | str |  |
 
-### getActualBox() {#getactualbox}
+**Returns:** None
 
-Get the actual position and size of the shape (after applying rotation, flip, etc.)
+### See Also
 
-Note:The interface is not fully functional, especially the location information is not correct.It is recommended not to use this interface until the function is complete.
+* class [Shape](../shape/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Returns:** Return the position and size in the order of x, y, w, h
-
-### fitToTextSize() {#fittotextsize}
-
-### getConnectionPoints() {#getconnectionpoints}
-
-Get the connection points
-
-**Returns:** [X,Y] pairs of the connection point. Every item is a float[2] array, [0] represents x and [1] represents y.
-
-### toImage(imageFile, options) {#toimage}
-
-Saves the shape to a file.
-
-### getResultOfSmartArt() {#getresultofsmartart}
-
-Converting smart art to grouped shapes.
-
-### toFrontOrBack(orders) {#tofrontorback}
-
-Brings the shape to the front or sends the shape to back.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| orders | int | If it's less than zero, sets the shape to back. If it's greater than zero, brings the shape to front. |
-
-### getLockedProperty(type) {#getlockedproperty}
-
-Gets the value of locked property.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ShapeLockType value. The type of the shape locked property. |
-
-**Returns:** Returns the value of locked property.
-
-### setLockedProperty(type, value) {#setlockedproperty}
-
-Set the locked property.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A ShapeLockType value. The locked type. |
-| value | boolean | The value of the property. |
-
-### addHyperlink(address) {#addhyperlink}
-
-Adds a hyperlink to the shape.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| address | String | Address of the hyperlink. |
-
-**Returns:** Return the new hyperlink object.
-
-### removeHyperlink() {#removehyperlink}
-
-Removes the hyperlink of the shape.
-
-### moveToRange(topRow, leftColumn, bottomRow, rightColumn) {#movetorange}
-
-Moves the shape to a specified range.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| lowerRightRow |  | Lower right row index |
-| lowerRightColumn |  | Lower right column index |
-
-### alignTopRightCorner(topRow, rightColumn) {#aligntoprightcorner}
-
-Moves the picture to the top-right corner.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| topRow | int | the row index. |
-| rightColumn | int | the column index. |

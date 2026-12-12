@@ -4,7 +4,7 @@ linktitle: AddFreeform
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddFreeform method. Adds a freeform shape to the worksheet in C++.'
 type: docs
-weight: 5300
+weight: 5400
 url: /cpp/aspose.cells.drawing/shapecollection/addfreeform/
 ---
 ## ShapeCollection::AddFreeform method

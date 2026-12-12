@@ -2,64 +2,57 @@
 title: "ValidationCollection Class"
 linktitle: "ValidationCollection"
 articleTitle: "ValidationCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents data validation collection."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ValidationCollection class. Represents data validation collection."
 type: docs
-weight: 7250
-url: /python-java/asposecells.api/validationcollection/
+weight: 7900
+url: "/python-java/asposecells.api/validationcollection/"
+keywords: "ValidationCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ValidationCollection class
 
 Represents data validation collection.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Validation | Gets the Validation element at the specified index. |
+```python
+class ValidationCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a data validation to the collection.
+| [add](#add)() | :deprecated: Use ValidationCollection.Add(CellArea) method instead. |
+| [add](#add_1)(CellArea) | Adds a data validation to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Validation element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getValidationInCell](#getvalidationincell)(int, int) | Gets the validation applied to given cell. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeACell](#removeacell)(int, int) | Removes all validation setting on the cell. |
+| [removeArea](#removearea)(CellArea) | Removes all validation setting on the range.. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-NOTE: This member is now obsolete. Instead, please use ValidationCollection.A |
-| [removeACell](#removeacell) | Removes all validation setting on the cell. |
-| [removeArea](#removearea) | Removes all validation setting on the range.. |
-| [getValidationInCell](#getvalidationincell) | Gets the validation applied to given cell. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+### add() {#add}
 
-### ValidationCollection.Count property {#count}
+:deprecated: Use ValidationCollection.Add(CellArea) method instead.
 
-**Type:** int
+```python
+def add(self) -> int
+```
 
-### ValidationCollection.Item (int) property {#itemint}
+**Returns:** int
 
-Gets the Validation element at the specified index.
-
-**Type:** Validation
-
-### add() (1 of 3) {#add}
-
-Adds a data validation to the collection.
-
-NOTE: This member is now obsolete. Instead, please use ValidationCollection.Add(CellArea) method. This property will be removed 12 months later since JANUARY 2015. Aspose apologizes for any inconvenience you may have experienced.
-
-**Returns:** Validation object index.
-
----
-
-### add(ca) (2 of 3) {#add-1}
+### add(CellArea) {#add_1}
 
 Adds a data validation to the collection.
+
+```python
+def add(self, ca : CellArea) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -67,32 +60,27 @@ Adds a data validation to the collection.
 
 **Returns:** Validation object index.
 
----
+### get(int) {#get}
 
-### add(value) (3 of 3) {#add-2}
+Gets the Validation element at the specified index.
 
-Reserved for internal use.
-
-### removeACell(row, column) {#removeacell}
-
-Removes all validation setting on the cell.
+```python
+def get(self, index : int) -> Validation
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| row | int | The row index of the cell. |
-| column | int | The column index of the cell. |
+| index | int | The zero based index of the element. |
 
-### removeArea(ca) {#removearea}
+**Returns:** The element at the specified index.
 
-Removes all validation setting on the range..
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| ca | CellArea | The range which contains the validations setting. |
-
-### getValidationInCell(row, column) {#getvalidationincell}
+### getValidationInCell(int, int) {#getvalidationincell}
 
 Gets the validation applied to given cell.
+
+```python
+def getValidationInCell(self, row : int, column : int) -> Validation
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -101,20 +89,38 @@ Gets the validation applied to given cell.
 
 **Returns:** Returns a Validation object or null if there is no validation for given cell
 
-### clear() {#clear}
+### removeACell(int, int) {#removeacell}
 
-### removeAt(index) {#removeat}
+Removes all validation setting on the cell.
 
-### iterator() {#iterator}
+```python
+def removeACell(self, row : int, column : int) -> None
+```
 
-### get(index) {#get}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | The row index of the cell. |
+| column | int | The column index of the cell. |
 
-Reserved for internal use.
+**Returns:** None
 
-### contains(value) {#contains}
+### removeArea(CellArea) {#removearea}
 
-Reserved for internal use.
+Removes all validation setting on the range..
 
-### indexOf(value) {#indexof}
+```python
+def removeArea(self, ca : CellArea) -> None
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| ca | CellArea | The range which contains the validations setting. |
+
+**Returns:** None
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -60,7 +60,7 @@ Represents the settings about showing values as when the ShowDataAs calculation 
  
          pivot.setPivotTableStyleType(PivotTableStyleType.PIVOT_TABLE_STYLE_MEDIUM_10);
  
-          //Change PivotField's attributes
+         //Change PivotField's attributes
          PivotField rowField = pivot.getRowFields().get(0);
          rowField.setDisplayName("custom display name");
  
@@ -71,7 +71,7 @@ Represents the settings about showing values as when the ShowDataAs calculation 
          PivotShowValuesSetting settings = dataField.getShowValuesSetting();
          System.out.println(settings.getShowValuesAs());
  
-          pivot.calculateData();
+         pivot.calculateData();
  
          //do your business
  

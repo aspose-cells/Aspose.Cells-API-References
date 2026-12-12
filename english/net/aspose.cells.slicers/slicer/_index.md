@@ -56,6 +56,8 @@ public class Slicer
 | --- | --- |
 | [AddPivotConnection](../../aspose.cells.slicers/slicer/addpivotconnection/)(PivotTable) | Adds PivotTable connection. |
 | [ClearFilter](../../aspose.cells.slicers/slicer/clearfilter/)() | Remove filters |
+| [GetAllItemLabels](../../aspose.cells.slicers/slicer/getallitemlabels/)() | Gets all labels of slicer items |
+| [GetItemLabel](../../aspose.cells.slicers/slicer/getitemlabel/)(int) | Gets all labels of slicer items |
 | [Refresh](../../aspose.cells.slicers/slicer/refresh/)() | Refreshing the items of the slicer from the associated pivot tables. |
 | [RemovePivotConnection](../../aspose.cells.slicers/slicer/removepivotconnection/)(PivotTable) | Removes PivotTable connection. |
 | [SelectItems](../../aspose.cells.slicers/slicer/selectitems/)(string[], bool) |  |

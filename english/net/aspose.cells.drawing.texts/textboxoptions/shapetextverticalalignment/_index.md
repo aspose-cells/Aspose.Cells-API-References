@@ -10,8 +10,14 @@ url: /net/aspose.cells.drawing.texts/textboxoptions/shapetextverticalalignment/
 It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
 
 ```csharp
+[Obsolete("Use TextBoxOptions.VerticalAlignment property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public ShapeTextVerticalAlignmentType ShapeTextVerticalAlignment { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

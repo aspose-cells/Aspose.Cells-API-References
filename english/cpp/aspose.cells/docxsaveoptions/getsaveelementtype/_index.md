@@ -4,7 +4,7 @@ linktitle: GetSaveElementType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::DocxSaveOptions::GetSaveElementType method. Indicates which elements should be saved in C++.'
 type: docs
-weight: 1400
+weight: 1200
 url: /cpp/aspose.cells/docxsaveoptions/getsaveelementtype/
 ---
 ## DocxSaveOptions::GetSaveElementType method

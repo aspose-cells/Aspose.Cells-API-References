@@ -4,7 +4,7 @@ linktitle: SetUpdateAdjacentCellsBorder
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetUpdateAdjacentCellsBorder method. Indicates whether update adjacent cells'' border in C++.'
 type: docs
-weight: 9200
+weight: 9400
 url: /cpp/aspose.cells/workbooksettings/setupdateadjacentcellsborder/
 ---
 ## WorkbookSettings::SetUpdateAdjacentCellsBorder method

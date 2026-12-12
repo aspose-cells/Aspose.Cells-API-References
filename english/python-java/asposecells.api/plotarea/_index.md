@@ -2,294 +2,517 @@
 title: "PlotArea Class"
 linktitle: "PlotArea"
 articleTitle: "PlotArea"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents the plot area in a chart."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PlotArea class. Encapsulates the object that represents the plot area in a chart."
 type: docs
-weight: 4930
-url: /python-java/asposecells.api/plotarea/
+weight: 5480
+url: "/python-java/asposecells.api/plotarea/"
+keywords: "PlotArea, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PlotArea class
 
 Encapsulates the object that represents the plot area in a chart.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [X](#x) | int | Gets or gets the x coordinate of the upper left corner of plot-area bounding box in units of 1/4000 of the chart area. T |
-| [Y](#y) | int | Gets or gets the y coordinate of the upper top corner of plot-area bounding box in units of 1/4000 of the chart area. Th |
-| [Height](#height) | int | Gets or sets the height of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box inclu |
-| [Width](#width) | int | Gets or sets the width of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box includ |
-| [InnerX](#innerx) | int | Gets or gets the x coordinate of the upper top corner of plot area in units of 1/4000 of the chart area. The plot-area b |
-| [InnerY](#innery) | int | Gets or gets the x coordinate of the upper top corner of plot area in units of 1/4000 of the chart area. The plot-area b |
-| [InnerHeight](#innerheight) | int | Gets or sets the height of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot  |
-| [InnerWidth](#innerwidth) | int | Gets or sets the width of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot a |
-| [XRatioToChart](#xratiotochart) | float |  |
-| [YRatioToChart](#yratiotochart) | float |  |
-| [HeightRatioToChart](#heightratiotochart) | float |  |
-| [WidthRatioToChart](#widthratiotochart) | float |  |
-| [InnerXRatioToChart](#innerxratiotochart) | float |  |
-| [InnerYRatioToChart](#inneryratiotochart) | float |  |
-| [InnerHeightRatioToChart](#innerheightratiotochart) | float |  |
-| [InnerWidthRatioToChart](#innerwidthratiotochart) | float |  |
-| [IsAutomaticSize](#isautomaticsize) | boolean | Indicates whether the plot area is automatic sized. |
-| [IsInnerMode](#isinnermode) | boolean | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the  |
-| [Chart](#chart) | Chart | Gets the chart to which this object belongs. |
-| [Border](#border) | Line | Gets the Line . |
-| [Area](#area) | Area | Gets the area . |
-| [TextFont](#textfont) | Font | Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame |
-| [TextOptions](#textoptions) | TextOptions | Gets and sets the options of the text. |
-| [Font](#font) | Font | Gets a Font object of the specified ChartFrame object. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
-| [Background](#background) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: Thi |
-| [Shadow](#shadow) | boolean | True if the frame has a shadow. |
-| [ShapeProperties](#shapeproperties) | ShapePropertyCollection | Gets the ShapeProperties object. |
-| [IsDefaultPosBeSet](#isdefaultposbeset) | boolean | Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set. |
-| [DefaultX](#defaultx) | int | Represents x of default position |
-| [DefaultY](#defaulty) | int | Represents y of default position |
-| [DefaultWidth](#defaultwidth) | int | Represents width of default position |
-| [DefaultHeight](#defaultheight) | int | Represents height of default position |
-| [DefaultXRatioToChart](#defaultxratiotochart) | float |  |
-| [DefaultYRatioToChart](#defaultyratiotochart) | float |  |
-| [DefaultWidthRatioToChart](#defaultwidthratiotochart) | float |  |
-| [DefaultHeightRatioToChart](#defaultheightratiotochart) | float |  |
-| [XPixel](#xpixel) | int |  |
-| [YPixel](#ypixel) | int |  |
-| [WidthPixel](#widthpixel) | int | Represents width |
-| [HeightPixel](#heightpixel) | int | Represents height |
+```python
+class PlotArea : ChartFrame
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setPositionAuto](#setpositionauto) | Set position of the plot area to automatic |
+| [getArea](../../asposecells.api/chartframe/#getarea)() | Gets the ChartFrame.getArea(). |
+| [getAutoScaleFont](../../asposecells.api/chartframe/#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackground](../../asposecells.api/chartframe/#getbackground)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBackgroundMode](../../asposecells.api/chartframe/#getbackgroundmode)() | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [getBorder](../../asposecells.api/chartframe/#getborder)() | Gets the Line. |
+| [getChart](../../asposecells.api/chartframe/#getchart)() | Gets the chart to which this object belongs. |
+| [getDefaultHeight](../../asposecells.api/chartframe/#getdefaultheight)() | :deprecated: Use ChartFrame.DefaultHeightRatioToChart property, instead. |
+| [getDefaultHeightRatioToChart](../../asposecells.api/chartframe/#getdefaultheightratiotochart)() | Represents the height of the default position in units of the fraction of the chart area. |
+| [getDefaultWidth](../../asposecells.api/chartframe/#getdefaultwidth)() | :deprecated: Use ChartFrame.DefaultWidthRatioToChart property, instead. |
+| [getDefaultWidthRatioToChart](../../asposecells.api/chartframe/#getdefaultwidthratiotochart)() | Represents width of default position in units of Fraction of the chart area. |
+| [getDefaultX](../../asposecells.api/chartframe/#getdefaultx)() | :deprecated: Use ChartFrame.DefaultXRatioToChart property, instead. |
+| [getDefaultXRatioToChart](../../asposecells.api/chartframe/#getdefaultxratiotochart)() | Represents x of default position in units of Fraction of the chart area. |
+| [getDefaultY](../../asposecells.api/chartframe/#getdefaulty)() | :deprecated: Use ChartFrame.DefaultYRatioToChart property, instead. |
+| [getDefaultYRatioToChart](../../asposecells.api/chartframe/#getdefaultyratiotochart)() | Represents y of the default position in units of the fraction of the chart area. |
+| [getFont](../../asposecells.api/chartframe/#getfont)() | Gets a ChartFrame.getFont() object of the specified ChartFrame object. |
+| [getHeight](#getheight)() | :deprecated: Use PlotArea.HeightRatioToChart property, instead. |
+| [getHeightPixel](../../asposecells.api/chartframe/#getheightpixel)() | Gets the height of the frame in units of pixels. |
+| [getHeightRatioToChart](#getheightratiotochart)() | Gets the height of the plot area bounding box in units of the ratio of the chart area. |
+| [getInnerHeight](#getinnerheight)() | :deprecated: Use PlotArea.InnerHeightRatioToChart property, instead. |
+| [getInnerHeightRatioToChart](#getinnerheightratiotochart)() | Gets the height of plot area in units of ratio of the chart area. |
+| [getInnerWidth](#getinnerwidth)() | :deprecated: Use PlotArea.InnerWidthRatioToChart property, instead. |
+| [getInnerWidthRatioToChart](#getinnerwidthratiotochart)() | Gets the width of the plot area in units of the ratio of the chart area. |
+| [getInnerX](#getinnerx)() | :deprecated: Use PlotArea.InnerXRatioToChart property, instead. |
+| [getInnerXRatioToChart](#getinnerxratiotochart)() | Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area. |
+| [getInnerY](#getinnery)() | :deprecated: Use PlotArea.InnerYRatioToChart property, instead. |
+| [getInnerYRatioToChart](#getinneryratiotochart)() | Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area. |
+| [getShadow](../../asposecells.api/chartframe/#getshadow)() | True if the frame has a shadow. |
+| [getShapeProperties](../../asposecells.api/chartframe/#getshapeproperties)() | Gets the ChartFrame.getShapeProperties() object. |
+| [getTextFont](../../asposecells.api/chartframe/#gettextfont)() | :deprecated: Use ChartFrame.Font property instead. |
+| [getTextOptions](../../asposecells.api/chartframe/#gettextoptions)() | Gets the options of the text. |
+| [getWidth](#getwidth)() | :deprecated: Use PlotArea.WidthRatioToChart property, instead. |
+| [getWidthPixel](../../asposecells.api/chartframe/#getwidthpixel)() | Gets the width of frame in units of Pixel. |
+| [getWidthRatioToChart](#getwidthratiotochart)() | Gets the width of plot-area bounding box in units of the ratio of the chart area. |
+| [getX](#getx)() | :deprecated: Use PlotArea.XRatioToChart property, instead. |
+| [getXPixel](../../asposecells.api/chartframe/#getxpixel)() | Gets the x coordinate of the upper left corner in units of Pixel. |
+| [getXRatioToChart](#getxratiotochart)() | Gets the x coordinate of the upper left corner of the plot area bounding box as a ratio of the chart area. |
+| [getY](#gety)() | :deprecated: Use PlotArea.YRatioToChart property, instead. |
+| [getYPixel](../../asposecells.api/chartframe/#getypixel)() | Gets the y coordinate of the upper left corner in units of pixels. |
+| [getYRatioToChart](#getyratiotochart)() | Gets the y coordinate of the upper top corner of the plot-area bounding box as a ratio of the chart area. |
+| [isAutomaticSize](#isautomaticsize)() | Indicates whether the plot area is automatically sized. |
+| [isDefaultPosBeSet](../../asposecells.api/chartframe/#isdefaultposbeset)() | Indicates whether the default position (DefaultX, DefaultY, DefaultWidth and DefaultHeight) is set. |
+| [isInnerMode](../../asposecells.api/chartframe/#isinnermode)() | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [setAutoScaleFont](../../asposecells.api/chartframe/#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setAutomaticSize](#setautomaticsize)(bool) | Indicates whether the plot area is automatically sized. |
+| [setBackground](../../asposecells.api/chartframe/#setbackground)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setBackgroundMode](../../asposecells.api/chartframe/#setbackgroundmode)(int) | :deprecated: Use ChartFrame.Area.FillFormat.FillType property instead. |
+| [setHeight](#setheight)(int) | :deprecated: Use PlotArea.HeightRatioToChart property, instead. |
+| [setHeightPixel](../../asposecells.api/chartframe/#setheightpixel)(int) | Sets the height of the frame in units of pixels. |
+| [setHeightRatioToChart](#setheightratiotochart)(float) | Sets the height of the plot area bounding box in units of the ratio of the chart area. |
+| [setInnerHeight](#setinnerheight)(int) | :deprecated: Use PlotArea.InnerHeightRatioToChart property, instead. |
+| [setInnerHeightRatioToChart](#setinnerheightratiotochart)(float) | Sets the height of plot area in units of ratio of the chart area. |
+| [setInnerMode](../../asposecells.api/chartframe/#setinnermode)(bool) | Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. |
+| [setInnerWidth](#setinnerwidth)(int) | :deprecated: Use PlotArea.InnerWidthRatioToChart property, instead. |
+| [setInnerWidthRatioToChart](#setinnerwidthratiotochart)(float) | Sets the width of the plot area in units of the ratio of the chart area. |
+| [setInnerX](#setinnerx)(int) | :deprecated: Use PlotArea.InnerXRatioToChart property, instead. |
+| [setInnerXRatioToChart](#setinnerxratiotochart)(float) | Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area. |
+| [setInnerY](#setinnery)(int) | :deprecated: Use PlotArea.InnerYRatioToChart property, instead. |
+| [setInnerYRatioToChart](#setinneryratiotochart)(float) | Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area. |
+| [setPositionAuto](#setpositionauto)() | Set the position of the plot area to automatic |
+| [setShadow](../../asposecells.api/chartframe/#setshadow)(bool) | True if the frame has a shadow. |
+| [setWidth](#setwidth)(int) | :deprecated: Use PlotArea.WidthRatioToChart property, instead. |
+| [setWidthPixel](../../asposecells.api/chartframe/#setwidthpixel)(int) | Sets the width of frame in units of Pixel. |
+| [setWidthRatioToChart](#setwidthratiotochart)(float) | Sets the width of plot-area bounding box in units of the ratio of the chart area. |
+| [setX](#setx)(int) | :deprecated: Use PlotArea.XRatioToChart property, instead. |
+| [setXPixel](../../asposecells.api/chartframe/#setxpixel)(int) | Sets the x coordinate of the upper left corner in units of Pixel. |
+| [setXRatioToChart](#setxratiotochart)(float) | Sets the x coordinate of the upper left corner of the plot area bounding box as a ratio of the chart area. |
+| [setY](#sety)(int) | :deprecated: Use PlotArea.YRatioToChart property, instead. |
+| [setYPixel](../../asposecells.api/chartframe/#setypixel)(int) | Sets the y coordinate of the upper left corner in units of pixels. |
+| [setYRatioToChart](#setyratiotochart)(float) | Sets the y coordinate of the upper top corner of the plot-area bounding box as a ratio of the chart area. |
+
+### getHeight() {#getheight}
+
+:deprecated: Use PlotArea.HeightRatioToChart property, instead.
+
+```python
+def getHeight(self) -> int
+```
+
+**Returns:** int
+
+### getHeightRatioToChart() {#getheightratiotochart}
+
+Gets the height of the plot area bounding box in units of the ratio of the chart area.
 
-### PlotArea.X property {#x}
+```python
+def getHeightRatioToChart(self) -> float
+```
 
-Gets or gets the x coordinate of the upper left corner of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+**Returns:** float
 
-**Type:** int
+### getInnerHeight() {#getinnerheight}
 
-### PlotArea.Y property {#y}
+:deprecated: Use PlotArea.InnerHeightRatioToChart property, instead.
 
-Gets or gets the y coordinate of the upper top corner of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+```python
+def getInnerHeight(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### PlotArea.Height property {#height}
+### getInnerHeightRatioToChart() {#getinnerheightratiotochart}
 
-Gets or sets the height of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+Gets the height of plot area in units of ratio of the chart area.
 
-**Type:** int
+```python
+def getInnerHeightRatioToChart(self) -> float
+```
 
-### PlotArea.Width property {#width}
+**Returns:** float
 
-Gets or sets the width of plot-area bounding box in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+### getInnerWidth() {#getinnerwidth}
 
-**Type:** int
+:deprecated: Use PlotArea.InnerWidthRatioToChart property, instead.
 
-### PlotArea.InnerX property {#innerx}
+```python
+def getInnerWidth(self) -> int
+```
 
-Gets or gets the x coordinate of the upper top corner of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+**Returns:** int
 
-**Type:** int
+### getInnerWidthRatioToChart() {#getinnerwidthratiotochart}
 
-### PlotArea.InnerY property {#innery}
+Gets the width of the plot area in units of the ratio of the chart area.
 
-Gets or gets the x coordinate of the upper top corner of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+```python
+def getInnerWidthRatioToChart(self) -> float
+```
 
-**Type:** int
+**Returns:** float
 
-### PlotArea.InnerHeight property {#innerheight}
+### getInnerX() {#getinnerx}
 
-Gets or sets the height of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+:deprecated: Use PlotArea.InnerXRatioToChart property, instead.
 
-**Type:** int
+```python
+def getInnerX(self) -> int
+```
 
-### PlotArea.InnerWidth property {#innerwidth}
+**Returns:** int
 
-Gets or sets the width of plot area in units of 1/4000 of the chart area. The plot-area bounding box includes the plot area, tick marks(tick labels), and a small border around the tick marks. If the value is not created by MS Excel, please call Chart.Calculate() method before calling this method. The X , Y , Width and Height of PlotArea represents the plot-area bounding box that includes the plot area, tick marks(tick labels), and a small border around the tick marks. If you want to get actual size of plot area, you should call InnerX , InnerY , InnerWidth and InnerHeight properties. For excel 2007 or latter, the default value is zero. you should call get the value after calling Chart.Calculate().
+### getInnerXRatioToChart() {#getinnerxratiotochart}
 
-**Type:** int
+Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area.
 
-### PlotArea.XRatioToChart property {#xratiotochart}
+```python
+def getInnerXRatioToChart(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### PlotArea.YRatioToChart property {#yratiotochart}
+### getInnerY() {#getinnery}
 
-**Type:** float
+:deprecated: Use PlotArea.InnerYRatioToChart property, instead.
 
-### PlotArea.HeightRatioToChart property {#heightratiotochart}
+```python
+def getInnerY(self) -> int
+```
 
-**Type:** float
+**Returns:** int
 
-### PlotArea.WidthRatioToChart property {#widthratiotochart}
+### getInnerYRatioToChart() {#getinneryratiotochart}
 
-**Type:** float
+Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area.
 
-### PlotArea.InnerXRatioToChart property {#innerxratiotochart}
+```python
+def getInnerYRatioToChart(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### PlotArea.InnerYRatioToChart property {#inneryratiotochart}
+### getWidth() {#getwidth}
 
-**Type:** float
+:deprecated: Use PlotArea.WidthRatioToChart property, instead.
 
-### PlotArea.InnerHeightRatioToChart property {#innerheightratiotochart}
+```python
+def getWidth(self) -> int
+```
 
-**Type:** float
+**Returns:** int
 
-### PlotArea.InnerWidthRatioToChart property {#innerwidthratiotochart}
+### getWidthRatioToChart() {#getwidthratiotochart}
 
-**Type:** float
+Gets the width of plot-area bounding box in units of the ratio of the chart area.
 
-### PlotArea.IsAutomaticSize property {#isautomaticsize}
+```python
+def getWidthRatioToChart(self) -> float
+```
 
-Indicates whether the plot area is automatic sized.
+**Returns:** float
 
-**Type:** boolean
+### getX() {#getx}
 
-### PlotArea.IsInnerMode property {#isinnermode}
+:deprecated: Use PlotArea.XRatioToChart property, instead.
 
-Indicates whether the size of the plot area size includes the tick marks, and the axis labels. False specifies that the size shall determine the size of the plot area, the tick marks, and the axis labels. Only for Xlsx file.
+```python
+def getX(self) -> int
+```
 
-**Type:** boolean
+**Returns:** int
 
-### PlotArea.Chart property {#chart}
+### getXRatioToChart() {#getxratiotochart}
 
-Gets the chart to which this object belongs.
+Gets the x coordinate of the upper left corner of the plot area bounding box as a ratio of the chart area.
 
-**Type:** Chart
+```python
+def getXRatioToChart(self) -> float
+```
 
-### PlotArea.Border property {#border}
+**Returns:** float
 
-Gets the Line .
+### getY() {#gety}
 
-**Type:** Line
+:deprecated: Use PlotArea.YRatioToChart property, instead.
 
-### PlotArea.Area property {#area}
+```python
+def getY(self) -> int
+```
 
-Gets the area .
+**Returns:** int
 
-**Type:** Area
+### getYRatioToChart() {#getyratiotochart}
 
-### PlotArea.TextFont property {#textfont}
+Gets the y coordinate of the upper top corner of the plot-area bounding box as a ratio of the chart area.
 
-Gets a Font object of the specified ChartFrame object. NOTE: This member is now obsolete. Instead, please use ChartFrame.Font property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def getYRatioToChart(self) -> float
+```
 
-**Type:** Font
+**Returns:** float
 
-### PlotArea.TextOptions property {#textoptions}
+### isAutomaticSize() {#isautomaticsize}
 
-Gets and sets the options of the text.
+Indicates whether the plot area is automatically sized.
 
-**Type:** TextOptions
+```python
+def isAutomaticSize(self) -> bool
+```
 
-### PlotArea.Font property {#font}
+**Returns:** bool
 
-Gets a Font object of the specified ChartFrame object.
+### setAutomaticSize(bool) {#setautomaticsize}
 
-**Type:** Font
+Indicates whether the plot area is automatically sized.
 
-### PlotArea.AutoScaleFont property {#autoscalefont}
+```python
+def setAutomaticSize(self, value : bool) -> None
+```
 
-True if the text in the object changes font size when the object size changes. The default value is True.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### PlotArea.BackgroundMode property {#backgroundmode}
+### setHeight(int) {#setheight}
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
+:deprecated: Use PlotArea.HeightRatioToChart property, instead.
 
-**Type:** int
+```python
+def setHeight(self, value : int) -> None
+```
 
-### PlotArea.Background property {#background}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. NOTE: This member is now obsolete. Instead, please use ChartFrame.BackgroundMode property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** None
 
-**Type:** int
+### setHeightRatioToChart(float) {#setheightratiotochart}
 
-### PlotArea.Shadow property {#shadow}
+Sets the height of the plot area bounding box in units of the ratio of the chart area.
 
-True if the frame has a shadow.
+```python
+def setHeightRatioToChart(self, value : float) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-### PlotArea.ShapeProperties property {#shapeproperties}
+**Returns:** None
 
-Gets the ShapeProperties object.
+### setInnerHeight(int) {#setinnerheight}
 
-**Type:** ShapePropertyCollection
+:deprecated: Use PlotArea.InnerHeightRatioToChart property, instead.
 
-### PlotArea.IsDefaultPosBeSet property {#isdefaultposbeset}
+```python
+def setInnerHeight(self, value : int) -> None
+```
 
-Indicates whether default position(DefaultX, DefaultY, DefaultWidth and DefaultHeight) are set.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** boolean
+**Returns:** None
 
-### PlotArea.DefaultX property {#defaultx}
+### setInnerHeightRatioToChart(float) {#setinnerheightratiotochart}
 
-Represents x of default position
+Sets the height of plot area in units of ratio of the chart area.
 
-**Type:** int
+```python
+def setInnerHeightRatioToChart(self, value : float) -> None
+```
 
-### PlotArea.DefaultY property {#defaulty}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-Represents y of default position
+**Returns:** None
 
-**Type:** int
+### setInnerWidth(int) {#setinnerwidth}
 
-### PlotArea.DefaultWidth property {#defaultwidth}
+:deprecated: Use PlotArea.InnerWidthRatioToChart property, instead.
 
-Represents width of default position
+```python
+def setInnerWidth(self, value : int) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-### PlotArea.DefaultHeight property {#defaultheight}
+**Returns:** None
 
-Represents height of default position
+### setInnerWidthRatioToChart(float) {#setinnerwidthratiotochart}
 
-**Type:** int
+Sets the width of the plot area in units of the ratio of the chart area.
 
-### PlotArea.DefaultXRatioToChart property {#defaultxratiotochart}
+```python
+def setInnerWidthRatioToChart(self, value : float) -> None
+```
 
-**Type:** float
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-### PlotArea.DefaultYRatioToChart property {#defaultyratiotochart}
+**Returns:** None
 
-**Type:** float
+### setInnerX(int) {#setinnerx}
 
-### PlotArea.DefaultWidthRatioToChart property {#defaultwidthratiotochart}
+:deprecated: Use PlotArea.InnerXRatioToChart property, instead.
 
-**Type:** float
+```python
+def setInnerX(self, value : int) -> None
+```
 
-### PlotArea.DefaultHeightRatioToChart property {#defaultheightratiotochart}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** float
+**Returns:** None
 
-### PlotArea.XPixel property {#xpixel}
+### setInnerXRatioToChart(float) {#setinnerxratiotochart}
 
-**Type:** int
+Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area.
 
-### PlotArea.YPixel property {#ypixel}
+```python
+def setInnerXRatioToChart(self, value : float) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
 
-### PlotArea.WidthPixel property {#widthpixel}
+**Returns:** None
 
-Represents width
+### setInnerY(int) {#setinnery}
 
-**Type:** int
+:deprecated: Use PlotArea.InnerYRatioToChart property, instead.
 
-### PlotArea.HeightPixel property {#heightpixel}
+```python
+def setInnerY(self, value : int) -> None
+```
 
-Represents height
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
+
+### setInnerYRatioToChart(float) {#setinneryratiotochart}
+
+Gets or gets the x coordinate of the upper top corner of plot area in units of the ratio of the chart area.
+
+```python
+def setInnerYRatioToChart(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
 
 ### setPositionAuto() {#setpositionauto}
 
-Set position of the plot area to automatic
+Set the position of the plot area to automatic
+
+```python
+def setPositionAuto(self) -> None
+```
+
+**Returns:** None
+
+### setWidth(int) {#setwidth}
+
+:deprecated: Use PlotArea.WidthRatioToChart property, instead.
+
+```python
+def setWidth(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setWidthRatioToChart(float) {#setwidthratiotochart}
+
+Sets the width of plot-area bounding box in units of the ratio of the chart area.
+
+```python
+def setWidthRatioToChart(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setX(int) {#setx}
+
+:deprecated: Use PlotArea.XRatioToChart property, instead.
+
+```python
+def setX(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setXRatioToChart(float) {#setxratiotochart}
+
+Sets the x coordinate of the upper left corner of the plot area bounding box as a ratio of the chart area.
+
+```python
+def setXRatioToChart(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setY(int) {#sety}
+
+:deprecated: Use PlotArea.YRatioToChart property, instead.
+
+```python
+def setY(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setYRatioToChart(float) {#setyratiotochart}
+
+Sets the y coordinate of the upper top corner of the plot-area bounding box as a ratio of the chart area.
+
+```python
+def setYRatioToChart(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* class [ChartFrame](../chartframe/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

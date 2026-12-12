@@ -2,145 +2,178 @@
 title: "XlsSaveOptions Class"
 linktitle: "XlsSaveOptions"
 articleTitle: "XlsSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the save options for the Excel 97-2003 file format: xls and xlt."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.XlsSaveOptions class. Represents the save options for the Excel 97-2003 file format: xls and xlt."
 type: docs
-weight: 7640
-url: /python-java/asposecells.api/xlssaveoptions/
+weight: 8320
+url: "/python-java/asposecells.api/xlssaveoptions/"
+keywords: "XlsSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## XlsSaveOptions class
 
 Represents the save options for the Excel 97-2003 file format: xls and xlt.
+
+```python
+class XlsSaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [XlsSaveOptions](#constructor) | Creates options for saving Excel 97-2003 xls file. |
-| [XlsSaveOptions](#constructor) | Creates options for saving Excel 97-2003 xls/xlt file. |
+| [XlsSaveOptions](#constructor)() | Initializes a new instance of the XlsSaveOptions class. |
+| [XlsSaveOptions](#constructor_1)(int) | Initializes a new instance of the XlsSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [LightCellsDataProvider](#lightcellsdataprovider) | LightCellsDataProvider | The data provider for saving workbook in light mode. |
-| [IsTemplate](#istemplate) | boolean | Indicates whether saving a template file. NOTE: This member is now obsolete. Instead, please create XlsSaveOptions with  |
-| [MatchColor](#matchcolor) | boolean | Indicates whether matching font color because there are 56 colors in the standard color palette. |
-| [WpsCompatibility](#wpscompatibility) | boolean |  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getLightCellsDataProvider](#getlightcellsdataprovider)() | The data provider for saving workbook in light mode. |
+| [getMatchColor](#getmatchcolor)() | Indicates whether matching font color because there are 56 colors in the standard color palette. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [getWpsCompatibility](#getwpscompatibility)() | :deprecated: Use WorkbookSetting.WpsCompatibility property instead. |
+| [isTemplate](#istemplate)() | :deprecated: Use XlsSaveOptions(SaveFormat.Xlt) when it is template, otherwise use XlsSaveOptions(). |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setLightCellsDataProvider](#setlightcellsdataprovider)(LightCellsDataProvider) | The data provider for saving workbook in light mode. |
+| [setMatchColor](#setmatchcolor)(bool) | Indicates whether matching font color because there are 56 colors in the standard color palette. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setTemplate](#settemplate)(bool) | :deprecated: Use XlsSaveOptions(SaveFormat.Xlt) when it is template, otherwise use XlsSaveOptions(). |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
+| [setWpsCompatibility](#setwpscompatibility)(bool) | :deprecated: Use WorkbookSetting.WpsCompatibility property instead. |
 
-### XlsSaveOptions() (1 of 2) {#constructor}
+### XlsSaveOptions() {#constructor}
 
-Creates options for saving Excel 97-2003 xls file.
+Initializes a new instance of the XlsSaveOptions class.
 
----
+### XlsSaveOptions(int) {#constructor_1}
 
-### XlsSaveOptions(saveFormat) (2 of 2) {#constructor-1}
-
-Creates options for saving Excel 97-2003 xls/xlt file.
+Initializes a new instance of the XlsSaveOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The file format. It should be SaveFormat.EXCEL_97_TO_2003 or SaveFormat.XLT , otherwise the saved format will be set as SaveFormat.EXCEL_97_TO_2003 automatically. |
+| value | int |  |
 
-### XlsSaveOptions.LightCellsDataProvider property {#lightcellsdataprovider}
+### getLightCellsDataProvider() {#getlightcellsdataprovider}
 
 The data provider for saving workbook in light mode.
 
-**Type:** LightCellsDataProvider
+```python
+def getLightCellsDataProvider(self) -> LightCellsDataProvider
+```
 
-### XlsSaveOptions.IsTemplate property {#istemplate}
+**Returns:** [LightCellsDataProvider](../../../asposecells.api/lightcellsdataprovider/)
 
-Indicates whether saving a template file. NOTE: This member is now obsolete. Instead, please create XlsSaveOptions with corresponding save format(xlt for true and xls for false). This method will be removed 12 months later since August 2020. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### XlsSaveOptions.MatchColor property {#matchcolor}
+### getMatchColor() {#getmatchcolor}
 
 Indicates whether matching font color because there are 56 colors in the standard color palette.
 
-**Type:** boolean
+```python
+def getMatchColor(self) -> bool
+```
 
-### XlsSaveOptions.WpsCompatibility property {#wpscompatibility}
+**Returns:** bool
 
-**Type:** boolean
+### getWpsCompatibility() {#getwpscompatibility}
 
-### XlsSaveOptions.SaveFormat property {#saveformat}
+:deprecated: Use WorkbookSetting.WpsCompatibility property instead.
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+```python
+def getWpsCompatibility(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
 
-### XlsSaveOptions.ClearData property {#cleardata}
+### isTemplate() {#istemplate}
 
-Make the workbook empty after saving the file.
+:deprecated: Use XlsSaveOptions(SaveFormat.Xlt) when it is template, otherwise use XlsSaveOptions().
 
-**Type:** boolean
+```python
+def isTemplate(self) -> bool
+```
 
-### XlsSaveOptions.CachedFileFolder property {#cachedfilefolder}
+**Returns:** bool
 
-The cached file folder is used to store some large data.
+### setLightCellsDataProvider(LightCellsDataProvider) {#setlightcellsdataprovider}
 
-**Type:** String
+The data provider for saving workbook in light mode.
 
-### XlsSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+```python
+def setLightCellsDataProvider(self, value : LightCellsDataProvider) -> None
+```
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | LightCellsDataProvider |  |
 
-**Type:** boolean
+**Returns:** None
 
-### XlsSaveOptions.MergeAreas property {#mergeareas}
+### setMatchColor(bool) {#setmatchcolor}
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+Indicates whether matching font color because there are 56 colors in the standard color palette.
 
-**Type:** boolean
+```python
+def setMatchColor(self, value : bool) -> None
+```
 
-### XlsSaveOptions.CreateDirectory property {#createdirectory}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+**Returns:** None
 
-**Type:** boolean
+### setTemplate(bool) {#settemplate}
 
-### XlsSaveOptions.SortNames property {#sortnames}
+:deprecated: Use XlsSaveOptions(SaveFormat.Xlt) when it is template, otherwise use XlsSaveOptions().
 
-Indicates whether sorting defined names before saving file.
+```python
+def setTemplate(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### XlsSaveOptions.SortExternalNames property {#sortexternalnames}
+**Returns:** None
 
-Indicates whether sorting external defined names before saving file.
+### setWpsCompatibility(bool) {#setwpscompatibility}
 
-**Type:** boolean
+:deprecated: Use WorkbookSetting.WpsCompatibility property instead.
 
-### XlsSaveOptions.RefreshChartCache property {#refreshchartcache}
+```python
+def setWpsCompatibility(self, value : bool) -> None
+```
 
-Indicates whether refreshing chart cache data
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### XlsSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
+### See Also
 
-**Type:** boolean
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### XlsSaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### XlsSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean

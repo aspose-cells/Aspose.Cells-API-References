@@ -2,53 +2,92 @@
 title: "TableStyleElement Class"
 linktitle: "TableStyleElement"
 articleTitle: "TableStyleElement"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the element of the table style."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TableStyleElement class. Represents the element of the table style."
 type: docs
-weight: 6540
-url: /python-java/asposecells.api/tablestyleelement/
+weight: 7180
+url: "/python-java/asposecells.api/tablestyleelement/"
+keywords: "TableStyleElement, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TableStyleElement class
 
 Represents the element of the table style.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Size](#size) | int | Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, first |
-| [Type](#type) | int | Gets the element type. The value of the property is TableStyleElementType integer constant. |
+```python
+class TableStyleElement
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getElementStyle](#getelementstyle) | Gets the element style. |
-| [setElementStyle](#setelementstyle) | Sets the element style. |
-
-### TableStyleElement.Size property {#size}
-
-Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, firstColumnStripe, or secondColumnStripe.
-
-**Type:** int
-
-### TableStyleElement.Type property {#type}
-
-Gets the element type. The value of the property is TableStyleElementType integer constant.
-
-**Type:** int
+| [getElementStyle](#getelementstyle)() | Gets the element style. |
+| [getSize](#getsize)() | Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, firstColumnStripe, or secondColumnStripe. |
+| [getType](#gettype)() | Gets the element type. See TableStyleElementType |
+| [setElementStyle](#setelementstyle)(Style) | Sets the element style. |
+| [setSize](#setsize)(int) | Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, firstColumnStripe, or secondColumnStripe. |
 
 ### getElementStyle() {#getelementstyle}
 
 Gets the element style.
 
-**Returns:** Returns the Style object.
+```python
+def getElementStyle(self) -> Style
+```
 
-### setElementStyle(style) {#setelementstyle}
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### getSize() {#getsize}
+
+Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, firstColumnStripe, or secondColumnStripe.
+
+```python
+def getSize(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Gets the element type. See TableStyleElementType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setElementStyle(Style) {#setelementstyle}
 
 Sets the element style.
+
+```python
+def setElementStyle(self, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | style | Style | The element style. |
+
+**Returns:** None
+
+### setSize(int) {#setsize}
+
+Number of rows or columns in a single band of striping. Applies only when type is firstRowStripe, secondRowStripe, firstColumnStripe, or secondColumnStripe.
+
+```python
+def setSize(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

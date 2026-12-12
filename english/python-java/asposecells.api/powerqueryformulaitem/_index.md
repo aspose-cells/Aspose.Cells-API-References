@@ -2,44 +2,88 @@
 title: "PowerQueryFormulaItem Class"
 linktitle: "PowerQueryFormulaItem"
 articleTitle: "PowerQueryFormulaItem"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the item of the power query formula."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormulaItem class. Represents the item of the power query formula."
 type: docs
-weight: 4990
-url: /python-java/asposecells.api/powerqueryformulaitem/
+weight: 5540
+url: "/python-java/asposecells.api/powerqueryformulaitem/"
+keywords: "PowerQueryFormulaItem, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormulaItem class
 
 Represents the item of the power query formula.
 
-## Properties
+```python
+class PowerQueryFormulaItem
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Name](#name) | String | Gets the name of the item. |
-| [Value](#value) | String | Gets the value of the item. |
-| [TextValue](#textvalue) | String |  |
-| [ItemType](#itemtype) | int | The value of the property is PowerQueryFormulaItemType integer constant. |
+## Methods
 
-### PowerQueryFormulaItem.Name property {#name}
+| Name | Description |
+| --- | --- |
+| [getItemType](#getitemtype)() | Gets the type of this item (Function, Parameter, List, Literal, or Unknown). See PowerQueryFormulaItemType |
+| [getName](#getname)() | Gets the name of the item. |
+| [getTextValue](#gettextvalue)() | Gets the text value of the item. |
+| [getValue](#getvalue)() | Gets the value of the item. |
+| [setValue](#setvalue)(str) | Gets the value of the item. |
+
+### getItemType() {#getitemtype}
+
+Gets the type of this item (Function, Parameter, List, Literal, or Unknown). See PowerQueryFormulaItemType
+
+```python
+def getItemType(self) -> int
+```
+
+**Returns:** int
+
+### getName() {#getname}
 
 Gets the name of the item.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### PowerQueryFormulaItem.Value property {#value}
+**Returns:** str
+
+### getTextValue() {#gettextvalue}
+
+Gets the text value of the item.
+
+```python
+def getTextValue(self) -> str
+```
+
+**Returns:** str
+
+### getValue() {#getvalue}
 
 Gets the value of the item.
 
-**Type:** String
+```python
+def getValue(self) -> str
+```
 
-### PowerQueryFormulaItem.TextValue property {#textvalue}
+**Returns:** str
 
-**Type:** String
+### setValue(str) {#setvalue}
 
-### PowerQueryFormulaItem.ItemType property {#itemtype}
+Gets the value of the item.
 
-The value of the property is PowerQueryFormulaItemType integer constant.
+```python
+def setValue(self, value : str) -> None
+```
 
-**Type:** int
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

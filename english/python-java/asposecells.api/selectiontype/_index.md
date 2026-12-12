@@ -2,21 +2,31 @@
 title: "SelectionType Enum"
 linktitle: "SelectionType"
 articleTitle: "SelectionType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SelectionType enum. The selection type of list box."
 type: docs
-weight: 5720
-url: /python-java/asposecells.api/selectiontype/
+weight: 6270
+url: "/python-java/asposecells.api/selectiontype/"
+product_version: "26.11"
 ---
-
 ## SelectionType enumeration
 
-Utility class containing constants. The selection type of list box.
+The selection type of list box.
 
-## Values
+```python
+enum SelectionType
+```
 
-| Name | Description |
-| --- | --- |
-| SINGLE | Sigle selection type. |
-| MULTI | Multiple selection type. |
-| EXTEND | Extend selection type. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| SINGLE |  | Sigle selection type. |
+| MULTI |  | Multiple selection type. |
+| EXTEND |  | Extend selection type. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

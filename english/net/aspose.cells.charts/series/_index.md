@@ -25,6 +25,7 @@ public class Series
 | [CachedCategoryValues](../../aspose.cells.charts/series/cachedcategoryvalues/) { get; } | (**Obsolete.**) Gets the cached category values for the series |
 | [CachedValues](../../aspose.cells.charts/series/cachedvalues/) { get; } | (**Obsolete.**) Gets the cached values for the series |
 | [CategoryValues](../../aspose.cells.charts/series/categoryvalues/) { get; } | Gets the actual category values that are used to plot every point of this series in the chart. |
+| [ColorScale](../../aspose.cells.charts/series/colorscale/) { get; } | Represents the Series Color for the Map Chart. |
 | [CountOfDataValues](../../aspose.cells.charts/series/countofdatavalues/) { get; } | Gets the number of the data values. |
 | [DataLabels](../../aspose.cells.charts/series/datalabels/) { get; } | Represents the DataLabels object for the specified ASeries. |
 | [DisplayName](../../aspose.cells.charts/series/displayname/) { get; } | Gets the series's name that displays on the chart graph. |

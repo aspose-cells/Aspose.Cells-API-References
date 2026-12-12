@@ -2,59 +2,99 @@
 title: "Metered Class"
 linktitle: "Metered"
 articleTitle: "Metered"
-second_title: "Aspose.Cells for Python via Java"
-description: "Provides methods to set metered key."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Metered class. Provides methods to set metered key."
 type: docs
-weight: 3670
-url: /python-java/asposecells.api/metered/
+weight: 4150
+url: "/python-java/asposecells.api/metered/"
+keywords: "Metered, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Metered class
 
 Provides methods to set metered key.
+
+```python
+class Metered
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [Metered](#constructor) | Initializes a new instance of this class. |
+| [Metered](#constructor)() | Initializes a new instance of the Metered class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setMeteredKey](#setmeteredkey) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, |
-| [getConsumptionQuantity](#getconsumptionquantity) | Gets consumption file size |
-| [getConsumptionCredit](#getconsumptioncredit) | Gets consumption credit |
-| [isMeteredLicensed](#ismeteredlicensed) | Check whether metered is licensed |
+| [getConsumptionCredit](#getconsumptioncredit)() | Gets consumption credit |
+| [getConsumptionQuantity](#getconsumptionquantity)() | Gets consumption file size |
+| [getProductName](#getproductname)() | Gets product name |
+| [isMeteredLicensed](#ismeteredlicensed)() | Check whether metered is licensed |
+| [setMeteredKey](#setmeteredkey)(str, str) | Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again. |
 
 ### Metered() {#constructor}
 
-Initializes a new instance of this class.
-
-### setMeteredKey(publicKey, privateKey) {#setmeteredkey}
-
-Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| publicKey | String | public key |
-| privateKey | String | private key |
-
-### getConsumptionQuantity() {#getconsumptionquantity}
-
-Gets consumption file size
-
-**Returns:** consumption quantity
+Initializes a new instance of the Metered class.
 
 ### getConsumptionCredit() {#getconsumptioncredit}
 
 Gets consumption credit
 
-**Returns:** consumption quantity
+```python
+def getConsumptionCredit(self) -> float
+```
+
+**Returns:** float
+
+### getConsumptionQuantity() {#getconsumptionquantity}
+
+Gets consumption file size
+
+```python
+def getConsumptionQuantity(self) -> float
+```
+
+**Returns:** float
+
+### getProductName() {#getproductname}
+
+Gets product name
+
+```python
+def getProductName(self) -> str
+```
+
+**Returns:** str
 
 ### isMeteredLicensed() {#ismeteredlicensed}
 
 Check whether metered is licensed
 
-**Returns:** True or false
+```python
+def isMeteredLicensed(self) -> bool
+```
+
+**Returns:** bool
+
+### setMeteredKey(str, str) {#setmeteredkey}
+
+Sets metered public and private key. If you purchase metered license, when start application, this API should be called, normally, this is enough. However, if always fail to upload consumption data and exceed 24 hours, the license will be set to evaluation status, to avoid such case, you should regularly check the license status, if it is evaluation status, call this API again.
+
+```python
+def setMeteredKey(self, publicKey : str, privateKey : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| publicKey | str | public key |
+| privateKey | str | private key |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

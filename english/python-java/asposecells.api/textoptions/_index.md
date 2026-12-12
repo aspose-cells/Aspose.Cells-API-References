@@ -2,229 +2,330 @@
 title: "TextOptions Class"
 linktitle: "TextOptions"
 articleTitle: "TextOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the text options."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextOptions class. Represents the text options."
 type: docs
-weight: 6720
-url: /python-java/asposecells.api/textoptions/
+weight: 7370
+url: "/python-java/asposecells.api/textoptions/"
+keywords: "TextOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TextOptions class
 
 Represents the text options.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Name](#name) | String | Gets and sets the name of the shape. |
-| [LanguageCode](#languagecode) | int | Gets and sets the user interface language. The value of the property is CountryCode integer constant. |
-| [LatinName](#latinname) | String | Gets and sets the latin name. |
-| [FarEastName](#fareastname) | String | Gets and sets the FarEast name. |
-| [Fill](#fill) | FillFormat | Represents the fill format of the text. |
-| [Outline](#outline) | LineFormat | Represents the outline format of the text. |
-| [Shadow](#shadow) | ShadowEffect | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
-| [UnderlineColor](#underlinecolor) | CellsColor | Gets or sets the color of underline. |
-| [Kerning](#kerning) | float | Specifies the minimum font size at which character kerning will occur for this text run. |
-| [Spacing](#spacing) | float | Specifies the spacing between characters within a text run. |
-| [IsNormalizeHeights](#isnormalizeheights) | boolean |  |
-| [CapsType](#capstype) | int | The value of the property is TextCapsType integer constant. |
-| [Charset](#charset) | int | Represent the character set. |
-| [IsItalic](#isitalic) | boolean | Gets or sets a value indicating whether the font is italic. |
-| [IsBold](#isbold) | boolean | Gets or sets a value indicating whether the font is bold. |
-| [StrikeType](#striketype) | int | Gets the strike type of the text. The value of the property is TextStrikeType integer constant. |
-| [IsStrikeout](#isstrikeout) | boolean | Gets or sets a value indicating whether the font is single strikeout. |
-| [ScriptOffset](#scriptoffset) | float | Gets and sets the script offset,in unit of percentage |
-| [IsSuperscript](#issuperscript) | boolean | Gets or sets a value indicating whether the font is super script. |
-| [IsSubscript](#issubscript) | boolean | Gets or sets a value indicating whether the font is subscript. |
-| [Underline](#underline) | int | Gets or sets the font underline type. The value of the property is FontUnderlineType integer constant. |
-| [DoubleSize](#doublesize) | float | Gets and sets the double size of the font. |
-| [Size](#size) | int | Gets or sets the size of the font. |
-| [ThemeColor](#themecolor) | ThemeColor | Gets and sets the theme color. If the font color is not a theme color, NULL will be returned. |
-| [Color](#color) | Color | Gets or sets the com.aspose.cells.Color of the font. |
-| [ArgbColor](#argbcolor) | int | Gets and sets the color with a 32-bit ARGB value. |
-| [SchemeType](#schemetype) | int | Gets and sets the scheme type of the font. The value of the property is FontSchemeType integer constant. |
+```python
+class TextOptions : Font
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setName](#setname) |  |
-| [equals](#equals) | Checks if two fonts are equals. |
-| [toString](#tostring) | Returns a string represents the current Cell object. |
+| [equals](../../asposecells.api/font/#equals)(Font) | Checks if two fonts are equals. |
+| [getArgbColor](../../asposecells.api/font/#getargbcolor)() | Gets the color with a 32-bit ARGB value. |
+| [getCapsType](#getcapstype)() | Gets the caps type for texts of the shape. See TextCapsType |
+| [getCharset](../../asposecells.api/font/#getcharset)() | Represent the character set. |
+| [getColor](../../asposecells.api/font/#getcolor)() | Gets the Color of the font. |
+| [getDoubleSize](../../asposecells.api/font/#getdoublesize)() | Gets the double size of the font. |
+| [getFarEastName](#getfareastname)() | Gets the FarEast name. |
+| [getFill](#getfill)() | Represents the fill format of the text. |
+| [getKerning](#getkerning)() | Specifies the minimum font size at which character kerning will occur for this text run. |
+| [getLanguageCode](#getlanguagecode)() | Gets the user interface language. See CountryCode |
+| [getLatinName](#getlatinname)() | Gets the latin name. |
+| [getName](#getname)() | Gets the name of the shape. |
+| [getOutline](#getoutline)() | Represents the outline format of the text. |
+| [getSchemeType](../../asposecells.api/font/#getschemetype)() | Gets the scheme type of the font. See FontSchemeType |
+| [getScriptOffset](../../asposecells.api/font/#getscriptoffset)() | Gets the script offset,in unit of percentage |
+| [getShadow](#getshadow)() | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. |
+| [getSize](../../asposecells.api/font/#getsize)() | Gets the size of the font. |
+| [getSpacing](#getspacing)() | Specifies the spacing between characters within a text run. |
+| [getStrikeType](../../asposecells.api/font/#getstriketype)() | Gets the strike type of the text. See TextStrikeType |
+| [getThemeColor](../../asposecells.api/font/#getthemecolor)() | Gets the theme color. |
+| [getUnderline](../../asposecells.api/font/#getunderline)() | Gets the font underline type. See FontUnderlineType |
+| [getUnderlineColor](#getunderlinecolor)() | Gets the color of underline. |
+| [isBold](../../asposecells.api/font/#isbold)() | Gets a value indicating whether the font is bold. |
+| [isItalic](../../asposecells.api/font/#isitalic)() | Gets a value indicating whether the font is italic. |
+| [isNormalizeHeights](#isnormalizeheights)() | Indicates whether the normalization of height that is to be applied to the text run. |
+| [isStrikeout](../../asposecells.api/font/#isstrikeout)() | Gets a value indicating whether the font is single strikeout. |
+| [isSubscript](../../asposecells.api/font/#issubscript)() | Gets a value indicating whether the font is subscript. |
+| [isSuperscript](../../asposecells.api/font/#issuperscript)() | Gets a value indicating whether the font is super script. |
+| [setArgbColor](../../asposecells.api/font/#setargbcolor)(int) | Sets the color with a 32-bit ARGB value. |
+| [setBold](../../asposecells.api/font/#setbold)(bool) | Sets a value indicating whether the font is bold. |
+| [setCapsType](#setcapstype)(int) | Sets the caps type for texts of the shape. See TextCapsType |
+| [setCharset](../../asposecells.api/font/#setcharset)(int) | Represent the character set. |
+| [setColor](../../asposecells.api/font/#setcolor)(Color) | Sets the Color of the font. |
+| [setDoubleSize](../../asposecells.api/font/#setdoublesize)(float) | Sets the double size of the font. |
+| [setFarEastName](#setfareastname)(str) | Sets the FarEast name. |
+| [setItalic](../../asposecells.api/font/#setitalic)(bool) | Sets a value indicating whether the font is italic. |
+| [setKerning](#setkerning)(float) | Specifies the minimum font size at which character kerning will occur for this text run. |
+| [setLanguageCode](#setlanguagecode)(int) | Sets the user interface language. See CountryCode |
+| [setLatinName](#setlatinname)(str) | Sets the latin name. |
+| [setName](#setname)(str) | Sets the name of the shape. |
+| [setName](../../asposecells.api/font/#setname)(str, int) | Sets name and scheme of the font. |
+| [setNormalizeHeights](#setnormalizeheights)(bool) | Indicates whether the normalization of height that is to be applied to the text run. |
+| [setSchemeType](../../asposecells.api/font/#setschemetype)(int) | Sets the scheme type of the font. See FontSchemeType |
+| [setScriptOffset](../../asposecells.api/font/#setscriptoffset)(float) | Sets the script offset,in unit of percentage |
+| [setSize](../../asposecells.api/font/#setsize)(int) | Sets the size of the font. |
+| [setSpacing](#setspacing)(float) | Specifies the spacing between characters within a text run. |
+| [setStrikeType](../../asposecells.api/font/#setstriketype)(int) | Gets the strike type of the text. See TextStrikeType |
+| [setStrikeout](../../asposecells.api/font/#setstrikeout)(bool) | Sets a value indicating whether the font is single strikeout. |
+| [setSubscript](../../asposecells.api/font/#setsubscript)(bool) | Sets a value indicating whether the font is subscript. |
+| [setSuperscript](../../asposecells.api/font/#setsuperscript)(bool) | Sets a value indicating whether the font is super script. |
+| [setThemeColor](../../asposecells.api/font/#setthemecolor)(ThemeColor) | Sets the theme color. |
+| [setUnderline](../../asposecells.api/font/#setunderline)(int) | Sets the font underline type. See FontUnderlineType |
+| [setUnderlineColor](#setunderlinecolor)(CellsColor) | Sets the color of underline. |
+| [toString](../../asposecells.api/font/#tostring)() | Returns a string represents the current Cell object. |
 
-### TextOptions.Name property {#name}
+### getCapsType() {#getcapstype}
 
-Gets and sets the name of the shape.
+Gets the caps type for texts of the shape. See TextCapsType
 
-**Type:** String
+```python
+def getCapsType(self) -> int
+```
 
-### TextOptions.LanguageCode property {#languagecode}
+**Returns:** int
 
-Gets and sets the user interface language. The value of the property is CountryCode integer constant.
+### getFarEastName() {#getfareastname}
 
-**Type:** int
+Gets the FarEast name.
 
-### TextOptions.LatinName property {#latinname}
+```python
+def getFarEastName(self) -> str
+```
 
-Gets and sets the latin name.
+**Returns:** str
 
-**Type:** String
-
-### TextOptions.FarEastName property {#fareastname}
-
-Gets and sets the FarEast name.
-
-**Type:** String
-
-### TextOptions.Fill property {#fill}
+### getFill() {#getfill}
 
 Represents the fill format of the text.
 
-**Type:** FillFormat
+```python
+def getFill(self) -> FillFormat
+```
 
-### TextOptions.Outline property {#outline}
+**Returns:** [FillFormat](../../../asposecells.api/fillformat/)
 
-Represents the outline format of the text.
-
-**Type:** LineFormat
-
-### TextOptions.Shadow property {#shadow}
-
-Represents a ShadowEffect object that specifies shadow effect for the chart element or shape.
-
-**Type:** ShadowEffect
-
-### TextOptions.UnderlineColor property {#underlinecolor}
-
-Gets or sets the color of underline.
-
-**Type:** CellsColor
-
-### TextOptions.Kerning property {#kerning}
+### getKerning() {#getkerning}
 
 Specifies the minimum font size at which character kerning will occur for this text run.
 
-**Type:** float
+```python
+def getKerning(self) -> float
+```
 
-### TextOptions.Spacing property {#spacing}
+**Returns:** float
+
+### getLanguageCode() {#getlanguagecode}
+
+Gets the user interface language. See CountryCode
+
+```python
+def getLanguageCode(self) -> int
+```
+
+**Returns:** int
+
+### getLatinName() {#getlatinname}
+
+Gets the latin name.
+
+```python
+def getLatinName(self) -> str
+```
+
+**Returns:** str
+
+### getName() {#getname}
+
+Gets the name of the shape.
+
+```python
+def getName(self) -> str
+```
+
+**Returns:** str
+
+### getOutline() {#getoutline}
+
+Represents the outline format of the text.
+
+```python
+def getOutline(self) -> LineFormat
+```
+
+**Returns:** [LineFormat](../../../asposecells.api/lineformat/)
+
+### getShadow() {#getshadow}
+
+Represents a ShadowEffect object that specifies shadow effect for the chart element or shape.
+
+```python
+def getShadow(self) -> ShadowEffect
+```
+
+**Returns:** [ShadowEffect](../../../asposecells.api/shadoweffect/)
+
+### getSpacing() {#getspacing}
 
 Specifies the spacing between characters within a text run.
 
-**Type:** float
+```python
+def getSpacing(self) -> float
+```
 
-### TextOptions.IsNormalizeHeights property {#isnormalizeheights}
+**Returns:** float
 
-**Type:** boolean
+### getUnderlineColor() {#getunderlinecolor}
 
-### TextOptions.CapsType property {#capstype}
+Gets the color of underline.
 
-The value of the property is TextCapsType integer constant.
+```python
+def getUnderlineColor(self) -> CellsColor
+```
 
-**Type:** int
+**Returns:** [CellsColor](../../../asposecells.api/cellscolor/)
 
-### TextOptions.Charset property {#charset}
+### isNormalizeHeights() {#isnormalizeheights}
 
-Represent the character set.
+Indicates whether the normalization of height that is to be applied to the text run.
 
-**Type:** int
+```python
+def isNormalizeHeights(self) -> bool
+```
 
-### TextOptions.IsItalic property {#isitalic}
+**Returns:** bool
 
-Gets or sets a value indicating whether the font is italic.
+### setCapsType(int) {#setcapstype}
 
-**Type:** boolean
+Sets the caps type for texts of the shape. See TextCapsType
 
-### TextOptions.IsBold property {#isbold}
-
-Gets or sets a value indicating whether the font is bold.
-
-**Type:** boolean
-
-### TextOptions.StrikeType property {#striketype}
-
-Gets the strike type of the text. The value of the property is TextStrikeType integer constant.
-
-**Type:** int
-
-### TextOptions.IsStrikeout property {#isstrikeout}
-
-Gets or sets a value indicating whether the font is single strikeout.
-
-**Type:** boolean
-
-### TextOptions.ScriptOffset property {#scriptoffset}
-
-Gets and sets the script offset,in unit of percentage
-
-**Type:** float
-
-### TextOptions.IsSuperscript property {#issuperscript}
-
-Gets or sets a value indicating whether the font is super script.
-
-**Type:** boolean
-
-### TextOptions.IsSubscript property {#issubscript}
-
-Gets or sets a value indicating whether the font is subscript.
-
-**Type:** boolean
-
-### TextOptions.Underline property {#underline}
-
-Gets or sets the font underline type. The value of the property is FontUnderlineType integer constant.
-
-**Type:** int
-
-### TextOptions.DoubleSize property {#doublesize}
-
-Gets and sets the double size of the font.
-
-**Type:** float
-
-### TextOptions.Size property {#size}
-
-Gets or sets the size of the font.
-
-**Type:** int
-
-### TextOptions.ThemeColor property {#themecolor}
-
-Gets and sets the theme color. If the font color is not a theme color, NULL will be returned.
-
-**Type:** ThemeColor
-
-### TextOptions.Color property {#color}
-
-Gets or sets the com.aspose.cells.Color of the font.
-
-**Type:** Color
-
-### TextOptions.ArgbColor property {#argbcolor}
-
-Gets and sets the color with a 32-bit ARGB value.
-
-**Type:** int
-
-### TextOptions.SchemeType property {#schemetype}
-
-Gets and sets the scheme type of the font. The value of the property is FontSchemeType integer constant.
-
-**Type:** int
-
-### setName(name, type) {#setname}
-
-### equals(font) {#equals}
-
-Checks if two fonts are equals.
+```python
+def setCapsType(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| font | Font | Compared font object. |
+| value | int |  |
 
-**Returns:** True if equal to the compared font object.
+**Returns:** None
 
-### toString() {#tostring}
+### setFarEastName(str) {#setfareastname}
 
-Returns a string represents the current Cell object.
+Sets the FarEast name.
+
+```python
+def setFarEastName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setKerning(float) {#setkerning}
+
+Specifies the minimum font size at which character kerning will occur for this text run.
+
+```python
+def setKerning(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setLanguageCode(int) {#setlanguagecode}
+
+Sets the user interface language. See CountryCode
+
+```python
+def setLanguageCode(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setLatinName(str) {#setlatinname}
+
+Sets the latin name.
+
+```python
+def setLatinName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+Sets the name of the shape.
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNormalizeHeights(bool) {#setnormalizeheights}
+
+Indicates whether the normalization of height that is to be applied to the text run.
+
+```python
+def setNormalizeHeights(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSpacing(float) {#setspacing}
+
+Specifies the spacing between characters within a text run.
+
+```python
+def setSpacing(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setUnderlineColor(CellsColor) {#setunderlinecolor}
+
+Sets the color of underline.
+
+```python
+def setUnderlineColor(self, value : CellsColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellsColor |  |
+
+**Returns:** None
+
+### See Also
+
+* class [Font](../font/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

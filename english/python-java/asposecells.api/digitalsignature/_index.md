@@ -2,89 +2,265 @@
 title: "DigitalSignature Class"
 linktitle: "DigitalSignature"
 articleTitle: "DigitalSignature"
-second_title: "Aspose.Cells for Python via Java"
-description: "Signature in file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DigitalSignature class. Signature in file."
 type: docs
-weight: 1770
-url: /python-java/asposecells.api/digitalsignature/
+weight: 1930
+url: "/python-java/asposecells.api/digitalsignature/"
+keywords: "DigitalSignature, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DigitalSignature class
 
 Signature in file.
+
+```python
+class DigitalSignature
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [DigitalSignature](#constructor) |  |
+| [DigitalSignature](#constructor)(KeyStore, str, str, DateTime) | Initializes a new instance of the DigitalSignature class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
+| Name | Description |
+| --- | --- |
+| [getCertificate](#getcertificate)() | Certificate object that was used to sign the document. |
+| [getComments](#getcomments)() | The purpose to signature. |
+| [getId](#getid)() | Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Default value is Empty (all zeroes) Guid. |
+| [getImage](#getimage)() | Specifies an image for the digital signature. Default value is null. |
+| [getProviderId](#getproviderid)() | Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid. |
+| [getSignTime](#getsigntime)() | The time when the document was signed. |
+| [getText](#gettext)() | Specifies the text of actual signature in the digital signature. Default value is Empty. |
+| [getXAdESType](#getxadestype)() | XAdES type. Default value is None(XAdES is off). See XAdESType |
+| [isValid](#isvalid)() | If this digital signature is valid and the document has not been tampered with, this value will be true. |
+| [setCertificate](#setcertificate)(KeyStore) | Certificate object that was used to sign the document. |
+| [setComments](#setcomments)(str) | The purpose to signature. |
+| [setId](#setid)(UUID) | Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Default value is Empty (all zeroes) Guid. |
+| [setImage](#setimage)(list[int]) | Specifies an image for the digital signature. Default value is null. |
+| [setProviderId](#setproviderid)(UUID) | Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid. |
+| [setSignTime](#setsigntime)(DateTime) | The time when the document was signed. |
+| [setText](#settext)(str) | Specifies the text of actual signature in the digital signature. Default value is Empty. |
+| [setXAdESType](#setxadestype)(int) | XAdES type. Default value is None(XAdES is off). See XAdESType |
+
+### DigitalSignature(KeyStore, str, str, DateTime) {#constructor}
+
+Initializes a new instance of the DigitalSignature class.
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Certificate](#certificate) | KeyStore | Certificate object that was used to sign the document. |
-| [Comments](#comments) | String | The purpose to signature. |
-| [SignTime](#signtime) | DateTime | The time when the document was signed. |
-| [Id](#id) | UUID | Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Defau |
-| [Text](#text) | String | Specifies the text of actual signature in the digital signature. Default value is Empty. |
-| [Image](#image) | byte[] | Specifies an image for the digital signature. Default value is null. |
-| [ProviderId](#providerid) | UUID | Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid. The cryptographic service pr |
-| [IsValid](#isvalid) | boolean | If this digital signature is valid and the document has not been tampered with, this value will be true. |
-| [XAdESType](#xadestype) | int | XAdES type. Default value is None(XAdES is off). The value of the property is XAdESType integer constant. |
+| keyStore | KeyStore |  |
+| value | str |  |
+| value2 | str |  |
+| dateTime | DateTime |  |
 
-### DigitalSignature(certificate, privateKeyPassword, comments, signTime) {#constructor}
-
-### DigitalSignature.Certificate property {#certificate}
+### getCertificate() {#getcertificate}
 
 Certificate object that was used to sign the document.
 
-**Type:** KeyStore
+```python
+def getCertificate(self) -> KeyStore
+```
 
-### DigitalSignature.Comments property {#comments}
+**Returns:** KeyStore
+
+### getComments() {#getcomments}
 
 The purpose to signature.
 
-**Type:** String
+```python
+def getComments(self) -> str
+```
 
-### DigitalSignature.SignTime property {#signtime}
+**Returns:** str
 
-The time when the document was signed.
+### getId() {#getid}
 
-**Type:** DateTime
+Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Default value is Empty (all zeroes) Guid.
 
-### DigitalSignature.Id property {#id}
+```python
+def getId(self) -> java.util.UUID
+```
 
-Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Default value is Empty (all zeroes) Guid. When set, it associates SignatureLine with corresponding DigitalSignature .
+**Returns:** UUID
 
-**Type:** UUID
-
-### DigitalSignature.Text property {#text}
-
-Specifies the text of actual signature in the digital signature. Default value is Empty.
-
-**Type:** String
-
-### DigitalSignature.Image property {#image}
+### getImage() {#getimage}
 
 Specifies an image for the digital signature. Default value is null.
 
-**Type:** byte[]
+```python
+def getImage(self) -> list[int]
+```
 
-### DigitalSignature.ProviderId property {#providerid}
+**Returns:** list[int]
 
-Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid. The cryptographic service provider (CSP) is an independent software module that actually performs cryptography algorithms for authentication, encoding, and encryption. Microsoft Office reserves the value of {00000000-0000-0000-0000-000000000000} for its default signature provider, and {000CD6A4-0000-0000-C000-000000000046} for its East Asian signature provider. The GUID of the additionally installed provider should be obtained from the documentation shipped with the provider.
+### getProviderId() {#getproviderid}
 
-**Type:** UUID
+Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid.
 
-### DigitalSignature.IsValid property {#isvalid}
+```python
+def getProviderId(self) -> java.util.UUID
+```
+
+**Returns:** UUID
+
+### getSignTime() {#getsigntime}
+
+The time when the document was signed.
+
+```python
+def getSignTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### getText() {#gettext}
+
+Specifies the text of actual signature in the digital signature. Default value is Empty.
+
+```python
+def getText(self) -> str
+```
+
+**Returns:** str
+
+### getXAdESType() {#getxadestype}
+
+XAdES type. Default value is None(XAdES is off). See XAdESType
+
+```python
+def getXAdESType(self) -> int
+```
+
+**Returns:** int
+
+### isValid() {#isvalid}
 
 If this digital signature is valid and the document has not been tampered with, this value will be true.
 
-**Type:** boolean
+```python
+def isValid(self) -> bool
+```
 
-### DigitalSignature.XAdESType property {#xadestype}
+**Returns:** bool
 
-XAdES type. Default value is None(XAdES is off). The value of the property is XAdESType integer constant.
+### setCertificate(KeyStore) {#setcertificate}
 
-**Type:** int
+Certificate object that was used to sign the document.
+
+```python
+def setCertificate(self, value : KeyStore) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | KeyStore |  |
+
+**Returns:** None
+
+### setComments(str) {#setcomments}
+
+The purpose to signature.
+
+```python
+def setComments(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setId(UUID) {#setid}
+
+Specifies a GUID which can be cross-referenced with the GUID of the signature line stored in the document content. Default value is Empty (all zeroes) Guid.
+
+```python
+def setId(self, value : java.util.UUID) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | UUID |  |
+
+**Returns:** None
+
+### setImage(list[int]) {#setimage}
+
+Specifies an image for the digital signature. Default value is null.
+
+```python
+def setImage(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setProviderId(UUID) {#setproviderid}
+
+Specifies the class ID of the signature provider. Default value is Empty (all zeroes) Guid.
+
+```python
+def setProviderId(self, value : java.util.UUID) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | UUID |  |
+
+**Returns:** None
+
+### setSignTime(DateTime) {#setsigntime}
+
+The time when the document was signed.
+
+```python
+def setSignTime(self, value : DateTime) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | DateTime |  |
+
+**Returns:** None
+
+### setText(str) {#settext}
+
+Specifies the text of actual signature in the digital signature. Default value is Empty.
+
+```python
+def setText(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setXAdESType(int) {#setxadestype}
+
+XAdES type. Default value is None(XAdES is off). See XAdESType
+
+```python
+def setXAdESType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,22 +2,32 @@
 title: "MirrorType Enum"
 linktitle: "MirrorType"
 articleTitle: "MirrorType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.MirrorType enum. Represents mirror type of texture fill"
 type: docs
-weight: 3680
-url: /python-java/asposecells.api/mirrortype/
+weight: 4160
+url: "/python-java/asposecells.api/mirrortype/"
+product_version: "26.11"
 ---
-
 ## MirrorType enumeration
 
-Utility class containing constants. Represents mirror type of texture fill
+Represents mirror type of texture fill
 
-## Values
+```python
+enum MirrorType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | None |
-| HORIZONAL | Horizonal |
-| VERTICAL | Vertical |
-| BOTH | Both |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | None |
+| HORIZONAL |  | Horizonal |
+| VERTICAL |  | Vertical |
+| BOTH |  | Both |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

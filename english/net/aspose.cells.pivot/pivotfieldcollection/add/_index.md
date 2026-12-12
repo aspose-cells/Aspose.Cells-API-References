@@ -5,7 +5,31 @@ description: PivotFieldCollection method. Adds a PivotField Object to the specif
 type: docs
 url: /net/aspose.cells.pivot/pivotfieldcollection/add/
 ---
-## PivotFieldCollection.Add method
+## Add(string) {#add_1}
+
+Adds a PivotField Object to the specific type PivotFields.
+
+```csharp
+public int Add(string baseFieldName)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldName | String | The name of pivot field. |
+
+### Return Value
+
+the index of the PivotField Object in this PivotFields.
+
+### See Also
+
+* class [PivotFieldCollection](../)
+* namespace [Aspose.Cells.Pivot](../../../aspose.cells.pivot/)
+* assembly [Aspose.Cells](../../../)
+
+---
+
+## Add(PivotField) {#add}
 
 Adds a PivotField Object to the specific type PivotFields.
 

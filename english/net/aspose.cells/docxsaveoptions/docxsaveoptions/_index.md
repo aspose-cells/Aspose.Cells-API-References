@@ -35,7 +35,7 @@ namespace AsposeCellsExamples
             
             // Initialize DocxSaveOptions using the constructor
             DocxSaveOptions saveOptions = new DocxSaveOptions();
-            saveOptions.SaveAsEditableShaps = true;
+            saveOptions.SaveAsEditableShapes = true;
             
             // Save the workbook as DOCX with options
             workbook.Save("output.docx", saveOptions);

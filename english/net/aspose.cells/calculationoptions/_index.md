@@ -23,16 +23,23 @@ public class CalculationOptions
 
 | Name | Description |
 | --- | --- |
-| [CalcStackSize](../../aspose.cells/calculationoptions/calcstacksize/) { get; set; } | The stack size for calculating cells recursively. Default value is 200. |
+| [CalcStackSize](../../aspose.cells/calculationoptions/calcstacksize/) { get; set; } | (**Obsolete.**) The stack size for calculating cells recursively. Default value is 200. |
 | [CalculationMonitor](../../aspose.cells/calculationoptions/calculationmonitor/) { get; set; } | The monitor for user to track the progress of formula calculation. |
 | [CharacterEncoding](../../aspose.cells/calculationoptions/characterencoding/) { get; set; } | Specifies the encoding used for encoding/decoding characters when calculating formulas. For functions such as CHAR, CODE, the calculated result depends on the region settings and default charset of the environment. With this property user can specify the proper encoding used for those function to get the expected result. |
 | [CustomEngine](../../aspose.cells/calculationoptions/customengine/) { get; set; } | The custom formula calculation engine to extend the default calculation engine of Aspose.Cells. |
 | [IgnoreError](../../aspose.cells/calculationoptions/ignoreerror/) { get; set; } | Indicates whether errors encountered while calculating formulas should be ignored. The error may be unsupported function, external links, etc. The default value is true. |
 | [LinkedDataSources](../../aspose.cells/calculationoptions/linkeddatasources/) { get; set; } | Specifies the data sources for external links used in formulas. |
 | [PrecisionStrategy](../../aspose.cells/calculationoptions/precisionstrategy/) { get; set; } | Specifies the strategy for processing precision of calculation. |
+| [RecursionLimit](../../aspose.cells/calculationoptions/recursionlimit/) { get; set; } | The maximum number of cells permitted for recursive calculation. Default value is 200. |
 | [Recursive](../../aspose.cells/calculationoptions/recursive/) { get; set; } | Indicates whether calculate the dependent cells recursively when calculating one cell and it depends on other cells. The default value is true. |
 | [RefreshDynamicArrayFormula](../../aspose.cells/calculationoptions/refreshdynamicarrayformula/) { get; set; } | Indicates whether dynamic array formulas should be refreshed before calculating formulas. |
 | [UserSpecifiedRefreshDynamicArrayFormula](../../aspose.cells/calculationoptions/userspecifiedrefreshdynamicarrayformula/) { get; } | Indicates whether user has explicitly specified the behavior of refreshing dynamic array formulas before calculating specified formulas. |
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| override [Equals](../../aspose.cells/calculationoptions/equals/)(object) | Checks whether options defined in this instance are same with another one |
 
 ### Examples
 

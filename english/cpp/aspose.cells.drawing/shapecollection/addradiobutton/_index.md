@@ -4,7 +4,7 @@ linktitle: AddRadioButton
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddRadioButton method. Adds a RadioButton to the worksheet in C++.'
 type: docs
-weight: 1400
+weight: 1500
 url: /cpp/aspose.cells.drawing/shapecollection/addradiobutton/
 ---
 ## ShapeCollection::AddRadioButton method

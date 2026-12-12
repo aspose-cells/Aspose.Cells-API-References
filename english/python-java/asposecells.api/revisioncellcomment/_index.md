@@ -2,88 +2,135 @@
 title: "RevisionCellComment Class"
 linktitle: "RevisionCellComment"
 articleTitle: "RevisionCellComment"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of a cell comment change."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionCellComment class. Represents a revision record of a cell comment change."
 type: docs
-weight: 5460
-url: /python-java/asposecells.api/revisioncellcomment/
+weight: 6010
+url: "/python-java/asposecells.api/revisioncellcomment/"
+keywords: "RevisionCellComment, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionCellComment class
 
 Represents a revision record of a cell comment change.
 
-## Properties
+```python
+class RevisionCellComment : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of revision. The value of the property is RevisionType integer constant. |
-| [Row](#row) | int | Gets the row index of the which contains a comment. |
-| [Column](#column) | int | Gets the column index of the which contains a comment. |
-| [CellName](#cellname) | String | Gets the name of the cell. |
-| [ActionType](#actiontype) | int | Gets the action type of the revision. The value of the property is RevisionActionType integer constant. |
-| [IsOldComment](#isoldcomment) | boolean | Indicates whether it's an old comment. |
-| [OldLength](#oldlength) | int | Gets Length of the comment text added in this revision. |
-| [NewLength](#newlength) | int | Gets Length of the comment before this revision was made. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionCellComment.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getActionType](#getactiontype)() | Gets the action type of the revision. See RevisionActionType |
+| [getCellName](#getcellname)() | Gets the name of the cell. |
+| [getColumn](#getcolumn)() | Gets the column index of the which contains a comment. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getNewLength](#getnewlength)() | Gets Length of the comment before this revision was made. |
+| [getOldLength](#getoldlength)() | Gets Length of the comment text added in this revision. |
+| [getRow](#getrow)() | Gets the row index of the which contains a comment. |
+| [getType](#gettype)() | Gets the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
+| [isOldComment](#isoldcomment)() | Indicates whether it's an old comment. |
+| [setCellName](#setcellname)(str) | Gets the name of the cell. |
 
-Gets the type of revision. The value of the property is RevisionType integer constant.
+### getActionType() {#getactiontype}
 
-**Type:** int
+Gets the action type of the revision. See RevisionActionType
 
-### RevisionCellComment.Row property {#row}
+```python
+def getActionType(self) -> int
+```
 
-Gets the row index of the which contains a comment.
+**Returns:** int
 
-**Type:** int
-
-### RevisionCellComment.Column property {#column}
-
-Gets the column index of the which contains a comment.
-
-**Type:** int
-
-### RevisionCellComment.CellName property {#cellname}
+### getCellName() {#getcellname}
 
 Gets the name of the cell.
 
-**Type:** String
+```python
+def getCellName(self) -> str
+```
 
-### RevisionCellComment.ActionType property {#actiontype}
+**Returns:** str
 
-Gets the action type of the revision. The value of the property is RevisionActionType integer constant.
+### getColumn() {#getcolumn}
 
-**Type:** int
+Gets the column index of the which contains a comment.
 
-### RevisionCellComment.IsOldComment property {#isoldcomment}
+```python
+def getColumn(self) -> int
+```
 
-Indicates whether it's an old comment.
+**Returns:** int
 
-**Type:** boolean
-
-### RevisionCellComment.OldLength property {#oldlength}
-
-Gets Length of the comment text added in this revision.
-
-**Type:** int
-
-### RevisionCellComment.NewLength property {#newlength}
+### getNewLength() {#getnewlength}
 
 Gets Length of the comment before this revision was made.
 
-**Type:** int
+```python
+def getNewLength(self) -> int
+```
 
-### RevisionCellComment.Worksheet property {#worksheet}
+**Returns:** int
 
-Gets the worksheet.
+### getOldLength() {#getoldlength}
 
-**Type:** Worksheet
+Gets Length of the comment text added in this revision.
 
-### RevisionCellComment.Id property {#id}
+```python
+def getOldLength(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### getRow() {#getrow}
+
+Gets the row index of the which contains a comment.
+
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Gets the type of revision. See RevisionType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isOldComment() {#isoldcomment}
+
+Indicates whether it's an  old comment.
+
+```python
+def isOldComment(self) -> bool
+```
+
+**Returns:** bool
+
+### setCellName(str) {#setcellname}
+
+Gets the name of the cell.
+
+```python
+def setCellName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -119,6 +119,7 @@ Encapsulates the object that represents the page setup description. The PageSetu
 | [setHeaderMargin(double value)](#setHeaderMargin-double-) | Represents the distance from the top of the page to the header, in unit of centimeters. |
 | [setHeaderMarginInch(double value)](#setHeaderMarginInch-double-) | Represents the distance from the top of the page to the header, in unit of inches. |
 | [setHeaderPicture(int section, byte[] headerPicture)](#setHeaderPicture-int-byte---) | Sets an image in the header of a worksheet. |
+| [setHtmlHeaderFooter(int type, int section, String htmlScripts)](#setHtmlHeaderFooter-int-int-java.lang.String-) | Sets section header/footer content with HTML rich text. |
 | [setLeftMargin(double value)](#setLeftMargin-double-) | Represents the size of the left margin, in unit of centimeters. |
 | [setLeftMarginInch(double value)](#setLeftMarginInch-double-) | Represents the size of the left margin, in unit of inches. |
 | [setOrder(int value)](#setOrder-int-) | Represents the order that Microsoft Excel uses to number pages when printing a large worksheet. |
@@ -1231,6 +1232,25 @@ Sets an image in the header of a worksheet.
 
 **Returns:**
 [Picture](../../com.aspose.cells/picture) - Returns [Picture](../../com.aspose.cells/picture) object.
+### setHtmlHeaderFooter(int type, int section, String htmlScripts) {#setHtmlHeaderFooter-int-int-java.lang.String-}
+```
+public void setHtmlHeaderFooter(int type, int section, String htmlScripts)
+```
+
+
+Sets section header/footer content with HTML rich text.
+
+**Remarks**
+
+Requires  = true for EvenHeader / EvenFooter. Requires  = true for FirstPageHeader / FirstPageFooter.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | [HeaderFooterType](../../com.aspose.cells/headerfootertype). Header/footer type. |
+| section | int | Zero-based section index. |
+| htmlScripts | java.lang.String | HTML rich text string. |
+
 ### setLeftMargin(double value) {#setLeftMargin-double-}
 ```
 public void setLeftMargin(double value)

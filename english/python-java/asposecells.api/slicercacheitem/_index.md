@@ -2,32 +2,66 @@
 title: "SlicerCacheItem Class"
 linktitle: "SlicerCacheItem"
 articleTitle: "SlicerCacheItem"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represent slicer data source item"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SlicerCacheItem class. Represent slicer data source item"
 type: docs
-weight: 6100
-url: /python-java/asposecells.api/slicercacheitem/
+weight: 6690
+url: "/python-java/asposecells.api/slicercacheitem/"
+keywords: "SlicerCacheItem, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SlicerCacheItem class
 
 Represent slicer data source item
 
-## Properties
+```python
+class SlicerCacheItem
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getSelected](#getselected)() | Specifies whether the SlicerCacheItem is selected or not. |
+| [getValue](#getvalue)() | Returns the label text for the slicer item. |
+| [setSelected](#setselected)(bool) | Specifies whether the SlicerCacheItem is selected or not. |
+
+### getSelected() {#getselected}
+
+Specifies whether the SlicerCacheItem is selected or not.
+
+```python
+def getSelected(self) -> bool
+```
+
+**Returns:** bool
+
+### getValue() {#getvalue}
+
+Returns the label text for the slicer item.
+
+```python
+def getValue(self) -> str
+```
+
+**Returns:** str
+
+### setSelected(bool) {#setselected}
+
+Specifies whether the SlicerCacheItem is selected or not.
+
+```python
+def setSelected(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Selected](#selected) | boolean | Specifies whether the SlicerItem is selected or not. |
-| [Value](#value) | String | Returns the label text for the slicer item. Read-only. |
+| value | bool |  |
 
-### SlicerCacheItem.Selected property {#selected}
+**Returns:** None
 
-Specifies whether the SlicerItem is selected or not.
+### See Also
 
-**Type:** boolean
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### SlicerCacheItem.Value property {#value}
-
-Returns the label text for the slicer item. Read-only.
-
-**Type:** String

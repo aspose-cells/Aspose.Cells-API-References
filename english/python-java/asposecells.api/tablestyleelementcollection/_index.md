@@ -2,101 +2,112 @@
 title: "TableStyleElementCollection Class"
 linktitle: "TableStyleElementCollection"
 articleTitle: "TableStyleElementCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all elements of the table style."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TableStyleElementCollection class. Represents all elements of the table style."
 type: docs
-weight: 6550
-url: /python-java/asposecells.api/tablestyleelementcollection/
+weight: 7190
+url: "/python-java/asposecells.api/tablestyleelementcollection/"
+keywords: "TableStyleElementCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TableStyleElementCollection class
 
 Represents all elements of the table style.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | TableStyleElement | Gets an element of the table style by the index. |
-| [Item ByTableStyleElementType(int)](#itembytablestyleelementtypeint) | TableStyleElement | Gets the element of the table style by the element type. |
+```python
+class TableStyleElementCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getTableStyleElementWithIndex](#gettablestyleelementwithindex) | Gets an element of the table style by the index.
+| [add](#add)(int) | Adds an element. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets an element of the table style by the index. |
+| [getByTableStyleElementType](#getbytablestyleelementtype)(int) | Gets the element of the table style by the element type. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getTableStyleElementWithIndex](#gettablestyleelementwithindex)(int) | :deprecated: Use Aspose.Cells.Tables.TableStyleElementCollection.this[int index] property instead. |
+| [getTableStyleElementWithType](#gettablestyleelementwithtype)(int) | :deprecated: Use Aspose.Cells.Tables.TableStyleElementCollection.this[TableStyleElementType type] property instead. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-NOTE: This member is now obsolete. Instead, please use Aspose.Cells.Ta |
-| [getTableStyleElementWithType](#gettablestyleelementwithtype) | Gets the element of the table style by the element type.
-
-NOTE: This member is now obsolete. Instead, please use Aspose. |
-| [add](#add) | Adds an element. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### TableStyleElementCollection.Count property {#count}
-
-**Type:** int
-
-### TableStyleElementCollection.Item (int) property {#itemint}
-
-Gets an element of the table style by the index.
-
-**Type:** TableStyleElement
-
-### TableStyleElementCollection.Item ByTableStyleElementType(int) property {#itembytablestyleelementtypeint}
-
-Gets the element of the table style by the element type.
-
-**Type:** TableStyleElement
-
-### getTableStyleElementWithIndex(index) {#gettablestyleelementwithindex}
-
-Gets an element of the table style by the index.
-
-NOTE: This member is now obsolete. Instead, please use Aspose.Cells.Tables.TableStyleElementCollection.this[int index] property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
-
-### getTableStyleElementWithType(type) {#gettablestyleelementwithtype}
-
-Gets the element of the table style by the element type.
-
-NOTE: This member is now obsolete. Instead, please use Aspose.Cells.Tables.TableStyleElementCollection.this[TableStyleElementType type] property. This property will be removed 12 months later since JANUARY 2012. Aspose apologizes for any inconvenience you may have experienced.
-
-### add(type) (1 of 2) {#add}
+### add(int) {#add}
 
 Adds an element.
 
+```python
+def add(self, type : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A TableStyleElementType value. The type of the element |
+| type | int | TableStyleElementType. The type of the element |
 
 **Returns:** Returns the index of the element in the list.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets an element of the table style by the index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> TableStyleElement
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### removeAt(index) {#removeat}
+**Returns:** Returns TableStyleElement object
 
-### iterator() {#iterator}
+### getByTableStyleElementType(int) {#getbytablestyleelementtype}
 
-### get(index) {#get}
+Gets the element of the table style by the element type.
 
-Reserved for internal use.
+```python
+def getByTableStyleElementType(self, type : int) -> TableStyleElement
+```
 
-### contains(value) {#contains}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | TableStyleElementType. The element type. |
 
-Reserved for internal use.
+**Returns:** Returns TableStyleElement object
 
-### indexOf(value) {#indexof}
+### getTableStyleElementWithIndex(int) {#gettablestyleelementwithindex}
 
-Reserved for internal use.
+:deprecated: Use Aspose.Cells.Tables.TableStyleElementCollection.this[int index] property instead.
+
+```python
+def getTableStyleElementWithIndex(self, index : int) -> TableStyleElement
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
+
+**Returns:** [TableStyleElement](../../../asposecells.api/tablestyleelement/)
+
+### getTableStyleElementWithType(int) {#gettablestyleelementwithtype}
+
+:deprecated: Use Aspose.Cells.Tables.TableStyleElementCollection.this[TableStyleElementType type] property instead.
+
+```python
+def getTableStyleElementWithType(self, type : int) -> TableStyleElement
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int |  |
+
+**Returns:** [TableStyleElement](../../../asposecells.api/tablestyleelement/)
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

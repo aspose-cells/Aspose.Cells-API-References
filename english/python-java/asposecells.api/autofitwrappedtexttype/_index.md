@@ -2,20 +2,30 @@
 title: "AutoFitWrappedTextType Enum"
 linktitle: "AutoFitWrappedTextType"
 articleTitle: "AutoFitWrappedTextType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AutoFitWrappedTextType enum. Represents the type of auto fitting wrapped text."
 type: docs
-weight: 190
-url: /python-java/asposecells.api/autofitwrappedtexttype/
+weight: 260
+url: "/python-java/asposecells.api/autofitwrappedtexttype/"
+product_version: "26.11"
 ---
-
 ## AutoFitWrappedTextType enumeration
 
-Utility class containing constants. Represents the type of auto fitting wrapped text.
+Represents the type of auto fitting wrapped text.
 
-## Values
+```python
+enum AutoFitWrappedTextType
+```
 
-| Name | Description |
-| --- | --- |
-| DEFAULT | Works as MS Excel. |
-| PARAGRAPH | Auto fit width with the longest paragraph. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DEFAULT |  | Works as MS Excel. |
+| PARAGRAPH |  | Auto fit width with the longest paragraph. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

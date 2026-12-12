@@ -2,40 +2,55 @@
 title: "WorkbookPrintingPreview Class"
 linktitle: "WorkbookPrintingPreview"
 articleTitle: "WorkbookPrintingPreview"
-second_title: "Aspose.Cells for Python via Java"
-description: "Workbook printing preview."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WorkbookPrintingPreview class. Workbook printing preview."
 type: docs
-weight: 7570
-url: /python-java/asposecells.api/workbookprintingpreview/
+weight: 8240
+url: "/python-java/asposecells.api/workbookprintingpreview/"
+keywords: "WorkbookPrintingPreview, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WorkbookPrintingPreview class
 
-Workbook printing preview.
+[Workbook](../workbook/) printing preview.
+
+```python
+class WorkbookPrintingPreview
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [WorkbookPrintingPreview](#constructor) | The construct of WorkbookPrintingPreview |
+| [WorkbookPrintingPreview](#constructor)(Workbook, ImageOrPrintOptions) | Initializes a new instance of the WorkbookPrintingPreview class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [EvaluatedPageCount](#evaluatedpagecount) | int | Evaluate the total page count of this workbook |
+| Name | Description |
+| --- | --- |
+| [getEvaluatedPageCount](#getevaluatedpagecount)() | Evaluate the total page count of this workbook The following code shows the fastest way to get page count of a workbook. |
 
-### WorkbookPrintingPreview(workbook, options) {#constructor}
+### WorkbookPrintingPreview(Workbook, ImageOrPrintOptions) {#constructor}
 
-The construct of WorkbookPrintingPreview
+Initializes a new instance of the WorkbookPrintingPreview class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| workbook | Workbook | Indicate which workbook to be printed. |
-| options | ImageOrPrintOptions | ImageOrPrintOptions contains some property of output |
+| workbook | Workbook |  |
+| imageOrPrintOptions | ImageOrPrintOptions |  |
 
-### WorkbookPrintingPreview.EvaluatedPageCount property {#evaluatedpagecount}
+### getEvaluatedPageCount() {#getevaluatedpagecount}
 
-Evaluate the total page count of this workbook
+Evaluate the total page count of this workbook The following code shows the fastest way to get page count of a workbook.
 
-**Type:** int
+```python
+def getEvaluatedPageCount(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -19,6 +19,7 @@ Represents a collection of all the PivotField objects in the different regions o
 | --- | --- |
 | [add(PivotField pivotField)](#add-com.aspose.cells.PivotField-) | Adds a PivotField Object to the specific type PivotFields. |
 | [add(Object o)](#add-java.lang.Object-) | Adds an item to the CollectionBase instance. |
+| [add(String baseFieldName)](#add-java.lang.String-) | Adds a PivotField Object to the specific type PivotFields. |
 | [addByBaseIndex(int baseFieldIndex)](#addByBaseIndex-int-) | Adds a PivotField Object to the specific type PivotFields. |
 | [clear()](#clear--) | clear all fields of PivotFieldCollection |
 | [contains(Object o)](#contains-java.lang.Object-) | Return whether instance contains this object |
@@ -32,7 +33,8 @@ Represents a collection of all the PivotField objects in the different regions o
 | [indexOf(Object o)](#indexOf-java.lang.Object-) | Determines the index of a specific item in the CollectionBase instance. |
 | [insert(int index, PivotField pivotField)](#insert-int-com.aspose.cells.PivotField-) | Insert a pivot field at specific index. |
 | [iterator()](#iterator--) | Returns an enumerator that iterates through the CollectionBase instance. |
-| [move(int currPos, int destPos)](#move-int-int-) | Moves the PivotField from current position to destination position |
+| [move(int currPos, int destPos)](#move-int-int-) | Moves the [PivotField](../../com.aspose.cells/pivotfield) from current position to destination position |
+| [moveTo(int currPos, int destPos)](#moveTo-int-int-) | Moves the [PivotField](../../com.aspose.cells/pivotfield) from current position to destination position |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [remove(PivotField pivotField)](#remove-com.aspose.cells.PivotField-) | Removes field from the current region. |
@@ -71,6 +73,21 @@ Adds an item to the CollectionBase instance.
 
 **Returns:**
 int - The position into which the new element was inserted.
+### add(String baseFieldName) {#add-java.lang.String-}
+```
+public int add(String baseFieldName)
+```
+
+
+Adds a PivotField Object to the specific type PivotFields.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldName | java.lang.String | The name of pivot field. |
+
+**Returns:**
+int - the index of the PivotField Object in this PivotFields.
 ### addByBaseIndex(int baseFieldIndex) {#addByBaseIndex-int-}
 ```
 public int addByBaseIndex(int baseFieldIndex)
@@ -241,7 +258,29 @@ public void move(int currPos, int destPos)
 ```
 
 
-Moves the PivotField from current position to destination position
+Moves the [PivotField](../../com.aspose.cells/pivotfield) from current position to destination position
+
+**Remarks**
+
+NOTE: This property is now obsolete. Instead, please use PivotField.MoveTo() method instead. This method will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| currPos | int | Current position of PivotField based on zero |
+| destPos | int | Destination position of PivotField based on zero |
+
+### moveTo(int currPos, int destPos) {#moveTo-int-int-}
+```
+public void moveTo(int currPos, int destPos)
+```
+
+
+Moves the [PivotField](../../com.aspose.cells/pivotfield) from current position to destination position
+
+**Remarks**
+
+This method do not work if this is the base field list,
 
 **Parameters:**
 | Parameter | Type | Description |

@@ -4,7 +4,7 @@ linktitle: GetShadow
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextOptions::GetShadow method. Represents a ShadowEffect object that specifies shadow effect for the chart element or shape in C++.'
 type: docs
-weight: 1600
+weight: 1700
 url: /cpp/aspose.cells.drawing.texts/textoptions/getshadow/
 ---
 ## TextOptions::GetShadow method

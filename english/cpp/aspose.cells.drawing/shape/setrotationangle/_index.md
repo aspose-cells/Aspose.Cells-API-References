@@ -4,7 +4,7 @@ linktitle: SetRotationAngle
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::SetRotationAngle method. Gets and sets the rotation of the shape in C++.'
 type: docs
-weight: 3700
+weight: 3900
 url: /cpp/aspose.cells.drawing/shape/setrotationangle/
 ---
 ## Shape::SetRotationAngle method
@@ -12,21 +12,19 @@ url: /cpp/aspose.cells.drawing/shape/setrotationangle/
 
 Gets and sets the rotation of the shape.
 
+
+>Deprecated
+>
+>Use Shape.Rotation property instead. 
 ```cpp
 void Aspose::Cells::Drawing::Shape::SetRotationAngle(double value)
 ```
 
+## Remarks
 
-## Examples
 
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. **Aspose** apologizes for any inconvenience you may have experienced.
 
-```cpp
-//Gets rotation angle of the shape.
-double angle = shape.GetRotationAngle();
-
-//Sets rotation angle of the shape.
-shape.SetRotationAngle(60);
-```
 
 ## See Also
 

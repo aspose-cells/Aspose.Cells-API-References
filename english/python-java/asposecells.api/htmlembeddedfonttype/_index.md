@@ -2,20 +2,30 @@
 title: "HtmlEmbeddedFontType Enum"
 linktitle: "HtmlEmbeddedFontType"
 articleTitle: "HtmlEmbeddedFontType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlEmbeddedFontType enum. Represents the embedded font type in html."
 type: docs
-weight: 2860
-url: /python-java/asposecells.api/htmlembeddedfonttype/
+weight: 3100
+url: "/python-java/asposecells.api/htmlembeddedfonttype/"
+product_version: "26.11"
 ---
-
 ## HtmlEmbeddedFontType enumeration
 
-Utility class containing constants.
+Represents the embedded font type in html.
 
-## Values
+```python
+enum HtmlEmbeddedFontType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE |  |
-| WOFF |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Not embed font. |
+| WOFF |  | Embed WOFF font. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -44,7 +44,8 @@ public class PivotItem
 
 | Name | Description |
 | --- | --- |
-| const [AllPageItemsIndex](../../aspose.cells.pivot/pivotitem/allpageitemsindex/) | Select-all sentinel index of page items (0x7FFD, not a valid index) |
+| const [AllPageItemsIndex](../../aspose.cells.pivot/pivotitem/allpageitemsindex/) | (**Obsolete.**) Select-all sentinel index of page items (0x7FFD, not a valid index) for xls file. |
+| const [PageFilterAllItems](../../aspose.cells.pivot/pivotitem/pagefilterallitems/) | Special marker for the page filter. If multi-item selection is enabled, this marker means multiple entries are selected. If multi-item selection is disabled, this marker means all entries are selected. |
 
 ### Examples
 

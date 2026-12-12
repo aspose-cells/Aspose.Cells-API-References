@@ -350,6 +350,8 @@ is_root: true
 |[Legend](./legend/) | Encapsulates the object that represents the chart legend. |
 |[LegendEntry](./legendentry/) | Represents a legend entry in a chart legend. |
 |[LegendEntryCollection](./legendentrycollection/) | Represents a collection of all the <see cref="LegendEntry"/> objects in the specified chart legend. |
+|[MapChartColorScale](./mapchartcolorscale/) | Encapsulates the object that represents the Series Color for the Map Chart. |
+|[MapChartColorStop](./mapchartcolorstop/) | Encapsulates the Color Stop of the Series Color for the Map Chart. |
 |[Marker](./marker/) | Represents the marker in a line chart, scatter chart, or radar chart. |
 |[PivotOptions](./pivotoptions/) | Represents a complex type that specifies the pivot controls that appear on the chart |
 |[PlotArea](./plotarea/) | Encapsulates the object that represents the plot area in a chart. |
@@ -394,7 +396,7 @@ is_root: true
 |[PivotCache](./pivotcache/) | Represents the memory cache for some PivotTable reports. |
 |[PivotCacheCollection](./pivotcachecollection/) | Represents the collection of memory caches from the PivotTable reports in a workbook. |
 |[PivotCacheMissingItemsLimitConst](./pivotcachemissingitemslimitconst/) | Constants for PivotCache missingItemsLimit (citmGhostMax)4-byte signed integer threshold for unused cache item eviction |
-|[PivotConditionalFormat](./pivotconditionalformat/) | Represents a PivotTable Format Condition in PivotFormatCondition Collection. |
+|[PivotConditionalFormat](./pivotconditionalformat/) | Represents the conditional format of pivot table. |
 |[PivotConditionalFormatCollection](./pivotconditionalformatcollection/) | Represents all conditional formats of pivot table. |
 |[PivotDateTimeRangeGroupSettings](./pivotdatetimerangegroupsettings/) | Represents the field grouped by date time range. |
 |[PivotDiscreteGroupSettings](./pivotdiscretegroupsettings/) | Rrepsents the discrete group of pivot field |
@@ -578,6 +580,7 @@ is_root: true
 |[FormatConditionValueType](./formatconditionvaluetype/) | Condition value type. | 
 |[GridlineType](./gridlinetype/) | Enumerates grid line Type. | 
 |[HeaderFooterCommandType](./headerfootercommandtype/) | Represents the command type of header and footer. | 
+|[HeaderFooterType](./headerfootertype/) | Represents Header and footer types. | 
 |[HtmlCrossType](./htmlcrosstype/) | Represents five types of html cross string. | 
 |[HtmlExportDataOptions](./htmlexportdataoptions/) | Represents the options for exporting html data. | 
 |[HtmlHiddenColDisplayType](./htmlhiddencoldisplaytype/) | Represents two types of showing the hidden columns in html. | 
@@ -739,6 +742,7 @@ is_root: true
 |[FormattingType](./formattingtype/) | Represents the type of formatting applied to an <see cref="Area"/> object or a <see cref="Line"/> object. | 
 |[LabelPositionType](./labelpositiontype/) | Represents data label position type. | 
 |[LegendPositionType](./legendpositiontype/) | Enumerates the legend position types. | 
+|[MapChartColorType](./mapchartcolortype/) | Represents the Type of Series Color for the Map Chart. | 
 |[MapChartLabelLayout](./mapchartlabellayout/) | Represents the layout of map chart's labels. | 
 |[MapChartProjectionType](./mapchartprojectiontype/) | Represents the projection type of the map chart. | 
 |[MapChartRegionType](./mapchartregiontype/) | Represents the region type of the map chart. | 
@@ -771,11 +775,11 @@ is_root: true
 |[PivotFieldType](./pivotfieldtype/) | Represents PivotTable field type. | 
 |[PivotFilterType](./pivotfiltertype/) | Represents the filter type of the pivot table. | 
 |[PivotGroupByType](./pivotgroupbytype/) | Represents group by type. | 
-|[PivotItemPosition](./pivotitemposition/) | Represents base item Next/Previous/All position in the base field . | 
 |[PivotItemPositionType](./pivotitempositiontype/) | Represents the position type of the pivot base item in the base field when the ShowDataAs calculation is in use. | 
 |[PivotLineType](./pivotlinetype/) | Specifies the type of the PivotLine. | 
 |[PivotMissingItemLimitType](./pivotmissingitemlimittype/) | Represents number of items to retain per field. | 
 |[PivotRefreshState](./pivotrefreshstate/) | The state for refreshing pivot tables. | 
+|[PivotShowValuesAsType](./pivotshowvaluesastype/) | Represents the calculation type for the "Show Values As" feature of pivot field values. | 
 |[PivotTableAutoFormatType](./pivottableautoformattype/) | Represents PivotTable auto format type. | 
 |[PivotTableSelectionType](./pivottableselectiontype/) | Specifies what can be selected in a PivotTable during a structured selection.These constants can be combined to select multiple types. | 
 |[PivotTableSourceType](./pivottablesourcetype/) | Represents data source type of the pivot table. | 

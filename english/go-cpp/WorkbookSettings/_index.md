@@ -40,8 +40,6 @@ type WorkbookSettings struct  {
 |[GetDate1904](./getdate1904/) | Gets or sets a value which represents if the workbook uses the 1904 date system. | 
 |[SetDate1904](./setdate1904/) | Gets or sets a value which represents if the workbook uses the 1904 date system. | 
 |[GetProtectionType](./getprotectiontype/) | Gets the protection type of the workbook. | 
-|[GetDisplayDrawingObjects](./getdisplaydrawingobjects/) | Indicates whether and how to show objects in the workbook. | 
-|[SetDisplayDrawingObjects](./setdisplaydrawingobjects/) | Indicates whether and how to show objects in the workbook. | 
 |[GetSheetTabBarWidth](./getsheettabbarwidth/) | Width of worksheet tab bar (in 1/1000 of window width). | 
 |[SetSheetTabBarWidth](./setsheettabbarwidth/) | Width of worksheet tab bar (in 1/1000 of window width). | 
 |[GetShowTabs](./getshowtabs/) | Get or sets a value whether the Workbook tabs are displayed. | 
@@ -69,16 +67,16 @@ type WorkbookSettings struct  {
 |[GetWriteProtection](./getwriteprotection/) | Provides access to the workbook write protection options. | 
 |[IsEncrypted](./isencrypted/) | Gets a value that indicates whether a password is required to open this workbook. | 
 |[IsProtected](./isprotected/) | Gets a value that indicates whether the structure or window of the Workbook is protected. | 
-|[IsDefaultEncrypted](./isdefaultencrypted/) | Indicates whether encrypting the workbook with default password if Structure and Windows of the workbook are locked. | 
-|[SetIsDefaultEncrypted](./setisdefaultencrypted/) | Indicates whether encrypting the workbook with default password if Structure and Windows of the workbook are locked. | 
+|[IsDefaultEncrypted](./isdefaultencrypted/) | Indicates whether encrypting the workbook with default passwordif Structure and Windows of the workbook are locked. | 
+|[SetIsDefaultEncrypted](./setisdefaultencrypted/) | Indicates whether encrypting the workbook with default passwordif Structure and Windows of the workbook are locked. | 
 |[IsMinimized](./isminimized/) | Represents whether the generated spreadsheet will be opened Minimized. | 
 |[SetIsMinimized](./setisminimized/) | Represents whether the generated spreadsheet will be opened Minimized. | 
 |[IsHidden](./ishidden/) | Indicates whether this workbook is hidden. | 
 |[SetIsHidden](./setishidden/) | Indicates whether this workbook is hidden. | 
 |[GetAutoCompressPictures](./getautocompresspictures/) | Specifies a boolean value that indicates the application automatically compressed pictures in the workbook. | 
 |[SetAutoCompressPictures](./setautocompresspictures/) | Specifies a boolean value that indicates the application automatically compressed pictures in the workbook. | 
-|[GetRemovePersonalInformation](./getremovepersonalinformation/) | True if personal information can be removed from the specified workbook. | 
-|[SetRemovePersonalInformation](./setremovepersonalinformation/) | True if personal information can be removed from the specified workbook. | 
+|[GetRemovePersonalInformation](./getremovepersonalinformation/) | True if personal information can be removed from the specified workbook when the workbook is saved. | 
+|[SetRemovePersonalInformation](./setremovepersonalinformation/) | True if personal information can be removed from the specified workbook when the workbook is saved. | 
 |[GetShapeDisplayType](./getshapedisplaytype/) | Gets and sets how the application displays shapes in this workbook | 
 |[SetShapeDisplayType](./setshapedisplaytype/) | Gets and sets how the application displays shapes in this workbook | 
 |[GetHidePivotFieldList](./gethidepivotfieldlist/) | Gets and sets whether hide the field list for the PivotTable. | 

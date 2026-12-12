@@ -19,8 +19,10 @@ class TextBoxOptions;
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [verticalAlignment](#verticalAlignment--)| ShapeTextVerticalAlignmentType | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [shapeTextVerticalAlignment](#shapeTextVerticalAlignment--)| ShapeTextVerticalAlignmentType | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [resizeToFitText](#resizeToFitText--)| boolean | Indicates whether to resize the shape to fit the text |
+| [textDirection](#textDirection--)| TextVerticalType | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [shapeTextDirection](#shapeTextDirection--)| TextVerticalType | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [leftMarginPt](#leftMarginPt--)| number | Gets and sets the left margin in unit of Points. |
 | [rightMarginPt](#rightMarginPt--)| number | Gets and sets the right margin in unit of Points. |
@@ -33,10 +35,14 @@ class TextBoxOptions;
 
 | Method | Description |
 | --- | --- |
+| [getVerticalAlignment()](#getVerticalAlignment--)| <b>@deprecated.</b> Please use the 'verticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [setVerticalAlignment(ShapeTextVerticalAlignmentType)](#setVerticalAlignment-shapetextverticalalignmenttype-)| <b>@deprecated.</b> Please use the 'verticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [getShapeTextVerticalAlignment()](#getShapeTextVerticalAlignment--)| <b>@deprecated.</b> Please use the 'shapeTextVerticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [setShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType)](#setShapeTextVerticalAlignment-shapetextverticalalignmenttype-)| <b>@deprecated.</b> Please use the 'shapeTextVerticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [getResizeToFitText()](#getResizeToFitText--)| <b>@deprecated.</b> Please use the 'resizeToFitText' property instead. Indicates whether to resize the shape to fit the text |
 | [setResizeToFitText(boolean)](#setResizeToFitText-boolean-)| <b>@deprecated.</b> Please use the 'resizeToFitText' property instead. Indicates whether to resize the shape to fit the text |
+| [getTextDirection()](#getTextDirection--)| <b>@deprecated.</b> Please use the 'textDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
+| [setTextDirection(TextVerticalType)](#setTextDirection-textverticaltype-)| <b>@deprecated.</b> Please use the 'textDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [getShapeTextDirection()](#getShapeTextDirection--)| <b>@deprecated.</b> Please use the 'shapeTextDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [setShapeTextDirection(TextVerticalType)](#setShapeTextDirection-textverticaltype-)| <b>@deprecated.</b> Please use the 'shapeTextDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel |
 | [getLeftMarginPt()](#getLeftMarginPt--)| <b>@deprecated.</b> Please use the 'leftMarginPt' property instead. Gets and sets the left margin in unit of Points. |
@@ -54,6 +60,15 @@ class TextBoxOptions;
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
 
 
+### verticalAlignment {#verticalAlignment--}
+
+It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+```javascript
+verticalAlignment : ShapeTextVerticalAlignmentType;
+```
+
+
 ### shapeTextVerticalAlignment {#shapeTextVerticalAlignment--}
 
 It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
@@ -63,12 +78,25 @@ shapeTextVerticalAlignment : ShapeTextVerticalAlignmentType;
 ```
 
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 ### resizeToFitText {#resizeToFitText--}
 
 Indicates whether to resize the shape to fit the text
 
 ```javascript
 resizeToFitText : boolean;
+```
+
+
+### textDirection {#textDirection--}
+
+Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+```javascript
+textDirection : TextVerticalType;
 ```
 
 
@@ -80,6 +108,10 @@ Gets or sets the text display direction within a given text body. It corresponds
 shapeTextDirection : TextVerticalType;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### leftMarginPt {#leftMarginPt--}
 
@@ -135,6 +167,32 @@ wrapTextInShape : boolean;
 ```
 
 
+### getVerticalAlignment() {#getVerticalAlignment--}
+
+<b>@deprecated.</b> Please use the 'verticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+```javascript
+getVerticalAlignment() : ShapeTextVerticalAlignmentType;
+```
+
+
+**Returns**
+
+[ShapeTextVerticalAlignmentType](../shapetextverticalalignmenttype/)
+
+### setVerticalAlignment(ShapeTextVerticalAlignmentType) {#setVerticalAlignment-shapetextverticalalignmenttype-}
+
+<b>@deprecated.</b> Please use the 'verticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
+
+```javascript
+setVerticalAlignment(value: ShapeTextVerticalAlignmentType) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [ShapeTextVerticalAlignmentType](../shapetextverticalalignmenttype/) | The value to set. |
+
 ### getShapeTextVerticalAlignment() {#getShapeTextVerticalAlignment--}
 
 <b>@deprecated.</b> Please use the 'shapeTextVerticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
@@ -148,6 +206,10 @@ getShapeTextVerticalAlignment() : ShapeTextVerticalAlignmentType;
 
 [ShapeTextVerticalAlignmentType](../shapetextverticalalignmenttype/)
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 ### setShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType) {#setShapeTextVerticalAlignment-shapetextverticalalignmenttype-}
 
 <b>@deprecated.</b> Please use the 'shapeTextVerticalAlignment' property instead. It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel.
@@ -160,6 +222,10 @@ setShapeTextVerticalAlignment(value: ShapeTextVerticalAlignmentType) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | [ShapeTextVerticalAlignmentType](../shapetextverticalalignmenttype/) | The value to set. |
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.VerticalAlignment property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getResizeToFitText() {#getResizeToFitText--}
 
@@ -183,6 +249,32 @@ setResizeToFitText(value: boolean) : void;
 | --- | --- | --- |
 | value | boolean | The value to set. |
 
+### getTextDirection() {#getTextDirection--}
+
+<b>@deprecated.</b> Please use the 'textDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+```javascript
+getTextDirection() : TextVerticalType;
+```
+
+
+**Returns**
+
+[TextVerticalType](../textverticaltype/)
+
+### setTextDirection(TextVerticalType) {#setTextDirection-textverticaltype-}
+
+<b>@deprecated.</b> Please use the 'textDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
+
+```javascript
+setTextDirection(value: TextVerticalType) : void;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | [TextVerticalType](../textverticaltype/) | The value to set. |
+
 ### getShapeTextDirection() {#getShapeTextDirection--}
 
 <b>@deprecated.</b> Please use the 'shapeTextDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
@@ -196,6 +288,10 @@ getShapeTextDirection() : TextVerticalType;
 
 [TextVerticalType](../textverticaltype/)
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 ### setShapeTextDirection(TextVerticalType) {#setShapeTextDirection-textverticaltype-}
 
 <b>@deprecated.</b> Please use the 'shapeTextDirection' property instead. Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel
@@ -208,6 +304,10 @@ setShapeTextDirection(value: TextVerticalType) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | [TextVerticalType](../textverticaltype/) | The value to set. |
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextBoxOptions.TextDirection property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getLeftMarginPt() {#getLeftMarginPt--}
 

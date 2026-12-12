@@ -2,64 +2,55 @@
 title: "CellWatchCollection Class"
 linktitle: "CellWatchCollection"
 articleTitle: "CellWatchCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the collection of cells on this worksheet being watched in the 'watch window'."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CellWatchCollection class. Represents the collection of cells on this worksheet being watched in the 'watch window'."
 type: docs
-weight: 610
-url: /python-java/asposecells.api/cellwatchcollection/
+weight: 750
+url: "/python-java/asposecells.api/cellwatchcollection/"
+keywords: "CellWatchCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CellWatchCollection class
 
 Represents the collection of cells on this worksheet being watched in the 'watch window'.
+
+```python
+class CellWatchCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [CellWatchCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | CellWatch | Gets and sets CellWatch by index. |
-| [Item (java.lang.String)](#itemjavalangstring) | CellWatch | Gets and sets CellWatch by the name of the cell. |
+| [CellWatchCollection](#constructor)() | Initializes a new instance of the CellWatchCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds CellWatch with row and column. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int) | Adds CellWatch with a row and a column. |
+| [add](#add_1)(str) | Adds CellWatch with the name of the cell. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets and sets CellWatch by index. |
+| [get](#get_1)(str) | Gets and sets CellWatch by the name of the cell. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### CellWatchCollection() {#constructor}
 
-### CellWatchCollection.Count property {#count}
+Initializes a new instance of the CellWatchCollection class.
 
-**Type:** int
+### add(int, int) {#add}
 
-### CellWatchCollection.Item (int) property {#itemint}
+Adds CellWatch with a row and a column.
 
-Gets and sets CellWatch by index.
-
-**Type:** CellWatch
-
-### CellWatchCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets and sets CellWatch by the name of the cell.
-
-**Type:** CellWatch
-
-### add(row, column) (1 of 3) {#add}
-
-Adds CellWatch with row and column.
+```python
+def add(self, row : int, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -68,36 +59,51 @@ Adds CellWatch with row and column.
 
 **Returns:** Returns the position of this item in the collection.
 
----
+### add(str) {#add_1}
 
-### add(cellName) (2 of 3) {#add-1}
+Adds CellWatch with the name of the cell.
 
-Adds CellWatch with the name the of cell.
+```python
+def add(self, cellName : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | The name of the cell. |
+| cellName | str | The name of the cell. |
 
----
+**Returns:** int
 
-### add(value) (3 of 3) {#add-2}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets and sets CellWatch by index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> CellWatch
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### iterator() {#iterator}
+**Returns:** [CellWatch](../../../asposecells.api/cellwatch/)
 
-### get(index) {#get}
+### get(str) {#get_1}
 
-Reserved for internal use.
+Gets and sets CellWatch by the name of the cell.
 
-### contains(value) {#contains}
+```python
+def get(self, cellName : str) -> CellWatch
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellName | str | The name of the cell. |
 
-### indexOf(value) {#indexof}
+**Returns:** [CellWatch](../../../asposecells.api/cellwatch/)
 
-Reserved for internal use.
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

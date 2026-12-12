@@ -2,21 +2,31 @@
 title: "PivotMissingItemLimitType Enum"
 linktitle: "PivotMissingItemLimitType"
 articleTitle: "PivotMissingItemLimitType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotMissingItemLimitType enum. Represents number of items to retain per field."
 type: docs
-weight: 4760
-url: /python-java/asposecells.api/pivotmissingitemlimittype/
+weight: 5270
+url: "/python-java/asposecells.api/pivotmissingitemlimittype/"
+product_version: "26.11"
 ---
-
 ## PivotMissingItemLimitType enumeration
 
-Utility class containing constants. Represents number of items to retain per field.
+Represents number of items to retain per field.
 
-## Values
+```python
+enum PivotMissingItemLimitType
+```
 
-| Name | Description |
-| --- | --- |
-| AUTOMATIC | The default number of unique items per PivotField allowed. |
-| MAX | The maximum number of unique items per PivotField allowed (>32,500). |
-| NONE | No unique items per PivotField allowed. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTOMATIC |  | The default number of unique items per PivotField allowed. |
+| MAX |  | The maximum number of unique items per PivotField allowed (>32,500). |
+| NONE |  | No unique items per PivotField allowed. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

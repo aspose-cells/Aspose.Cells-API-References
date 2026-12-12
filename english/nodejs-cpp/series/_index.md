@@ -74,6 +74,7 @@ workbook.save("output/ChartsSeries.xls");
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [colorScale](#colorScale--)| MapChartColorScale | Readonly. Represents the Series Color for the Map Chart. |
 | [isFiltered](#isFiltered--)| boolean | Indicates whether the series is selected or filtered. True indicates that this series is filtered, and it will not be displayed on the chart. |
 | [layoutProperties](#layoutProperties--)| SeriesLayoutProperties | Readonly. Represents the properties of layout. |
 | [points](#points--)| ChartPointCollection | Readonly. Gets the collection of points in a series in a chart. |
@@ -133,6 +134,7 @@ workbook.save("output/ChartsSeries.xls");
 
 | Method | Description |
 | --- | --- |
+| [getColorScale()](#getColorScale--)| <b>@deprecated.</b> Please use the 'colorScale' property instead. Represents the Series Color for the Map Chart. |
 | [isFiltered()](#isFiltered--)| <b>@deprecated.</b> Please use the 'isFiltered' property instead. Indicates whether the series is selected or filtered. True indicates that this series is filtered, and it will not be displayed on the chart. |
 | [setIsFiltered(boolean)](#setIsFiltered-boolean-)| <b>@deprecated.</b> Please use the 'isFiltered' property instead. Indicates whether the series is selected or filtered. True indicates that this series is filtered, and it will not be displayed on the chart. |
 | [getLayoutProperties()](#getLayoutProperties--)| <b>@deprecated.</b> Please use the 'layoutProperties' property instead. Represents the properties of layout. |
@@ -220,6 +222,15 @@ workbook.save("output/ChartsSeries.xls");
 | [getShapeProperties()](#getShapeProperties--)| <b>@deprecated.</b> Please use the 'shapeProperties' property instead. Gets the [ShapePropertyCollection](../shapepropertycollection/) object that holds the visual shape properties of the Series. |
 | [move(number)](#move-number-)| Moves the series up or down. |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
+
+
+### colorScale {#colorScale--}
+
+Readonly. Represents the Series Color for the Map Chart.
+
+```javascript
+colorScale : MapChartColorScale;
+```
 
 
 ### isFiltered {#isFiltered--}
@@ -758,6 +769,19 @@ Readonly. Gets the [ShapePropertyCollection](../shapepropertycollection/) object
 shapeProperties : ShapePropertyCollection;
 ```
 
+
+### getColorScale() {#getColorScale--}
+
+<b>@deprecated.</b> Please use the 'colorScale' property instead. Represents the Series Color for the Map Chart.
+
+```javascript
+getColorScale() : MapChartColorScale;
+```
+
+
+**Returns**
+
+[MapChartColorScale](../mapchartcolorscale/)
 
 ### isFiltered() {#isFiltered--}
 

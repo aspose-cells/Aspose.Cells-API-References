@@ -2,83 +2,78 @@
 title: "ShapePathPointCollection Class"
 linktitle: "ShapePathPointCollection"
 articleTitle: "ShapePathPointCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all shape path points."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapePathPointCollection class. Represents all shape path points."
 type: docs
-weight: 5900
-url: /python-java/asposecells.api/shapepathpointcollection/
+weight: 6490
+url: "/python-java/asposecells.api/shapepathpointcollection/"
+keywords: "ShapePathPointCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ShapePathPointCollection class
 
 Represents all shape path points.
+
+```python
+class ShapePathPointCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ShapePathPointCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ShapePathPoint | Gets shape path point by index. |
+| [ShapePathPointCollection](#constructor)() | Initializes a new instance of the ShapePathPointCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a path point. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int) | :deprecated: Use the MoveTo,LineTo,CubicBezierTo and ArcTo methods in ShapePath instead. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets shape path point by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### ShapePathPointCollection() {#constructor}
 
-### ShapePathPointCollection.Count property {#count}
+Initializes a new instance of the ShapePathPointCollection class.
 
-**Type:** int
+### add(int, int) {#add}
 
-### ShapePathPointCollection.Item (int) property {#itemint}
+:deprecated: Use the MoveTo,LineTo,CubicBezierTo and ArcTo methods in ShapePath instead.
 
-Gets shape path point by index.
-
-**Type:** ShapePathPoint
-
-### add(x, y) (1 of 2) {#add}
-
-Adds a path point.
+```python
+def add(self, x : int, y : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| x | int | The x coordinate. |
-| y | int | The y coordinate. |
+| x | int |  |
+| y | int |  |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets shape path point by index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> ShapePathPoint
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index |
 
-### iterator() {#iterator}
+**Returns:** Returns ShapePathPoint object
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

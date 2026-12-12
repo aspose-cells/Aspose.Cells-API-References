@@ -2,53 +2,99 @@
 title: "SlicerCache Class"
 linktitle: "SlicerCache"
 articleTitle: "SlicerCache"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represent summary description of slicer cache"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SlicerCache class. Represent summary description of slicer cache"
 type: docs
-weight: 6080
-url: /python-java/asposecells.api/slicercache/
+weight: 6670
+url: "/python-java/asposecells.api/slicercache/"
+keywords: "SlicerCache, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SlicerCache class
 
 Represent summary description of slicer cache
 
-## Properties
+```python
+class SlicerCache
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [CrossFilterType](#crossfiltertype) | int | Returns or sets whether a slicer is participating in cross filtering with other slicers that share the same slicer cache |
-| [List](#list) | boolean | Returns whether the slicer associated with the specified slicer cache is based on an Non-OLAP data source. Read-only |
-| [SlicerCacheItems](#slicercacheitems) | SlicerCacheItemCollection | Returns a SlicerCacheItem collection that contains the collection of all items in the slicer cache. Read-only |
-| [Name](#name) | String | Returns the name of the slicer cache. |
-| [SourceName](#sourcename) | String | Returns the name of this slicer cache. |
+## Methods
 
-### SlicerCache.CrossFilterType property {#crossfiltertype}
+| Name | Description |
+| --- | --- |
+| [getCrossFilterType](#getcrossfiltertype)() | :deprecated: Use Slicer.ShowTypeOfItemsWithNoData property instead. |
+| [getList](#getlist)() | Indicates whether the slicer associated with the specified slicer cache is based on an Non-OLAP data source. |
+| [getName](#getname)() | Returns the name of the slicer cache. |
+| [getSlicerCacheItems](#getslicercacheitems)() | Returns a SlicerCacheItem collection that contains the collection of all items in the slicer cache. Read-only |
+| [getSourceName](#getsourcename)() | Returns the name of this slicer cache. |
+| [setCrossFilterType](#setcrossfiltertype)(int) | :deprecated: Use Slicer.ShowTypeOfItemsWithNoData property instead. |
 
-Returns or sets whether a slicer is participating in cross filtering with other slicers that share the same slicer cache, and how cross filtering is displayed. Read/write The value of the property is SlicerCacheCrossFilterType integer constant.
+### getCrossFilterType() {#getcrossfiltertype}
 
-**Type:** int
+:deprecated: Use Slicer.ShowTypeOfItemsWithNoData property instead.
 
-### SlicerCache.List property {#list}
+```python
+def getCrossFilterType(self) -> int
+```
 
-Returns whether the slicer associated with the specified slicer cache is based on an Non-OLAP data source. Read-only
+**Returns:** int
 
-**Type:** boolean
+### getList() {#getlist}
 
-### SlicerCache.SlicerCacheItems property {#slicercacheitems}
+Indicates whether the slicer associated with the specified slicer cache is based on an Non-OLAP data source.
 
-Returns a SlicerCacheItem collection that contains the collection of all items in the slicer cache. Read-only
+```python
+def getList(self) -> bool
+```
 
-**Type:** SlicerCacheItemCollection
+**Returns:** bool
 
-### SlicerCache.Name property {#name}
+### getName() {#getname}
 
 Returns the name of the slicer cache.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### SlicerCache.SourceName property {#sourcename}
+**Returns:** str
+
+### getSlicerCacheItems() {#getslicercacheitems}
+
+Returns a SlicerCacheItem collection that contains the collection of all items in the slicer cache. Read-only
+
+```python
+def getSlicerCacheItems(self) -> SlicerCacheItemCollection
+```
+
+**Returns:** [SlicerCacheItemCollection](../../../asposecells.api/slicercacheitemcollection/)
+
+### getSourceName() {#getsourcename}
 
 Returns the name of this slicer cache.
 
-**Type:** String
+```python
+def getSourceName(self) -> str
+```
+
+**Returns:** str
+
+### setCrossFilterType(int) {#setcrossfiltertype}
+
+:deprecated: Use Slicer.ShowTypeOfItemsWithNoData property instead.
+
+```python
+def setCrossFilterType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

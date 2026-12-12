@@ -2,25 +2,35 @@
 title: "NumberCategoryType Enum"
 linktitle: "NumberCategoryType"
 articleTitle: "NumberCategoryType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NumberCategoryType enum. Represents category type of cell's number formatting."
 type: docs
-weight: 3910
-url: /python-java/asposecells.api/numbercategorytype/
+weight: 4390
+url: "/python-java/asposecells.api/numbercategorytype/"
+product_version: "26.11"
 ---
-
 ## NumberCategoryType enumeration
 
-Utility class containing constants. Represents category type of cell's number formatting.
+Represents category type of cell's number formatting.
 
-## Values
+```python
+enum NumberCategoryType
+```
 
-| Name | Description |
-| --- | --- |
-| GENERAL | General |
-| TEXT | Text |
-| NUMBER | Number |
-| DATE | Date or Date and Time |
-| TIME | Time |
-| FRACTION | Fraction |
-| SCIENTIFIC | Scientific |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| GENERAL |  | General |
+| TEXT |  | Text |
+| NUMBER |  | Number |
+| DATE |  | Date or Date and Time |
+| TIME |  | Time |
+| FRACTION |  | Fraction |
+| SCIENTIFIC |  | Scientific |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

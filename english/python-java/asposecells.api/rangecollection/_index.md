@@ -2,71 +2,82 @@
 title: "RangeCollection Class"
 linktitle: "RangeCollection"
 articleTitle: "RangeCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Range objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RangeCollection class. Encapsulates a collection of Range objects."
 type: docs
-weight: 5280
-url: /python-java/asposecells.api/rangecollection/
+weight: 5830
+url: "/python-java/asposecells.api/rangecollection/"
+keywords: "RangeCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RangeCollection class
 
-Encapsulates a collection of Range objects.
+Encapsulates a collection of [Range](../range/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Range | Gets the Range element at the specified index. |
+```python
+class RangeCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a Range item to the collection. |
-| [addRange](#addrange) |  |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(Range) | :deprecated: Use RangeCollection.AddRange(Range) method instead. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addRange](#addrange)(Range) | Adds a Range item to the collection. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Range element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### RangeCollection.Count property {#count}
+### add(Range) {#add}
 
-**Type:** int
+:deprecated: Use RangeCollection.AddRange(Range) method instead.
 
-### RangeCollection.Item (int) property {#itemint}
-
-Gets the Range element at the specified index.
-
-**Type:** Range
-
-### add(range) {#add}
-
-Adds a Range item to the collection.
+```python
+def add(self, range : Range) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| range | Range | Range object |
+| range | Range |  |
 
-### addRange(range) {#addrange}
+**Returns:** int
 
-### clear() {#clear}
+### addRange(Range) {#addrange}
 
-### removeAt(index) {#removeat}
+Adds a Range item to the collection.
 
-### iterator() {#iterator}
+```python
+def addRange(self, range : Range) -> int
+```
 
-### get(index) {#get}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| range | Range | the range to be added |
 
-Reserved for internal use.
+**Returns:** index of the added range in this collection
 
-### contains(value) {#contains}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets the Range element at the specified index.
 
-### indexOf(value) {#indexof}
+```python
+def get(self, index : int) -> Range
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -4,7 +4,7 @@ linktitle: GetUnderlineColor
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextOptions::GetUnderlineColor method. Gets or sets the color of underline in C++.'
 type: docs
-weight: 1700
+weight: 1800
 url: /cpp/aspose.cells.drawing.texts/textoptions/getunderlinecolor/
 ---
 ## TextOptions::GetUnderlineColor method

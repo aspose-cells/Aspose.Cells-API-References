@@ -4,7 +4,7 @@ linktitle: SetMaxUniqueItemsPerField
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::SetMaxUniqueItemsPerField method. Gets and set the limitation of unique items per field in C++.'
 type: docs
-weight: 5900
+weight: 6100
 url: /cpp/aspose.cells/workbooksettings/setmaxuniqueitemsperfield/
 ---
 ## WorkbookSettings::SetMaxUniqueItemsPerField method

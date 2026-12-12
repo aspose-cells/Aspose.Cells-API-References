@@ -2,33 +2,50 @@
 title: "PivotFieldGroupSettings Class"
 linktitle: "PivotFieldGroupSettings"
 articleTitle: "PivotFieldGroupSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the group setting of pivot field."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotFieldGroupSettings class. Represents the group setting of pivot field."
 type: docs
-weight: 4590
-url: /python-java/asposecells.api/pivotfieldgroupsettings/
+weight: 5100
+url: "/python-java/asposecells.api/pivotfieldgroupsettings/"
+keywords: "PivotFieldGroupSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotFieldGroupSettings class
 
 Represents the group setting of pivot field.
+
+```python
+class PivotFieldGroupSettings
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PivotFieldGroupSettings](#constructor) |  |
+| [PivotFieldGroupSettings](#constructor)() | Initializes a new instance of the PivotFieldGroupSettings class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the group type of pivot field. The value of the property is PivotFieldGroupType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getType](#gettype)() | Gets the group type of pivot field. See PivotFieldGroupType |
 
 ### PivotFieldGroupSettings() {#constructor}
 
-### PivotFieldGroupSettings.Type property {#type}
+Initializes a new instance of the PivotFieldGroupSettings class.
 
-Gets the group type of pivot field. The value of the property is PivotFieldGroupType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the group type of pivot field. See PivotFieldGroupType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

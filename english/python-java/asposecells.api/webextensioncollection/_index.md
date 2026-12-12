@@ -2,90 +2,95 @@
 title: "WebExtensionCollection Class"
 linktitle: "WebExtensionCollection"
 articleTitle: "WebExtensionCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of web extension."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebExtensionCollection class. Represents the list of web extension."
 type: docs
-weight: 7430
-url: /python-java/asposecells.api/webextensioncollection/
+weight: 8100
+url: "/python-java/asposecells.api/webextensioncollection/"
+keywords: "WebExtensionCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebExtensionCollection class
 
 Represents the list of web extension.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | WebExtension | Gets web extension by the specific index. |
+```python
+class WebExtensionCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a web extension. |
-| [addWebVideoPlayer](#addwebvideoplayer) | Add a web video player into exel. |
-| [removeAt](#removeat) | Remove web extension by the index. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)() | Adds a web extension. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addWebVideoPlayer](#addwebvideoplayer)(str, bool, int, int) | Add a web video player into exel. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets web extension by the specific index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove web extension by the index. |
 
-### WebExtensionCollection.Count property {#count}
-
-**Type:** int
-
-### WebExtensionCollection.Item (int) property {#itemint}
-
-Gets web extension by the specific index.
-
-**Type:** WebExtension
-
-### add() (1 of 2) {#add}
+### add() {#add}
 
 Adds a web extension.
 
-**Returns:** The index.
+```python
+def add(self) -> int
+```
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
-
-Reserved for internal use.
-
-### addWebVideoPlayer(url, autoPlay, startTime, endTime) {#addwebvideoplayer}
+### addWebVideoPlayer(str, bool, int, int) {#addwebvideoplayer}
 
 Add a web video player into exel.
 
+```python
+def addWebVideoPlayer(self, url : str, autoPlay : bool, startTime : int, endTime : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| url | String |  |
-| autoPlay | boolean | Indicates whether auto playing the video. |
+| url | str |  |
+| autoPlay | bool | Indicates whether auto playing the video. |
 | startTime | int | The start time in unit of seconds. |
 | endTime | int | The end time in unit of seconds. |
 
-### removeAt(index) {#removeat}
+**Returns:** int
 
-Remove web extension by the index.
+### get(int) {#get}
+
+Gets web extension by the specific index.
+
+```python
+def get(self, index : int) -> WebExtension
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The index. |
 
-### clear() {#clear}
+**Returns:** The web extension.
 
-### iterator() {#iterator}
+### removeAt(int) {#removeat}
 
-### get(index) {#get}
+Remove web extension by the index.
 
-Reserved for internal use.
+```python
+def removeAt(self, index : int) -> None
+```
 
-### contains(value) {#contains}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-Reserved for internal use.
+**Returns:** None
 
-### indexOf(value) {#indexof}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

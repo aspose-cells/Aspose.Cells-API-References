@@ -35,7 +35,7 @@ class WorkbookSettings
 | [GetDefaultImageResolution()](./getdefaultimageresolution/) | Gets and sets default resolution of image. |
 | [GetDefaultStyleSettings()](./getdefaultstylesettings/) | Gets the settings for default values of style-related properties for this workbook. |
 | [GetDiscardImageEditData()](./getdiscardimageeditdata/) | Indicates whether discarding editting image data. |
-| [GetDisplayDrawingObjects()](./getdisplaydrawingobjects/) | Indicates whether and how to show objects in the workbook. |
+| [GetDisplayDrawingObjects()](./getdisplaydrawingobjects/) |  **(Deprecated)** Indicates whether and how to show objects in the workbook. |
 | [GetEnableMacros()](./getenablemacros/) | Enable macros;. |
 | [GetFirstVisibleTab()](./getfirstvisibletab/) | Gets or sets the first visible worksheet tab. |
 | [GetFormulaSettings()](./getformulasettings/) | Gets the settings for formula-related features. |
@@ -55,7 +55,7 @@ class WorkbookSettings
 | [GetProtectionType()](./getprotectiontype/) | Gets the protection type of the workbook. |
 | [GetQuotePrefixToStyle()](./getquoteprefixtostyle/) | Indicates whether setting Style.QuotePrefix property when entering the string value(which starts  with single quote mark ) to the cell. |
 | [GetRegion()](./getregion/) | Gets or sets the regional settings for workbook. |
-| [GetRemovePersonalInformation()](./getremovepersonalinformation/) | True if personal information can be removed from the specified workbook. |
+| [GetRemovePersonalInformation()](./getremovepersonalinformation/) | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [GetRepairLoad()](./getrepairload/) | Indicates whether the application last opened the workbook in safe or repair mode. |
 | [GetShapeDisplayType()](./getshapedisplaytype/) | Gets and sets how the application displays shapes in this workbook. |
 | [GetShared()](./getshared/) | Gets or sets a value that indicates whether the [Workbook](../workbook/) is shared. |
@@ -106,7 +106,7 @@ class WorkbookSettings
 | [SetDate1904(bool value)](./setdate1904/) | Gets or sets a value which represents if the workbook uses the 1904 date system. |
 | [SetDefaultImageResolution(int32_t value)](./setdefaultimageresolution/) | Gets and sets default resolution of image. |
 | [SetDiscardImageEditData(bool value)](./setdiscardimageeditdata/) | Indicates whether discarding editting image data. |
-| [SetDisplayDrawingObjects(DisplayDrawingObjects value)](./setdisplaydrawingobjects/) | Indicates whether and how to show objects in the workbook. |
+| [SetDisplayDrawingObjects(DisplayDrawingObjects value)](./setdisplaydrawingobjects/) |  **(Deprecated)** Indicates whether and how to show objects in the workbook. |
 | [SetEnableMacros(bool value)](./setenablemacros/) | Enable macros;. |
 | [SetFirstVisibleTab(int32_t value)](./setfirstvisibletab/) | Gets or sets the first visible worksheet tab. |
 | [SetGlobalizationSettings(GlobalizationSettings* value)](./setglobalizationsettings/) | Gets and sets the globalization settings. |
@@ -129,7 +129,7 @@ class WorkbookSettings
 | [SetPropertiesFollowChartPoint(bool value)](./setpropertiesfollowchartpoint/) | Indicates whether datapoint properties and datalabels in all charts in this workbook follow their reference. |
 | [SetQuotePrefixToStyle(bool value)](./setquoteprefixtostyle/) | Indicates whether setting Style.QuotePrefix property when entering the string value(which starts  with single quote mark ) to the cell. |
 | [SetRegion(CountryCode value)](./setregion/) | Gets or sets the regional settings for workbook. |
-| [SetRemovePersonalInformation(bool value)](./setremovepersonalinformation/) | True if personal information can be removed from the specified workbook. |
+| [SetRemovePersonalInformation(bool value)](./setremovepersonalinformation/) | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [SetRepairLoad(bool value)](./setrepairload/) | Indicates whether the application last opened the workbook in safe or repair mode. |
 | [SetShapeDisplayType(ShapeDisplayType value)](./setshapedisplaytype/) | Gets and sets how the application displays shapes in this workbook. |
 | [SetShared(bool value)](./setshared/) | Gets or sets a value that indicates whether the [Workbook](../workbook/) is shared. |

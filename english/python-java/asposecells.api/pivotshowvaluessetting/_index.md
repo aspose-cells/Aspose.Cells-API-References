@@ -1,47 +1,31 @@
 ---
-title: "PivotShowValuesSetting Class"
+title: "PivotShowValuesSetting Enum"
 linktitle: "PivotShowValuesSetting"
 articleTitle: "PivotShowValuesSetting"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the settings about showing values as when the ShowDataAs calculation is in use."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotShowValuesSetting enum. Represents the settings about showing values as when the ShowDataAs calculation is in use."
 type: docs
-weight: 4810
-url: /python-java/asposecells.api/pivotshowvaluessetting/
+weight: 5340
+url: "/python-java/asposecells.api/pivotshowvaluessetting/"
+product_version: "26.11"
 ---
-
-## PivotShowValuesSetting class
+## PivotShowValuesSetting enumeration
 
 Represents the settings about showing values as when the ShowDataAs calculation is in use.
 
-## Properties
+```python
+enum PivotShowValuesSetting
+```
 
-| Name | Type | Description |
+### Values
+
+| Name | Value | Description |
 | --- | --- | --- |
-| [CalculationType](#calculationtype) | int | Represents how to show values of a data field in the pivot report. The value of the property is PivotFieldDataDisplayFor |
-| [BaseFieldIndex](#basefieldindex) | int | Represents the base field for a ShowDataAs calculation when the ShowDataAs calculation is in use. |
-| [BaseItemPositionType](#baseitempositiontype) | int | Represents type of the base pivot item in the base field when the ShowDataAs calculation is in use. Valid only for data  |
-| [BaseItemIndex](#baseitemindex) | int | Represents the custom index of the pivot item in the base field when the ShowDataAs calculation is in use. Valid only fo |
+| PREVIOUS_PIVOT_ITEM |  | Special base item index: use the preceding pivot item. Valid for "Show Values As" calculations; effective in Excel 2010 and later. |
+| NEXT_PIVOT_ITEM |  | Special base item index: use the succeeding pivot item. Valid for "Show Values As" calculations; effective in Excel 2010 and later. |
 
-### PivotShowValuesSetting.CalculationType property {#calculationtype}
+### See Also
 
-Represents how to show values of a data field in the pivot report. The value of the property is PivotFieldDataDisplayFormat integer constant.
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Type:** int
-
-### PivotShowValuesSetting.BaseFieldIndex property {#basefieldindex}
-
-Represents the base field for a ShowDataAs calculation when the ShowDataAs calculation is in use.
-
-**Type:** int
-
-### PivotShowValuesSetting.BaseItemPositionType property {#baseitempositiontype}
-
-Represents type of the base pivot item in the base field when the ShowDataAs calculation is in use. Valid only for data fields. Because PivotItemPosition.Custom is only for read,if you need to set PivotItemPosition.Custom, please set PivotField.BaseItemIndex attribute. The value of the property is PivotItemPositionType integer constant.
-
-**Type:** int
-
-### PivotShowValuesSetting.BaseItemIndex property {#baseitemindex}
-
-Represents the custom index of the pivot item in the base field when the ShowDataAs calculation is in use. Valid only for data fields.
-
-**Type:** int

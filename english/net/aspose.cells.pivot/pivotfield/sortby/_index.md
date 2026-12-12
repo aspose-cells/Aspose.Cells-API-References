@@ -208,4 +208,27 @@ public void SortBy(SortOrder sortType, int fieldSortedBy, string cellName)
 * namespace [Aspose.Cells.Pivot](../../../aspose.cells.pivot/)
 * assembly [Aspose.Cells](../../../)
 
+---
+
+## SortBy(SortOrder, string, string) {#sortby_4}
+
+Sorts this pivot field.
+
+```csharp
+public void SortBy(SortOrder sortType, string fieldSortedBy, string cellName)
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sortType | SortOrder | The type of sorting this field. |
+| fieldSortedBy | String | The name of pivot field sorted by. null means sorting by data labels of this field, others mean the name of data field sorted by. |
+| cellName | String | Sort by values in the row or column. If Null, group by total of the field, else group by values in selected column or row. |
+
+### See Also
+
+* enum [SortOrder](../../../aspose.cells/sortorder/)
+* class [PivotField](../)
+* namespace [Aspose.Cells.Pivot](../../../aspose.cells.pivot/)
+* assembly [Aspose.Cells](../../../)
+
 

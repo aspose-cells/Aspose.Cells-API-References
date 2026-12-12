@@ -2,46 +2,73 @@
 title: "TickLabelItem Class"
 linktitle: "TickLabelItem"
 articleTitle: "TickLabelItem"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a tick label in the chart."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TickLabelItem class. Represents a tick label in the chart."
 type: docs
-weight: 6940
-url: /python-java/asposecells.api/ticklabelitem/
+weight: 7590
+url: "/python-java/asposecells.api/ticklabelitem/"
+keywords: "TickLabelItem, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TickLabelItem class
 
 Represents a tick label in the chart.
 
-## Properties
+```python
+class TickLabelItem
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [X](#x) | float | X coordinates of Ticklabel item in ratio of chart width. |
-| [Y](#y) | float | Y coordinates of Ticklabel item in ratio of chart height. |
-| [Width](#width) | float | Width of Ticklabel item in ratio of chart width. |
-| [Height](#height) | float | Height of Ticklabel item in ratio of chart height. |
+## Methods
 
-### TickLabelItem.X property {#x}
+| Name | Description |
+| --- | --- |
+| [getHeight](#getheight)() | Height of Ticklabel item as a ratio of chart height. |
+| [getWidth](#getwidth)() | Width of Ticklabel item as a ratio of chart width. |
+| [getX](#getx)() | X coordinates of Ticklabel item as a ratio of chart width. |
+| [getY](#gety)() | Y coordinates of Ticklabel item as a ratio of the chart height. |
 
-X coordinates of Ticklabel item in ratio of chart width.
+### getHeight() {#getheight}
 
-**Type:** float
+Height of Ticklabel item as a ratio of chart height.
 
-### TickLabelItem.Y property {#y}
+```python
+def getHeight(self) -> float
+```
 
-Y coordinates of Ticklabel item in ratio of chart height.
+**Returns:** float
 
-**Type:** float
+### getWidth() {#getwidth}
 
-### TickLabelItem.Width property {#width}
+Width of Ticklabel item as a ratio of chart width.
 
-Width of Ticklabel item in ratio of chart width.
+```python
+def getWidth(self) -> float
+```
 
-**Type:** float
+**Returns:** float
 
-### TickLabelItem.Height property {#height}
+### getX() {#getx}
 
-Height of Ticklabel item in ratio of chart height.
+X coordinates of Ticklabel item as a ratio of chart width.
 
-**Type:** float
+```python
+def getX(self) -> float
+```
+
+**Returns:** float
+
+### getY() {#gety}
+
+Y coordinates of Ticklabel item as a ratio of the chart height.
+
+```python
+def getY(self) -> float
+```
+
+**Returns:** float
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

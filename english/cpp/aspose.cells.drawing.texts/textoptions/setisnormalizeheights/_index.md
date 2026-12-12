@@ -4,7 +4,7 @@ linktitle: SetIsNormalizeHeights
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextOptions::SetIsNormalizeHeights method. Indicates whether the normalization of height that is to be applied to the text run in C++.'
 type: docs
-weight: 2400
+weight: 2500
 url: /cpp/aspose.cells.drawing.texts/textoptions/setisnormalizeheights/
 ---
 ## TextOptions::SetIsNormalizeHeights method

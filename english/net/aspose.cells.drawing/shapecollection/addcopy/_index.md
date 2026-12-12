@@ -25,6 +25,10 @@ public Shape AddCopy(Shape sourceShape, int topRow, int top, int leftColumn, int
 
 The new [`Shape`](../../shape/) object.
 
+### Remarks
+
+Table slicers can't be copied from one workbook to another if the entire table and the slicers are not slected.
+
 ### Examples
 
 ```csharp

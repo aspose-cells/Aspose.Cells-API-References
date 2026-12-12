@@ -4,7 +4,7 @@ linktitle: GetCount
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::GetCount method. Gets the number of elements contained in the instance in C++.'
 type: docs
-weight: 5500
+weight: 5600
 url: /cpp/aspose.cells.drawing/shapecollection/getcount/
 ---
 ## ShapeCollection::GetCount method

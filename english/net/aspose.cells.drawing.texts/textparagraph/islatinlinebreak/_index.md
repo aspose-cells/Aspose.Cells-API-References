@@ -35,9 +35,8 @@ namespace AsposeCellsExamples
             TextBox textBox = worksheet.Shapes.AddTextBox(0, 0, 100, 300, 200, 100);
             textBox.Text = "This is a long Latin text that will demonstrate line breaking behavior when IsLatinLineBreak is set to different values.";
 
-            // Get the text paragraph of the text box (added explicit cast)
-            FontSetting fontSetting = (FontSetting)textBox.GetCharacters()[0];
-            TextParagraph textParagraph = ((TextParagraph)fontSetting);
+            // Get the text paragraph from the text box
+            TextParagraph textParagraph = textBox.TextBody.TextParagraphs[0];
 
             // Display the current value of IsLatinLineBreak
             Console.WriteLine("Current IsLatinLineBreak value: " + textParagraph.IsLatinLineBreak);

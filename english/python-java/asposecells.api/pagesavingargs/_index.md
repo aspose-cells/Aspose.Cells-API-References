@@ -2,32 +2,51 @@
 title: "PageSavingArgs Class"
 linktitle: "PageSavingArgs"
 articleTitle: "PageSavingArgs"
-second_title: "Aspose.Cells for Python via Java"
-description: "Info for a page saving process."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PageSavingArgs class. Info for a page saving process."
 type: docs
-weight: 4170
-url: /python-java/asposecells.api/pagesavingargs/
+weight: 4650
+url: "/python-java/asposecells.api/pagesavingargs/"
+keywords: "PageSavingArgs, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PageSavingArgs class
 
 Info for a page saving process.
 
-## Properties
+```python
+class PageSavingArgs
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [PageIndex](#pageindex) | int | Current page index, zero based. |
-| [PageCount](#pagecount) | int | Total page count. |
+## Methods
 
-### PageSavingArgs.PageIndex property {#pageindex}
+| Name | Description |
+| --- | --- |
+| [getPageCount](#getpagecount)() | Total page count. |
+| [getPageIndex](#getpageindex)() | Current page index, zero based. |
 
-Current page index, zero based.
-
-**Type:** int
-
-### PageSavingArgs.PageCount property {#pagecount}
+### getPageCount() {#getpagecount}
 
 Total page count.
 
-**Type:** int
+```python
+def getPageCount(self) -> int
+```
+
+**Returns:** int
+
+### getPageIndex() {#getpageindex}
+
+Current page index, zero based.
+
+```python
+def getPageIndex(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

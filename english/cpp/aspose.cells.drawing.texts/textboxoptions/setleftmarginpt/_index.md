@@ -4,7 +4,7 @@ linktitle: SetLeftMarginPt
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::SetLeftMarginPt method. Gets and sets the left margin in unit of Points in C++.'
 type: docs
-weight: 1300
+weight: 1700
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/setleftmarginpt/
 ---
 ## TextBoxOptions::SetLeftMarginPt method

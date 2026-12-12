@@ -2,22 +2,32 @@
 title: "VbaModuleType Enum"
 linktitle: "VbaModuleType"
 articleTitle: "VbaModuleType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.VbaModuleType enum. Represents the type of VBA module."
 type: docs
-weight: 7290
-url: /python-java/asposecells.api/vbamoduletype/
+weight: 7940
+url: "/python-java/asposecells.api/vbamoduletype/"
+product_version: "26.11"
 ---
-
 ## VbaModuleType enumeration
 
-Utility class containing constants. Represents the type of VBA module.
+Represents the type of VBA module.
 
-## Values
+```python
+enum VbaModuleType
+```
 
-| Name | Description |
-| --- | --- |
-| PROCEDURAL | Represents a procedural module. |
-| DOCUMENT | Represents a document module. |
-| CLASS | Represents a class module. |
-| DESIGNER | Represents a designer module. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| PROCEDURAL |  | Represents a procedural module. |
+| DOCUMENT |  | Represents a document module. |
+| CLASS |  | Represents a class module. |
+| DESIGNER |  | Represents a designer module. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

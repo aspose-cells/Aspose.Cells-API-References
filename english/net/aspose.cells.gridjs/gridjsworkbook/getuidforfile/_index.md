@@ -17,6 +17,10 @@ public static string GetUidForFile(string fileName)
 | --- | --- | --- |
 | fileName | String | The file name. |
 
+### Return Value
+
+The generated unique id for the file cache.
+
 ### See Also
 
 * class [GridJsWorkbook](../)

@@ -31,6 +31,7 @@ type ShapeCollection struct  {
 |[IsNull](./isnull/) | Checks whether the implementation object is nullptr. | 
 |[Get_Int](./get_int/) | Gets the Shape object at the specific index in the list. | 
 |[Get_String](./get_string/) | Gets the Shape object by the name of the shape. | 
+|[Find](./find/) | Find shape by text | 
 |[AddCopy_Shape_Int_Int_Int_Int](./addcopy_shape_int_int_int_int/) | Adds and copy a shape to the worksheet. | 
 |[AddCopy_Shape_Int_Int_Int_Int_CopyOptions](./addcopy_shape_int_int_int_int_copyoptions/) | Adds and copy a shape to the worksheet. | 
 |[AddCheckBox](./addcheckbox/) | Adds a checkbox to the worksheet. | 

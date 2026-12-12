@@ -55,7 +55,6 @@ Represents the smart art.
 | [getAnchorType()](#getAnchorType--) | Gets the type of the shape anchor placeholder. |
 | [getAutoShapeType()](#getAutoShapeType--) | Gets the auto shape type. |
 | [getBottom()](#getBottom--) | Represents the width of the shape's vertical offset from its lower bottom corner row, in unit of pixels. |
-| [getCharacters()](#getCharacters--) | Returns all Characters objects that represents a range of characters within the text . |
 | [getClass()](#getClass--) |  |
 | [getConnectionPoints()](#getConnectionPoints--) | Get the connection points |
 | [getControlData()](#getControlData--) | Gets the data of control. |
@@ -102,7 +101,10 @@ Represents the smart art.
 | [getResultOfSmartArt()](#getResultOfSmartArt--) | Converting smart art to grouped shapes. |
 | [getRichFormattings()](#getRichFormattings--) | Returns all Characters objects that represents a range of characters within the text . |
 | [getRight()](#getRight--) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [getRotation()](#getRotation--) | Gets the rotation of the shape. |
 | [getRotationAngle()](#getRotationAngle--) | Gets the rotation of the shape. |
+| [getScaleHeight()](#getScaleHeight--) | Gets the height scale,in unit of percent of the original picture height. |
+| [getScaleWidth()](#getScaleWidth--) | Gets the width scale, in unit of percent of the original picture width. |
 | [getShadowEffect()](#getShadowEffect--) | Represents a [ShadowEffect](../../com.aspose.cells/shadoweffect) object that specifies shadow effect for the chart element or shape. |
 | [getSoftEdges()](#getSoftEdges--) | Gets the radius of blur to apply to the edges, in unit of points. |
 | [getSpid()](#getSpid--) | Specifies an optional string identifier that an application can use to identify the particular shape. |
@@ -154,6 +156,7 @@ Represents the smart art.
 | [isInGroup()](#isInGroup--) | Indicates whether the shape is grouped. |
 | [isLockAspectRatio()](#isLockAspectRatio--) | True means that aspect ratio of the shape is locked. |
 | [isLocked()](#isLocked--) | True means the object can not be modified when the sheet is protected. |
+| [isLockedText()](#isLockedText--) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [isPrintable()](#isPrintable--) | Indicates whether the object is printable. |
 | [isRichText()](#isRichText--) | Whether or not the text is rich text. |
 | [isSameSetting(Object obj)](#isSameSetting-java.lang.Object-) | Returns whether the shape is same. |
@@ -197,6 +200,7 @@ Represents the smart art.
 | [setLockAspectRatio(boolean value)](#setLockAspectRatio-boolean-) | True means that aspect ratio of the shape is locked. |
 | [setLocked(boolean value)](#setLocked-boolean-) | True means the object can not be modified when the sheet is protected. |
 | [setLockedProperty(int type, boolean value)](#setLockedProperty-int-boolean-) | Set the locked property. |
+| [setLockedText(boolean value)](#setLockedText-boolean-) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [setLowerDeltaX(int value)](#setLowerDeltaX-int-) | Sets the shape's horizontal offset from its lower right corner column. |
 | [setLowerDeltaY(int value)](#setLowerDeltaY-int-) | Sets the shape's vertical offset from its lower right corner row. |
 | [setLowerRightColumn(int value)](#setLowerRightColumn-int-) | Represents lower right corner column index. |
@@ -207,7 +211,10 @@ Represents the smart art.
 | [setPrintable(boolean value)](#setPrintable-boolean-) | Indicates whether the object is printable. |
 | [setRelativeToOriginalPictureSize(boolean value)](#setRelativeToOriginalPictureSize-boolean-) | Indicates whether shape is relative to original picture size. |
 | [setRight(int value)](#setRight-int-) | Represents the width of the shape's horizontal offset from its lower right corner column, in unit of pixels. |
+| [setRotation(double value)](#setRotation-double-) | Sets the rotation of the shape. |
 | [setRotationAngle(double value)](#setRotationAngle-double-) | Sets the rotation of the shape. |
+| [setScaleHeight(int value)](#setScaleHeight-int-) | Sets the height scale,in unit of percent of the original picture height. |
+| [setScaleWidth(int value)](#setScaleWidth-int-) | Sets the width scale, in unit of percent of the original picture width. |
 | [setSoftEdges(double value)](#setSoftEdges-double-) | Sets the radius of blur to apply to the edges, in unit of points. |
 | [setText(String value)](#setText-java.lang.String-) | Sets the text of this shape. |
 | [setTextDirection(int value)](#setTextDirection-int-) | Sets the direction of the text flow for this object. |
@@ -511,26 +518,6 @@ Represents the width of the shape's vertical offset from its lower bottom corner
 
 **Returns:**
 int
-### getCharacters() {#getCharacters--}
-```
-public ArrayList getCharacters()
-```
-
-
-Returns all Characters objects that represents a range of characters within the text .
-
-**Remarks**
-
-NOTE: This method is now obsolete. Instead, please use Shape.GetRichFormattings() method. This method will be removed 12 months later since November 2023. Aspose apologizes for any inconvenience you may have experienced.
-
-**Example**
-
-```
-         FontSetting fontSetting = shape.characters(0, 4);
-```
-
-**Returns:**
-java.util.ArrayList - All Characters objects
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -804,11 +791,15 @@ public int getHeightScale()
 
 Gets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Example**
 
 ```
-         if (shape.getHeightScale() == 3)
-             shape.setHeightScale(1);
+         if (shape.getScaleHeight() == 3)
+             shape.setScaleHeight(1);
 ```
 
 **Returns:**
@@ -1340,13 +1331,17 @@ Represents the width of the shape's horizontal offset from its lower right corne
 
 **Returns:**
 int
-### getRotationAngle() {#getRotationAngle--}
+### getRotation() {#getRotation--}
 ```
-public double getRotationAngle()
+public double getRotation()
 ```
 
 
 Gets the rotation of the shape.
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Rotation
 
 **Example**
 
@@ -1360,6 +1355,72 @@ Gets the rotation of the shape.
 
 **Returns:**
 double
+### getRotationAngle() {#getRotationAngle--}
+```
+public double getRotationAngle()
+```
+
+
+Gets the rotation of the shape.
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
+**Example**
+
+```
+         //Gets rotation angle of the shape.
+         double angle = shape.getRotationAngle() ;
+ 
+         //Gets rotation angle of the shape.
+          shape.setRotationAngle(60);
+```
+
+**Returns:**
+double
+### getScaleHeight() {#getScaleHeight--}
+```
+public int getScaleHeight()
+```
+
+
+Gets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Scale Height
+
+**Example**
+
+```
+         if (shape.getScaleHeight() == 3)
+             shape.setScaleHeight(1);
+```
+
+**Returns:**
+int
+### getScaleWidth() {#getScaleWidth--}
+```
+public int getScaleWidth()
+```
+
+
+Gets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Scale Width
+
+**Example**
+
+```
+         if (shape.getScaleWidth() == 3)
+             shape.setScaleWidth(1);
+```
+
+**Returns:**
+int
 ### getShadowEffect() {#getShadowEffect--}
 ```
 public ShadowEffect getShadowEffect()
@@ -1466,15 +1527,15 @@ public TextBoxOptions getTextBoxOptions()
 
 Gets the text information in the shape
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.TextOptions.Textbox property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Example**
 
 ```
-         TextBoxOptions textBoxOpt = shape.getTextBoxOptions();
-         textBoxOpt.setShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType.LEFT);
-         textBoxOpt.setTopMarginPt(0.2d);
-         textBoxOpt.setLeftMarginPt(0.2d);
-         textBoxOpt.setRightMarginPt(0.2d);
-         textBoxOpt.setBottomMarginPt(0.2d);
+         if (shape.getTextDirection() == com.aspose.cells.TextDirectionType.CONTEXT)
+             shape.setTextDirection(com.aspose.cells.TextDirectionType.LEFT_TO_RIGHT);
 ```
 
 **Returns:**
@@ -1969,11 +2030,15 @@ public int getWidthScale()
 
 Gets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Example**
 
 ```
-         if (shape.getWidthScale() == 3)
-             shape.setWidthScale(1);
+         if (shape.getScaleWidth() == 3)
+             shape.setScaleWidth(1);
 ```
 
 **Returns:**
@@ -2252,6 +2317,10 @@ public boolean isLocked()
 
 True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
 
+**Remarks**
+
+Only works when worksheet is protected.
+
 **Example**
 
 ```
@@ -2265,6 +2334,30 @@ True means the object can not be modified when the sheet is protected. Note that
          if (shape.getWorksheet().isProtected() &&!shape.isLocked())
          {
              shape.setLocked(true);
+         }
+```
+
+**Returns:**
+boolean
+### isLockedText() {#isLockedText--}
+```
+public boolean isLockedText()
+```
+
+
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+**Remarks**
+
+Only works when worksheet is protected.
+
+**Example**
+
+```
+         // Gets or sets the text lock status of a specified shape.
+         if (shape.getWorksheet().isProtected() &&!shape.isLockedText())
+         {
+             shape.setLockedText(true);
          }
 ```
 
@@ -2700,6 +2793,10 @@ public void setHeightScale(int value)
 
 Sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the HeightScale property only returns 100;
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleHeight property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -2922,6 +3019,10 @@ public void setLocked(boolean value)
 
 True means the object can not be modified when the sheet is protected. Note that this value is meaningful only if the worksheet or objects in the worksheet are protected.
 
+**Remarks**
+
+Only works when worksheet is protected.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -2946,6 +3047,23 @@ Set the locked property.
 | --- | --- | --- |
 | type | int | [ShapeLockType](../../com.aspose.cells/shapelocktype). The locked type. |
 | value | boolean | The value of the property. |
+
+### setLockedText(boolean value) {#setLockedText-boolean-}
+```
+public void setLockedText(boolean value)
+```
+
+
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
+
+**Remarks**
+
+Only works when worksheet is protected.
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | boolean |  |
 
 ### setLowerDeltaX(int value) {#setLowerDeltaX-int-}
 ```
@@ -3087,6 +3205,23 @@ Represents the width of the shape's horizontal offset from its lower right corne
 | --- | --- | --- |
 | value | int |  |
 
+### setRotation(double value) {#setRotation-double-}
+```
+public void setRotation(double value)
+```
+
+
+Sets the rotation of the shape.
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Rotation
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | double |  |
+
 ### setRotationAngle(double value) {#setRotationAngle-double-}
 ```
 public void setRotationAngle(double value)
@@ -3095,10 +3230,48 @@ public void setRotationAngle(double value)
 
 Sets the rotation of the shape.
 
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
+
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | double |  |
+
+### setScaleHeight(int value) {#setScaleHeight-int-}
+```
+public void setScaleHeight(int value)
+```
+
+
+Sets the height scale,in unit of percent of the original picture height. If the shape is not picture ,the ScaleHeight property only returns 100;
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Scale Height
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+### setScaleWidth(int value) {#setScaleWidth-int-}
+```
+public void setScaleWidth(int value)
+```
+
+
+Sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the ScaleWidth property only returns 100;
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&Properties -> Size-> Scale Width
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
 ### setSoftEdges(double value) {#setSoftEdges-double-}
 ```
@@ -3483,6 +3656,10 @@ public void setWidthScale(int value)
 
 
 Sets the width scale, in unit of percent of the original picture width. If the shape is not picture ,the WidthScale property only returns 100;
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use Shape.ScaleWidth property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 **Parameters:**
 | Parameter | Type | Description |

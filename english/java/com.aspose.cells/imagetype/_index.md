@@ -29,6 +29,7 @@ Specifies the type (format) of an image.
 | [SVM](#SVM) | Svm |
 | [TIFF](#TIFF) | Tiff |
 | [UNKNOWN](#UNKNOWN) | An unknown image type. |
+| [WDP](#WDP) | Weppy image format |
 | [WEB_P](#WEB-P) | Weppy image format |
 | [WMF](#WMF) | Windows Metafile. |
 ## Methods
@@ -139,6 +140,14 @@ public static final int UNKNOWN
 
 
 An unknown image type.
+
+### WDP {#WDP}
+```
+public static final int WDP
+```
+
+
+Weppy image format
 
 ### WEB_P {#WEB-P}
 ```

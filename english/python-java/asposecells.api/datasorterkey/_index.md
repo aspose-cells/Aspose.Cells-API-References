@@ -2,60 +2,95 @@
 title: "DataSorterKey Class"
 linktitle: "DataSorterKey"
 articleTitle: "DataSorterKey"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the key of the data sorter."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DataSorterKey class. Represents the key of the data sorter."
 type: docs
-weight: 1620
-url: /python-java/asposecells.api/datasorterkey/
+weight: 1770
+url: "/python-java/asposecells.api/datasorterkey/"
+keywords: "DataSorterKey, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DataSorterKey class
 
 Represents the key of the data sorter.
 
-## Properties
+```python
+class DataSorterKey
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Order](#order) | int | Indicates the order of sorting. The value of the property is SortOrder integer constant. |
-| [Index](#index) | int | Gets the sorted column index(absolute position, column A is 0, B is 1, ...). |
-| [Type](#type) | int | Represents the type of sorting. The value of the property is SortOnType integer constant. |
-| [IconSetType](#iconsettype) | int | Represents the icon set type. The value of the property is IconSetType integer constant. Only takes effect when Type is  |
-| [IconId](#iconid) | int | Represents the id of the icon set type. Only takes effect when Type is SortOnType.ICON . |
-| [Color](#color) | Color | Gets the sorted color. Only takes effect when Type is SortOnType.CELL_COLOR or SortOnType.FONT_COLOR . |
+## Methods
 
-### DataSorterKey.Order property {#order}
+| Name | Description |
+| --- | --- |
+| [getColor](#getcolor)() | Gets the sorted color. |
+| [getIconId](#geticonid)() | Represents the id of the icon set type. |
+| [getIconSetType](#geticonsettype)() | Represents the icon set type. See IconSetType |
+| [getIndex](#getindex)() | Gets the sorted column index(absolute position, column A is 0, B is 1, ...). |
+| [getOrder](#getorder)() | Indicates the order of sorting. See SortOrder |
+| [getType](#gettype)() | Represents the type of sorting. See SortOnType |
 
-Indicates the order of sorting. The value of the property is SortOrder integer constant.
+### getColor() {#getcolor}
 
-**Type:** int
+Gets the sorted color.
 
-### DataSorterKey.Index property {#index}
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getIconId() {#geticonid}
+
+Represents the id of the icon set type.
+
+```python
+def getIconId(self) -> int
+```
+
+**Returns:** int
+
+### getIconSetType() {#geticonsettype}
+
+Represents the icon set type. See IconSetType
+
+```python
+def getIconSetType(self) -> int
+```
+
+**Returns:** int
+
+### getIndex() {#getindex}
 
 Gets the sorted column index(absolute position, column A is 0, B is 1, ...).
 
-**Type:** int
+```python
+def getIndex(self) -> int
+```
 
-### DataSorterKey.Type property {#type}
+**Returns:** int
 
-Represents the type of sorting. The value of the property is SortOnType integer constant.
+### getOrder() {#getorder}
 
-**Type:** int
+Indicates the order of sorting. See SortOrder
 
-### DataSorterKey.IconSetType property {#iconsettype}
+```python
+def getOrder(self) -> int
+```
 
-Represents the icon set type. The value of the property is IconSetType integer constant. Only takes effect when Type is SortOnType.ICON .
+**Returns:** int
 
-**Type:** int
+### getType() {#gettype}
 
-### DataSorterKey.IconId property {#iconid}
+Represents the type of sorting. See SortOnType
 
-Represents the id of the icon set type. Only takes effect when Type is SortOnType.ICON .
+```python
+def getType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### DataSorterKey.Color property {#color}
+### See Also
 
-Gets the sorted color. Only takes effect when Type is SortOnType.CELL_COLOR or SortOnType.FONT_COLOR .
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-**Type:** Color

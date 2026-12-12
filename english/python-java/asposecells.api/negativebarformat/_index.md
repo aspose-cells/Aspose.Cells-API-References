@@ -2,46 +2,133 @@
 title: "NegativeBarFormat Class"
 linktitle: "NegativeBarFormat"
 articleTitle: "NegativeBarFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the color settings of the data bars for negative values that are defined by a data bar conditional formatting rule."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NegativeBarFormat class. Represents the color settings of the data bars for negative values that are defined by a data bar conditional format..."
 type: docs
-weight: 3880
-url: /python-java/asposecells.api/negativebarformat/
+weight: 4360
+url: "/python-java/asposecells.api/negativebarformat/"
+keywords: "NegativeBarFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## NegativeBarFormat class
 
 Represents the color settings of the data bars for negative values that are defined by a data bar conditional formatting rule.
 
-## Properties
+```python
+class NegativeBarFormat
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getBorderColor](#getbordercolor)() | Gets a FormatColor object that you can use to specify the border color for negative data bars. |
+| [getBorderColorType](#getbordercolortype)() | Indicates whether to use the same border color as positive data bars. See DataBarNegativeColorType |
+| [getColor](#getcolor)() | Gets a FormatColor object that you can use to specify the fill color for negative data bars. |
+| [getColorType](#getcolortype)() | Gets whether to use the same fill color as positive data bars. See DataBarNegativeColorType |
+| [setBorderColor](#setbordercolor)(Color) | Sets a FormatColor object that you can use to specify the border color for negative data bars. |
+| [setBorderColorType](#setbordercolortype)(int) | Indicates whether to use the same border color as positive data bars. See DataBarNegativeColorType |
+| [setColor](#setcolor)(Color) | Sets a FormatColor object that you can use to specify the fill color for negative data bars. |
+| [setColorType](#setcolortype)(int) | Sets whether to use the same fill color as positive data bars. See DataBarNegativeColorType |
+
+### getBorderColor() {#getbordercolor}
+
+Gets a FormatColor object that you can use to specify the border color for negative data bars.
+
+```python
+def getBorderColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getBorderColorType() {#getbordercolortype}
+
+Indicates whether to use the same border color as positive data bars. See DataBarNegativeColorType
+
+```python
+def getBorderColorType(self) -> int
+```
+
+**Returns:** int
+
+### getColor() {#getcolor}
+
+Gets a FormatColor object that you can use to specify the fill color for negative data bars.
+
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getColorType() {#getcolortype}
+
+Gets whether to use the same fill color as positive data bars. See DataBarNegativeColorType
+
+```python
+def getColorType(self) -> int
+```
+
+**Returns:** int
+
+### setBorderColor(Color) {#setbordercolor}
+
+Sets a FormatColor object that you can use to specify the border color for negative data bars.
+
+```python
+def setBorderColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [BorderColor](#bordercolor) | Color | Gets or sets a FormatColor object that you can use to specify the border color for negative data bars. |
-| [BorderColorType](#bordercolortype) | int | Gets whether to use the same border color as positive data bars. The value of the property is DataBarNegativeColorType i |
-| [Color](#color) | Color | Gets or sets a FormatColor object that you can use to specify the fill color for negative data bars. |
-| [ColorType](#colortype) | int | Gets or sets whether to use the same fill color as positive data bars. The value of the property is DataBarNegativeColor |
+| value | Color |  |
 
-### NegativeBarFormat.BorderColor property {#bordercolor}
+**Returns:** None
 
-Gets or sets a FormatColor object that you can use to specify the border color for negative data bars.
+### setBorderColorType(int) {#setbordercolortype}
 
-**Type:** Color
+Indicates whether to use the same border color as positive data bars. See DataBarNegativeColorType
 
-### NegativeBarFormat.BorderColorType property {#bordercolortype}
+```python
+def setBorderColorType(self, value : int) -> None
+```
 
-Gets whether to use the same border color as positive data bars. The value of the property is DataBarNegativeColorType integer constant.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** int
+**Returns:** None
 
-### NegativeBarFormat.Color property {#color}
+### setColor(Color) {#setcolor}
 
-Gets or sets a FormatColor object that you can use to specify the fill color for negative data bars.
+Sets a FormatColor object that you can use to specify the fill color for negative data bars.
 
-**Type:** Color
+```python
+def setColor(self, value : Color) -> None
+```
 
-### NegativeBarFormat.ColorType property {#colortype}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
 
-Gets or sets whether to use the same fill color as positive data bars. The value of the property is DataBarNegativeColorType integer constant.
+**Returns:** None
 
-**Type:** int
+### setColorType(int) {#setcolortype}
+
+Sets whether to use the same fill color as positive data bars. See DataBarNegativeColorType
+
+```python
+def setColorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

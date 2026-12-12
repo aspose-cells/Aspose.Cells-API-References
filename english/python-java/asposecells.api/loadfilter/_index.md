@@ -2,67 +2,100 @@
 title: "LoadFilter Class"
 linktitle: "LoadFilter"
 articleTitle: "LoadFilter"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the filter that provides options for loading data when loading workbook from template."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LoadFilter class. Represents the filter that provides options for loading data when loading workbook from template."
 type: docs
-weight: 3470
-url: /python-java/asposecells.api/loadfilter/
+weight: 3850
+url: "/python-java/asposecells.api/loadfilter/"
+keywords: "LoadFilter, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## LoadFilter class
 
 Represents the filter that provides options for loading data when loading workbook from template.
+
+```python
+class LoadFilter
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [LoadFilter](#constructor) | Constructs one LoadFilter with default filter options LoadDataFilterOptions.All. |
-| [LoadFilter](#constructor) | Constructs one LoadFilter with given filter options. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [LoadDataFilterOptions](#loaddatafilteroptions) | int | The filter options to denote what data should be loaded. The value of the property is LoadDataFilterOptions integer cons |
-| [SheetsInLoadingOrder](#sheetsinloadingorder) | int[] | Specifies the sheets(indices) and order to be loaded. Default is null, that denotes to load all sheets in the default or |
+| [LoadFilter](#constructor)() | Initializes a new instance of the LoadFilter class. |
+| [LoadFilter](#constructor_1)(int) | Initializes a new instance of the LoadFilter class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [startSheet](#startsheet) | Prepares filter options before loading given worksheet. User's implementation of LoadFilter can change the LoadDataFilte |
+| [getLoadDataFilterOptions](#getloaddatafilteroptions)() | The filter options to denote what data should be loaded. See LoadDataFilterOptions |
+| [getSheetsInLoadingOrder](#getsheetsinloadingorder)() | Specifies the sheets(indices) and order to be loaded. Default is null, that denotes to load all sheets in the default order in template file. If not null and some sheet's index is not in the returned array, then the sheet will not be loaded. |
+| [setLoadDataFilterOptions](#setloaddatafilteroptions)(int) | The filter options to denote what data should be loaded. See LoadDataFilterOptions |
+| [startSheet](#startsheet)(Worksheet) | Prepares filter options before loading given worksheet. User's implementation of LoadFilter can change the LoadDataFilterOptions here to denote how to load data for this worksheet. |
 
-### LoadFilter() (1 of 2) {#constructor}
+### LoadFilter() {#constructor}
 
-Constructs one LoadFilter with default filter options LoadDataFilterOptions.All.
+Initializes a new instance of the LoadFilter class.
 
----
+### LoadFilter(int) {#constructor_1}
 
-### LoadFilter(opts) (2 of 2) {#constructor-1}
-
-Constructs one LoadFilter with given filter options.
+Initializes a new instance of the LoadFilter class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| opts | int | A LoadDataFilterOptions value. the default filter options |
+| value | int |  |
 
-### LoadFilter.LoadDataFilterOptions property {#loaddatafilteroptions}
+### getLoadDataFilterOptions() {#getloaddatafilteroptions}
 
-The filter options to denote what data should be loaded. The value of the property is LoadDataFilterOptions integer constant.
+The filter options to denote what data should be loaded. See LoadDataFilterOptions
 
-**Type:** int
+```python
+def getLoadDataFilterOptions(self) -> int
+```
 
-### LoadFilter.SheetsInLoadingOrder property {#sheetsinloadingorder}
+**Returns:** int
+
+### getSheetsInLoadingOrder() {#getsheetsinloadingorder}
 
 Specifies the sheets(indices) and order to be loaded. Default is null, that denotes to load all sheets in the default order in template file. If not null and some sheet's index is not in the returned array, then the sheet will not be loaded.
 
-**Type:** int[]
+```python
+def getSheetsInLoadingOrder(self) -> list[int]
+```
 
-### startSheet(sheet) {#startsheet}
+**Returns:** list[int]
 
-Prepares filter options before loading given worksheet. User's implementation of LoadFilter can change the LoadDataFilterOptions here to denote how to load data for this worksheet.
+### setLoadDataFilterOptions(int) {#setloaddatafilteroptions}
+
+The filter options to denote what data should be loaded. See LoadDataFilterOptions
+
+```python
+def setLoadDataFilterOptions(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sheet | Worksheet | The worksheet to be loaded. There are only few properties can be used for the given worksheet object here because most data and properties have not been loaded. The available properties are: Name, Index, VisibilityType |
+| value | int |  |
+
+**Returns:** None
+
+### startSheet(Worksheet) {#startsheet}
+
+Prepares filter options before loading given worksheet. User's implementation of LoadFilter can change the LoadDataFilterOptions here to denote how to load data for this worksheet.
+
+```python
+def startSheet(self, sheet : Worksheet) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sheet | Worksheet | The worksheet to be loaded. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -4,7 +4,7 @@ linktitle: AddRectangle
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddRectangle method. Adds a RectangleShape to the worksheet in C++.'
 type: docs
-weight: 2500
+weight: 2600
 url: /cpp/aspose.cells.drawing/shapecollection/addrectangle/
 ---
 ## ShapeCollection::AddRectangle method

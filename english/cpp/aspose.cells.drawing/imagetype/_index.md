@@ -34,6 +34,7 @@ enum class ImageType
 | Gltf | 70 | <br>glTF |
 | OfficeCompatibleEmf | 71 | <br>Windows Enhanced Metafile which is more compatible with Office. |
 | WebP | 72 | <br>Weppy image format. |
+| Wdp | 73 | <br>Weppy image format. |
 
 ## See Also
 

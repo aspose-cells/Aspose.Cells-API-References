@@ -2,20 +2,30 @@
 title: "HtmlLayoutMode Enum"
 linktitle: "HtmlLayoutMode"
 articleTitle: "HtmlLayoutMode"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlLayoutMode enum. Represents the layout mode for HTML rendering."
 type: docs
-weight: 2910
-url: /python-java/asposecells.api/htmllayoutmode/
+weight: 3150
+url: "/python-java/asposecells.api/htmllayoutmode/"
+product_version: "26.11"
 ---
-
 ## HtmlLayoutMode enumeration
 
-Utility class containing constants.
+Represents the layout mode for HTML rendering.
 
-## Values
+```python
+enum HtmlLayoutMode
+```
 
-| Name | Description |
-| --- | --- |
-| NORMAL |  |
-| PRINT |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NORMAL |  | Renders content like MS Excel. |
+| PRINT |  | Renders content in print layout mode. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

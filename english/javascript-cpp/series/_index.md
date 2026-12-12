@@ -74,6 +74,7 @@ var uint8Array = workbook.save(SaveFormat.Xlsx);
 
 | Property | Type | Description |
 | --- | --- | --- |
+| [colorScale](#colorScale--)| MapChartColorScale | Readonly. Represents the Series Color for the Map Chart. |
 | [isFiltered](#isFiltered--)| boolean | Indicates whether the series is selected or filtered. True indicates that this series is filtered, and it will not be displayed on the chart. |
 | [layoutProperties](#layoutProperties--)| SeriesLayoutProperties | Readonly. Represents the properties of layout. |
 | [points](#points--)| ChartPointCollection | Readonly. Gets the collection of points in a series in a chart. |
@@ -134,6 +135,15 @@ var uint8Array = workbook.save(SaveFormat.Xlsx);
 | Method | Description |
 | --- | --- |
 | [move(number)](#move-number-)| Moves the series up or down. |
+
+
+### colorScale {#colorScale--}
+
+Readonly. Represents the Series Color for the Map Chart.
+
+```javascript
+colorScale : MapChartColorScale;
+```
 
 
 ### isFiltered {#isFiltered--}

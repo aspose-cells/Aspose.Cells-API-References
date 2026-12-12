@@ -317,6 +317,7 @@ Provides core apis and features to manipulate spreadsheet files and data directl
 | [GroupShape](../com.aspose.cells/groupshape) | Represents the group shape which contains the individual shapes. |
 | [HeaderFooterCommand](../com.aspose.cells/headerfootercommand) | Represents the command of header/footer |
 | [HeaderFooterCommandType](../com.aspose.cells/headerfootercommandtype) | Represents the command type of header and footer. |
+| [HeaderFooterType](../com.aspose.cells/headerfootertype) | Represents Header and footer types. |
 | [HighlightChangesOptions](../com.aspose.cells/highlightchangesoptions) | Represents options of highlighting revsions or changes of shared Excel files. |
 | [HorizontalPageBreak](../com.aspose.cells/horizontalpagebreak) | Encapsulates the object that represents a horizontal page break. |
 | [HorizontalPageBreakCollection](../com.aspose.cells/horizontalpagebreakcollection) | Encapsulates a collection of [HorizontalPageBreak](../com.aspose.cells/horizontalpagebreak) objects. |
@@ -402,6 +403,9 @@ Provides core apis and features to manipulate spreadsheet files and data directl
 | [LowCodeSaveOptionsProviderOfAssembling](../com.aspose.cells/lowcodesaveoptionsproviderofassembling) | Implementation to provide save options which save split parts to files and the path of resultant file are named as(it may contains directories): [LowCodeSaveOptionsProviderOfAssembling.\#getPathHeader()](../com.aspose.cells/lowcodesaveoptionsproviderofassembling\#getPathHeader--)+[LowCodeSaveOptionsProviderOfAssembling.\#getSheetPrefix()](../com.aspose.cells/lowcodesaveoptionsproviderofassembling\#getSheetPrefix--)+SheetIndex(or SheetName) +[LowCodeSaveOptionsProviderOfAssembling.\#getSplitPartPrefix()](../com.aspose.cells/lowcodesaveoptionsproviderofassembling\#getSplitPartPrefix--)+SplitPartIndex+[LowCodeSaveOptionsProviderOfAssembling.\#getPathTail()](../com.aspose.cells/lowcodesaveoptionsproviderofassembling\#getPathTail--). |
 | [LowCodeSaveOptionsProviderOfPlaceHolders](../com.aspose.cells/lowcodesaveoptionsproviderofplaceholders) | Implementation to provide save options which save split parts to files and the path of resultant file are defined with placeholders. |
 | [LowCodeSplitOptions](../com.aspose.cells/lowcodesplitoptions) | Options for splitting spreadsheet. |
+| [MapChartColorScale](../com.aspose.cells/mapchartcolorscale) | Encapsulates the object that represents the Series Color for the Map Chart. |
+| [MapChartColorStop](../com.aspose.cells/mapchartcolorstop) | Encapsulates the Color Stop of the Series Color for the Map Chart. |
+| [MapChartColorType](../com.aspose.cells/mapchartcolortype) | Represents the Type of Series Color for the Map Chart. |
 | [MapChartLabelLayout](../com.aspose.cells/mapchartlabellayout) | Represents the layout of map chart's labels. |
 | [MapChartProjectionType](../com.aspose.cells/mapchartprojectiontype) | Represents the projection type of the map chart. |
 | [MapChartRegionType](../com.aspose.cells/mapchartregiontype) | Represents the region type of the map chart. |

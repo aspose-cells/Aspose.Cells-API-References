@@ -4,7 +4,7 @@ linktitle: GetConnectionPoints
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::GetConnectionPoints method. Get the connection points in C++.'
 type: docs
-weight: 14100
+weight: 14900
 url: /cpp/aspose.cells.drawing/shape/getconnectionpoints/
 ---
 ## Shape::GetConnectionPoints method

@@ -2,72 +2,62 @@
 title: "PivotAreaFilterCollection Class"
 linktitle: "PivotAreaFilterCollection"
 articleTitle: "PivotAreaFilterCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of filters for PivotArea"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotAreaFilterCollection class. Represents the list of filters for PivotArea"
 type: docs
-weight: 4460
-url: /python-java/asposecells.api/pivotareafiltercollection/
+weight: 4950
+url: "/python-java/asposecells.api/pivotareafiltercollection/"
+keywords: "PivotAreaFilterCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotAreaFilterCollection class
 
-Represents the list of filters for PivotArea
+Represents the list of filters for [PivotArea](../pivotarea/)
+
+```python
+class PivotAreaFilterCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [PivotAreaFilterCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PivotAreaFilter | Gets filter from the list by the index. |
+| [PivotAreaFilterCollection](#constructor)() | Initializes a new instance of the PivotAreaFilterCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets filter from the list by the index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### PivotAreaFilterCollection() {#constructor}
 
-### PivotAreaFilterCollection.Count property {#count}
+Initializes a new instance of the PivotAreaFilterCollection class.
 
-**Type:** int
-
-### PivotAreaFilterCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets filter from the list by the index.
 
-**Type:** PivotAreaFilter
+```python
+def get(self, index : int) -> PivotAreaFilter
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The Index |
 
-### removeAt(index) {#removeat}
+**Returns:** [PivotAreaFilter](../../../asposecells.api/pivotareafilter/)
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

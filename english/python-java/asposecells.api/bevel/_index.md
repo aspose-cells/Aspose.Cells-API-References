@@ -2,39 +2,107 @@
 title: "Bevel Class"
 linktitle: "Bevel"
 articleTitle: "Bevel"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a bevel of a shape"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Bevel class. Represents a bevel of a shape"
 type: docs
-weight: 320
-url: /python-java/asposecells.api/bevel/
+weight: 380
+url: "/python-java/asposecells.api/bevel/"
+keywords: "Bevel, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Bevel class
 
 Represents a bevel of a shape
 
-## Properties
+```python
+class Bevel
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getHeight](#getheight)() | Gets the height of the bevel, or how far above the shape it is applied. In unit of Points. |
+| [getType](#gettype)() | Gets the preset bevel type. See BevelPresetType |
+| [getWidth](#getwidth)() | Gets the width of the bevel, or how far into the shape it is applied. In unit of Points. |
+| [setHeight](#setheight)(float) | Sets the height of the bevel, or how far above the shape it is applied. In unit of Points. |
+| [setType](#settype)(int) | Sets the preset bevel type. See BevelPresetType |
+| [setWidth](#setwidth)(float) | Sets the width of the bevel, or how far into the shape it is applied. In unit of Points. |
+
+### getHeight() {#getheight}
+
+Gets the height of the bevel, or how far above the shape it is applied. In unit of Points.
+
+```python
+def getHeight(self) -> float
+```
+
+**Returns:** float
+
+### getType() {#gettype}
+
+Gets the preset bevel type. See BevelPresetType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getWidth() {#getwidth}
+
+Gets the width of the bevel, or how far into the shape it is applied. In unit of Points.
+
+```python
+def getWidth(self) -> float
+```
+
+**Returns:** float
+
+### setHeight(float) {#setheight}
+
+Sets the height of the bevel, or how far above the shape it is applied. In unit of Points.
+
+```python
+def setHeight(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Width](#width) | float | Gets and sets the width of the bevel, or how far into the shape it is applied. In unit of Points. |
-| [Height](#height) | float | Gets and sets the height of the bevel, or how far above the shape it is applied. In unit of Points. |
-| [Type](#type) | int | Gets and sets the preset bevel type. The value of the property is BevelPresetType integer constant. |
+| value | float |  |
 
-### Bevel.Width property {#width}
+**Returns:** None
 
-Gets and sets the width of the bevel, or how far into the shape it is applied. In unit of Points.
+### setType(int) {#settype}
 
-**Type:** float
+Sets the preset bevel type. See BevelPresetType
 
-### Bevel.Height property {#height}
+```python
+def setType(self, value : int) -> None
+```
 
-Gets and sets the height of the bevel, or how far above the shape it is applied. In unit of Points.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-**Type:** float
+**Returns:** None
 
-### Bevel.Type property {#type}
+### setWidth(float) {#setwidth}
 
-Gets and sets the preset bevel type. The value of the property is BevelPresetType integer constant.
+Sets the width of the bevel, or how far into the shape it is applied. In unit of Points.
 
-**Type:** int
+```python
+def setWidth(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

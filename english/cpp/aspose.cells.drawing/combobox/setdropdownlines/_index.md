@@ -4,7 +4,7 @@ linktitle: SetDropDownLines
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ComboBox::SetDropDownLines method. Gets or sets the number of list lines displayed in the drop-down portion of a combo box in C++.'
 type: docs
-weight: 1300
+weight: 1500
 url: /cpp/aspose.cells.drawing/combobox/setdropdownlines/
 ---
 ## ComboBox::SetDropDownLines method

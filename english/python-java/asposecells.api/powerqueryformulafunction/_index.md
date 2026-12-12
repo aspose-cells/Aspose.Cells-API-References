@@ -2,63 +2,74 @@
 title: "PowerQueryFormulaFunction Class"
 linktitle: "PowerQueryFormulaFunction"
 articleTitle: "PowerQueryFormulaFunction"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the function of power query."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PowerQueryFormulaFunction class. Represents the function of power query."
 type: docs
-weight: 4980
-url: /python-java/asposecells.api/powerqueryformulafunction/
+weight: 5530
+url: "/python-java/asposecells.api/powerqueryformulafunction/"
+keywords: "PowerQueryFormulaFunction, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PowerQueryFormulaFunction class
 
 Represents the function of power query.
 
-## Properties
+```python
+class PowerQueryFormulaFunction : PowerQueryFormula
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getDescription](../../asposecells.api/powerqueryformula/#getdescription)() | Gets the description of the power query formula. |
+| [getF](#getf)() | Gets the definition of function. |
+| [getFormulaDefinition](../../asposecells.api/powerqueryformula/#getformuladefinition)() | Gets the definition of the power query formula. |
+| [getGroupName](../../asposecells.api/powerqueryformula/#getgroupname)() | Gets the name of group which contains this power query formula. |
+| [getName](../../asposecells.api/powerqueryformula/#getname)() | Gets the name of the power query formula. |
+| [getPowerQueryFormulaItems](../../asposecells.api/powerqueryformula/#getpowerqueryformulaitems)() | Gets all items of power query formula. |
+| [getType](#gettype)() | Gets the type of power query formula. See PowerQueryFormulaType |
+| [setDescription](../../asposecells.api/powerqueryformula/#setdescription)(str) | Sets the description of the power query formula. |
+| [setF](#setf)(str) | Sets the definition of function. |
+| [setName](../../asposecells.api/powerqueryformula/#setname)(str) | Sets the name of the power query formula. |
+
+### getF() {#getf}
+
+Gets the definition of function.
+
+```python
+def getF(self) -> str
+```
+
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the type of power query formula. See PowerQueryFormulaType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setF(str) {#setf}
+
+Sets the definition of function.
+
+```python
+def setF(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [Type](#type) | int | The value of the property is PowerQueryFormulaType integer constant. |
-| [F](#f) | String | Gets and sets the definition of function. |
-| [GroupName](#groupname) | String |  |
-| [FormulaDefinition](#formuladefinition) | String | Gets the definition of the power query formula. |
-| [Name](#name) | String | Gets and sets the name of the power query formula. |
-| [Description](#description) | String |  |
-| [PowerQueryFormulaItems](#powerqueryformulaitems) | PowerQueryFormulaItemCollection | Gets all items of power query formula. |
+| value | str |  |
 
-### PowerQueryFormulaFunction.Type property {#type}
+**Returns:** None
 
-The value of the property is PowerQueryFormulaType integer constant.
+### See Also
 
-**Type:** int
+* class [PowerQueryFormula](../powerqueryformula/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### PowerQueryFormulaFunction.F property {#f}
-
-Gets and sets the definition of function.
-
-**Type:** String
-
-### PowerQueryFormulaFunction.GroupName property {#groupname}
-
-**Type:** String
-
-### PowerQueryFormulaFunction.FormulaDefinition property {#formuladefinition}
-
-Gets the definition of the power query formula.
-
-**Type:** String
-
-### PowerQueryFormulaFunction.Name property {#name}
-
-Gets and sets the name of the power query formula.
-
-**Type:** String
-
-### PowerQueryFormulaFunction.Description property {#description}
-
-**Type:** String
-
-### PowerQueryFormulaFunction.PowerQueryFormulaItems property {#powerqueryformulaitems}
-
-Gets all items of power query formula.
-
-**Type:** PowerQueryFormulaItemCollection

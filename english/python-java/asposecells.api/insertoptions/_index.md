@@ -2,45 +2,117 @@
 title: "InsertOptions Class"
 linktitle: "InsertOptions"
 articleTitle: "InsertOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of inserting."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.InsertOptions class. Represents the options of inserting."
 type: docs
-weight: 3150
-url: /python-java/asposecells.api/insertoptions/
+weight: 3450
+url: "/python-java/asposecells.api/insertoptions/"
+keywords: "InsertOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## InsertOptions class
 
 Represents the options of inserting.
+
+```python
+class InsertOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [InsertOptions](#constructor) |  |
+| [InsertOptions](#constructor)() | Initializes a new instance of the InsertOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [CopyFormatType](#copyformattype) | int | The value of the property is CopyFormatType integer constant. |
-| [UpdateReference](#updatereference) | boolean | Indicates if references in other worksheets will be updated. |
-| [FormulaChangeMonitor](#formulachangemonitor) | AbstractFormulaChangeMonitor |  |
+| Name | Description |
+| --- | --- |
+| [getCopyFormatType](#getcopyformattype)() | See CopyFormatType |
+| [getFormulaChangeMonitor](#getformulachangemonitor)() | Gets the monitor for tracking changes caused by the insertion. |
+| [getUpdateReference](#getupdatereference)() | Indicates if references in other worksheets will be updated. |
+| [setCopyFormatType](#setcopyformattype)(int) | See CopyFormatType |
+| [setFormulaChangeMonitor](#setformulachangemonitor)(AbstractFormulaChangeMonitor) | Sets the monitor for tracking changes caused by the insertion. |
+| [setUpdateReference](#setupdatereference)(bool) | Indicates if references in other worksheets will be updated. |
 
 ### InsertOptions() {#constructor}
 
-### InsertOptions.CopyFormatType property {#copyformattype}
+Initializes a new instance of the InsertOptions class.
 
-The value of the property is CopyFormatType integer constant.
+### getCopyFormatType() {#getcopyformattype}
 
-**Type:** int
+See CopyFormatType
 
-### InsertOptions.UpdateReference property {#updatereference}
+```python
+def getCopyFormatType(self) -> int
+```
+
+**Returns:** int
+
+### getFormulaChangeMonitor() {#getformulachangemonitor}
+
+Gets the monitor for tracking changes caused by the insertion.
+
+```python
+def getFormulaChangeMonitor(self) -> AbstractFormulaChangeMonitor
+```
+
+**Returns:** [AbstractFormulaChangeMonitor](../../../asposecells.api/abstractformulachangemonitor/)
+
+### getUpdateReference() {#getupdatereference}
 
 Indicates if references in other worksheets will be updated.
 
-**Type:** boolean
+```python
+def getUpdateReference(self) -> bool
+```
 
-### InsertOptions.FormulaChangeMonitor property {#formulachangemonitor}
+**Returns:** bool
 
-**Type:** AbstractFormulaChangeMonitor
+### setCopyFormatType(int) {#setcopyformattype}
+
+See CopyFormatType
+
+```python
+def setCopyFormatType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setFormulaChangeMonitor(AbstractFormulaChangeMonitor) {#setformulachangemonitor}
+
+Sets the monitor for tracking changes caused by the insertion.
+
+```python
+def setFormulaChangeMonitor(self, value : AbstractFormulaChangeMonitor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | AbstractFormulaChangeMonitor |  |
+
+**Returns:** None
+
+### setUpdateReference(bool) {#setupdatereference}
+
+Indicates if references in other worksheets will be updated.
+
+```python
+def setUpdateReference(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

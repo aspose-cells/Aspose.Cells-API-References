@@ -2,95 +2,315 @@
 title: "FormulaSettings Class"
 linktitle: "FormulaSettings"
 articleTitle: "FormulaSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Settings of formulas and calculation."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FormulaSettings class. Settings of formulas and calculation."
 type: docs
-weight: 2610
-url: /python-java/asposecells.api/formulasettings/
+weight: 2840
+url: "/python-java/asposecells.api/formulasettings/"
+keywords: "FormulaSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FormulaSettings class
 
 Settings of formulas and calculation.
 
-## Properties
+```python
+class FormulaSettings
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [CalculateOnOpen](#calculateonopen) | boolean | Indicates whether the application is required to perform a full calculation when the workbook is opened. This property i |
-| [CalculateOnSave](#calculateonsave) | boolean | Indicates whether recalculate the workbook before saving the document, when in manual calculation mode. This property is |
-| [ForceFullCalculation](#forcefullcalculation) | boolean | Indicates whether calculates all formulas every time when a calculation is triggered. This property is only for saving t |
-| [CalculationMode](#calculationmode) | int | Gets or sets the mode for workbook calculation in ms excel. The value of the property is CalcModeType integer constant.  |
-| [CalculationId](#calculationid) | String | Specifies the version of the calculation engine used to calculate values in the workbook. This property is only for savi |
-| [EnableIterativeCalculation](#enableiterativecalculation) | boolean | Indicates whether enable iterative calculation to resolve circular references. |
-| [MaxIteration](#maxiteration) | int | The maximum iterations to resolve a circular reference. |
-| [MaxChange](#maxchange) | float | The maximum change to resolve a circular reference. |
-| [PrecisionAsDisplayed](#precisionasdisplayed) | boolean | Whether the precision of calculated result be set as they are displayed while calculating formulas |
-| [EnableCalculationChain](#enablecalculationchain) | boolean | Whether enable calculation chain for formulas. Default is false. When there are lots of formulas in the workbook and use |
-| [PreservePaddingSpaces](#preservepaddingspaces) | boolean | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting |
+## Methods
 
-### FormulaSettings.CalculateOnOpen property {#calculateonopen}
+| Name | Description |
+| --- | --- |
+| [getCalculateOnOpen](#getcalculateonopen)() | Indicates whether the application is required to perform a full calculation when the workbook is opened. |
+| [getCalculateOnSave](#getcalculateonsave)() | Indicates whether to recalculate the workbook before saving the document, when in manual calculation mode. |
+| [getCalculationId](#getcalculationid)() | Specifies the version of the calculation engine used to calculate values in the workbook. |
+| [getCalculationMode](#getcalculationmode)() | Gets the mode for workbook calculation in MS Excel. See CalcModeType |
+| [getEnableCalculationChain](#getenablecalculationchain)() | Indicates whether to enable calculation chain for formulas. Default is false. |
+| [getEnableIterativeCalculation](#getenableiterativecalculation)() | Indicates whether to enable iterative calculation to resolve circular references. |
+| [getForceFullCalculation](#getforcefullcalculation)() | Indicates whether it calculates all formulas every time when a calculation is triggered. |
+| [getMaxChange](#getmaxchange)() | The maximum change to resolve a circular reference. |
+| [getMaxIteration](#getmaxiteration)() | The maximum iterations to resolve a circular reference. |
+| [getPrecisionAsDisplayed](#getprecisionasdisplayed)() | Indicates whether the precision of calculated result be set as they are displayed while calculating formulas. |
+| [getPreservePaddingSpaces](#getpreservepaddingspaces)() | Indicates whether to preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [setCalculateOnOpen](#setcalculateonopen)(bool) | Indicates whether the application is required to perform a full calculation when the workbook is opened. |
+| [setCalculateOnSave](#setcalculateonsave)(bool) | Indicates whether to recalculate the workbook before saving the document, when in manual calculation mode. |
+| [setCalculationId](#setcalculationid)(str) | Specifies the version of the calculation engine used to calculate values in the workbook. |
+| [setCalculationMode](#setcalculationmode)(int) | Sets the mode for workbook calculation in MS Excel. See CalcModeType |
+| [setEnableCalculationChain](#setenablecalculationchain)(bool) | Indicates whether to enable calculation chain for formulas. Default is false. |
+| [setEnableIterativeCalculation](#setenableiterativecalculation)(bool) | Indicates whether to enable iterative calculation to resolve circular references. |
+| [setForceFullCalculation](#setforcefullcalculation)(bool) | Indicates whether it calculates all formulas every time when a calculation is triggered. |
+| [setMaxChange](#setmaxchange)(float) | The maximum change to resolve a circular reference. |
+| [setMaxIteration](#setmaxiteration)(int) | The maximum iterations to resolve a circular reference. |
+| [setPrecisionAsDisplayed](#setprecisionasdisplayed)(bool) | Indicates whether the precision of calculated result be set as they are displayed while calculating formulas. |
+| [setPreservePaddingSpaces](#setpreservepaddingspaces)(bool) | Indicates whether to preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
 
-Indicates whether the application is required to perform a full calculation when the workbook is opened. This property is only for saving the settings to resultant spreadsheet file so that other applications(such as ms excel) may act accordingly when loading the resultant file. For performance consideration for most users' applications, we do not calculate any formula in the workbook automatically, no matter what value has been set for this property.
+### getCalculateOnOpen() {#getcalculateonopen}
 
-**Type:** boolean
+Indicates whether the application is required to perform a full calculation when the workbook is opened.
 
-### FormulaSettings.CalculateOnSave property {#calculateonsave}
+```python
+def getCalculateOnOpen(self) -> bool
+```
 
-Indicates whether recalculate the workbook before saving the document, when in manual calculation mode. This property is only for saving the settings to resultant spreadsheet file so that other applications(such as ms excel) may act accordingly when loading and manipulating the resultant file. For performance consideration for most users' applications, we do not calculate any formula in the workbook automatically, no matter what value has been set for this property.
+**Returns:** bool
 
-**Type:** boolean
+### getCalculateOnSave() {#getcalculateonsave}
 
-### FormulaSettings.ForceFullCalculation property {#forcefullcalculation}
+Indicates whether to recalculate the workbook before saving the document, when in manual calculation mode.
 
-Indicates whether calculates all formulas every time when a calculation is triggered. This property is only for saving the settings to resultant spreadsheet file so that other applications(such as ms excel) may act accordingly when loading and manipulating the resultant file. For performance consideration for most users' applications, we do not calculate any formula in the workbook automatically, no matter what value has been set for this property.
+```python
+def getCalculateOnSave(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### FormulaSettings.CalculationMode property {#calculationmode}
+### getCalculationId() {#getcalculationid}
 
-Gets or sets the mode for workbook calculation in ms excel. The value of the property is CalcModeType integer constant. This property is only for saving the settings to resultant spreadsheet file so that other applications(such as ms excel) may act accordingly when loading and manipulating the resultant file. For performance consideration for most user's application, we do not calculate any formula in the workbook automatically, no matter what mode has been set for this property. If user needs to calculate formulas, please always call methods on different objects according to requirement: Workbook.calculateFormula() , Worksheet.calculateFormula(com.aspose.cells.CalculationOptions, boolean) , Cell.calculate(com.aspose.cells.CalculationOptions) , ...etc.
+Specifies the version of the calculation engine used to calculate values in the workbook.
 
-**Type:** int
+```python
+def getCalculationId(self) -> str
+```
 
-### FormulaSettings.CalculationId property {#calculationid}
+**Returns:** str
 
-Specifies the version of the calculation engine used to calculate values in the workbook. This property is only for saving the settings to resultant spreadsheet file so that other applications(such as ms excel) may act accordingly when loading and manipulating the resultant file. In the case of ms excel, if the value of this property is less than the recalculation engine identifier associated with the application that opens the resultant file, the application will recalculate the results of all formulas on this workbook immediately after loading the file. For performance consideration for most users' applications, we do not calculate any formula on the workbook automatically, no matter what value has been set for this property.
+### getCalculationMode() {#getcalculationmode}
 
-**Type:** String
+Gets the mode for workbook calculation in MS Excel. See CalcModeType
 
-### FormulaSettings.EnableIterativeCalculation property {#enableiterativecalculation}
+```python
+def getCalculationMode(self) -> int
+```
 
-Indicates whether enable iterative calculation to resolve circular references.
+**Returns:** int
 
-**Type:** boolean
+### getEnableCalculationChain() {#getenablecalculationchain}
 
-### FormulaSettings.MaxIteration property {#maxiteration}
+Indicates whether to enable calculation chain for formulas. Default is false.
 
-The maximum iterations to resolve a circular reference.
+```python
+def getEnableCalculationChain(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
 
-### FormulaSettings.MaxChange property {#maxchange}
+### getEnableIterativeCalculation() {#getenableiterativecalculation}
+
+Indicates whether to enable iterative calculation to resolve circular references.
+
+```python
+def getEnableIterativeCalculation(self) -> bool
+```
+
+**Returns:** bool
+
+### getForceFullCalculation() {#getforcefullcalculation}
+
+Indicates whether it calculates all formulas every time when a calculation is triggered.
+
+```python
+def getForceFullCalculation(self) -> bool
+```
+
+**Returns:** bool
+
+### getMaxChange() {#getmaxchange}
 
 The maximum change to resolve a circular reference.
 
-**Type:** float
+```python
+def getMaxChange(self) -> float
+```
 
-### FormulaSettings.PrecisionAsDisplayed property {#precisionasdisplayed}
+**Returns:** float
 
-Whether the precision of calculated result be set as they are displayed while calculating formulas
+### getMaxIteration() {#getmaxiteration}
 
-**Type:** boolean
+The maximum iterations to resolve a circular reference.
 
-### FormulaSettings.EnableCalculationChain property {#enablecalculationchain}
+```python
+def getMaxIteration(self) -> int
+```
 
-Whether enable calculation chain for formulas. Default is false. When there are lots of formulas in the workbook and user needs to calculate them repeatedly with modifying only a small part of them, it may be helpful for performance to enable the calculation chain. On the other hand, if the chain is enabled, maintaining the model of chain requires extra memory, and it also requires a bit more cpu time for some other operations such as changing cell's value or formulas. After changing this property from false to true, the calculation chain will be analyzed and built at the time of first calculation for the workbook, so the required time for the first calculation may be more than normal calculation without chain.
+**Returns:** int
 
-**Type:** boolean
+### getPrecisionAsDisplayed() {#getprecisionasdisplayed}
 
-### FormulaSettings.PreservePaddingSpaces property {#preservepaddingspaces}
+Indicates whether the precision of calculated result be set as they are displayed while calculating formulas.
 
-Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. Generally those spaces and line breaks are jsut for visual purpose, Preserving them or not does not affect the calculated result. For performance consideration, if there is no special requirement, it is better not to preserve them while processing formulas.
+```python
+def getPrecisionAsDisplayed(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
+
+### getPreservePaddingSpaces() {#getpreservepaddingspaces}
+
+Indicates whether to preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false.
+
+```python
+def getPreservePaddingSpaces(self) -> bool
+```
+
+**Returns:** bool
+
+### setCalculateOnOpen(bool) {#setcalculateonopen}
+
+Indicates whether the application is required to perform a full calculation when the workbook is opened.
+
+```python
+def setCalculateOnOpen(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setCalculateOnSave(bool) {#setcalculateonsave}
+
+Indicates whether to recalculate the workbook before saving the document, when in manual calculation mode.
+
+```python
+def setCalculateOnSave(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setCalculationId(str) {#setcalculationid}
+
+Specifies the version of the calculation engine used to calculate values in the workbook.
+
+```python
+def setCalculationId(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setCalculationMode(int) {#setcalculationmode}
+
+Sets the mode for workbook calculation in MS Excel. See CalcModeType
+
+```python
+def setCalculationMode(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setEnableCalculationChain(bool) {#setenablecalculationchain}
+
+Indicates whether to enable calculation chain for formulas. Default is false.
+
+```python
+def setEnableCalculationChain(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setEnableIterativeCalculation(bool) {#setenableiterativecalculation}
+
+Indicates whether to enable iterative calculation to resolve circular references.
+
+```python
+def setEnableIterativeCalculation(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setForceFullCalculation(bool) {#setforcefullcalculation}
+
+Indicates whether it calculates all formulas every time when a calculation is triggered.
+
+```python
+def setForceFullCalculation(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMaxChange(float) {#setmaxchange}
+
+The maximum change to resolve a circular reference.
+
+```python
+def setMaxChange(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setMaxIteration(int) {#setmaxiteration}
+
+The maximum iterations to resolve a circular reference.
+
+```python
+def setMaxIteration(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPrecisionAsDisplayed(bool) {#setprecisionasdisplayed}
+
+Indicates whether the precision of calculated result be set as they are displayed while calculating formulas.
+
+```python
+def setPrecisionAsDisplayed(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPreservePaddingSpaces(bool) {#setpreservepaddingspaces}
+
+Indicates whether to preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false.
+
+```python
+def setPreservePaddingSpaces(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

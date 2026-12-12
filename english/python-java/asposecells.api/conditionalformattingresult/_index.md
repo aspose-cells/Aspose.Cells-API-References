@@ -2,53 +2,84 @@
 title: "ConditionalFormattingResult Class"
 linktitle: "ConditionalFormattingResult"
 articleTitle: "ConditionalFormattingResult"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the result of conditional formatting which applies to a cell."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ConditionalFormattingResult class. Represents the result of conditional formatting which applies to a cell."
 type: docs
-weight: 1120
-url: /python-java/asposecells.api/conditionalformattingresult/
+weight: 1180
+url: "/python-java/asposecells.api/conditionalformattingresult/"
+keywords: "ConditionalFormattingResult, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ConditionalFormattingResult class
 
 Represents the result of conditional formatting which applies to a cell.
 
-## Properties
+```python
+class ConditionalFormattingResult
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ConditionalStyle](#conditionalstyle) | Style | Gets the conditional result style. |
-| [ConditionalFormattingIcon](#conditionalformattingicon) | ConditionalFormattingIcon | Gets the image of icon set. |
-| [ConditionalFormattingDataBar](#conditionalformattingdatabar) | DataBar | Gets the DataBar object. |
-| [ConditionalFormattingColorScale](#conditionalformattingcolorscale) | ColorScale | Gets the ColorScale object. |
-| [ColorScaleResult](#colorscaleresult) | Color | Gets the display color of color scale. |
+## Methods
 
-### ConditionalFormattingResult.ConditionalStyle property {#conditionalstyle}
+| Name | Description |
+| --- | --- |
+| [getColorScaleResult](#getcolorscaleresult)() | Gets the display color of color scale. |
+| [getConditionalFormattingColorScale](#getconditionalformattingcolorscale)() | Gets the ColorScale object. |
+| [getConditionalFormattingDataBar](#getconditionalformattingdatabar)() | Gets the DataBar object. |
+| [getConditionalFormattingIcon](#getconditionalformattingicon)() | Gets the image of icon set. |
+| [getConditionalStyle](#getconditionalstyle)() | Gets the conditional result style. |
 
-Gets the conditional result style.
-
-**Type:** Style
-
-### ConditionalFormattingResult.ConditionalFormattingIcon property {#conditionalformattingicon}
-
-Gets the image of icon set.
-
-**Type:** ConditionalFormattingIcon
-
-### ConditionalFormattingResult.ConditionalFormattingDataBar property {#conditionalformattingdatabar}
-
-Gets the DataBar object.
-
-**Type:** DataBar
-
-### ConditionalFormattingResult.ConditionalFormattingColorScale property {#conditionalformattingcolorscale}
-
-Gets the ColorScale object.
-
-**Type:** ColorScale
-
-### ConditionalFormattingResult.ColorScaleResult property {#colorscaleresult}
+### getColorScaleResult() {#getcolorscaleresult}
 
 Gets the display color of color scale.
 
-**Type:** Color
+```python
+def getColorScaleResult(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getConditionalFormattingColorScale() {#getconditionalformattingcolorscale}
+
+Gets the ColorScale object.
+
+```python
+def getConditionalFormattingColorScale(self) -> ColorScale
+```
+
+**Returns:** [ColorScale](../../../asposecells.api/colorscale/)
+
+### getConditionalFormattingDataBar() {#getconditionalformattingdatabar}
+
+Gets the DataBar object.
+
+```python
+def getConditionalFormattingDataBar(self) -> DataBar
+```
+
+**Returns:** [DataBar](../../../asposecells.api/databar/)
+
+### getConditionalFormattingIcon() {#getconditionalformattingicon}
+
+Gets the image of icon set.
+
+```python
+def getConditionalFormattingIcon(self) -> ConditionalFormattingIcon
+```
+
+**Returns:** [ConditionalFormattingIcon](../../../asposecells.api/conditionalformattingicon/)
+
+### getConditionalStyle() {#getconditionalstyle}
+
+Gets the conditional result style.
+
+```python
+def getConditionalStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

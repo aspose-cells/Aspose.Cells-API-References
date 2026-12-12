@@ -2,75 +2,206 @@
 title: "OdsPageBackground Class"
 linktitle: "OdsPageBackground"
 articleTitle: "OdsPageBackground"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the page background of ods."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OdsPageBackground class. Represents the page background of ods."
 type: docs
-weight: 3990
-url: /python-java/asposecells.api/odspagebackground/
+weight: 4460
+url: "/python-java/asposecells.api/odspagebackground/"
+keywords: "OdsPageBackground, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## OdsPageBackground class
 
 Represents the page background of ods.
+
+```python
+class OdsPageBackground
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [OdsPageBackground](#constructor) |  |
+| [OdsPageBackground](#constructor)() | Initializes a new instance of the OdsPageBackground class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets and sets the page background type. The value of the property is OdsPageBackgroundType integer constant. |
-| [Color](#color) | Color | Gets and sets the color of background. |
-| [GraphicType](#graphictype) | int | Gets and sets the page background graphic type. The value of the property is OdsPageBackgroundGraphicType integer consta |
-| [GraphicPositionType](#graphicpositiontype) | int | Gets and set the background graphic position. The value of the property is OdsPageBackgroundGraphicPositionType integer  |
-| [IsLink](#islink) | boolean | Indicates whether it's a linked graphic. |
-| [LinkedGraphic](#linkedgraphic) | String | Gets and sets the linked graphic path. |
-| [GraphicData](#graphicdata) | byte[] | Gets and sets the graphic data. |
+| Name | Description |
+| --- | --- |
+| [getColor](#getcolor)() | Gets the color of background. |
+| [getGraphicData](#getgraphicdata)() | Gets the graphic data. |
+| [getGraphicPositionType](#getgraphicpositiontype)() | Gets the background graphic position. See OdsPageBackgroundGraphicPositionType |
+| [getGraphicType](#getgraphictype)() | Gets the page background graphic type. See OdsPageBackgroundGraphicType |
+| [getLinkedGraphic](#getlinkedgraphic)() | Gets the linked graphic path. |
+| [getType](#gettype)() | Gets the page background type. See OdsPageBackgroundType |
+| [isLink](#islink)() | Indicates whether it's a linked graphic. |
+| [setColor](#setcolor)(Color) | Sets the color of background. |
+| [setGraphicData](#setgraphicdata)(list[int]) | Sets the graphic data. |
+| [setGraphicPositionType](#setgraphicpositiontype)(int) | Sets the background graphic position. See OdsPageBackgroundGraphicPositionType |
+| [setGraphicType](#setgraphictype)(int) | Sets the page background graphic type. See OdsPageBackgroundGraphicType |
+| [setLinkedGraphic](#setlinkedgraphic)(str) | Sets the linked graphic path. |
+| [setType](#settype)(int) | Sets the page background type. See OdsPageBackgroundType |
 
 ### OdsPageBackground() {#constructor}
 
-### OdsPageBackground.Type property {#type}
+Initializes a new instance of the OdsPageBackground class.
 
-Gets and sets the page background type. The value of the property is OdsPageBackgroundType integer constant.
+### getColor() {#getcolor}
 
-**Type:** int
+Gets the color of background.
 
-### OdsPageBackground.Color property {#color}
+```python
+def getColor(self) -> Color
+```
 
-Gets and sets the color of background.
+**Returns:** [Color](../../../asposecells.api/color/)
 
-**Type:** Color
+### getGraphicData() {#getgraphicdata}
 
-### OdsPageBackground.GraphicType property {#graphictype}
+Gets the graphic data.
 
-Gets and sets the page background graphic type. The value of the property is OdsPageBackgroundGraphicType integer constant.
+```python
+def getGraphicData(self) -> list[int]
+```
 
-**Type:** int
+**Returns:** list[int]
 
-### OdsPageBackground.GraphicPositionType property {#graphicpositiontype}
+### getGraphicPositionType() {#getgraphicpositiontype}
 
-Gets and set the background graphic position. The value of the property is OdsPageBackgroundGraphicPositionType integer constant.
+Gets the background graphic position. See OdsPageBackgroundGraphicPositionType
 
-**Type:** int
+```python
+def getGraphicPositionType(self) -> int
+```
 
-### OdsPageBackground.IsLink property {#islink}
+**Returns:** int
+
+### getGraphicType() {#getgraphictype}
+
+Gets the page background graphic type. See OdsPageBackgroundGraphicType
+
+```python
+def getGraphicType(self) -> int
+```
+
+**Returns:** int
+
+### getLinkedGraphic() {#getlinkedgraphic}
+
+Gets the linked graphic path.
+
+```python
+def getLinkedGraphic(self) -> str
+```
+
+**Returns:** str
+
+### getType() {#gettype}
+
+Gets the page background type. See OdsPageBackgroundType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isLink() {#islink}
 
 Indicates whether it's a linked graphic.
 
-**Type:** boolean
+```python
+def isLink(self) -> bool
+```
 
-### OdsPageBackground.LinkedGraphic property {#linkedgraphic}
+**Returns:** bool
 
-Gets and sets the linked graphic path.
+### setColor(Color) {#setcolor}
 
-**Type:** String
+Sets the color of background.
 
-### OdsPageBackground.GraphicData property {#graphicdata}
+```python
+def setColor(self, value : Color) -> None
+```
 
-Gets and sets the graphic data.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
 
-**Type:** byte[]
+**Returns:** None
+
+### setGraphicData(list[int]) {#setgraphicdata}
+
+Sets the graphic data.
+
+```python
+def setGraphicData(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setGraphicPositionType(int) {#setgraphicpositiontype}
+
+Sets the background graphic position. See OdsPageBackgroundGraphicPositionType
+
+```python
+def setGraphicPositionType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setGraphicType(int) {#setgraphictype}
+
+Sets the page background graphic type. See OdsPageBackgroundGraphicType
+
+```python
+def setGraphicType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setLinkedGraphic(str) {#setlinkedgraphic}
+
+Sets the linked graphic path.
+
+```python
+def setLinkedGraphic(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setType(int) {#settype}
+
+Sets the page background type. See OdsPageBackgroundType
+
+```python
+def setType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

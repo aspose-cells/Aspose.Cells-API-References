@@ -39,7 +39,7 @@ class PivotField
 | [GetAutoShowField()](./getautoshowfield/) |  **(Deprecated)** Represents auto show field index. -1 means [PivotField](./) itself. It should be the index of the data fields. |
 | [GetAutoSortField()](./getautosortfield/) |  **(Deprecated)** Represents the index of field which is auto sorted. -1 means [PivotField](./) itself,others means the position of the data fields. |
 | [GetBaseIndex()](./getbaseindex/) | Represents the index in the source pivot fields. |
-| [GetCurrentPageItem()](./getcurrentpageitem/) | Gets or sets the currently displayed page item for this pivot field (page field only). |
+| [GetCurrentPageItem()](./getcurrentpageitem/) |  **(Deprecated)** Gets or sets the currently displayed page item for this pivot field (page field only). |
 | [GetCurrentPageItemText()](./getcurrentpageitemtext/) | Gets the display text of the current page item for this pivot field (page field only). |
 | [GetDisplayName()](./getdisplayname/) | Represents the display name of pivot field in the pivot table view. |
 | [GetDragToColumn()](./getdragtocolumn/) |  **(Deprecated)** Indicates whether the specified field can be dragged to the column region. The default value is true. |
@@ -60,6 +60,7 @@ class PivotField
 | [GetNonAutoSortDefault()](./getnonautosortdefault/) |  **(Deprecated)** Indicates whether a sort operation that will be applied to this pivot field is an autosort operation or a simple data sort. |
 | [GetNumber()](./getnumber/) | Represents the built-in display format of numbers and dates. |
 | [GetOriginalItems()](./getoriginalitems/) | Get the original base items;. |
+| [GetPageFilterItem()](./getpagefilteritem/) | Identifies the selected entry for the page filter. If equal to PivotItem.PageFilterAllItems, all items are selected. |
 | [GetPivotFilterByType(PivotFilterType type)](./getpivotfilterbytype/) | Gets the pivot filter of the pivot field by type. |
 | [GetPivotItems()](./getpivotitems/) | Gets the pivot items of the pivot field. |
 | [GetPosition()](./getposition/) | Represents the index of [PivotField](./) in the region. |
@@ -101,7 +102,8 @@ class PivotField
 | [IsHiddenItemDetail(int32_t index)](./ishiddenitemdetail/) |  **(Deprecated)** Indicates whether to hide the detail of the specific [PivotItem](../pivotitem/).. |
 | [IsIncludeNewItemsInFilter()](./isincludenewitemsinfilter/) | Indicates whether to include new items to the field in manual filter. The default value is false. |
 | [IsInsertPageBreaksBetweenItems()](./isinsertpagebreaksbetweenitems/) | Indicates whether to insert page breaks after each item. The default value is false. |
-| [IsMultipleItemSelectionAllowed()](./ismultipleitemselectionallowed/) | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [IsMultipleItemSelection()](./ismultipleitemselection/) | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [IsMultipleItemSelectionAllowed()](./ismultipleitemselectionallowed/) |  **(Deprecated)** Indicates whether multiple items could be selected in the page field. The default value is false. |
 | [IsNull()](./isnull/) const | Checks whether the implementation object is nullptr. |
 | [IsRepeatItemLabels()](./isrepeatitemlabels/) | Indicates whether to repeat labels of the field in the row or column region. The default value is false. |
 | [IsValuesField()](./isvaluesfield/) | Indicates whether this field represents values field. |
@@ -118,7 +120,7 @@ class PivotField
 | [SetAutoShowField(int32_t value)](./setautoshowfield/) |  **(Deprecated)** Represents auto show field index. -1 means [PivotField](./) itself. It should be the index of the data fields. |
 | [SetAutoSortField(int32_t value)](./setautosortfield/) |  **(Deprecated)** Represents the index of field which is auto sorted. -1 means [PivotField](./) itself,others means the position of the data fields. |
 | [SetBaseIndex(int32_t value)](./setbaseindex/) | Represents the index in the source pivot fields. |
-| [SetCurrentPageItem(int16_t value)](./setcurrentpageitem/) | Gets or sets the currently displayed page item for this pivot field (page field only). |
+| [SetCurrentPageItem(int32_t value)](./setcurrentpageitem/) |  **(Deprecated)** Gets or sets the currently displayed page item for this pivot field (page field only). |
 | [SetCurrentPageItemText(const U16String\& value)](./setcurrentpageitemtext/) | Gets the display text of the current page item for this pivot field (page field only). |
 | [SetCurrentPageItemText(const char16_t* value)](./setcurrentpageitemtext/) | Gets the display text of the current page item for this pivot field (page field only). |
 | [SetDisplayName(const U16String\& value)](./setdisplayname/) | Represents the display name of pivot field in the pivot table view. |
@@ -137,7 +139,8 @@ class PivotField
 | [SetIsAutoSubtotals(bool value)](./setisautosubtotals/) | Indicates whether the specified field shows automatic subtotals. Default is true. |
 | [SetIsIncludeNewItemsInFilter(bool value)](./setisincludenewitemsinfilter/) | Indicates whether to include new items to the field in manual filter. The default value is false. |
 | [SetIsInsertPageBreaksBetweenItems(bool value)](./setisinsertpagebreaksbetweenitems/) | Indicates whether to insert page breaks after each item. The default value is false. |
-| [SetIsMultipleItemSelectionAllowed(bool value)](./setismultipleitemselectionallowed/) | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [SetIsMultipleItemSelection(bool value)](./setismultipleitemselection/) | Indicates whether multiple items could be selected in the page field. The default value is false. |
+| [SetIsMultipleItemSelectionAllowed(bool value)](./setismultipleitemselectionallowed/) |  **(Deprecated)** Indicates whether multiple items could be selected in the page field. The default value is false. |
 | [SetIsRepeatItemLabels(bool value)](./setisrepeatitemlabels/) | Indicates whether to repeat labels of the field in the row or column region. The default value is false. |
 | [SetName(const U16String\& value)](./setname/) | Represents the name of [PivotField](./). |
 | [SetName(const char16_t* value)](./setname/) | Represents the name of [PivotField](./). |
@@ -145,6 +148,7 @@ class PivotField
 | [SetNumber(int32_t value)](./setnumber/) | Represents the built-in display format of numbers and dates. |
 | [SetNumberFormat(const U16String\& value)](./setnumberformat/) | Represents the custom display format of numbers and dates. |
 | [SetNumberFormat(const char16_t* value)](./setnumberformat/) | Represents the custom display format of numbers and dates. |
+| [SetPageFilterItem(int32_t value)](./setpagefilteritem/) | Identifies the selected entry for the page filter. If equal to PivotItem.PageFilterAllItems, all items are selected. |
 | [SetShowAllItems(bool value)](./setshowallitems/) | Indicates whether to display all items in the [PivotTable](../pivottable/) view, even if they don't contain summary data. The default value is false. |
 | [SetShowCompact(bool value)](./setshowcompact/) |  **(Deprecated)** Indicates whether to display labels of the next field in the same column on the [Pivot](../) Table view. Only for row fields. |
 | [SetShowInCompactForm(bool value)](./setshowincompactform/) | Gets or sets a value indicating whether this row field uses compact form layout. Only applies to row fields. |
@@ -163,6 +167,8 @@ class PivotField
 | [SortBy(SortOrder sortType, int32_t fieldSortedBy, PivotLineType dataType, const char16_t* cellName)](./sortby/) |  **(Deprecated)** Sorts this pivot field. |
 | [SortBy(SortOrder sortType, int32_t fieldSortedBy, const U16String\& cellName)](./sortby/) | Sorts this pivot field. |
 | [SortBy(SortOrder sortType, int32_t fieldSortedBy, const char16_t* cellName)](./sortby/) | Sorts this pivot field. |
+| [SortBy(SortOrder sortType, const U16String\& fieldSortedBy, const U16String\& cellName)](./sortby/) | Sorts this pivot field. |
+| [SortBy(SortOrder sortType, const char16_t* fieldSortedBy, const char16_t* cellName)](./sortby/) | Sorts this pivot field. |
 | [Top10AutoShow(bool isAutoShow, bool isTop, int32_t count, int32_t rankBy)](./top10autoshow/) | Configures [Top10](../../aspose.cells/top10/) AutoShow settings for this pivot field. |
 | [Ungroup()](./ungroup/) | Ungroup the pivot field. |
 | [~PivotField()](./~pivotfield/) | Destructor. |

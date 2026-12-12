@@ -2,61 +2,150 @@
 title: "TwoColorGradient Class"
 linktitle: "TwoColorGradient"
 articleTitle: "TwoColorGradient"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents two color gradient."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TwoColorGradient class. Represents two color gradient."
 type: docs
-weight: 7140
-url: /python-java/asposecells.api/twocolorgradient/
+weight: 7790
+url: "/python-java/asposecells.api/twocolorgradient/"
+keywords: "TwoColorGradient, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TwoColorGradient class
 
 Represents two color gradient.
+
+```python
+class TwoColorGradient
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TwoColorGradient](#constructor) |  |
+| [TwoColorGradient](#constructor)(Color, Color, int, int) | Initializes a new instance of the TwoColorGradient class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Color1](#color1) | Color | Gets and sets the first gradient color. |
-| [Color2](#color2) | Color | Gets and sets the second gradient color. |
-| [GradientStyleType](#gradientstyletype) | int | Gets and sets gradient shading style. The value of the property is GradientStyleType integer constant. |
-| [Variant](#variant) | int | Gets and sets the gradient variant. |
+| Name | Description |
+| --- | --- |
+| [getColor1](#getcolor1)() | Gets the first gradient color. |
+| [getColor2](#getcolor2)() | Gets the second gradient color. |
+| [getGradientStyleType](#getgradientstyletype)() | Gets gradient shading style. See GradientStyleType |
+| [getVariant](#getvariant)() | Gets the gradient variant. |
+| [setColor1](#setcolor1)(Color) | Sets the first gradient color. |
+| [setColor2](#setcolor2)(Color) | Sets the second gradient color. |
+| [setGradientStyleType](#setgradientstyletype)(int) | Sets gradient shading style. See GradientStyleType |
+| [setVariant](#setvariant)(int) | Sets the gradient variant. |
 
-### TwoColorGradient(color1, color2, gradientStyleType, variant) {#constructor}
+### TwoColorGradient(Color, Color, int, int) {#constructor}
+
+Initializes a new instance of the TwoColorGradient class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| color1 | Color |  |
+| color | Color |  |
 | color2 | Color |  |
-| gradientStyleType | int | A GradientStyleType value. |
-| variant | int |  |
+| value | int |  |
+| value2 | int |  |
 
-### TwoColorGradient.Color1 property {#color1}
+### getColor1() {#getcolor1}
 
-Gets and sets the first gradient color.
+Gets the first gradient color.
 
-**Type:** Color
+```python
+def getColor1(self) -> Color
+```
 
-### TwoColorGradient.Color2 property {#color2}
+**Returns:** [Color](../../../asposecells.api/color/)
 
-Gets and sets the second gradient color.
+### getColor2() {#getcolor2}
 
-**Type:** Color
+Gets the second gradient color.
 
-### TwoColorGradient.GradientStyleType property {#gradientstyletype}
+```python
+def getColor2(self) -> Color
+```
 
-Gets and sets gradient shading style. The value of the property is GradientStyleType integer constant.
+**Returns:** [Color](../../../asposecells.api/color/)
 
-**Type:** int
+### getGradientStyleType() {#getgradientstyletype}
 
-### TwoColorGradient.Variant property {#variant}
+Gets gradient shading style. See GradientStyleType
 
-Gets and sets the gradient variant.
+```python
+def getGradientStyleType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
+
+### getVariant() {#getvariant}
+
+Gets the gradient variant.
+
+```python
+def getVariant(self) -> int
+```
+
+**Returns:** int
+
+### setColor1(Color) {#setcolor1}
+
+Sets the first gradient color.
+
+```python
+def setColor1(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setColor2(Color) {#setcolor2}
+
+Sets the second gradient color.
+
+```python
+def setColor2(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setGradientStyleType(int) {#setgradientstyletype}
+
+Sets gradient shading style. See GradientStyleType
+
+```python
+def setGradientStyleType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setVariant(int) {#setvariant}
+
+Sets the gradient variant.
+
+```python
+def setVariant(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

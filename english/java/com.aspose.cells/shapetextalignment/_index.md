@@ -44,7 +44,7 @@ Represents the setting of shape's text alignment;
 | [getTopMarginPt()](#getTopMarginPt--) | Returns the top margin in unit of Points |
 | [hashCode()](#hashCode--) |  |
 | [isAutoMargin()](#isAutoMargin--) | Indicates whether the margin of the text frame is automatic. |
-| [isLockedText()](#isLockedText--) | Indicates whether the shape is locked when worksheet is protected. |
+| [isLockedText()](#isLockedText--) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [isTextWrapped()](#isTextWrapped--) | Gets the text wrapped type of the shape which contains text. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -52,7 +52,7 @@ Represents the setting of shape's text alignment;
 | [setAutoSize(boolean value)](#setAutoSize-boolean-) | Indicates if size of shape is adjusted automatically according to its content. |
 | [setBottomMarginPt(double value)](#setBottomMarginPt-double-) | Returns the bottom margin in unit of Points |
 | [setLeftMarginPt(double value)](#setLeftMarginPt-double-) | Returns the left margin in unit of Points |
-| [setLockedText(boolean value)](#setLockedText-boolean-) | Indicates whether the shape is locked when worksheet is protected. |
+| [setLockedText(boolean value)](#setLockedText-boolean-) | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [setNumberOfColumns(int value)](#setNumberOfColumns-int-) | Sets the number of columns of text in the bounding rectangle. |
 | [setRightMarginPt(double value)](#setRightMarginPt-double-) | Returns the right margin in unit of Points |
 | [setRotateTextWithShape(boolean value)](#setRotateTextWithShape-boolean-) | Indicates whether rotating text with shape. |
@@ -330,7 +330,7 @@ public boolean isLockedText()
 ```
 
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 **Remarks**
 
@@ -428,7 +428,7 @@ public void setLockedText(boolean value)
 ```
 
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 **Remarks**
 

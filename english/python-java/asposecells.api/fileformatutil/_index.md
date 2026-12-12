@@ -2,39 +2,46 @@
 title: "FileFormatUtil Class"
 linktitle: "FileFormatUtil"
 articleTitle: "FileFormatUtil"
-second_title: "Aspose.Cells for Python via Java"
-description: "Provides utility methods for converting file format enums to strings or file extensions and back."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FileFormatUtil class. Provides utility methods for converting file format enums to strings or file extensions and back."
 type: docs
-weight: 2260
-url: /python-java/asposecells.api/fileformatutil/
+weight: 2490
+url: "/python-java/asposecells.api/fileformatutil/"
+keywords: "FileFormatUtil, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FileFormatUtil class
 
 Provides utility methods for converting file format enums to strings or file extensions and back.
+
+```python
+class FileFormatUtil
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [detectFileFormat](#detectfileformat) | Detects and returns the information about a format of an excel stored in a stream. |
-| [verifyPassword](#verifypassword) | Detects and returns the information about a format of an excel stored in a stream. |
-| [fileFormatToSaveFormat](#fileformattosaveformat) | Converting file format to save format. |
-| [extensionToSaveFormat](#extensiontosaveformat) | Converts a file name extension into a SaveFormat value.
+| [detectFileFormat](#detectfileformat)(InputStream) | Detects and returns the information about a format of an excel stored in a stream. |
+| [detectFileFormat](#detectfileformat_1)(InputStream, str) | Detects and returns the information about a format of an excel stored in a stream. |
+| [detectFileFormat](#detectfileformat_2)(str) | Detects and returns the information about a format of an excel stored in a file. |
+| [detectFileFormat](#detectfileformat_3)(str, str) | Detects and returns the information about a format of an excel stored in a file. |
+| [extensionToSaveFormat](#extensiontosaveformat)(str) | Converts a file name extension into a SaveFormat value. |
+| [fileFormatToSaveFormat](#fileformattosaveformat)(int) | Converting file format to save format. |
+| [isTemplateFormat](#istemplateformat)(str) | Returns true if the extension is .xlt, .xltX, .xltm,.ots. |
+| [loadFormatToExtension](#loadformattoextension)(int) | Converts a load format enumerated value into a file extension. |
+| [loadFormatToSaveFormat](#loadformattosaveformat)(int) | Converts a LoadFormat value to a SaveFormat value if possible. |
+| [saveFormatToExtension](#saveformattoextension)(int) | Converts a save format enumerated value into a file extension. |
+| [saveFormatToLoadFormat](#saveformattoloadformat)(int) | Converts a SaveFormat value to a LoadFormat value if possible. |
+| [verifyPassword](#verifypassword)(InputStream, str) | Detects and returns the information about a format of an excel stored in a stream. |
 
-If the extension cannot be recognized, returns SaveFormat.UNKNO |
-| [isTemplateFormat](#istemplateformat) | Returns true if the extension is .xlt, .xltX, .xltm,.ots. |
-| [loadFormatToExtension](#loadformattoextension) | Converts a load format enumerated value into a file extension.
-
-If it can not be converted, returns null. |
-| [loadFormatToSaveFormat](#loadformattosaveformat) | Converts a LoadFormat value to a SaveFormat value if possible. |
-| [saveFormatToExtension](#saveformattoextension) | Converts a save format enumerated value into a file extension. |
-| [saveFormatToLoadFormat](#saveformattoloadformat) | Converts a SaveFormat value to a LoadFormat value if possible. |
-| [detectFileFormatFromBytes](#detectfileformatfrombytes) | Detects and returns the information about a format of an excel stored in a byte array. |
-
-### detectFileFormat(stream) (1 of 4) {#detectfileformat}
+### detectFileFormat(InputStream) {#detectfileformat}
 
 Detects and returns the information about a format of an excel stored in a stream.
+
+```python
+def detectFileFormat(self, stream : InputStream) -> FileFormatInfo
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -42,148 +49,165 @@ Detects and returns the information about a format of an excel stored in a strea
 
 **Returns:** A FileFormatInfo object that contains the detected information.
 
----
-
-### detectFileFormat(stream, password) (2 of 4) {#detectfileformat-1}
+### detectFileFormat(InputStream, str) {#detectfileformat_1}
 
 Detects and returns the information about a format of an excel stored in a stream.
+
+```python
+def detectFileFormat(self, stream : InputStream, password : str) -> FileFormatInfo
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | stream | InputStream |  |
-| password | String | The password for encrypted ooxml files. |
+| password | str | The password for encrypted ooxml files. |
 
 **Returns:** A FileFormatInfo object that contains the detected information.
 
----
-
-### detectFileFormat(filePath) (3 of 4) {#detectfileformat-2}
+### detectFileFormat(str) {#detectfileformat_2}
 
 Detects and returns the information about a format of an excel stored in a file.
 
+```python
+def detectFileFormat(self, filePath : str) -> FileFormatInfo
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | The file path. |
+| filePath | str | The file path. |
 
 **Returns:** A FileFormatInfo object that contains the detected information.
 
----
-
-### detectFileFormat(filePath, password) (4 of 4) {#detectfileformat-3}
+### detectFileFormat(str, str) {#detectfileformat_3}
 
 Detects and returns the information about a format of an excel stored in a file.
 
+```python
+def detectFileFormat(self, filePath : str, password : str) -> FileFormatInfo
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | The file path. |
-| password | String | The password for encrypted ooxml files. |
+| filePath | str | The file path. |
+| password | str | The password for encrypted ooxml files. |
 
 **Returns:** A FileFormatInfo object that contains the detected information.
 
-### verifyPassword(stream, password) {#verifypassword}
-
-Detects and returns the information about a format of an excel stored in a stream.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| stream | InputStream |  |
-| password | String | The password for encrypted ooxml files. |
-
-**Returns:** Returns whether the password is corrected.
-
-### fileFormatToSaveFormat(format) {#fileformattosaveformat}
-
-Converting file format to save format.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| format | int | A FileFormatType value. The file format type. |
-
-**Returns:** A SaveFormat value.
-
-### extensionToSaveFormat(extension) {#extensiontosaveformat}
+### extensionToSaveFormat(str) {#extensiontosaveformat}
 
 Converts a file name extension into a SaveFormat value.
 
-If the extension cannot be recognized, returns SaveFormat.UNKNOWN .
+```python
+def extensionToSaveFormat(self, extension : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| extension | String | The file extension. Can be with or without a leading dot. Case-insensitive. |
+| extension | str | The file extension. Can be with or without a leading dot. Case-insensitive. |
 
-**Returns:** A SaveFormat value.
+**Returns:** SaveFormat.
 
-### isTemplateFormat(extension) {#istemplateformat}
+### fileFormatToSaveFormat(int) {#fileformattosaveformat}
+
+Converting file format to save format.
+
+```python
+def fileFormatToSaveFormat(self, format : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| format | int | FileFormatType. The file format type. |
+
+**Returns:** SaveFormat.
+
+### isTemplateFormat(str) {#istemplateformat}
 
 Returns true if the extension is .xlt, .xltX, .xltm,.ots.
 
+```python
+def isTemplateFormat(self, extension : str) -> bool
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| extension | String |  |
+| extension | str |  |
 
-### loadFormatToExtension(loadFormat) {#loadformattoextension}
+**Returns:** bool
+
+### loadFormatToExtension(int) {#loadformattoextension}
 
 Converts a load format enumerated value into a file extension.
 
-If it can not be converted, returns null.
+```python
+def loadFormatToExtension(self, loadFormat : int) -> str
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| loadFormat | int | A LoadFormat value. The loaded file format. |
+| loadFormat | int | LoadFormat. The loaded file format. |
 
 **Returns:** The returned extension is a lower-case string with a leading dot.
 
-### loadFormatToSaveFormat(loadFormat) {#loadformattosaveformat}
+### loadFormatToSaveFormat(int) {#loadformattosaveformat}
 
 Converts a LoadFormat value to a SaveFormat value if possible.
 
+```python
+def loadFormatToSaveFormat(self, loadFormat : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| loadFormat | int | A LoadFormat value. The load format. |
+| loadFormat | int | LoadFormat. The load format. |
 
-**Returns:** A SaveFormat value. The save format.
+**Returns:** SaveFormat. The save format.
 
-### saveFormatToExtension(format) {#saveformattoextension}
+### saveFormatToExtension(int) {#saveformattoextension}
 
 Converts a save format enumerated value into a file extension.
 
+```python
+def saveFormatToExtension(self, format : int) -> str
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| format | int | A SaveFormat value. The save format. |
+| format | int | SaveFormat. The save format. |
 
 **Returns:** The returned extension is a lower-case string with a leading dot.
 
-### saveFormatToLoadFormat(saveFormat) {#saveformattoloadformat}
+### saveFormatToLoadFormat(int) {#saveformattoloadformat}
 
 Converts a SaveFormat value to a LoadFormat value if possible.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| saveFormat | int | A SaveFormat value. The save format. |
-
-**Returns:** A LoadFormat value. The load format
-
-### detectFileFormatFromBytes(byte_array) {#detectfileformatfrombytes}
-
-Detects and returns the information about a format of an excel stored in a byte array.
+```python
+def saveFormatToLoadFormat(self, saveFormat : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| byte_array | bytes | The byte array |
+| saveFormat | int | SaveFormat. The save format. |
 
-**Returns:** A FileFormatInfo object that contains the detected information.
+**Returns:** LoadFormat. The load format
 
-**Example:**
+### verifyPassword(InputStream, str) {#verifypassword}
+
+Detects and returns the information about a format of an excel stored in a stream.
 
 ```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-with open('Book2.xlsx', 'rb') as f:
-    result = FileFormatUtil.detectFileFormatFromBytes(f.read())
-    print("detect result: %d" %(result.getFileFormatType()))
-
-jpype.shutdownJVM()
+def verifyPassword(self, stream : InputStream, password : str) -> bool
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| stream | InputStream |  |
+| password | str | The password for encrypted ooxml files. |
+
+**Returns:** Returns whether the password is corrected.
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

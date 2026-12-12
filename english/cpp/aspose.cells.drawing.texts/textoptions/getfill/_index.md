@@ -16,6 +16,10 @@ Represents the fill format of the text.
 FillFormat Aspose::Cells::Drawing::Texts::TextOptions::GetFill()
 ```
 
+## Remarks
+
+
+Corresponds to Excel UI: Format [Shape](../../../aspose.cells.drawing/shape/) -> Text Options -> Text Fill&[Outline](../../../aspose.cells/outline/) -> Text Fill
 ## See Also
 
 * Class [FillFormat](../../../aspose.cells.drawing/fillformat/)

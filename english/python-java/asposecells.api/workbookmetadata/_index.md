@@ -2,68 +2,92 @@
 title: "WorkbookMetadata Class"
 linktitle: "WorkbookMetadata"
 articleTitle: "WorkbookMetadata"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the meta data."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WorkbookMetadata class. Represents the meta data. The following example creates a WorkbookMetadata."
 type: docs
-weight: 7560
-url: /python-java/asposecells.api/workbookmetadata/
+weight: 8230
+url: "/python-java/asposecells.api/workbookmetadata/"
+keywords: "WorkbookMetadata, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WorkbookMetadata class
 
-Represents the meta data.
+Represents the meta data. The following example creates a WorkbookMetadata.
+
+```python
+class WorkbookMetadata
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [WorkbookMetadata](#constructor) | Create the meta data object. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Options](#options) | MetadataOptions | Gets the options of the metadata. |
-| [BuiltInDocumentProperties](#builtindocumentproperties) | BuiltInDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. |
-| [CustomDocumentProperties](#customdocumentproperties) | CustomDocumentPropertyCollection | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
+| [WorkbookMetadata](#constructor)(str, MetadataOptions) | Initializes a new instance of the WorkbookMetadata class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [save](#save) | Save the modified metadata to the file. |
+| [getBuiltInDocumentProperties](#getbuiltindocumentproperties)() | Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet. |
+| [getCustomDocumentProperties](#getcustomdocumentproperties)() | Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet. |
+| [getOptions](#getoptions)() | Gets the options of the metadata. |
+| [save](#save)(str) | Save the modified metadata to the file. |
 
-### WorkbookMetadata(fileName, options) {#constructor}
+### WorkbookMetadata(str, MetadataOptions) {#constructor}
 
-Create the meta data object.
+Initializes a new instance of the WorkbookMetadata class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | String |  |
-| options | MetadataOptions |  |
+| value | str |  |
+| metadataOptions | MetadataOptions |  |
 
-### WorkbookMetadata.Options property {#options}
+### getBuiltInDocumentProperties() {#getbuiltindocumentproperties}
 
-Gets the options of the metadata.
+Returns a DocumentProperty collection that represents all the  built-in document properties of the spreadsheet.
 
-**Type:** MetadataOptions
+```python
+def getBuiltInDocumentProperties(self) -> BuiltInDocumentPropertyCollection
+```
 
-### WorkbookMetadata.BuiltInDocumentProperties property {#builtindocumentproperties}
+**Returns:** [BuiltInDocumentPropertyCollection](../../../asposecells.api/builtindocumentpropertycollection/)
 
-Returns a DocumentProperty collection that represents all the built-in document properties of the spreadsheet.
-
-**Type:** BuiltInDocumentPropertyCollection
-
-### WorkbookMetadata.CustomDocumentProperties property {#customdocumentproperties}
+### getCustomDocumentProperties() {#getcustomdocumentproperties}
 
 Returns a DocumentProperty collection that represents all the custom document properties of the spreadsheet.
 
-**Type:** CustomDocumentPropertyCollection
+```python
+def getCustomDocumentProperties(self) -> CustomDocumentPropertyCollection
+```
 
-### save(fileName) {#save}
+**Returns:** [CustomDocumentPropertyCollection](../../../asposecells.api/customdocumentpropertycollection/)
+
+### getOptions() {#getoptions}
+
+Gets the options of the metadata.
+
+```python
+def getOptions(self) -> MetadataOptions
+```
+
+**Returns:** [MetadataOptions](../../../asposecells.api/metadataoptions/)
+
+### save(str) {#save}
 
 Save the modified metadata to the file.
 
+```python
+def save(self, fileName : str) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | String | The file name. |
+| fileName | str | The file name. |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

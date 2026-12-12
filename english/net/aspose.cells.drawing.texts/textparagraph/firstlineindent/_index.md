@@ -36,8 +36,7 @@ namespace AsposeCellsExamples
             textBox.Text = "This is a sample paragraph with multiple lines.\nFirst line should have indent.\nSecond line should be normal.";
 
             // Get the text paragraph from the text box
-            FontSetting fontSetting = (FontSetting)textBox.GetCharacters()[0];
-            TextParagraph textParagraph = (TextParagraph)fontSetting;
+            TextParagraph textParagraph = textBox.TextBody.TextParagraphs[0];
 
             // Display current FirstLineIndent value
             Console.WriteLine("Current FirstLineIndent value: " + textParagraph.FirstLineIndent);

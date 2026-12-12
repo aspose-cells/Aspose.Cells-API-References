@@ -4,7 +4,7 @@ linktitle: GetShowCompact
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotField::GetShowCompact method. Indicates whether to display labels of the next field in the same column on the Pivot Table view. Only for row fields in C++.'
 type: docs
-weight: 10100
+weight: 10500
 url: /cpp/aspose.cells.pivot/pivotfield/getshowcompact/
 ---
 ## PivotField::GetShowCompact method

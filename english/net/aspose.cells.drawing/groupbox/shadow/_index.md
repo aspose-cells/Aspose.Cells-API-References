@@ -1,17 +1,23 @@
 ---
 title: GroupBox.Shadow
 second_title: Aspose.Cells for .NET API Reference
-description: GroupBox property. Indicates whether the groupbox has shadow
+description: GroupBox property. Indicates whether the GroupBox has shadow
 type: docs
 url: /net/aspose.cells.drawing/groupbox/shadow/
 ---
 ## GroupBox.Shadow property
 
-Indicates whether the groupbox has shadow.
+Indicates whether the GroupBox has shadow.
 
 ```csharp
+[Obsolete("Use GroupBox.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use GroupBox.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

@@ -2,21 +2,31 @@
 title: "TextNodeType Enum"
 linktitle: "TextNodeType"
 articleTitle: "TextNodeType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextNodeType enum. Represents the node type."
 type: docs
-weight: 6710
-url: /python-java/asposecells.api/textnodetype/
+weight: 7360
+url: "/python-java/asposecells.api/textnodetype/"
+product_version: "26.11"
 ---
-
 ## TextNodeType enumeration
 
-Utility class containing constants. Represents the node type.
+Represents the node type.
 
-## Values
+```python
+enum TextNodeType
+```
 
-| Name | Description |
-| --- | --- |
-| TEXT_RUN | Represents the text node. |
-| TEXT_PARAGRAPH | Represents the text paragraph. |
-| EQUATION | Represents the equation text. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| TEXT_RUN |  | Represents the text node. |
+| TEXT_PARAGRAPH |  | Represents the text paragraph. |
+| EQUATION |  | Represents the equation text. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

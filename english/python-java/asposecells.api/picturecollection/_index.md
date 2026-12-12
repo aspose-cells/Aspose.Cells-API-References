@@ -2,207 +2,203 @@
 title: "PictureCollection Class"
 linktitle: "PictureCollection"
 articleTitle: "PictureCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Picture objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PictureCollection class. Encapsulates a collection of Picture objects."
 type: docs
-weight: 4420
-url: /python-java/asposecells.api/picturecollection/
+weight: 4910
+url: "/python-java/asposecells.api/picturecollection/"
+keywords: "PictureCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PictureCollection class
 
-Encapsulates a collection of Picture objects.
+Encapsulates a collection of [Picture](../picture/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Picture | Gets the Picture element at the specified index. |
+```python
+class PictureCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [camera](#camera) |  |
-| [add](#add) | Adds a picture to the collection. |
-| [clear](#clear) | Clear all pictures. |
-| [removeAt](#removeat) | Remove shapes at the specific index |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-| [addPictureFromBytes](#addpicturefrombytes) | Adds a picture to the collection. |
+| [add](#add)(int, int, int, int, InputStream) | Adds a picture to the collection. |
+| [add](#add_1)(int, int, int, int, str) | Adds a picture to the collection. |
+| [add](#add_2)(int, int, InputStream) | Adds a picture to the collection. |
+| [add](#add_3)(int, int, str) | Adds a picture to the collection. |
+| [add](#add_4)(int, int, InputStream, int, int) | Adds a picture to the collection. |
+| [add](#add_5)(int, int, str, int, int) | Adds a picture to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [camera](#camera)(int, int, str) | Takes a photo of the range. |
+| [clear](#clear)() | Clear all pictures. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Picture element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove shapes at the specific index |
 
-### PictureCollection.Count property {#count}
-
-**Type:** int
-
-### PictureCollection.Item (int) property {#itemint}
-
-Gets the Picture element at the specified index.
-
-**Type:** Picture
-
-### camera(row, column, range) {#camera}
-
-### add(topRow, leftColumn, bottomRow, rightColumn, fileName) (1 of 3) {#add}
+### add(int, int, int, int, InputStream) {#add}
 
 Adds a picture to the collection.
 
+```python
+def add(self, topRow : int, leftColumn : int, bottomRow : int, rightColumn : int, stream : InputStream) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| lowerRightRow |  | Lower right row index |
-| lowerRightColumn |  | Lower right column index |
-| fileName | String | Image filename. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| bottomRow | int | Lower right row index |
+| rightColumn | int | Lower right column index |
+| stream | InputStream | Stream object which contains the image data. |
 
 **Returns:** Picture object index.
 
----
-
-### add(topRow, leftColumn, fileName) (2 of 3) {#add-1}
+### add(int, int, int, int, str) {#add_1}
 
 Adds a picture to the collection.
 
+```python
+def add(self, topRow : int, leftColumn : int, bottomRow : int, rightColumn : int, fileName : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| fileName | String | Image filename. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| bottomRow | int | Lower right row index |
+| rightColumn | int | Lower right column index |
+| fileName | str | Image filename. |
 
 **Returns:** Picture object index.
 
----
-
-### add(topRow, leftColumn, fileName, widthScale, heightScale) (3 of 3) {#add-2}
+### add(int, int, InputStream) {#add_2}
 
 Adds a picture to the collection.
 
+```python
+def add(self, topRow : int, leftColumn : int, stream : InputStream) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
-| fileName | String | Image filename. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| stream | InputStream | Stream object which contains the image data. |
+
+**Returns:** Picture object index.
+
+### add(int, int, str) {#add_3}
+
+Adds a picture to the collection.
+
+```python
+def add(self, topRow : int, leftColumn : int, fileName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| fileName | str | Image filename. |
+
+**Returns:** Picture object index.
+
+### add(int, int, InputStream, int, int) {#add_4}
+
+Adds a picture to the collection.
+
+```python
+def add(self, topRow : int, leftColumn : int, stream : InputStream, widthScale : int, heightScale : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| stream | InputStream | Stream object which contains the image data. |
 | widthScale | int | Scale of image width, a percentage. |
 | heightScale | int | Scale of image height, a percentage. |
 
 **Returns:** Picture object index.
 
+### add(int, int, str, int, int) {#add_5}
+
+Adds a picture to the collection.
+
+```python
+def add(self, topRow : int, leftColumn : int, fileName : str, widthScale : int, heightScale : int) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
+| fileName | str | Image filename. |
+| widthScale | int | Scale of image width, a percentage. |
+| heightScale | int | Scale of image height, a percentage. |
+
+**Returns:** Picture object index.
+
+### camera(int, int, str) {#camera}
+
+Takes a photo of the range.
+
+```python
+def camera(self, row : int, column : int, range : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | The row index of this picture. |
+| column | int | The column index of this picture. |
+| range | str | The area that requires photography |
+
+**Returns:** int
+
 ### clear() {#clear}
 
 Clear all pictures.
 
-### removeAt(index) {#removeat}
+```python
+def clear(self) -> None
+```
+
+**Returns:** None
+
+### get(int) {#get}
+
+Gets the Picture element at the specified index.
+
+```python
+def get(self, index : int) -> Picture
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### removeAt(int) {#removeat}
 
 Remove shapes at the specific index
 
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.
-
-### addPictureFromBytes(upperLeftRow, upperLeftColumn, byte_array, lowerRightRow, lowerRightColumn) (1 of 3) {#addpicturefrombytes}
-
-Adds a picture to the collection.
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow | int | Upper left row index |
-| upperLeftColumn | int | Upper left column index |
-| byte_array | bytes | The byte array |
-| lowerRightRow | int | Lower right row index |
-| lowerRightColumn | int | Lower right column index |
+| index | int |  |
 
-**Returns:** Picture object index.
+**Returns:** None
 
-**Example:**
+### See Also
 
-```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-wb = Workbook(FileFormatType.XLSX)
-with open('cells.png', 'rb') as pic:
-    pic_bytes = pic.read()
-    wb.getWorksheets().get(0).getPictures().addPictureFromBytes(2, 7, byte_array=pic_bytes, lowerRightRow=10, lowerRightColumn=10)
-wb.save("wb.xlsx")
-
-jpype.shutdownJVM()
-```
-
----
-
-### addPictureFromBytes(upperLeftRow, upperLeftColumn, byte_array) (2 of 3) {#addpicturefrombytes-1}
-
-Adds a picture to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| upperLeftRow | int | Upper left row index |
-| upperLeftColumn | int | Upper left column index |
-| byte_array | bytes | The byte array |
-
-**Returns:** Picture object index.
-
-**Example:**
-
-```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-wb = Workbook(FileFormatType.XLSX)
-with open('cells.png', 'rb') as pic:
-    pic_bytes = pic.read()
-    wb.getWorksheets().get(0).getPictures().addPictureFromBytes(2, 2, byte_array=pic_bytes)
-wb.save("wb.xlsx")
-
-jpype.shutdownJVM()
-```
-
----
-
-### addPictureFromBytes(upperLeftRow, upperLeftColumn, widthScale, heightScale, byte_array) (3 of 3) {#addpicturefrombytes-2}
-
-Adds a picture to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| upperLeftRow | int | Upper left row index |
-| upperLeftColumn | int | Upper left column index |
-| widthScale | int | Scale of image width, a percentage |
-| heightScale | int | Scale of image height, a percentage |
-| byte_array | bytes | The byte array |
-
-**Returns:** Picture object index.
-
-**Example:**
-
-```python
-import jpype
-import asposecells
-jpype.startJVM()
-from asposecells.api import *
-
-wb = Workbook(FileFormatType.XLSX)
-with open('cells.png', 'rb') as pic:
-    pic_bytes = pic.read()
-    wb.getWorksheets().get(0).getPictures().addPictureFromBytes(0, 0, widthScale=200, heightScale=150, byte_array=pic_bytes)
-wb.save("wb.xlsx")
-
-jpype.shutdownJVM()
-```

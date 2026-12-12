@@ -2,46 +2,133 @@
 title: "Border Class"
 linktitle: "Border"
 articleTitle: "Border"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents the cell border."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Border class. Encapsulates the object that represents the cell border."
 type: docs
-weight: 350
-url: /python-java/asposecells.api/border/
+weight: 410
+url: "/python-java/asposecells.api/border/"
+keywords: "Border, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Border class
 
 Encapsulates the object that represents the cell border.
 
-## Properties
+```python
+class Border
+```
 
-| Name | Type | Description |
+## Methods
+
+| Name | Description |
+| --- | --- |
+| [getArgbColor](#getargbcolor)() | Gets the color with a 32-bit ARGB value. |
+| [getColor](#getcolor)() | Gets the Color of the border. |
+| [getLineStyle](#getlinestyle)() | Gets the cell border type. See CellBorderType |
+| [getThemeColor](#getthemecolor)() | Gets the theme color of the border. |
+| [setArgbColor](#setargbcolor)(int) | Sets the color with a 32-bit ARGB value. |
+| [setColor](#setcolor)(Color) | Sets the Color of the border. |
+| [setLineStyle](#setlinestyle)(int) | Sets the cell border type. See CellBorderType |
+| [setThemeColor](#setthemecolor)(ThemeColor) | Sets the theme color of the border. |
+
+### getArgbColor() {#getargbcolor}
+
+Gets the color with a 32-bit ARGB value.
+
+```python
+def getArgbColor(self) -> int
+```
+
+**Returns:** int
+
+### getColor() {#getcolor}
+
+Gets the Color of the border.
+
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getLineStyle() {#getlinestyle}
+
+Gets the cell border type. See CellBorderType
+
+```python
+def getLineStyle(self) -> int
+```
+
+**Returns:** int
+
+### getThemeColor() {#getthemecolor}
+
+Gets the theme color of the border.
+
+```python
+def getThemeColor(self) -> ThemeColor
+```
+
+**Returns:** [ThemeColor](../../../asposecells.api/themecolor/)
+
+### setArgbColor(int) {#setargbcolor}
+
+Sets the color with a 32-bit ARGB value.
+
+```python
+def setArgbColor(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
 | --- | --- | --- |
-| [ThemeColor](#themecolor) | ThemeColor | Gets and sets the theme color of the border. |
-| [Color](#color) | Color | Gets or sets the com.aspose.cells.Color of the border. |
-| [ArgbColor](#argbcolor) | int | Gets and sets the color with a 32-bit ARGB value. |
-| [LineStyle](#linestyle) | int | Gets or sets the cell border type. The value of the property is CellBorderType integer constant. |
+| value | int |  |
 
-### Border.ThemeColor property {#themecolor}
+**Returns:** None
 
-Gets and sets the theme color of the border.
+### setColor(Color) {#setcolor}
 
-**Type:** ThemeColor
+Sets the Color of the border.
 
-### Border.Color property {#color}
+```python
+def setColor(self, value : Color) -> None
+```
 
-Gets or sets the com.aspose.cells.Color of the border.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
 
-**Type:** Color
+**Returns:** None
 
-### Border.ArgbColor property {#argbcolor}
+### setLineStyle(int) {#setlinestyle}
 
-Gets and sets the color with a 32-bit ARGB value.
+Sets the cell border type. See CellBorderType
 
-**Type:** int
+```python
+def setLineStyle(self, value : int) -> None
+```
 
-### Border.LineStyle property {#linestyle}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
 
-Gets or sets the cell border type. The value of the property is CellBorderType integer constant.
+**Returns:** None
 
-**Type:** int
+### setThemeColor(ThemeColor) {#setthemecolor}
+
+Sets the theme color of the border.
+
+```python
+def setThemeColor(self, value : ThemeColor) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | ThemeColor |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

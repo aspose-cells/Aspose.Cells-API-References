@@ -4,7 +4,7 @@ linktitle: SetSelectionType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ListBox::SetSelectionType method. Gets or sets the selection mode of the specified list box in C++.'
 type: docs
-weight: 1500
+weight: 1700
 url: /cpp/aspose.cells.drawing/listbox/setselectiontype/
 ---
 ## ListBox::SetSelectionType method

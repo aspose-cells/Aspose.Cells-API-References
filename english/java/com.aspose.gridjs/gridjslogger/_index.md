@@ -65,7 +65,7 @@ Logs a debug level message.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | java.lang.String |  |
+| message | java.lang.String | The message to log. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -93,7 +93,7 @@ Logs an error level message.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | java.lang.String |  |
+| message | java.lang.String | The message to log. |
 
 ### getClass() {#getClass--}
 ```
@@ -121,7 +121,7 @@ public static boolean getEnableFileOutput()
 ```
 
 
-Gets whether to output log messages to a file. Default is false. Must call [setLogFile(String)](../../com.aspose.gridjs/gridjslogger\#setLogFile-String-) or [setLogDirectory(String)](../../com.aspose.gridjs/gridjslogger\#setLogDirectory-String-) before enabling.
+Gets whether to output log messages to a file. Default is false. Must call [setLogFile(String,boolean)](../../com.aspose.gridjs/gridjslogger\#setLogFile-String-boolean-) or [setLogDirectory(String)](../../com.aspose.gridjs/gridjslogger\#setLogDirectory-String-) before enabling.
 
 **Returns:**
 boolean
@@ -178,7 +178,7 @@ Logs an info level message.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | java.lang.String |  |
+| message | java.lang.String | The message to log. |
 
 ### log(int level, String message) {#log-int-java.lang.String-}
 ```
@@ -229,7 +229,7 @@ public static void setEnableFileOutput(boolean value)
 ```
 
 
-Sets whether to output log messages to a file. Default is false. Must call [setLogFile(String)](../../com.aspose.gridjs/gridjslogger\#setLogFile-String-) or [setLogDirectory(String)](../../com.aspose.gridjs/gridjslogger\#setLogDirectory-String-) before enabling.
+Sets whether to output log messages to a file. Default is false. Must call [setLogFile(String,boolean)](../../com.aspose.gridjs/gridjslogger\#setLogFile-String-boolean-) or [setLogDirectory(String)](../../com.aspose.gridjs/gridjslogger\#setLogDirectory-String-) before enabling.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -389,5 +389,5 @@ Logs a warning level message.
 **Parameters:**
 | Parameter | Type | Description |
 | --- | --- | --- |
-| message | java.lang.String |  |
+| message | java.lang.String | The message to log. |
 

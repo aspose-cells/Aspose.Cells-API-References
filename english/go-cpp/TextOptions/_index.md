@@ -39,7 +39,7 @@ type TextOptions struct  {
 |[GetFarEastName](./getfareastname/) | Gets and sets the FarEast name. | 
 |[SetFarEastName](./setfareastname/) | Gets and sets the FarEast name. | 
 |[GetFill](./getfill/) | Represents the fill format of the text. | 
-|[GetOutline](./getoutline/) | Represents the outline format of the text. | 
+|[GetLine](./getline/) | Represents the outline format of the text. | 
 |[GetShadow](./getshadow/) | Represents a ShadowEffect object that specifies shadow effect for the chart element or shape. | 
 |[GetUnderlineColor](./getunderlinecolor/) | Gets or sets the color of underline. | 
 |[SetUnderlineColor](./setunderlinecolor/) | Gets or sets the color of underline. | 
@@ -51,6 +51,7 @@ type TextOptions struct  {
 |[SetIsNormalizeHeights](./setisnormalizeheights/) | Indicates whether the normalization of height that is to be applied to the text run. | 
 |[GetCapsType](./getcapstype/) | Gets and sets the caps type for texts of the shape. | 
 |[SetCapsType](./setcapstype/) | Gets and sets the caps type for texts of the shape. | 
+|[GetTextbox](./gettextbox/) | Gets the text information in the shape | 
 |[GetCharset](./getcharset/) | Represent the character set. | 
 |[SetCharset](./setcharset/) | Represent the character set. | 
 |[IsItalic](./isitalic/) | Gets or sets a value indicating whether the font is italic. | 

@@ -2,60 +2,47 @@
 title: "HorizontalPageBreakCollection Class"
 linktitle: "HorizontalPageBreakCollection"
 articleTitle: "HorizontalPageBreakCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of HorizontalPageBreak objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HorizontalPageBreakCollection class. Encapsulates a collection of HorizontalPageBreak objects."
 type: docs
-weight: 2840
-url: /python-java/asposecells.api/horizontalpagebreakcollection/
+weight: 3070
+url: "/python-java/asposecells.api/horizontalpagebreakcollection/"
+keywords: "HorizontalPageBreakCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HorizontalPageBreakCollection class
 
-Encapsulates a collection of HorizontalPageBreak objects.
+Encapsulates a collection of [HorizontalPageBreak](../horizontalpagebreak/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | HorizontalPageBreak | Gets the HorizontalPageBreak element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | HorizontalPageBreak | Gets the HorizontalPageBreak element with the specified cell name. |
+```python
+class HorizontalPageBreakCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a horizontal page break to the collection.
+| [add](#add)(int, int, int) | Adds a horizontal page break to the collection. |
+| [add](#add_1)(int) | Adds a horizontal page break to the collection. |
+| [add](#add_2)(int, int) | Adds a horizontal page break to the collection. |
+| [add](#add_3)(str) | Adds a horizontal page break to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the HorizontalPageBreak element at the specified index. |
+| [get](#get_1)(str) | Gets the HorizontalPageBreak element with the specified cell name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Removes the HPageBreak element at a specified name. |
 
-This method is used to add a horizontal pagebreak within a print area. |
-| [removeAt](#removeat) | Removes the HPageBreak element at a specified name. |
-| [clear](#clear) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### HorizontalPageBreakCollection.Count property {#count}
-
-**Type:** int
-
-### HorizontalPageBreakCollection.Item (int) property {#itemint}
-
-Gets the HorizontalPageBreak element at the specified index.
-
-**Type:** HorizontalPageBreak
-
-### HorizontalPageBreakCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the HorizontalPageBreak element with the specified cell name.
-
-**Type:** HorizontalPageBreak
-
-### add(row, startColumn, endColumn) (1 of 5) {#add}
+### add(int, int, int) {#add}
 
 Adds a horizontal page break to the collection.
 
-This method is used to add a horizontal pagebreak within a print area.
+```python
+def add(self, row : int, startColumn : int, endColumn : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -65,13 +52,13 @@ This method is used to add a horizontal pagebreak within a print area.
 
 **Returns:** HorizontalPageBreak object index.
 
----
-
-### add(row) (2 of 5) {#add-1}
+### add(int) {#add_1}
 
 Adds a horizontal page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, row : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -79,13 +66,13 @@ Page break is added in the top left of the cell. Please set a horizontal page br
 
 **Returns:** HorizontalPageBreak object index.
 
----
-
-### add(row, column) (3 of 5) {#add-2}
+### add(int, int) {#add_2}
 
 Adds a horizontal page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, row : int, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -94,46 +81,65 @@ Page break is added in the top left of the cell. Please set a horizontal page br
 
 **Returns:** HorizontalPageBreak object index.
 
----
-
-### add(cellName) (4 of 5) {#add-3}
+### add(str) {#add_3}
 
 Adds a horizontal page break to the collection.
 
-Page break is added in the top left of the cell. Please set a horizontal page break and a vertical page break concurrently.
+```python
+def add(self, cellName : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | Cell name. |
+| cellName | str | Cell name. |
 
 **Returns:** HorizontalPageBreak object index.
 
----
+### get(int) {#get}
 
-### add(value) (5 of 5) {#add-4}
+Gets the HorizontalPageBreak element at the specified index.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> HorizontalPageBreak
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
+
+Gets the HorizontalPageBreak element with the specified cell name.
+
+```python
+def get(self, cellName : str) -> HorizontalPageBreak
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellName | str | Cell name. |
+
+**Returns:** The element with the specified cell name.
+
+### removeAt(int) {#removeat}
 
 Removes the HPageBreak element at a specified name.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | Element index, zero based. |
 
-### clear() {#clear}
+**Returns:** None
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

@@ -10,7 +10,7 @@ url: /go-cpp/shapetextalignment/islockedtext/
 
 ## IsLockedText function
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```go
 

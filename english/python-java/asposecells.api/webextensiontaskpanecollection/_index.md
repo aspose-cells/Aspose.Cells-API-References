@@ -2,72 +2,63 @@
 title: "WebExtensionTaskPaneCollection Class"
 linktitle: "WebExtensionTaskPaneCollection"
 articleTitle: "WebExtensionTaskPaneCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the list of task pane."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.WebExtensionTaskPaneCollection class. Represents the list of task pane."
 type: docs
-weight: 7510
-url: /python-java/asposecells.api/webextensiontaskpanecollection/
+weight: 8180
+url: "/python-java/asposecells.api/webextensiontaskpanecollection/"
+keywords: "WebExtensionTaskPaneCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## WebExtensionTaskPaneCollection class
 
 Represents the list of task pane.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | WebExtensionTaskPane | Gets task pane by the specific index. |
+```python
+class WebExtensionTaskPaneCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds task pane. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)() | Adds task pane. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets task pane by the specific index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### WebExtensionTaskPaneCollection.Count property {#count}
-
-**Type:** int
-
-### WebExtensionTaskPaneCollection.Item (int) property {#itemint}
-
-Gets task pane by the specific index.
-
-**Type:** WebExtensionTaskPane
-
-### add() (1 of 2) {#add}
+### add() {#add}
 
 Adds task pane.
 
-**Returns:** The index.
+```python
+def add(self) -> int
+```
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets task pane by the specific index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> WebExtensionTaskPane
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### iterator() {#iterator}
+**Returns:** The task pane.
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

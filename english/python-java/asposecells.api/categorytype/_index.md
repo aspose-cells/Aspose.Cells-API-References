@@ -2,21 +2,31 @@
 title: "CategoryType Enum"
 linktitle: "CategoryType"
 articleTitle: "CategoryType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CategoryType enum. Represents the category axis type."
 type: docs
-weight: 520
-url: /python-java/asposecells.api/categorytype/
+weight: 580
+url: "/python-java/asposecells.api/categorytype/"
+product_version: "26.11"
 ---
-
 ## CategoryType enumeration
 
-Utility class containing constants. Represents the category axis type.
+Represents the category axis type.
 
-## Values
+```python
+enum CategoryType
+```
 
-| Name | Description |
-| --- | --- |
-| AUTOMATIC_SCALE | AutomaticScale |
-| CATEGORY_SCALE | CategoryScale |
-| TIME_SCALE | TimeScale |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTOMATIC_SCALE |  | AutomaticScale |
+| CATEGORY_SCALE |  | CategoryScale |
+| TIME_SCALE |  | TimeScale |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -623,7 +623,7 @@ The formula will be calculated just like it has been set to the specified base c
 | cOpts | [CalculationOptions](../../com.aspose.cells/calculationoptions) | Options for calculating formula. |
 | baseCellRow | int | The row index of the base cell. |
 | baseCellColumn | int | The column index of the base cell. |
-| calculationData | [CalculationData](../../com.aspose.cells/calculationdata) | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for [AbstractCalculationEngine.calculate(CalculationData)](../../com.aspose.cells/abstractcalculationengine\#calculate-CalculationData-). |
+| calculationData | [CalculationData](../../com.aspose.cells/calculationdata) | The calculation data. It is used for the situation that user needs to calculate some static formulas when implementing custom calculation engine. For such kind of situation, user needs to specify it with the calculation data provided for [AbstractCalculationEngine.calculate(CalculationData)](../../com.aspose.cells/abstractcalculationengine\#calculate-CalculationData-), and the "cOpts" parameter will be ignored. |
 
 **Returns:**
 java.lang.Object - Calculated result of given formula. The returned object may be of possible types of [Cell.getValue()](../../com.aspose.cells/cell\#getValue--), or ReferredArea.

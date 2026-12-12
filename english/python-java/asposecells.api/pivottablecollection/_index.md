@@ -2,252 +2,418 @@
 title: "PivotTableCollection Class"
 linktitle: "PivotTableCollection"
 articleTitle: "PivotTableCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the collection of all the PivotTable objects on the specified worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotTableCollection class. Represents the collection of all the PivotTable objects on the specified worksheet."
 type: docs
-weight: 4850
-url: /python-java/asposecells.api/pivottablecollection/
+weight: 5380
+url: "/python-java/asposecells.api/pivottablecollection/"
+keywords: "PivotTableCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotTableCollection class
 
-Represents the collection of all the PivotTable objects on the specified worksheet.
+Represents the collection of all the [PivotTable](../pivottable/) objects on the specified worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PivotTable | Gets the PivotTable report by index. |
-| [Item (java.lang.String)](#itemjavalangstring) | PivotTable | Gets the PivotTable report by pivottable's name. |
-| [Item (int, int)](#itemintint) | PivotTable | Gets the PivotTable report by pivottable's position. |
+```python
+class PivotTableCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [dispose](#dispose) | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
-| [add](#add) | Adds a new PivotTable cache to a PivotCaches collection. |
-| [clear](#clear) | Clear all pivot tables. |
-| [remove](#remove) | Deletes the specified PivotTable and delete the PivotTable data |
-| [removeAt](#removeat) | Deletes the PivotTable at the specified index and delete the PivotTable data |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, str) | Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options. |
+| [add](#add_1)(str, str, PivotTableCreateOptions) | Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options. |
+| [add](#add_2)(str, int, int) | Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options. |
+| [add](#add_3)(str, int, int, PivotTableCreateOptions) | Adds a new PivotTable at the specified worksheet row and column position. |
+| [add](#add_4)(str, str, str) | :deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_5)(str, str, str, bool) | :deprecated: Use PivotTableCollection.Add(string, string, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_6)(str, int, int, str) | :deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_7)(str, int, int, str, bool) | :deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_8)(str, int, int, str, bool, bool) | :deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_9)(str, str, str, bool, bool) | :deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true. |
+| [add](#add_10)(PivotTable, str, str) | Adds a new PivotTable based on another PivotTable. |
+| [add](#add_11)(PivotTable, int, int, str) | Adds a new PivotTable based on another PivotTable. |
+| [add](#add_12)(list[str], bool, PivotPageFields, str, str) | Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source. |
+| [add](#add_13)(list[str], bool, PivotPageFields, int, int, str) | Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](#clear)() | Clears all pivot tables. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [dispose](#dispose)() | Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources. |
+| [get](#get)(int) | Gets the PivotTable report by index. |
+| [get](#get_1)(str) | Gets the PivotTable report by pivottable's name. |
+| [get](#get_2)(int, int) | Gets the PivotTable locates in the cell. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](#remove)(PivotTable) | Deletes the specified PivotTable and delete the PivotTable data |
+| [remove](#remove_1)(PivotTable, bool) | Deletes the specified PivotTable |
+| [removeAt](#removeat)(int) | Deletes the PivotTable at the specified index and delete the PivotTable data |
+| [removeAt](#removeat_1)(int, bool) | Deletes the PivotTable at the specified index |
 
-### PivotTableCollection.Count property {#count}
+### add(str, str) {#add}
 
-**Type:** int
+Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options.
 
-### PivotTableCollection.Item (int) property {#itemint}
+```python
+def add(self, sourceData : str, cellName : str) -> PivotTable
+```
 
-Gets the PivotTable report by index.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str | The data cell range for the new PivotTable. Example: Sheet1!A1:C8 |
+| cellName | str | The name of the upper-left corner cell for the PivotTable destination. |
 
-**Type:** PivotTable
+**Returns:** The newly created PivotTable instance.
 
-### PivotTableCollection.Item (java.lang.String) property {#itemjavalangstring}
+### add(str, str, PivotTableCreateOptions) {#add_1}
 
-Gets the PivotTable report by pivottable's name.
+Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options.
 
-**Type:** PivotTable
+```python
+def add(self, sourceData : str, cellName : str, options : PivotTableCreateOptions) -> PivotTable
+```
 
-### PivotTableCollection.Item (int, int) property {#itemintint}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str | The data cell range for the new PivotTable. Example: Sheet1!A1:C8 |
+| cellName | str | The name of the upper-left corner cell for the PivotTable destination. |
+| options | PivotTableCreateOptions | The options of creating pivot table. |
 
-Gets the PivotTable report by pivottable's position.
+**Returns:** The newly created PivotTable instance.
 
-**Type:** PivotTable
+### add(str, int, int) {#add_2}
+
+Adds a new modern PivotTable (since Excel 2007) at the specified worksheet row and column position with default options.
+
+```python
+def add(self, sourceData : str, row : int, column : int) -> PivotTable
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str | The data cell range for the new PivotTable. Example: Sheet1!A1:C8 |
+| row | int | The zero-based row index of the upper-left corner for the PivotTable destination. |
+| column | int | The zero-based column index of the upper-left corner for the PivotTable destination. |
+
+**Returns:** The newly created PivotTable instance.
+
+### add(str, int, int, PivotTableCreateOptions) {#add_3}
+
+Adds a new PivotTable at the specified worksheet row and column position.
+
+```python
+def add(self, sourceData : str, row : int, column : int, options : PivotTableCreateOptions) -> PivotTable
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str | The data cell range for the new PivotTable. Example: Sheet1!A1:C8 |
+| row | int | The zero-based row index of the upper-left corner for the PivotTable destination. |
+| column | int | The zero-based column index of the upper-left corner for the PivotTable destination. |
+| options | PivotTableCreateOptions | PivotTable creation options. |
+
+**Returns:** The newly created PivotTable instance.
+
+### add(str, str, str) {#add_4}
+
+:deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, destCellName : str, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| destCellName | str |  |
+| tableName | str |  |
+
+**Returns:** int
+
+### add(str, str, str, bool) {#add_5}
+
+:deprecated: Use PivotTableCollection.Add(string, string, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, destCellName : str, tableName : str, useSameSource : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| destCellName | str |  |
+| tableName | str |  |
+| useSameSource | bool |  |
+
+**Returns:** int
+
+### add(str, int, int, str) {#add_6}
+
+:deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, row : int, column : int, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| row | int |  |
+| column | int |  |
+| tableName | str |  |
+
+**Returns:** int
+
+### add(str, int, int, str, bool) {#add_7}
+
+:deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, row : int, column : int, tableName : str, useSameSource : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| row | int |  |
+| column | int |  |
+| tableName | str |  |
+| useSameSource | bool |  |
+
+**Returns:** int
+
+### add(str, int, int, str, bool, bool) {#add_8}
+
+:deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, row : int, column : int, tableName : str, useSameSource : bool, isXlsClassic : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| row | int |  |
+| column | int |  |
+| tableName | str |  |
+| useSameSource | bool |  |
+| isXlsClassic | bool |  |
+
+**Returns:** int
+
+### add(str, str, str, bool, bool) {#add_9}
+
+:deprecated: Use PivotTableCollection.Add(string, int, int, PivotTableCreateOptions) overload instead. This method is equivalent to setting NewPivotTableOptions.IsXlsClassic = true.
+
+```python
+def add(self, sourceData : str, cell : str, tableName : str, useSameSource : bool, isXlsClassic : bool) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | str |  |
+| cell | str |  |
+| tableName | str |  |
+| useSameSource | bool |  |
+| isXlsClassic | bool |  |
+
+**Returns:** int
+
+### add(PivotTable, str, str) {#add_10}
+
+Adds a new PivotTable based on another PivotTable.
+
+```python
+def add(self, pivotTable : PivotTable, destCellName : str, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pivotTable | PivotTable | The source pivotTable. |
+| destCellName | str | The cell in the upper-left corner of the PivotTable report's destination range. |
+| tableName | str | The name of the new PivotTable report. |
+
+**Returns:** The new added PivotTable index.
+
+### add(PivotTable, int, int, str) {#add_11}
+
+Adds a new PivotTable based on another PivotTable.
+
+```python
+def add(self, pivotTable : PivotTable, row : int, column : int, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| pivotTable | PivotTable | The source pivotTable. |
+| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
+| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
+| tableName | str | The name of the new PivotTable report. |
+
+**Returns:** The new added PivotTable index.
+
+### add(list[str], bool, PivotPageFields, str, str) {#add_12}
+
+Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source.
+
+```python
+def add(self, sourceData : list[str], isAutoPage : bool, pageFields : PivotPageFields, destCellName : str, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | list[str] | The multiple consolidation ranges,such as {"Sheet1!A1:C8","Sheet2!A1:B8"} |
+| isAutoPage | bool | Whether auto create a single page field. |
+| pageFields | PivotPageFields | The pivot page field items. |
+| destCellName | str | destCellName The name of the new PivotTable report. |
+| tableName | str | the name of the new PivotTable report. |
+
+**Returns:** The new added PivotTable index.
+
+### add(list[str], bool, PivotPageFields, int, int, str) {#add_13}
+
+Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source.
+
+```python
+def add(self, sourceData : list[str], isAutoPage : bool, pageFields : PivotPageFields, row : int, column : int, tableName : str) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| sourceData | list[str] | The multiple consolidation ranges,such as {"Sheet1!A1:C8","Sheet2!A1:B8"} |
+| isAutoPage | bool | Whether auto create a single page field. |
+| pageFields | PivotPageFields | The pivot page field items. |
+| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
+| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
+| tableName | str | The name of the new PivotTable report. |
+
+**Returns:** The new added PivotTable index.
+
+### clear() {#clear}
+
+Clears all pivot tables.
+
+```python
+def clear(self) -> None
+```
+
+**Returns:** None
 
 ### dispose() {#dispose}
 
 Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.
 
-### add(sourceData, destCellName, tableName) (1 of 11) {#add}
+```python
+def dispose(self) -> None
+```
 
-Adds a new PivotTable cache to a PivotCaches collection.
+**Returns:** None
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sourceData | String | The data for the new PivotTable cache. |
-| destCellName | String | The cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
+### get(int) {#get}
 
-**Returns:** The new added cache index.
+Gets the PivotTable report by index.
 
----
-
-### add(sourceData, destCellName, tableName, useSameSource) (2 of 11) {#add-1}
-
-Adds a new PivotTable cache to a PivotCaches collection.
+```python
+def get(self, index : int) -> PivotTable
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sourceData | String | The data for the new PivotTable cache. |
-| destCellName | String | The cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
-| useSameSource | boolean | Indicates whether using same data source when another existing pivot table has used this data source. If the property is true, it will save memory. |
+| index | int |  |
 
-**Returns:** The new added cache index.
+**Returns:** [PivotTable](../../../asposecells.api/pivottable/)
 
----
+### get(str) {#get_1}
 
-### add(sourceData, row, column, tableName) (3 of 11) {#add-2}
+Gets the PivotTable report by pivottable's name.
 
-Adds a new PivotTable cache to a PivotCaches collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sourceData | String | The data cell range for the new PivotTable.Example : Sheet1!A1:C8 |
-| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
-
-**Returns:** The new added cache index.
-
----
-
-### add(sourceData, row, column, tableName, useSameSource) (4 of 11) {#add-3}
-
-Adds a new PivotTable cache to a PivotCaches collection.
+```python
+def get(self, name : str) -> PivotTable
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| sourceData | String | The data cell range for the new PivotTable.Example : Sheet1!A1:C8 |
-| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
-| useSameSource | boolean | Indicates whether using same data source when another existing pivot table has used this data source. If the property is true, it will save memory. |
+| name | str |  |
 
-**Returns:** The new added cache index.
+**Returns:** [PivotTable](../../../asposecells.api/pivottable/)
 
----
+### get(int, int) {#get_2}
 
-### add(sourceData, row, column, tableName, useSameSource, isXlsClassic) (5 of 11) {#add-4}
+Gets the PivotTable locates in the cell.
 
----
-
-### add(sourceData, cell, tableName, useSameSource, isXlsClassic) (6 of 11) {#add-5}
-
----
-
-### add(pivotTable, destCellName, tableName) (7 of 11) {#add-6}
-
-Adds a new PivotTable Object to the collection from another PivotTable.
+```python
+def get(self, row : int, column : int) -> PivotTable
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| pivotTable | PivotTable | The source pivotTable. |
-| destCellName | String | The cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
+| row | int |  |
+| column | int |  |
 
-**Returns:** The new added PivotTable index.
+**Returns:** [PivotTable](../../../asposecells.api/pivottable/)
 
----
-
-### add(pivotTable, row, column, tableName) (8 of 11) {#add-7}
-
-Adds a new PivotTable Object to the collection from another PivotTable.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| pivotTable | PivotTable | The source pivotTable. |
-| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
-
-**Returns:** The new added PivotTable index.
-
----
-
-### add(sourceData, isAutoPage, pageFields, destCellName, tableName) (9 of 11) {#add-8}
-
-Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sourceData | String[] | The multiple consolidation ranges,such as {"Sheet1!A1:C8","Sheet2!A1:B8"} |
-| isAutoPage | boolean | Whether auto create a single page field. If true,the following param pageFields will be ignored. |
-| pageFields | PivotPageFields | The pivot page field items. |
-| destCellName | String | destCellName The name of the new PivotTable report. |
-| tableName | String | the name of the new PivotTable report. |
-
-**Returns:** The new added PivotTable index.
-
----
-
-### add(sourceData, isAutoPage, pageFields, row, column, tableName) (10 of 11) {#add-9}
-
-Adds a new PivotTable Object to the collection with multiple consolidation ranges as data source.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sourceData | String[] | The multiple consolidation ranges,such as {"Sheet1!A1:C8","Sheet2!A1:B8"} |
-| isAutoPage | boolean | Whether auto create a single page field. If true,the following param pageFields will be ignored |
-| pageFields | PivotPageFields | The pivot page field items. |
-| row | int | Row index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| column | int | Column index of the cell in the upper-left corner of the PivotTable report's destination range. |
-| tableName | String | The name of the new PivotTable report. |
-
-**Returns:** The new added PivotTable index.
-
----
-
-### add(value) (11 of 11) {#add-10}
-
-Reserved for internal use.
-
-### clear() {#clear}
-
-Clear all pivot tables.
-
-### remove(pivotTable) (1 of 2) {#remove}
+### remove(PivotTable) {#remove}
 
 Deletes the specified PivotTable and delete the PivotTable data
 
+```python
+def remove(self, pivotTable : PivotTable) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | pivotTable | PivotTable | PivotTable object |
 
----
+**Returns:** None
 
-### remove(pivotTable, keepData) (2 of 2) {#remove-1}
+### remove(PivotTable, bool) {#remove_1}
 
 Deletes the specified PivotTable
 
+```python
+def remove(self, pivotTable : PivotTable, keepData : bool) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | pivotTable | PivotTable | PivotTable object |
-| keepData | boolean | Whether to keep the PivotTable data |
+| keepData | bool | Whether to keep the PivotTable data |
 
-### removeAt(index) (1 of 2) {#removeat}
+**Returns:** None
+
+### removeAt(int) {#removeat}
 
 Deletes the PivotTable at the specified index and delete the PivotTable data
 
+```python
+def removeAt(self, index : int) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | the position index in PivotTable collection |
 
----
+**Returns:** None
 
-### removeAt(index, keepData) (2 of 2) {#removeat-1}
+### removeAt(int, bool) {#removeat_1}
 
 Deletes the PivotTable at the specified index
 
+```python
+def removeAt(self, index : int, keepData : bool) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | the position index in PivotTable collection |
-| keepData | boolean | Whether to keep the PivotTable data |
+| keepData | bool | Whether to keep the PivotTable data |
 
-### iterator() {#iterator}
+**Returns:** None
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

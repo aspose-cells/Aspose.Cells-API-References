@@ -2,64 +2,52 @@
 title: "DxfCollection Class"
 linktitle: "DxfCollection"
 articleTitle: "DxfCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the master differential formatting records."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DxfCollection class. Represents the master differential formatting records."
 type: docs
-weight: 1880
-url: /python-java/asposecells.api/dxfcollection/
+weight: 2080
+url: "/python-java/asposecells.api/dxfcollection/"
+keywords: "DxfCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DxfCollection class
 
 Represents the master differential formatting records.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Style | Gets the element at the specified index. |
+```python
+class DxfCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the element at the specified index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### DxfCollection.Count property {#count}
-
-**Type:** int
-
-### DxfCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the element at the specified index.
 
-**Type:** Style
+```python
+def get(self, index : int) -> Style
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The specified index. |
 
-### removeAt(index) {#removeat}
+**Returns:** [Style](../../../asposecells.api/style/)
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

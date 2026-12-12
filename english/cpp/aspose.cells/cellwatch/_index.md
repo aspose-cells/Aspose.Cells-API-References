@@ -20,7 +20,6 @@ class CellWatch
 
 | Method | Description |
 | --- | --- |
-| [CellWatch()](./cellwatch/) | Default constructor. |
 | [CellWatch(CellWatch_Impl* impl)](./cellwatch/) | Constructs from an implementation object. |
 | [CellWatch(const CellWatch\& src)](./cellwatch/) | Copy constructor. |
 | [GetCellName()](./getcellname/) | Gets and sets the name of the cell. |

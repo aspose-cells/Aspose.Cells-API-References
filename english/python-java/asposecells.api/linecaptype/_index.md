@@ -2,22 +2,32 @@
 title: "LineCapType Enum"
 linktitle: "LineCapType"
 articleTitle: "LineCapType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LineCapType enum. Represents the caps of a line"
 type: docs
-weight: 3340
-url: /python-java/asposecells.api/linecaptype/
+weight: 3720
+url: "/python-java/asposecells.api/linecaptype/"
+product_version: "26.11"
 ---
-
 ## LineCapType enumeration
 
-Utility class containing constants. Represents the caps of a line
+Represents the caps of a line
 
-## Values
+```python
+enum LineCapType
+```
 
-| Name | Description |
-| --- | --- |
-| SQUARE | Square protrudes by half line width. |
-| ROUND | Rounded ends. |
-| FLAT | Line ends at end point. |
-| NONE | None cap |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| SQUARE |  | Square protrudes by half line width. |
+| ROUND |  | Rounded ends. |
+| FLAT |  | Line ends at end point. |
+| NONE |  | None cap |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,116 +2,164 @@
 title: "RevisionCellChange Class"
 linktitle: "RevisionCellChange"
 articleTitle: "RevisionCellChange"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the revision that changing cells."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionCellChange class. Represents the revision that changing cells."
 type: docs
-weight: 5450
-url: /python-java/asposecells.api/revisioncellchange/
+weight: 6000
+url: "/python-java/asposecells.api/revisioncellchange/"
+keywords: "RevisionCellChange, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionCellChange class
 
 Represents the revision that changing cells.
 
-## Properties
+```python
+class RevisionCellChange : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of revision. The value of the property is RevisionType integer constant. |
-| [CellName](#cellname) | String | Gets the name of the cell. |
-| [Row](#row) | int | Gets the row index of the cell. |
-| [Column](#column) | int | Gets the column index of the cell. |
-| [IsNewFormatted](#isnewformatted) | boolean | Indicates whether this cell is new formatted. |
-| [IsOldFormatted](#isoldformatted) | boolean | Indicates whether this cell is old formatted. |
-| [OldFormula](#oldformula) | String | Gets the old formula. |
-| [OldValue](#oldvalue) | Object | Gets old value of the cell. |
-| [NewValue](#newvalue) | Object | Gets new value of the cell. |
-| [NewFormula](#newformula) | String | Gets the old formula. |
-| [NewStyle](#newstyle) | Style | Gets the new style of the cell. |
-| [OldStyle](#oldstyle) | Style | Gets the old style of the cell. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionCellChange.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getCellName](#getcellname)() | Gets the name of the cell. |
+| [getColumn](#getcolumn)() | Gets the column index of the cell. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getNewFormula](#getnewformula)() | Gets the old formula. |
+| [getNewStyle](#getnewstyle)() | Gets the new style of the cell. |
+| [getNewValue](#getnewvalue)() | Gets new value of the cell. |
+| [getOldFormula](#getoldformula)() | Gets the old formula. |
+| [getOldStyle](#getoldstyle)() | Gets the old style of the cell. |
+| [getOldValue](#getoldvalue)() | Gets old value of the cell. |
+| [getRow](#getrow)() | Gets the row index of the cell. |
+| [getType](#gettype)() | Represents the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
+| [isNewFormatted](#isnewformatted)() | Indicates whether this cell is new formatted. |
+| [isOldFormatted](#isoldformatted)() | Indicates whether this cell is old formatted. |
 
-Represents the type of revision. The value of the property is RevisionType integer constant.
-
-**Type:** int
-
-### RevisionCellChange.CellName property {#cellname}
+### getCellName() {#getcellname}
 
 Gets the name of the cell.
 
-**Type:** String
+```python
+def getCellName(self) -> str
+```
 
-### RevisionCellChange.Row property {#row}
+**Returns:** str
 
-Gets the row index of the cell.
-
-**Type:** int
-
-### RevisionCellChange.Column property {#column}
+### getColumn() {#getcolumn}
 
 Gets the column index of the cell.
 
-**Type:** int
+```python
+def getColumn(self) -> int
+```
 
-### RevisionCellChange.IsNewFormatted property {#isnewformatted}
+**Returns:** int
 
-Indicates whether this cell is new formatted.
-
-**Type:** boolean
-
-### RevisionCellChange.IsOldFormatted property {#isoldformatted}
-
-Indicates whether this cell is old formatted.
-
-**Type:** boolean
-
-### RevisionCellChange.OldFormula property {#oldformula}
+### getNewFormula() {#getnewformula}
 
 Gets the old formula.
 
-**Type:** String
+```python
+def getNewFormula(self) -> str
+```
 
-### RevisionCellChange.OldValue property {#oldvalue}
+**Returns:** str
 
-Gets old value of the cell.
-
-**Type:** Object
-
-### RevisionCellChange.NewValue property {#newvalue}
-
-Gets new value of the cell.
-
-**Type:** Object
-
-### RevisionCellChange.NewFormula property {#newformula}
-
-Gets the old formula.
-
-**Type:** String
-
-### RevisionCellChange.NewStyle property {#newstyle}
+### getNewStyle() {#getnewstyle}
 
 Gets the new style of the cell.
 
-**Type:** Style
+```python
+def getNewStyle(self) -> Style
+```
 
-### RevisionCellChange.OldStyle property {#oldstyle}
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### getNewValue() {#getnewvalue}
+
+Gets new value of the cell.
+
+```python
+def getNewValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getOldFormula() {#getoldformula}
+
+Gets the old formula.
+
+```python
+def getOldFormula(self) -> str
+```
+
+**Returns:** str
+
+### getOldStyle() {#getoldstyle}
 
 Gets the old style of the cell.
 
-**Type:** Style
+```python
+def getOldStyle(self) -> Style
+```
 
-### RevisionCellChange.Worksheet property {#worksheet}
+**Returns:** [Style](../../../asposecells.api/style/)
 
-Gets the worksheet.
+### getOldValue() {#getoldvalue}
 
-**Type:** Worksheet
+Gets old value of the cell.
 
-### RevisionCellChange.Id property {#id}
+```python
+def getOldValue(self) -> Any
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** Any
 
-**Type:** int
+### getRow() {#getrow}
+
+Gets the row index of the cell.
+
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### getType() {#gettype}
+
+Represents the type of revision. See RevisionType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isNewFormatted() {#isnewformatted}
+
+Indicates whether this cell is new formatted.
+
+```python
+def isNewFormatted(self) -> bool
+```
+
+**Returns:** bool
+
+### isOldFormatted() {#isoldformatted}
+
+Indicates whether this cell is old formatted.
+
+```python
+def isOldFormatted(self) -> bool
+```
+
+**Returns:** bool
+
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

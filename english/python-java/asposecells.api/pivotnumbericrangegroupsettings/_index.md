@@ -2,46 +2,44 @@
 title: "PivotNumbericRangeGroupSettings Class"
 linktitle: "PivotNumbericRangeGroupSettings"
 articleTitle: "PivotNumbericRangeGroupSettings"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the numberic range group of the pivot field."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotNumbericRangeGroupSettings class. Represents the numeric range group of the pivot field."
 type: docs
-weight: 4770
-url: /python-java/asposecells.api/pivotnumbericrangegroupsettings/
+weight: 5280
+url: "/python-java/asposecells.api/pivotnumbericrangegroupsettings/"
+keywords: "PivotNumbericRangeGroupSettings, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotNumbericRangeGroupSettings class
 
-Represents the numberic range group of the pivot field.
+Represents the numeric range group of the pivot field.
 
-## Properties
+```python
+class PivotNumbericRangeGroupSettings : PivotNumericRangeGroupSettings
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the group type. The value of the property is PivotFieldGroupType integer constant. |
-| [Start](#start) | float | Gets the start number of the group. |
-| [End](#end) | float | Gets the end number of the group. |
-| [Interval](#interval) | float | Gets the interval of the group. |
+## Methods
 
-### PivotNumbericRangeGroupSettings.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getEnd](../../asposecells.api/pivotnumericrangegroupsettings/#getend)() | Gets the end number of the group. |
+| [getInterval](../../asposecells.api/pivotnumericrangegroupsettings/#getinterval)() | Gets the interval of the group. |
+| [getStart](../../asposecells.api/pivotnumericrangegroupsettings/#getstart)() | Gets the start number of the group. |
+| [getType](#gettype)() | Gets the group type. See PivotFieldGroupType |
 
-Gets the group type. The value of the property is PivotFieldGroupType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the group type. See PivotFieldGroupType
 
-### PivotNumbericRangeGroupSettings.Start property {#start}
+```python
+def getType(self) -> int
+```
 
-Gets the start number of the group.
+**Returns:** int
 
-**Type:** float
+### See Also
 
-### PivotNumbericRangeGroupSettings.End property {#end}
+* class [PivotNumericRangeGroupSettings](../pivotnumericrangegroupsettings/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Gets the end number of the group.
-
-**Type:** float
-
-### PivotNumbericRangeGroupSettings.Interval property {#interval}
-
-Gets the interval of the group.
-
-**Type:** float

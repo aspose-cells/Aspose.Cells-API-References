@@ -10,12 +10,14 @@ url: /net/aspose.cells/calculationoptions/calcstacksize/
 The stack size for calculating cells recursively. Default value is 200.
 
 ```csharp
+[Obsolete("Use CalculationOptions.RecursionLimit property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public int CalcStackSize { get; set; }
 ```
 
 ### Remarks
 
-When there are large amount of cells need to be calculated recursively in the dependency tree, StackOverflowException may be caused in the calculation process. If so, user should specify smaller value for this property. For such situation, user should determine the proper value for this property according to the actual formulas and data. However, too small value may cause performance degradation for the formula calculation and value less than 2 will make it impossible to calculate formula which depends on another one. So if the specified value is less than 2, it will be reset to 2.
+NOTE: This member is now obsolete. Instead, please use [`RecursionLimit`](../recursionlimit/) property. This property will be removed 12 months later since December 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

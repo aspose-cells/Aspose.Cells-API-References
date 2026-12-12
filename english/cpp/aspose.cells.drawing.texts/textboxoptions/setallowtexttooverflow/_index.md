@@ -4,7 +4,7 @@ linktitle: SetAllowTextToOverflow
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::SetAllowTextToOverflow method. Whether allow text to overflow shape in C++.'
 type: docs
-weight: 2100
+weight: 2500
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/setallowtexttooverflow/
 ---
 ## TextBoxOptions::SetAllowTextToOverflow method

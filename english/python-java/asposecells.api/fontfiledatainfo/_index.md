@@ -2,28 +2,51 @@
 title: "FontFileDataInfo Class"
 linktitle: "FontFileDataInfo"
 articleTitle: "FontFileDataInfo"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FontFileDataInfo class. Represents data information of font file data."
 type: docs
-weight: 2450
-url: /python-java/asposecells.api/fontfiledatainfo/
+weight: 2680
+url: "/python-java/asposecells.api/fontfiledatainfo/"
+keywords: "FontFileDataInfo, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FontFileDataInfo class
 
-## Properties
+Represents data information of font file data.
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Data](#data) | byte[] |  |
-| [FormatType](#formattype) | int | The value of the property is FontFileFormatType integer constant. |
+```python
+class FontFileDataInfo
+```
 
-### FontFileDataInfo.Data property {#data}
+## Methods
 
-**Type:** byte[]
+| Name | Description |
+| --- | --- |
+| [getData](#getdata)() | Gets binary data of font file. |
+| [getFormatType](#getformattype)() | Gets font format type of font file. See FontFileFormatType |
 
-### FontFileDataInfo.FormatType property {#formattype}
+### getData() {#getdata}
 
-The value of the property is FontFileFormatType integer constant.
+Gets binary data of font file.
 
-**Type:** int
+```python
+def getData(self) -> list[int]
+```
+
+**Returns:** list[int]
+
+### getFormatType() {#getformattype}
+
+Gets font format type of font file. See FontFileFormatType
+
+```python
+def getFormatType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

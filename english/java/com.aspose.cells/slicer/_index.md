@@ -78,6 +78,7 @@ summary description of Slicer View
 | [addPivotConnection(PivotTable pivot)](#addPivotConnection-com.aspose.cells.PivotTable-) | Adds PivotTable connection. |
 | [clearFilter()](#clearFilter--) | Remove filters |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
+| [getAllItemLabels()](#getAllItemLabels--) | Gets all labels of slicer items |
 | [getAlternativeText()](#getAlternativeText--) | Returns or sets the descriptive (alternative) text string of the Slicer object. |
 | [getCaption()](#getCaption--) | Returns or sets the caption of the specified slicer. |
 | [getCaptionVisible()](#getCaptionVisible--) | Returns or sets whether the header that displays the slicer Caption is visible. |
@@ -87,6 +88,7 @@ summary description of Slicer View
 | [getFirstItemIndex()](#getFirstItemIndex--) | Specifies the zero-based index of the first slicer item. |
 | [getHeight()](#getHeight--) | Returns or sets the height of the specified slicer, in points. |
 | [getHeightPixel()](#getHeightPixel--) | Returns or sets the height of the specified slicer, in pixels. |
+| [getItemLabel(int index)](#getItemLabel-int-) | Gets all labels of slicer items |
 | [getLeftPixel()](#getLeftPixel--) | Returns or sets the horizontal offset of slicer shape from its left column, in pixels. |
 | [getLockedAspectRatio()](#getLockedAspectRatio--) | Indicates whether locking aspect ratio. |
 | [getLockedPosition()](#getLockedPosition--) | Indicates whether the specified slicer can be moved or resized by using the user interface. |
@@ -192,6 +194,16 @@ public boolean equals(Object arg0)
 
 **Returns:**
 boolean
+### getAllItemLabels() {#getAllItemLabels--}
+```
+public String[] getAllItemLabels()
+```
+
+
+Gets all labels of slicer items
+
+**Returns:**
+java.lang.String[] - 
 ### getAlternativeText() {#getAlternativeText--}
 ```
 public String getAlternativeText()
@@ -340,6 +352,21 @@ NOTE: This member is now obsolete. Instead, please use Shape.Height property. Th
 
 **Returns:**
 int
+### getItemLabel(int index) {#getItemLabel-int-}
+```
+public String getItemLabel(int index)
+```
+
+
+Gets all labels of slicer items
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
+
+**Returns:**
+java.lang.String - 
 ### getLeftPixel() {#getLeftPixel--}
 ```
 public int getLeftPixel()

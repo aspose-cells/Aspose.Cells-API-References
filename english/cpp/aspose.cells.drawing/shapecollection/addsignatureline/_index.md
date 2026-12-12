@@ -4,7 +4,7 @@ linktitle: AddSignatureLine
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddSignatureLine method. Adds a Signature Line to the worksheet in C++.'
 type: docs
-weight: 5400
+weight: 5500
 url: /cpp/aspose.cells.drawing/shapecollection/addsignatureline/
 ---
 ## ShapeCollection::AddSignatureLine method

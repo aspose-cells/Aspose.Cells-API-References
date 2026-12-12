@@ -15,12 +15,6 @@ class AboveAverage;
 ```
 
 
-## Constructors
-
-| Constructor | Description |
-| --- | --- |
-| [constructor()](#constructor--)| Default Constructor. |
-
 ## Properties
 
 | Property | Type | Description |
@@ -40,15 +34,6 @@ class AboveAverage;
 | [getStdDev()](#getStdDev--)| <b>@deprecated.</b> Please use the 'stdDev' property instead. Get or set the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0. |
 | [setStdDev(number)](#setStdDev-number-)| <b>@deprecated.</b> Please use the 'stdDev' property instead. Get or set the number of standard deviations to include above or below the average in the conditional formatting rule. The input value must between 0 and 3 (include 0 and 3). Setting this value to 0 means stdDev is not set. The default value is 0. |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
-
-
-### constructor() {#constructor--}
-
-Default Constructor.
-
-```javascript
-constructor();
-```
 
 
 ### isAboveAverage {#isAboveAverage--}

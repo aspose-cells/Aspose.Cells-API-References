@@ -26,6 +26,7 @@ Represents the options of refreshing data source of the pivot table.
 | [getClass()](#getClass--) |  |
 | [getKeepCachedLocalGroupData()](#getKeepCachedLocalGroupData--) | Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged. |
 | [getReserveMissingPivotItemType()](#getReserveMissingPivotItemType--) | Represents how to reserve missing pivot items. |
+| [getSignificantDigitsType()](#getSignificantDigitsType--) | Gets the type of significant digits for outputting numeric values in this workbook. |
 | [hashCode()](#hashCode--) |  |
 | [isKeepOriginalOrder()](#isKeepOriginalOrder--) | Indicates whether to keep pivot items' original order as old data source. |
 | [notify()](#notify--) |  |
@@ -33,6 +34,7 @@ Represents the options of refreshing data source of the pivot table.
 | [setKeepCachedLocalGroupData(boolean value)](#setKeepCachedLocalGroupData-boolean-) | Indicates whether to keep cached local group data if the maximum and minimum values remain unchanged. |
 | [setKeepOriginalOrder(boolean value)](#setKeepOriginalOrder-boolean-) | Indicates whether to keep pivot items' original order as old data source. |
 | [setReserveMissingPivotItemType(int value)](#setReserveMissingPivotItemType-int-) | Represents how to reserve missing pivot items. |
+| [setSignificantDigitsType(int value)](#setSignificantDigitsType-int-) | Sets the type of significant digits for outputting numeric values in this workbook. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -93,6 +95,18 @@ public int getReserveMissingPivotItemType()
 Represents how to reserve missing pivot items.
 
 See [ReserveMissingPivotItemType](../../com.aspose.cells/reservemissingpivotitemtype).
+
+**Returns:**
+int
+### getSignificantDigitsType() {#getSignificantDigitsType--}
+```
+public int getSignificantDigitsType()
+```
+
+
+Gets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.getSignificantDigitsType()](../../com.aspose.cells/cellshelper\#getSignificantDigitsType--).
+
+See [SignificantDigitsType](../../com.aspose.cells/significantdigitstype).
 
 **Returns:**
 int
@@ -179,6 +193,21 @@ public void setReserveMissingPivotItemType(int value)
 Represents how to reserve missing pivot items.
 
 See [ReserveMissingPivotItemType](../../com.aspose.cells/reservemissingpivotitemtype).
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+### setSignificantDigitsType(int value) {#setSignificantDigitsType-int-}
+```
+public void setSignificantDigitsType(int value)
+```
+
+
+Sets the type of significant digits for outputting numeric values in this workbook. Default value is [CellsHelper.getSignificantDigitsType()](../../com.aspose.cells/cellshelper\#getSignificantDigitsType--).
+
+See [SignificantDigitsType](../../com.aspose.cells/significantdigitstype).
 
 **Parameters:**
 | Parameter | Type | Description |

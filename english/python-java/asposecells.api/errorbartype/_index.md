@@ -2,23 +2,33 @@
 title: "ErrorBarType Enum"
 linktitle: "ErrorBarType"
 articleTitle: "ErrorBarType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ErrorBarType enum. Represents error bar amount type."
 type: docs
-weight: 2100
-url: /python-java/asposecells.api/errorbartype/
+weight: 2300
+url: "/python-java/asposecells.api/errorbartype/"
+product_version: "26.11"
 ---
-
 ## ErrorBarType enumeration
 
-Utility class containing constants. Represents error bar amount type.
+Represents error bar amount type.
 
-## Values
+```python
+enum ErrorBarType
+```
 
-| Name | Description |
-| --- | --- |
-| CUSTOM | InnerCustom value type. |
-| FIXED_VALUE | Fixed value type. |
-| PERCENT | Percentage type |
-| ST_DEV | Standard deviation type. |
-| ST_ERROR | Standard error type. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| CUSTOM |  | InnerCustom value type. |
+| FIXED_VALUE |  | Fixed value type. |
+| PERCENT |  | Percentage type |
+| ST_DEV |  | Standard deviation type. |
+| ST_ERROR |  | Standard error type. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

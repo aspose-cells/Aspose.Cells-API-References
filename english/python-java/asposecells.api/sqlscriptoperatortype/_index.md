@@ -2,21 +2,31 @@
 title: "SqlScriptOperatorType Enum"
 linktitle: "SqlScriptOperatorType"
 articleTitle: "SqlScriptOperatorType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SqlScriptOperatorType enum. Represents the type of operating data."
 type: docs
-weight: 6390
-url: /python-java/asposecells.api/sqlscriptoperatortype/
+weight: 7030
+url: "/python-java/asposecells.api/sqlscriptoperatortype/"
+product_version: "26.11"
 ---
-
 ## SqlScriptOperatorType enumeration
 
-Utility class containing constants. Represents the type of operating data.
+Represents the type of operating data.
 
-## Values
+```python
+enum SqlScriptOperatorType
+```
 
-| Name | Description |
-| --- | --- |
-| INSERT | Insert data. |
-| UPDATE | Update data. |
-| DELETE | Delete data. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| INSERT |  | Insert data. |
+| UPDATE |  | Update data. |
+| DELETE |  | Delete data. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

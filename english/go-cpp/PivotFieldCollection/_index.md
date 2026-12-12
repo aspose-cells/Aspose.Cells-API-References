@@ -34,9 +34,10 @@ type PivotFieldCollection struct  {
 |[Get_String](./get_string/) | Gets the PivotField Object of the specific name. | 
 |[RemoveAt](./removeat/) | Removes field by the index.Only for filter,row,column,data region. | 
 |[AddByBaseIndex](./addbybaseindex/) | Adds a PivotField Object to the specific type PivotFields. | 
-|[Add](./add/) | Adds a PivotField Object to the specific type PivotFields. | 
+|[Add_String](./add_string/) | Adds a PivotField Object to the specific type PivotFields. | 
+|[Add_PivotField](./add_pivotfield/) | Adds a PivotField Object to the specific type PivotFields. | 
 |[Insert](./insert/) | Insert a pivot field at specific index. | 
 |[Clear](./clear/) | clear all fields of PivotFieldCollection | 
 |[Remove](./remove/) | Removes field from the current region. | 
-|[Move](./move/) | Moves the PivotField from current position to destination position | 
+|[MoveTo](./moveto/) | Moves the PivotField from current position to destination position | 
 |[GetCount](./getcount/) | Gets the number of elements contained in the instance. | 

@@ -2,40 +2,91 @@
 title: "CellValue Class"
 linktitle: "CellValue"
 articleTitle: "CellValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the cell value and corresponding type."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CellValue class. Represents the cell value and corresponding type."
 type: docs
-weight: 570
-url: /python-java/asposecells.api/cellvalue/
+weight: 710
+url: "/python-java/asposecells.api/cellvalue/"
+keywords: "CellValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CellValue class
 
 Represents the cell value and corresponding type.
+
+```python
+class CellValue
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [CellValue](#constructor) |  |
+| [CellValue](#constructor)() | Initializes a new instance of the CellValue class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets/sets the type of cell value. The value of the property is CellValueType integer constant. |
-| [Value](#value) | Object | Gets/sets the cell value. The value must be of the correct type of object corresponding to the Type : Type Value CellVal |
+| Name | Description |
+| --- | --- |
+| [getType](#gettype)() | Gets the type of cell value. See CellValueType |
+| [getValue](#getvalue)() | Gets the cell value. |
+| [setType](#settype)(int) | Sets the type of cell value. See CellValueType |
+| [setValue](#setvalue)(Any) | Sets the cell value. |
 
 ### CellValue() {#constructor}
 
-### CellValue.Type property {#type}
+Initializes a new instance of the CellValue class.
 
-Gets/sets the type of cell value. The value of the property is CellValueType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the type of cell value. See CellValueType
 
-### CellValue.Value property {#value}
+```python
+def getType(self) -> int
+```
 
-Gets/sets the cell value. The value must be of the correct type of object corresponding to the Type : Type Value CellValueType.IS_NULL null, any other object will be ignored CellValueType.IS_NUMERIC double CellValueType.IS_DATE_TIME DateTime CellValueType.IS_STRING string CellValueType.IS_BOOL bool CellValueType.IS_ERROR error string such as "#VALUE!", "#NAME?", ...
+**Returns:** int
 
-**Type:** Object
+### getValue() {#getvalue}
+
+Gets the cell value.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### setType(int) {#settype}
+
+Sets the type of cell value. See CellValueType
+
+```python
+def setType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setValue(Any) {#setvalue}
+
+Sets the cell value.
+
+```python
+def setValue(self, value : Any) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

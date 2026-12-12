@@ -32,7 +32,7 @@ public class Config
 | static [EmptySheetMaxRow](../../aspose.cells.gridjs/config/emptysheetmaxrow/) { get; set; } | Gets/Sets default max row for an empty worksheet. the default value is 12. |
 | static [EnableChartClientRendering](../../aspose.cells.gridjs/config/enablechartclientrendering/) { get; set; } | Gets/Sets whether to enable client-side chart rendering. If set to false, GridJs will fall back to server-generated chart images/shapes only. the default value is true. |
 | static [FileCacheDirectory](../../aspose.cells.gridjs/config/filecachedirectory/) { get; set; } | Gets/Sets the cache directory for storing spreadsheet file. We need to set it to a specific path before we use GridJs. |
-| static [IgnoreEmptyContent](../../aspose.cells.gridjs/config/ignoreemptycontent/) { get; set; } | Gets/Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this vlaue is true。 the default value is true . |
+| static [IgnoreEmptyContent](../../aspose.cells.gridjs/config/ignoreemptycontent/) { get; set; } | Gets/Sets whether to show the max range which includes data ,style, merged cells and shapes. if the last row or column contains cells with no value and formula but has custom style then we will not show this row/column when this value is true. the default value is true . |
 | static [IsCollaborative](../../aspose.cells.gridjs/config/iscollaborative/) { get; set; } | Gets/Sets whether to support collabrative editing,the default is false. |
 | static [IslimitShapeOrImage](../../aspose.cells.gridjs/config/islimitshapeorimage/) { get; set; } | Gets/Sets whether to limit the total display shape/image count in one worksheet ,if set to true, GridJs will limit the total count of the display shapes or images in one worksheet to MaxShapeOrImageCount the default value is true. |
 | static [IsWasm](../../aspose.cells.gridjs/config/iswasm/) { get; set; } | Gets/Sets whether GridJs runs inside a browser WebAssembly host instead of a server process. When true, no FileCacheDirectory / disk / interrupt-thread path is used and the file cache must come from GridJsOptions.CacheImp. GridJsOptions.IsWasm sets this when the GridJs service is constructed, so one Aspose.Cells.GridJs.dll serves both hosts. the default value is false. |
@@ -62,6 +62,7 @@ public class Config
 | Name | Description |
 | --- | --- |
 | static [RedactionUseClientGenerateId](../../aspose.cells.gridjs/config/redactionuseclientgenerateid/) | Indicates whether use client generate id instead of actual shape id in redaction related operations |
+| static [Ssrm](../../aspose.cells.gridjs/config/ssrm/) | SSRM behavior configuration (spec §4.2); the engine and storage read all settings from it. SSRM is disabled when BlockRowSize&lt;=0 or IsWasm is true. |
 
 ### See Also
 

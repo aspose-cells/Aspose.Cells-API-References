@@ -10,7 +10,7 @@ url: /go-cpp/pivotshowvaluessetting/setbaseitemindex/
 
 ## SetBaseItemIndex function
 
-Represents the custom index of the pivot item in the base field when the ShowDataAs calculation is in use.Valid only for data fields.
+Represents the custom index of the pivot item in the base field when the ShowDataAs calculation is in use.
 
 ```go
 

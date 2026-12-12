@@ -4,7 +4,7 @@ linktitle: GetShowSubtotalAtTop
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Pivot::PivotField::GetShowSubtotalAtTop method. Indicates whether to display subtotals at the top or bottom of items in C++.'
 type: docs
-weight: 9700
+weight: 10100
 url: /cpp/aspose.cells.pivot/pivotfield/getshowsubtotalattop/
 ---
 ## PivotField::GetShowSubtotalAtTop method

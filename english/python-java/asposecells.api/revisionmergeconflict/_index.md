@@ -2,39 +2,43 @@
 title: "RevisionMergeConflict Class"
 linktitle: "RevisionMergeConflict"
 articleTitle: "RevisionMergeConflict"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record which indicates that there was a merge conflict."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionMergeConflict class. Represents a revision record which indicates that there was a merge conflict."
 type: docs
-weight: 5570
-url: /python-java/asposecells.api/revisionmergeconflict/
+weight: 6120
+url: "/python-java/asposecells.api/revisionmergeconflict/"
+keywords: "RevisionMergeConflict, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionMergeConflict class
 
 Represents a revision record which indicates that there was a merge conflict.
 
-## Properties
+```python
+class RevisionMergeConflict : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of revision. The value of the property is RevisionType integer constant. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionMergeConflict.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getType](#gettype)() | Gets the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Gets the type of revision. The value of the property is RevisionType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the type of revision. See RevisionType
 
-### RevisionMergeConflict.Worksheet property {#worksheet}
+```python
+def getType(self) -> int
+```
 
-Gets the worksheet.
+**Returns:** int
 
-**Type:** Worksheet
+### See Also
 
-### RevisionMergeConflict.Id property {#id}
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Gets the number of this revision. Zero means this revision does not contains id.
-
-**Type:** int

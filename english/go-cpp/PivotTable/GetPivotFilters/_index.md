@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getpivotfilters/
 
 ## GetPivotFilters function
 
-Returns all filters of pivot fields in the pivot table.
+Returns all filters in the pivot table.
 
 ```go
 

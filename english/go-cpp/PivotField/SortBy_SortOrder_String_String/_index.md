@@ -1,0 +1,27 @@
+---
+title: SortBy_SortOrder_String_String Method 
+linktitle: SortBy
+second_title: Aspose.Cells for Go via C++ API Reference
+description: 'SortBy_SortOrder_String_String method. Encapsulates the function that represents sortby in Go.'
+type: docs
+weight: 200
+url: /go-cpp/pivotfield/sortby_sortorder_string_string/
+---
+
+## SortBy_SortOrder_String_String function
+
+Sorts this pivot field.
+
+```go
+
+func (instance *PivotField) SortBy_SortOrder_String_String(sorttype SortOrder, fieldsortedby string, cellname string)  error
+
+```
+
+## Remarks
+
+
+## See Also
+
+* Class [PivotField](../)
+* Library [Aspose.Cells for Go](../../)

@@ -4,7 +4,7 @@ linktitle: SetIsPrintable
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::SetIsPrintable method. Indicates whether the object is printable. If False, this shape will not be printed when printing in C++.'
 type: docs
-weight: 5400
+weight: 5800
 url: /cpp/aspose.cells.drawing/shape/setisprintable/
 ---
 ## Shape::SetIsPrintable method

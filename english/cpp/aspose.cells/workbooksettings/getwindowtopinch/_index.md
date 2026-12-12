@@ -4,7 +4,7 @@ linktitle: GetWindowTopInch
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::WorkbookSettings::GetWindowTopInch method. The distance from the top edge of the client area to the top edge of the window, in unit of inch in C++.'
 type: docs
-weight: 7500
+weight: 7700
 url: /cpp/aspose.cells/workbooksettings/getwindowtopinch/
 ---
 ## WorkbookSettings::GetWindowTopInch method

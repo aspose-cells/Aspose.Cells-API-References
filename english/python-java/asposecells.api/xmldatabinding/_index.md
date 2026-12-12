@@ -2,25 +2,40 @@
 title: "XmlDataBinding Class"
 linktitle: "XmlDataBinding"
 articleTitle: "XmlDataBinding"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents Xml Data Binding information."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.XmlDataBinding class. Represents Xml Data Binding information."
 type: docs
-weight: 7660
-url: /python-java/asposecells.api/xmldatabinding/
+weight: 8330
+url: "/python-java/asposecells.api/xmldatabinding/"
+keywords: "XmlDataBinding, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## XmlDataBinding class
 
 Represents Xml Data Binding information.
 
-## Properties
+```python
+class XmlDataBinding
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Url](#url) | String | Gets source url of this data binding. |
+## Methods
 
-### XmlDataBinding.Url property {#url}
+| Name | Description |
+| --- | --- |
+| [getUrl](#geturl)() | Gets source url of this data binding. |
+
+### getUrl() {#geturl}
 
 Gets source url of this data binding.
 
-**Type:** String
+```python
+def getUrl(self) -> str
+```
+
+**Returns:** str
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

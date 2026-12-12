@@ -2,81 +2,121 @@
 title: "AbstractCalculationMonitor Class"
 linktitle: "AbstractCalculationMonitor"
 articleTitle: "AbstractCalculationMonitor"
-second_title: "Aspose.Cells for Python via Java"
-description: "Monitor for user to track the progress of formula calculation."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AbstractCalculationMonitor class. Monitor for the user to track the progress of the formula calculation."
 type: docs
-weight: 20
-url: /python-java/asposecells.api/abstractcalculationmonitor/
+weight: 40
+url: "/python-java/asposecells.api/abstractcalculationmonitor/"
+keywords: "AbstractCalculationMonitor, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AbstractCalculationMonitor class
 
-Monitor for user to track the progress of formula calculation.
+Monitor for the user to track the progress of the formula calculation.
 
-## Properties
+```python
+class AbstractCalculationMonitor
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [OriginalValue](#originalvalue) | Object | Gets the old value of the calculated cell. Should be used only in beforeCalculate(int, int, int) and afterCalculate(int, |
-| [ValueChanged](#valuechanged) | boolean | Whether the cell's value has been changed after the calculation. Should be used only in afterCalculate(int, int, int) . |
-| [CalculatedValue](#calculatedvalue) | Object | Gets the newly calculated value of the cell. Should be used only in afterCalculate(int, int, int) . |
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| [AbstractCalculationMonitor](#constructor)() | Initializes a new instance of the AbstractCalculationMonitor class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [beforeCalculate](#beforecalculate) | Implement this method to do business before calculating one cell. |
-| [afterCalculate](#aftercalculate) | Implement this method to do business after one cell has been calculated. |
-| [onCircular](#oncircular) | Implement this method to do business when calculating formulas with circular references.
+| [afterCalculate](#aftercalculate)(int, int, int) | Implement this method to do business after one cell has been calculated. |
+| [beforeCalculate](#beforecalculate)(int, int, int) | Implement this method to do business before calculating one cell. |
+| [getCalculatedValue](#getcalculatedvalue)() | Gets the newly calculated value of the cell. Should be used only in AbstractCalculationMonitor.afterCalculate(int,int,int). |
+| [getOriginalValue](#getoriginalvalue)() | Gets the old value of the calculated cell. Should be used only in AbstractCalculationMonitor.beforeCalculate(int,int,int) and AbstractCalculationMonitor.afterCalculate(int,int,int). |
+| [getValueChanged](#getvaluechanged)() | Whether the cell's value has been changed after the calculation. Should be used only in AbstractCalculationMonitor.afterCalculate(int,int,int). |
+| [onCircular](#oncircular)(Iterator) | Implement this method to do business when calculating formulas with circular references. |
 
-In the implementation user may |
+### AbstractCalculationMonitor() {#constructor}
 
-### AbstractCalculationMonitor.OriginalValue property {#originalvalue}
+Initializes a new instance of the AbstractCalculationMonitor class.
 
-Gets the old value of the calculated cell. Should be used only in beforeCalculate(int, int, int) and afterCalculate(int, int, int) .
-
-**Type:** Object
-
-### AbstractCalculationMonitor.ValueChanged property {#valuechanged}
-
-Whether the cell's value has been changed after the calculation. Should be used only in afterCalculate(int, int, int) .
-
-**Type:** boolean
-
-### AbstractCalculationMonitor.CalculatedValue property {#calculatedvalue}
-
-Gets the newly calculated value of the cell. Should be used only in afterCalculate(int, int, int) .
-
-**Type:** Object
-
-### beforeCalculate(sheetIndex, rowIndex, colIndex) {#beforecalculate}
-
-Implement this method to do business before calculating one cell.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| sheetIndex | int | Index of the sheet that the cell belongs to. |
-| rowIndex | int | Row index of the cell |
-| colIndex | int | Column index of the cell |
-
-### afterCalculate(sheetIndex, rowIndex, colIndex) {#aftercalculate}
+### afterCalculate(int, int, int) {#aftercalculate}
 
 Implement this method to do business after one cell has been calculated.
 
+```python
+def afterCalculate(self, sheetIndex : int, rowIndex : int, colIndex : int) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | sheetIndex | int | Index of the sheet that the cell belongs to. |
 | rowIndex | int | Row index of the cell |
 | colIndex | int | Column index of the cell |
 
-### onCircular(circularCellsData) {#oncircular}
+**Returns:** None
 
-Implement this method to do business when calculating formulas with circular references.
+### beforeCalculate(int, int, int) {#beforecalculate}
 
-In the implementation user may also set the expected value as calculated result for part/all of those cells so the formula engine will not calculate them recursively.
+Implement this method to do business before calculating one cell.
+
+```python
+def beforeCalculate(self, sheetIndex : int, rowIndex : int, colIndex : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| circularCellsData | Iterator | IEnumerator with CalculationCell items representing cells that depend on circular references. |
+| sheetIndex | int | Index of the sheet that the cell belongs to. |
+| rowIndex | int | Row index of the cell |
+| colIndex | int | Column index of the cell |
+
+**Returns:** None
+
+### getCalculatedValue() {#getcalculatedvalue}
+
+Gets the newly calculated value of the cell. Should be used only in AbstractCalculationMonitor.afterCalculate(int,int,int).
+
+```python
+def getCalculatedValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getOriginalValue() {#getoriginalvalue}
+
+Gets the old value of the calculated cell. Should be used only in AbstractCalculationMonitor.beforeCalculate(int,int,int) and AbstractCalculationMonitor.afterCalculate(int,int,int).
+
+```python
+def getOriginalValue(self) -> Any
+```
+
+**Returns:** Any
+
+### getValueChanged() {#getvaluechanged}
+
+Whether the cell's value has been changed after the calculation. Should be used only in AbstractCalculationMonitor.afterCalculate(int,int,int).
+
+```python
+def getValueChanged(self) -> bool
+```
+
+**Returns:** bool
+
+### onCircular(Iterator) {#oncircular}
+
+Implement this method to do business when calculating formulas with circular references.
+
+```python
+def onCircular(self, circularCellsData : Iterator) -> bool
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| circularCellsData | Iterator | IEnumerator with CalculationCell items representing cells that |
 
 **Returns:** Whether the formula engine needs to calculate those cells in circular after this call. True to let the formula engine continue to do calculation for them. False to let the formula engine just mark those cells as Calculated.
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

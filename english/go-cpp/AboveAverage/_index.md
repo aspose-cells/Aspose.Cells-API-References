@@ -23,7 +23,6 @@ type AboveAverage struct  {
 
 | Method | Description |
 | --- | --- |
-|[NewAboveAverage](./newaboveaverage/) | Default constructor. | 
 
 ## Methods
 

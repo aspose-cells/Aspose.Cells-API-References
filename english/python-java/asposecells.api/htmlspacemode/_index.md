@@ -2,20 +2,30 @@
 title: "HtmlSpaceMode Enum"
 linktitle: "HtmlSpaceMode"
 articleTitle: "HtmlSpaceMode"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlSpaceMode enum. Specifies how whitespace is represented in the generated HTML."
 type: docs
-weight: 2970
-url: /python-java/asposecells.api/htmlspacemode/
+weight: 3210
+url: "/python-java/asposecells.api/htmlspacemode/"
+product_version: "26.11"
 ---
-
 ## HtmlSpaceMode enumeration
 
-Utility class containing constants.
+Specifies how whitespace is represented in the generated HTML.
 
-## Values
+```python
+enum HtmlSpaceMode
+```
 
-| Name | Description |
-| --- | --- |
-| CHARACTER |  |
-| CSS |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| CHARACTER |  | Use HTML character entities(such as &amp;nbsp;, &amp;ensp) to represent whitespace |
+| CSS |  | Uses CSS properties such as padding to represent whitespace. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

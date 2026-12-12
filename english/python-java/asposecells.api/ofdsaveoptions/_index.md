@@ -2,247 +2,107 @@
 title: "OfdSaveOptions Class"
 linktitle: "OfdSaveOptions"
 articleTitle: "OfdSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: ""
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OfdSaveOptions class. Represents the options for saving a OFD(Open Fixed-layout Document) file."
 type: docs
-weight: 4040
-url: /python-java/asposecells.api/ofdsaveoptions/
+weight: 4510
+url: "/python-java/asposecells.api/ofdsaveoptions/"
+keywords: "OfdSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## OfdSaveOptions class
+
+Represents the options for saving a OFD(Open Fixed-layout Document) file.
+
+```python
+class OfdSaveOptions : PaginatedSaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [OfdSaveOptions](#constructor) |  |
+| [OfdSaveOptions](#constructor)() | Initializes a new instance of the OfdSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [DefaultFont](#defaultfont) | String | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckWorkbookDefaultFont](#checkworkbookdefaultfont) | boolean | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf |
-| [CheckFontCompatibility](#checkfontcompatibility) | boolean | Indicates whether to check font compatibility for every character in text. The default value is true. Disable this prope |
-| [IsFontSubstitutionCharGranularity](#isfontsubstitutionchargranularity) | boolean | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is fa |
-| [OnePagePerSheet](#onepagepersheet) | boolean | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetu |
-| [AllColumnsInOnePagePerSheet](#allcolumnsinonepagepersheet) | boolean | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The wid |
-| [IgnoreError](#ignoreerror) | boolean | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
-| [OutputBlankPageWhenNothingToPrint](#outputblankpagewhennothingtoprint) | boolean | Indicates whether to output a blank page when there is nothing to print. Default is true. |
-| [PageIndex](#pageindex) | int | Gets or sets the 0-based index of the first page to save. Default is 0. |
-| [PageCount](#pagecount) | int | Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered.. |
-| [PrintingPageType](#printingpagetype) | int | Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in |
-| [GridlineType](#gridlinetype) | int | Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type. |
-| [GridlineColor](#gridlinecolor) | Color |  |
-| [TextCrossType](#textcrosstype) | int | Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossT |
-| [DefaultEditLanguage](#defaulteditlanguage) | int | Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/re |
-| [SheetSet](#sheetset) | SheetSet | Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible . |
-| [DrawObjectEventHandler](#drawobjecteventhandler) | DrawObjectEventHandler | Implements this interface to get DrawObject and Bound when rendering. |
-| [PageSavingCallback](#pagesavingcallback) | IPageSavingCallback | Control/Indicate progress of page saving process. |
-| [EmfRenderSetting](#emfrendersetting) | int | Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identi |
-| [CustomRenderSettings](#customrendersettings) | CustomRenderSettings |  |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getAllColumnsInOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#getallcolumnsinonepagepersheet)() | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getCheckFontCompatibility](../../asposecells.api/paginatedsaveoptions/#getcheckfontcompatibility)() | Indicates whether to check font compatibility for every character in text. |
+| [getCheckWorkbookDefaultFont](../../asposecells.api/paginatedsaveoptions/#getcheckworkbookdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getCustomRenderSettings](../../asposecells.api/paginatedsaveoptions/#getcustomrendersettings)() | Gets custom settings during rendering. |
+| [getDefaultEditLanguage](../../asposecells.api/paginatedsaveoptions/#getdefaulteditlanguage)() | Gets default edit language. See DefaultEditLanguage |
+| [getDefaultFont](../../asposecells.api/paginatedsaveoptions/#getdefaultfont)() | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [getDrawObjectEventHandler](../../asposecells.api/paginatedsaveoptions/#getdrawobjecteventhandler)() | Implements this interface to get DrawObject and Bound when rendering. |
+| [getEmfRenderSetting](../../asposecells.api/paginatedsaveoptions/#getemfrendersetting)() | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getGridlineColor](../../asposecells.api/paginatedsaveoptions/#getgridlinecolor)() | Gets gridline color. |
+| [getGridlineType](../../asposecells.api/paginatedsaveoptions/#getgridlinetype)() | Gets gridline type. See GridlineType |
+| [getIgnoreError](../../asposecells.api/paginatedsaveoptions/#getignoreerror)() | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#getonepagepersheet)() | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [getOutputBlankPageWhenNothingToPrint](../../asposecells.api/paginatedsaveoptions/#getoutputblankpagewhennothingtoprint)() | Indicates whether to output a blank page when there is nothing to print. |
+| [getPageCount](../../asposecells.api/paginatedsaveoptions/#getpagecount)() | Gets the number of pages to save. |
+| [getPageIndex](../../asposecells.api/paginatedsaveoptions/#getpageindex)() | Gets the 0-based index of the first page to save. |
+| [getPageSavingCallback](../../asposecells.api/paginatedsaveoptions/#getpagesavingcallback)() | Control/Indicate progress of page saving process. |
+| [getPrintingPageType](../../asposecells.api/paginatedsaveoptions/#getprintingpagetype)() | Indicates which pages will not be printed. See PrintingPageType |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getRenderingBehavior](../../asposecells.api/paginatedsaveoptions/#getrenderingbehavior)() | Gets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSheetSet](../../asposecells.api/paginatedsaveoptions/#getsheetset)() | Gets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). The following code only renders active sheet to pdf. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getTextCrossType](../../asposecells.api/paginatedsaveoptions/#gettextcrosstype)() | Gets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [isFontSubstitutionCharGranularity](../../asposecells.api/paginatedsaveoptions/#isfontsubstitutionchargranularity)() | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setAllColumnsInOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#setallcolumnsinonepagepersheet)(bool) | If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setCheckFontCompatibility](../../asposecells.api/paginatedsaveoptions/#setcheckfontcompatibility)(bool) | Indicates whether to check font compatibility for every character in text. |
+| [setCheckWorkbookDefaultFont](../../asposecells.api/paginatedsaveoptions/#setcheckworkbookdefaultfont)(bool) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setCustomRenderSettings](../../asposecells.api/paginatedsaveoptions/#setcustomrendersettings)(CustomRenderSettings) | Sets custom settings during rendering. |
+| [setDefaultEditLanguage](../../asposecells.api/paginatedsaveoptions/#setdefaulteditlanguage)(int) | Sets default edit language. See DefaultEditLanguage |
+| [setDefaultFont](../../asposecells.api/paginatedsaveoptions/#setdefaultfont)(str) | When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters. |
+| [setDrawObjectEventHandler](../../asposecells.api/paginatedsaveoptions/#setdrawobjecteventhandler)(DrawObjectEventHandler) | Implements this interface to get DrawObject and Bound when rendering. |
+| [setEmfRenderSetting](../../asposecells.api/paginatedsaveoptions/#setemfrendersetting)(int) | Setting for rendering Emf metafile. See EmfRenderSetting |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setFontSubstitutionCharGranularity](../../asposecells.api/paginatedsaveoptions/#setfontsubstitutionchargranularity)(bool) | Indicates whether to only substitute the font of character when the cell font is not compatibility for it. |
+| [setGridlineColor](../../asposecells.api/paginatedsaveoptions/#setgridlinecolor)(Color) | Sets gridline color. |
+| [setGridlineType](../../asposecells.api/paginatedsaveoptions/#setgridlinetype)(int) | Sets gridline type. See GridlineType |
+| [setIgnoreError](../../asposecells.api/paginatedsaveoptions/#setignoreerror)(bool) | Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setOnePagePerSheet](../../asposecells.api/paginatedsaveoptions/#setonepagepersheet)(bool) | If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect. |
+| [setOutputBlankPageWhenNothingToPrint](../../asposecells.api/paginatedsaveoptions/#setoutputblankpagewhennothingtoprint)(bool) | Indicates whether to output a blank page when there is nothing to print. |
+| [setPageCount](../../asposecells.api/paginatedsaveoptions/#setpagecount)(int) | Sets the number of pages to save. |
+| [setPageIndex](../../asposecells.api/paginatedsaveoptions/#setpageindex)(int) | Sets the 0-based index of the first page to save. |
+| [setPageSavingCallback](../../asposecells.api/paginatedsaveoptions/#setpagesavingcallback)(IPageSavingCallback) | Control/Indicate progress of page saving process. |
+| [setPrintingPageType](../../asposecells.api/paginatedsaveoptions/#setprintingpagetype)(int) | Indicates which pages will not be printed. See PrintingPageType |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setRenderingBehavior](../../asposecells.api/paginatedsaveoptions/#setrenderingbehavior)(int) | Sets the Excel-specific rendering behaviors to apply. See ExcelRenderingBehavior |
+| [setSheetSet](../../asposecells.api/paginatedsaveoptions/#setsheetset)(SheetSet) | Sets the sheets to render. Default is all visible sheets in the workbook: com.aspose.cells.SheetSet.getVisible(). |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setTextCrossType](../../asposecells.api/paginatedsaveoptions/#settextcrosstype)(int) | Sets displaying text type when the text width is larger than cell width. See TextCrossType |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
 ### OfdSaveOptions() {#constructor}
 
-### OfdSaveOptions.DefaultFont property {#defaultfont}
+Initializes a new instance of the OfdSaveOptions class.
 
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set the DefaultFont such as MingLiu or MS Gothic to show these characters. If this property is not set, Aspose.Cells will use system default font to show these unicode characters.
+### See Also
 
-**Type:** String
+* class [PaginatedSaveOptions](../paginatedsaveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### OfdSaveOptions.CheckWorkbookDefaultFont property {#checkworkbookdefaultfont}
-
-When characters in the Excel are Unicode and not be set with correct font in cell style, They may appear as block in pdf,image. Set this to true to try to use workbook's default font to show these characters first. Default is true.
-
-**Type:** boolean
-
-### OfdSaveOptions.CheckFontCompatibility property {#checkfontcompatibility}
-
-Indicates whether to check font compatibility for every character in text. The default value is true. Disable this property may give better performance. But when the default or specified font of text/character cannot be used to render it, unreadable characters(such as block) maybe occur in the generated pdf. For such situation user should keep this property as true so that alternative font can be searched and used to render the text instead;
-
-**Type:** boolean
-
-### OfdSaveOptions.IsFontSubstitutionCharGranularity property {#isfontsubstitutionchargranularity}
-
-Indicates whether to only substitute the font of character when the cell font is not compatibility for it. Default is false. We will try default font of Workbook and PdfSaveOption/system for cell font first.
-
-**Type:** boolean
-
-### OfdSaveOptions.OnePagePerSheet property {#onepagepersheet}
-
-If OnePagePerSheet is true , all content of one sheet will output to only one page in result. The paper size of pagesetup will be invalid, and the other settings of pagesetup will still take effect.
-
-**Type:** boolean
-
-### OfdSaveOptions.AllColumnsInOnePagePerSheet property {#allcolumnsinonepagepersheet}
-
-If AllColumnsInOnePagePerSheet is true , all column content of one sheet will output to only one page in result. The width of paper size of pagesetup will be ignored, and the other settings of pagesetup will still take effect.
-
-**Type:** boolean
-
-### OfdSaveOptions.IgnoreError property {#ignoreerror}
-
-Indicates if you need to hide the error while rendering. The error can be error in shape, image, chart rendering, etc.
-
-**Type:** boolean
-
-### OfdSaveOptions.OutputBlankPageWhenNothingToPrint property {#outputblankpagewhennothingtoprint}
-
-Indicates whether to output a blank page when there is nothing to print. Default is true.
-
-**Type:** boolean
-
-### OfdSaveOptions.PageIndex property {#pageindex}
-
-Gets or sets the 0-based index of the first page to save. Default is 0.
-
-**Type:** int
-
-### OfdSaveOptions.PageCount property {#pagecount}
-
-Gets or sets the number of pages to save. Default is System.Int32.MaxValue which means all pages will be rendered..
-
-**Type:** int
-
-### OfdSaveOptions.PrintingPageType property {#printingpagetype}
-
-Indicates which pages will not be printed. The value of the property is PrintingPageType integer constant. If content in the sheet is sparse, there will be some pages are totally blank in the output pdf file. If you don't want these blank pages, you can use this option to omit them.
-
-**Type:** int
-
-### OfdSaveOptions.GridlineType property {#gridlinetype}
-
-Gets or sets gridline type. The value of the property is GridlineType integer constant. Default is Dotted type.
-
-**Type:** int
-
-### OfdSaveOptions.GridlineColor property {#gridlinecolor}
-
-**Type:** Color
-
-### OfdSaveOptions.TextCrossType property {#textcrosstype}
-
-Gets or sets displaying text type when the text width is larger than cell width. The value of the property is TextCrossType integer constant.
-
-**Type:** int
-
-### OfdSaveOptions.DefaultEditLanguage property {#defaulteditlanguage}
-
-Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/render different layouts for text paragraph when different edit languages is set. Default is DefaultEditLanguage.AUTO .
-
-**Type:** int
-
-### OfdSaveOptions.SheetSet property {#sheetset}
-
-Gets or sets the sheets to render. Default is all visible sheets in the workbook: SheetSet.Visible .
-
-**Type:** SheetSet
-
-### OfdSaveOptions.DrawObjectEventHandler property {#drawobjecteventhandler}
-
-Implements this interface to get DrawObject and Bound when rendering.
-
-**Type:** DrawObjectEventHandler
-
-### OfdSaveOptions.PageSavingCallback property {#pagesavingcallback}
-
-Control/Indicate progress of page saving process.
-
-**Type:** IPageSavingCallback
-
-### OfdSaveOptions.EmfRenderSetting property {#emfrendersetting}
-
-Setting for rendering Emf metafile. The value of the property is EmfRenderSetting integer constant. EMF metafiles identified as "EMF+ Dual" can contain both EMF+ records and EMF records. Either type of record can be used to render the image, only EMF+ records, or only EMF records. When EmfRenderSetting.EMF_PLUS_PREFER is set, then EMF+ records will be parsed while rendering to page, otherwise only EMF records will be parsed. Default value is EmfRenderSetting.EMF_ONLY .
-
-**Type:** int
-
-### OfdSaveOptions.CustomRenderSettings property {#customrendersettings}
-
-**Type:** CustomRenderSettings
-
-### OfdSaveOptions.SaveFormat property {#saveformat}
-
-Gets the save file format. The value of the property is SaveFormat integer constant.
-
-**Type:** int
-
-### OfdSaveOptions.ClearData property {#cleardata}
-
-Make the workbook empty after saving the file.
-
-**Type:** boolean
-
-### OfdSaveOptions.CachedFileFolder property {#cachedfilefolder}
-
-The cached file folder is used to store some large data.
-
-**Type:** String
-
-### OfdSaveOptions.ValidateMergedAreas property {#validatemergedareas}
-
-Indicates whether validate merged cells before saving the file. The default value is false.
-
-**Type:** boolean
-
-### OfdSaveOptions.MergeAreas property {#mergeareas}
-
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
-
-**Type:** boolean
-
-### OfdSaveOptions.CreateDirectory property {#createdirectory}
-
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
-
-**Type:** boolean
-
-### OfdSaveOptions.SortNames property {#sortnames}
-
-Indicates whether sorting defined names before saving file.
-
-**Type:** boolean
-
-### OfdSaveOptions.SortExternalNames property {#sortexternalnames}
-
-Indicates whether sorting external defined names before saving file.
-
-**Type:** boolean
-
-### OfdSaveOptions.RefreshChartCache property {#refreshchartcache}
-
-Indicates whether refreshing chart cache data
-
-**Type:** boolean
-
-### OfdSaveOptions.WarningCallback property {#warningcallback}
-
-Gets or sets warning callback.
-
-**Type:** IWarningCallback
-
-### OfdSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-**Type:** boolean
-
-### OfdSaveOptions.UpdateSmartArt property {#updatesmartart}
-
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
-
-**Type:** boolean
-
-### OfdSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
-
-**Type:** boolean

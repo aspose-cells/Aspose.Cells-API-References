@@ -2,220 +2,455 @@
 title: "SqlScriptSaveOptions Class"
 linktitle: "SqlScriptSaveOptions"
 articleTitle: "SqlScriptSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of saving sql."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SqlScriptSaveOptions class. Represents the options of saving sql."
 type: docs
-weight: 6400
-url: /python-java/asposecells.api/sqlscriptsaveoptions/
+weight: 7040
+url: "/python-java/asposecells.api/sqlscriptsaveoptions/"
+keywords: "SqlScriptSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SqlScriptSaveOptions class
 
 Represents the options of saving sql.
+
+```python
+class SqlScriptSaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [SqlScriptSaveOptions](#constructor) | Creates options for saving sql file. |
+| [SqlScriptSaveOptions](#constructor)() | Initializes a new instance of the SqlScriptSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [CheckIfTableExists](#checkiftableexists) | boolean | Check if the table name exists before creating |
-| [ColumnTypeMap](#columntypemap) | SqlScriptColumnTypeMap | Gets and sets the map of column type for different database. |
-| [CheckAllDataForColumnType](#checkalldataforcolumntype) | boolean | Check all data to find columns' data type. The default value is false, we only check the first row for performance. If t |
-| [AddBlankLineBetweenRows](#addblanklinebetweenrows) | boolean | Insert blank line between each data. If Separator is '\n' , it's better to set this property as true to increase readabi |
-| [Separator](#separator) | char | Gets and sets character separator of sql script. Only can be ' ' or '\n'. If the |
-| [OperatorType](#operatortype) | int | Gets and sets the operator type of sql. The value of the property is SqlScriptOperatorType integer constant. |
-| [PrimaryKey](#primarykey) | int | Represents which column is primary key of the data table. |
-| [CreateTable](#createtable) | boolean | Indicates whether exporting sql of creating table. |
-| [IdName](#idname) | String | Gets and sets the name of id column. If this property is set , a column will be inserted with automatical increment int  |
-| [StartId](#startid) | int | Gets and sets the start id. Only works when IdName is set. |
-| [TableName](#tablename) | String | Gets and sets the table name. |
-| [ExportAsString](#exportasstring) | boolean | Indicates whether exporting all data as string value. |
-| [SheetIndexes](#sheetindexes) | int[] | Represents the indexes of exported sheets. |
-| [ExportArea](#exportarea) | CellArea | Gets or sets the exporting range. |
-| [HasHeaderRow](#hasheaderrow) | boolean | Indicates whether the range contains header row. |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getAddBlankLineBetweenRows](#getaddblanklinebetweenrows)() | Insert blank line between each data. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckAllDataForColumnType](#getcheckalldataforcolumntype)() | Check all data to find columns' data type. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getCheckIfTableExists](#getcheckiftableexists)() | Check if the table name exists before creating |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getColumnTypeMap](#getcolumntypemap)() | Gets the map of column type for different database. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getCreateTable](#getcreatetable)() | Indicates whether exporting sql of creating table. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getExportArea](#getexportarea)() | Gets the exporting range. |
+| [getExportAsString](#getexportasstring)() | Indicates whether exporting all data as string value. |
+| [getIdName](#getidname)() | Gets the name of id column. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getOperatorType](#getoperatortype)() | Gets the operator type of sql. See SqlScriptOperatorType |
+| [getPrimaryKey](#getprimarykey)() | Represents which column is primary key of the data table. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSeparator](#getseparator)() | Gets character separator of sql script. |
+| [getSheetIndexes](#getsheetindexes)() | Represents the indexes of exported sheets. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getStartId](#getstartid)() | Gets the start id. |
+| [getTableName](#gettablename)() | Gets the table name. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [hasHeaderRow](#hasheaderrow)() | Indicates whether the range contains header row. |
+| [setAddBlankLineBetweenRows](#setaddblanklinebetweenrows)(bool) | Insert blank line between each data. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckAllDataForColumnType](#setcheckalldataforcolumntype)(bool) | Check all data to find columns' data type. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setCheckIfTableExists](#setcheckiftableexists)(bool) | Check if the table name exists before creating |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setColumnTypeMap](#setcolumntypemap)(SqlScriptColumnTypeMap) | Sets the map of column type for different database. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setCreateTable](#setcreatetable)(bool) | Indicates whether exporting sql of creating table. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setExportArea](#setexportarea)(CellArea) | Sets the exporting range. |
+| [setExportAsString](#setexportasstring)(bool) | Indicates whether exporting all data as string value. |
+| [setHasHeaderRow](#sethasheaderrow)(bool) | Indicates whether the range contains header row. |
+| [setIdName](#setidname)(str) | Sets the name of id column. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setOperatorType](#setoperatortype)(int) | Sets the operator type of sql. See SqlScriptOperatorType |
+| [setPrimaryKey](#setprimarykey)(int) | Represents which column is primary key of the data table. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSeparator](#setseparator)(str) | Sets character separator of sql script. |
+| [setSheetIndexes](#setsheetindexes)(list[int]) | Represents the indexes of exported sheets. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setStartId](#setstartid)(int) | Sets the start id. |
+| [setTableName](#settablename)(str) | Sets the table name. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
 ### SqlScriptSaveOptions() {#constructor}
 
-Creates options for saving sql file.
+Initializes a new instance of the SqlScriptSaveOptions class.
 
-### SqlScriptSaveOptions.CheckIfTableExists property {#checkiftableexists}
+### getAddBlankLineBetweenRows() {#getaddblanklinebetweenrows}
+
+Insert blank line between each data.
+
+```python
+def getAddBlankLineBetweenRows(self) -> bool
+```
+
+**Returns:** bool
+
+### getCheckAllDataForColumnType() {#getcheckalldataforcolumntype}
+
+Check all data to find columns' data type.
+
+```python
+def getCheckAllDataForColumnType(self) -> bool
+```
+
+**Returns:** bool
+
+### getCheckIfTableExists() {#getcheckiftableexists}
 
 Check if the table name exists before creating
 
-**Type:** boolean
+```python
+def getCheckIfTableExists(self) -> bool
+```
 
-### SqlScriptSaveOptions.ColumnTypeMap property {#columntypemap}
+**Returns:** bool
 
-Gets and sets the map of column type for different database.
+### getColumnTypeMap() {#getcolumntypemap}
 
-**Type:** SqlScriptColumnTypeMap
+Gets the map of column type for different database.
 
-### SqlScriptSaveOptions.CheckAllDataForColumnType property {#checkalldataforcolumntype}
+```python
+def getColumnTypeMap(self) -> SqlScriptColumnTypeMap
+```
 
-Check all data to find columns' data type. The default value is false, we only check the first row for performance. If this property is true and the columns contains mixed value type, the columns' type will be text.
+**Returns:** [SqlScriptColumnTypeMap](../../../asposecells.api/sqlscriptcolumntypemap/)
 
-**Type:** boolean
-
-### SqlScriptSaveOptions.AddBlankLineBetweenRows property {#addblanklinebetweenrows}
-
-Insert blank line between each data. If Separator is '\n' , it's better to set this property as true to increase readability.
-
-**Type:** boolean
-
-### SqlScriptSaveOptions.Separator property {#separator}
-
-Gets and sets character separator of sql script. Only can be ' ' or '\n'. If the
-
-**Type:** char
-
-### SqlScriptSaveOptions.OperatorType property {#operatortype}
-
-Gets and sets the operator type of sql. The value of the property is SqlScriptOperatorType integer constant.
-
-**Type:** int
-
-### SqlScriptSaveOptions.PrimaryKey property {#primarykey}
-
-Represents which column is primary key of the data table.
-
-**Type:** int
-
-### SqlScriptSaveOptions.CreateTable property {#createtable}
+### getCreateTable() {#getcreatetable}
 
 Indicates whether exporting sql of creating table.
 
-**Type:** boolean
+```python
+def getCreateTable(self) -> bool
+```
 
-### SqlScriptSaveOptions.IdName property {#idname}
+**Returns:** bool
 
-Gets and sets the name of id column. If this property is set , a column will be inserted with automatical increment int value.
+### getExportArea() {#getexportarea}
 
-**Type:** String
+Gets the exporting range.
 
-### SqlScriptSaveOptions.StartId property {#startid}
+```python
+def getExportArea(self) -> CellArea
+```
 
-Gets and sets the start id. Only works when IdName is set.
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-**Type:** int
-
-### SqlScriptSaveOptions.TableName property {#tablename}
-
-Gets and sets the table name.
-
-**Type:** String
-
-### SqlScriptSaveOptions.ExportAsString property {#exportasstring}
+### getExportAsString() {#getexportasstring}
 
 Indicates whether exporting all data as string value.
 
-**Type:** boolean
+```python
+def getExportAsString(self) -> bool
+```
 
-### SqlScriptSaveOptions.SheetIndexes property {#sheetindexes}
+**Returns:** bool
+
+### getIdName() {#getidname}
+
+Gets the name of id column.
+
+```python
+def getIdName(self) -> str
+```
+
+**Returns:** str
+
+### getOperatorType() {#getoperatortype}
+
+Gets the operator type of sql. See SqlScriptOperatorType
+
+```python
+def getOperatorType(self) -> int
+```
+
+**Returns:** int
+
+### getPrimaryKey() {#getprimarykey}
+
+Represents which column is primary key of the data table.
+
+```python
+def getPrimaryKey(self) -> int
+```
+
+**Returns:** int
+
+### getSeparator() {#getseparator}
+
+Gets character separator of sql script.
+
+```python
+def getSeparator(self) -> str
+```
+
+**Returns:** str
+
+### getSheetIndexes() {#getsheetindexes}
 
 Represents the indexes of exported sheets.
 
-**Type:** int[]
+```python
+def getSheetIndexes(self) -> list[int]
+```
 
-### SqlScriptSaveOptions.ExportArea property {#exportarea}
+**Returns:** list[int]
 
-Gets or sets the exporting range.
+### getStartId() {#getstartid}
 
-**Type:** CellArea
+Gets the start id.
 
-### SqlScriptSaveOptions.HasHeaderRow property {#hasheaderrow}
+```python
+def getStartId(self) -> int
+```
+
+**Returns:** int
+
+### getTableName() {#gettablename}
+
+Gets the table name.
+
+```python
+def getTableName(self) -> str
+```
+
+**Returns:** str
+
+### hasHeaderRow() {#hasheaderrow}
 
 Indicates whether the range contains header row.
 
-**Type:** boolean
+```python
+def hasHeaderRow(self) -> bool
+```
 
-### SqlScriptSaveOptions.SaveFormat property {#saveformat}
+**Returns:** bool
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+### setAddBlankLineBetweenRows(bool) {#setaddblanklinebetweenrows}
 
-**Type:** int
+Insert blank line between each data.
 
-### SqlScriptSaveOptions.ClearData property {#cleardata}
+```python
+def setAddBlankLineBetweenRows(self, value : bool) -> None
+```
 
-Make the workbook empty after saving the file.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### SqlScriptSaveOptions.CachedFileFolder property {#cachedfilefolder}
+### setCheckAllDataForColumnType(bool) {#setcheckalldataforcolumntype}
 
-The cached file folder is used to store some large data.
+Check all data to find columns' data type.
 
-**Type:** String
+```python
+def setCheckAllDataForColumnType(self, value : bool) -> None
+```
 
-### SqlScriptSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+**Returns:** None
 
-**Type:** boolean
+### setCheckIfTableExists(bool) {#setcheckiftableexists}
 
-### SqlScriptSaveOptions.MergeAreas property {#mergeareas}
+Check if the table name exists before creating
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+```python
+def setCheckIfTableExists(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### SqlScriptSaveOptions.CreateDirectory property {#createdirectory}
+**Returns:** None
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+### setColumnTypeMap(SqlScriptColumnTypeMap) {#setcolumntypemap}
 
-**Type:** boolean
+Sets the map of column type for different database.
 
-### SqlScriptSaveOptions.SortNames property {#sortnames}
+```python
+def setColumnTypeMap(self, value : SqlScriptColumnTypeMap) -> None
+```
 
-Indicates whether sorting defined names before saving file.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | SqlScriptColumnTypeMap |  |
 
-**Type:** boolean
+**Returns:** None
 
-### SqlScriptSaveOptions.SortExternalNames property {#sortexternalnames}
+### setCreateTable(bool) {#setcreatetable}
 
-Indicates whether sorting external defined names before saving file.
+Indicates whether exporting sql of creating table.
 
-**Type:** boolean
+```python
+def setCreateTable(self, value : bool) -> None
+```
 
-### SqlScriptSaveOptions.RefreshChartCache property {#refreshchartcache}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-Indicates whether refreshing chart cache data
+**Returns:** None
 
-**Type:** boolean
+### setExportArea(CellArea) {#setexportarea}
 
-### SqlScriptSaveOptions.WarningCallback property {#warningcallback}
+Sets the exporting range.
 
-Gets or sets warning callback.
+```python
+def setExportArea(self, value : CellArea) -> None
+```
 
-**Type:** IWarningCallback
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellArea |  |
 
-### SqlScriptSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
+**Returns:** None
 
-**Type:** boolean
+### setExportAsString(bool) {#setexportasstring}
 
-### SqlScriptSaveOptions.UpdateSmartArt property {#updatesmartart}
+Indicates whether exporting all data as string value.
 
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
+```python
+def setExportAsString(self, value : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-### SqlScriptSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
+**Returns:** None
 
-**Type:** boolean
+### setHasHeaderRow(bool) {#sethasheaderrow}
+
+Indicates whether the range contains header row.
+
+```python
+def setHasHeaderRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIdName(str) {#setidname}
+
+Sets the name of id column.
+
+```python
+def setIdName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOperatorType(int) {#setoperatortype}
+
+Sets the operator type of sql. See SqlScriptOperatorType
+
+```python
+def setOperatorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setPrimaryKey(int) {#setprimarykey}
+
+Represents which column is primary key of the data table.
+
+```python
+def setPrimaryKey(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSeparator(str) {#setseparator}
+
+Sets character separator of sql script.
+
+```python
+def setSeparator(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSheetIndexes(list[int]) {#setsheetindexes}
+
+Represents the indexes of exported sheets.
+
+```python
+def setSheetIndexes(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setStartId(int) {#setstartid}
+
+Sets the start id.
+
+```python
+def setStartId(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTableName(str) {#settablename}
+
+Sets the table name.
+
+```python
+def setTableName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -37,3 +37,4 @@ type ImageType int32
 |[Gltf](./gltf/) | glTF | 
 |[OfficeCompatibleEmf](./officecompatibleemf/) | Windows Enhanced Metafile which is more compatible with Office. | 
 |[WebP](./webp/) | Weppy image format | 
+|[Wdp](./wdp/) | Weppy image format | 

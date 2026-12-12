@@ -2,237 +2,223 @@
 title: "NaryEquationNode Class"
 linktitle: "NaryEquationNode"
 articleTitle: "NaryEquationNode"
-second_title: "Aspose.Cells for Python via Java"
-description: "This class specifies an n-ary operator equation consisting of an n-ary operator, a base (or operand), and optional upper and lower bounds."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NaryEquationNode class. This class specifies an n-ary operator equation consisting of an n-ary operator, a base (or operand), and optional up..."
 type: docs
-weight: 3870
-url: /python-java/asposecells.api/naryequationnode/
+weight: 4350
+url: "/python-java/asposecells.api/naryequationnode/"
+keywords: "NaryEquationNode, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## NaryEquationNode class
 
 This class specifies an n-ary operator equation consisting of an n-ary operator, a base (or operand), and optional upper and lower bounds.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsHideSubscript](#ishidesubscript) | boolean | Whether to display the lower bound |
-| [IsHideSuperscript](#ishidesuperscript) | boolean | Whether to display the upper bound |
-| [LimitLocation](#limitlocation) | int | This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n- |
-| [NaryOperator](#naryoperator) | String | an n-ary operator.e.g "∑". It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this  |
-| [NaryOperatorType](#naryoperatortype) | int | an n-ary operator.e.g "∑" The value of the property is EquationMathematicalOperatorType integer constant. |
-| [NaryGrow](#narygrow) | boolean | This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as |
-| [ParentNode](#parentnode) | EquationNode | Specifies the parent node of the current node |
-| [Type](#type) | int | Represents the type of the node. The value of the property is TextNodeType integer constant. |
-| [EquationType](#equationtype) | int | Get the equation type of the current node The value of the property is EquationNodeType integer constant. |
-| [StartIndex](#startindex) | int | Gets the start index of the characters. |
-| [Length](#length) | int | Gets the length of the characters. |
-| [Font](#font) | Font | Returns the font of this object. |
-| [TextOptions](#textoptions) | TextOptions | Returns the text options. |
+```python
+class NaryEquationNode : EquationNode
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | Determine whether the current equation node is equal to the specified node |
-| [toLaTeX](#tolatex) |  |
-| [toMathML](#tomathml) |  |
-| [addChild](#addchild) | Insert a node of the specified type at the end of the child node list of the current node. |
-| [insertChild](#insertchild) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
-| [insertAfter](#insertafter) | Inserts the specified node after the current node. |
-| [insertBefore](#insertbefore) | Inserts the specified node before the current node. |
-| [getChild](#getchild) | Returns the node at the specified index among the children of the current node. |
-| [remove](#remove) | Removes itself from the parent. |
-| [removeChild](#removechild) | Removes the specified node from the current node's children. |
-| [removeAllChildren](#removeallchildren) | Removes all the child nodes of the current node. |
-| [setWordArtStyle](#setwordartstyle) | Sets the preset WordArt style.
+| [addChild](../../asposecells.api/equationnode/#addchild)(int) | Insert a node of the specified type at the end of the child node list of the current node. |
+| [addChild](../../asposecells.api/equationnode/#addchild)(EquationNode) | Inserts the specified node at the end of the current node's list of child nodes. |
+| [createNode](../../asposecells.api/equationnode/#createnode)(int, Workbook, EquationNode) | Create a node of the specified type. |
+| [equals](#equals)(Any) | Determine whether the current equation node is equal to the specified node |
+| [getChild](../../asposecells.api/equationnode/#getchild)(int) | Returns the node at the specified index among the children of the current node. |
+| [getEquationType](../../asposecells.api/equationnode/#getequationtype)() | Get the equation type of the current node See EquationNodeType |
+| [getFont](../../asposecells.api/fontsetting/#getfont)() | Returns the font of this object. |
+| [getLength](../../asposecells.api/fontsetting/#getlength)() | Gets the length of the characters. |
+| [getLimitLocation](#getlimitlocation)() | This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator. See EquationLimitLocationType |
+| [getNaryGrow](#getnarygrow)() | This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as integrals and summations do not grow to match the size of their operand height. When on, the n-ary operator grows vertically to match its operand height. |
+| [getNaryOperator](#getnaryoperator)() | an n-ary operator.e.g "鈭?. It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this property setting if you cannot find the character you need in a known type. |
+| [getNaryOperatorType](#getnaryoperatortype)() | an n-ary operator.e.g "鈭? See EquationMathematicalOperatorType |
+| [getParentNode](../../asposecells.api/equationnode/#getparentnode)() | Specifies the parent node of the current node |
+| [getStartIndex](../../asposecells.api/fontsetting/#getstartindex)() | Gets the start index of the characters. |
+| [getTextOptions](../../asposecells.api/fontsetting/#gettextoptions)() | Returns the text options. |
+| [getType](../../asposecells.api/equationnode/#gettype)() | Represents the type of the node. See TextNodeType |
+| [insertAfter](../../asposecells.api/equationnode/#insertafter)(int) | Inserts the specified node after the current node. |
+| [insertBefore](../../asposecells.api/equationnode/#insertbefore)(int) | Inserts the specified node before the current node. |
+| [insertChild](../../asposecells.api/equationnode/#insertchild)(int, int) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
+| [isHideSubscript](#ishidesubscript)() | Whether to display the lower bound |
+| [isHideSuperscript](#ishidesuperscript)() | Whether to display the upper bound |
+| [remove](../../asposecells.api/equationnode/#remove)() | Removes itself from the parent. |
+| [removeAllChildren](../../asposecells.api/equationnode/#removeallchildren)() | Removes all the child nodes of the current node. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(EquationNode) | Removes the specified node from the current node's children. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(int) | Removes the node at the specified index from the current node's children. |
+| [setHideSubscript](#sethidesubscript)(bool) | Whether to display the lower bound |
+| [setHideSuperscript](#sethidesuperscript)(bool) | Whether to display the upper bound |
+| [setLimitLocation](#setlimitlocation)(int) | This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator. See EquationLimitLocationType |
+| [setNaryGrow](#setnarygrow)(bool) | This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as integrals and summations do not grow to match the size of their operand height. When on, the n-ary operator grows vertically to match its operand height. |
+| [setNaryOperator](#setnaryoperator)(str) | an n-ary operator.e.g "鈭?. It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this property setting if you cannot find the character you need in a known type. |
+| [setNaryOperatorType](#setnaryoperatortype)(int) | an n-ary operator.e.g "鈭? See EquationMathematicalOperatorType |
+| [setParentNode](../../asposecells.api/equationnode/#setparentnode)(EquationNode) | Specifies the parent node of the current node |
+| [setWordArtStyle](../../asposecells.api/fontsetting/#setwordartstyle)(int) | Sets the preset WordArt style. |
+| [toLaTeX](../../asposecells.api/equationnode/#tolatex)() | Convert this equtation to LaTeX expression. |
+| [toMathML](../../asposecells.api/equationnode/#tomathml)() | Convert this equtation to MathML expression. |
 
-Only for the text of shape/chart. |
-
-### NaryEquationNode.IsHideSubscript property {#ishidesubscript}
-
-Whether to display the lower bound
-
-**Type:** boolean
-
-### NaryEquationNode.IsHideSuperscript property {#ishidesuperscript}
-
-Whether to display the upper bound
-
-**Type:** boolean
-
-### NaryEquationNode.LimitLocation property {#limitlocation}
-
-This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator. The value of the property is EquationLimitLocationType integer constant.
-
-**Type:** int
-
-### NaryEquationNode.NaryOperator property {#naryoperator}
-
-an n-ary operator.e.g "∑". It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this property setting if you cannot find the character you need in a known type. It should be noted that this property only accepts one character, and if multiple characters are passed in, only the first character is accepted.
-
-**Type:** String
-
-### NaryEquationNode.NaryOperatorType property {#naryoperatortype}
-
-an n-ary operator.e.g "∑" The value of the property is EquationMathematicalOperatorType integer constant.
-
-**Type:** int
-
-### NaryEquationNode.NaryGrow property {#narygrow}
-
-This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as integrals and summations do not grow to match the size of their operand height. When on, the n-ary operator grows vertically to match its operand height.
-
-**Type:** boolean
-
-### NaryEquationNode.ParentNode property {#parentnode}
-
-Specifies the parent node of the current node
-
-**Type:** EquationNode
-
-### NaryEquationNode.Type property {#type}
-
-Represents the type of the node. The value of the property is TextNodeType integer constant.
-
-**Type:** int
-
-### NaryEquationNode.EquationType property {#equationtype}
-
-Get the equation type of the current node The value of the property is EquationNodeType integer constant.
-
-**Type:** int
-
-### NaryEquationNode.StartIndex property {#startindex}
-
-Gets the start index of the characters.
-
-**Type:** int
-
-### NaryEquationNode.Length property {#length}
-
-Gets the length of the characters.
-
-**Type:** int
-
-### NaryEquationNode.Font property {#font}
-
-Returns the font of this object.
-
-**Type:** Font
-
-### NaryEquationNode.TextOptions property {#textoptions}
-
-Returns the text options.
-
-**Type:** TextOptions
-
-### equals(obj) {#equals}
+### equals(Any) {#equals}
 
 Determine whether the current equation node is equal to the specified node
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | The specified node |
-
-### toLaTeX() {#tolatex}
-
-### toMathML() {#tomathml}
-
-### addChild(equationType) (1 of 2) {#addchild}
-
-Insert a node of the specified type at the end of the child node list of the current node.
+```python
+def equals(self, obj : Any) -> bool
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+| obj | Any | The specified node |
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
----
+### getLimitLocation() {#getlimitlocation}
 
-### addChild(node) (2 of 2) {#addchild-1}
+This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator. See EquationLimitLocationType
 
-Inserts the specified node at the end of the current node's list of child nodes.
+```python
+def getLimitLocation(self) -> int
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| node | EquationNode | The specified node |
+**Returns:** int
 
-### insertChild(index, equationType) {#insertchild}
+### getNaryGrow() {#getnarygrow}
 
-Inserts a node of the specified type at the specified index position in the current node's child node list.
+This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as integrals and summations do not grow to match the size of their operand height. When on, the n-ary operator grows vertically to match its operand height.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | index value |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getNaryGrow(self) -> bool
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
-### insertAfter(equationType) {#insertafter}
+### getNaryOperator() {#getnaryoperator}
 
-Inserts the specified node after the current node.
+an n-ary operator.e.g "鈭?. It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this property setting if you cannot find the character you need in a known type.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getNaryOperator(self) -> str
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** str
 
-### insertBefore(equationType) {#insertbefore}
+### getNaryOperatorType() {#getnaryoperatortype}
 
-Inserts the specified node before the current node.
+an n-ary operator.e.g "鈭? See EquationMathematicalOperatorType
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getNaryOperatorType(self) -> int
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** int
 
-### getChild(index) {#getchild}
+### isHideSubscript() {#ishidesubscript}
 
-Returns the node at the specified index among the children of the current node.
+Whether to display the lower bound
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | Index of the node |
+```python
+def isHideSubscript(self) -> bool
+```
 
-**Returns:** Returns the corresponding node if the specified node exists, otherwise returns null.
+**Returns:** bool
 
-### remove() {#remove}
+### isHideSuperscript() {#ishidesuperscript}
 
-Removes itself from the parent.
+Whether to display the upper bound
 
-### removeChild(node) (1 of 2) {#removechild}
+```python
+def isHideSuperscript(self) -> bool
+```
 
-Removes the specified node from the current node's children.
+**Returns:** bool
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| node | EquationNode | Node to be deleted. |
+### setHideSubscript(bool) {#sethidesubscript}
 
----
+Whether to display the lower bound
 
-### removeChild(index) (2 of 2) {#removechild-1}
-
-Removes the node at the specified index from the current node's children.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | Index of the node |
-
-### removeAllChildren() {#removeallchildren}
-
-Removes all the child nodes of the current node.
-
-### setWordArtStyle(style) {#setwordartstyle}
-
-Sets the preset WordArt style.
-
-Only for the text of shape/chart.
+```python
+def setHideSubscript(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| style | int | A PresetWordArtStyle value. The preset WordArt style. |
+| value | bool |  |
+
+**Returns:** None
+
+### setHideSuperscript(bool) {#sethidesuperscript}
+
+Whether to display the upper bound
+
+```python
+def setHideSuperscript(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLimitLocation(int) {#setlimitlocation}
+
+This attribute specifies the location of limits in n-ary operators. Limits can be either centered above and below the n-ary operator, or positioned just to the right of the operator. See EquationLimitLocationType
+
+```python
+def setLimitLocation(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setNaryGrow(bool) {#setnarygrow}
+
+This attribute specifies the growth property of n-ary operators at the document level. When off, n-ary operators such as integrals and summations do not grow to match the size of their operand height. When on, the n-ary operator grows vertically to match its operand height.
+
+```python
+def setNaryGrow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setNaryOperator(str) {#setnaryoperator}
+
+an n-ary operator.e.g "鈭?. It is strongly recommended to use attribute NaryOperatorType to set n-ary operator. Use this property setting if you cannot find the character you need in a known type.
+
+```python
+def setNaryOperator(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNaryOperatorType(int) {#setnaryoperatortype}
+
+an n-ary operator.e.g "鈭? See EquationMathematicalOperatorType
+
+```python
+def setNaryOperatorType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [EquationNode](../equationnode/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

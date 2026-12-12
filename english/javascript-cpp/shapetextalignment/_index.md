@@ -25,7 +25,7 @@ class ShapeTextAlignment;
 | [textHorizontalOverflow](#textHorizontalOverflow--)| TextOverflowType | Gets and sets the text horizontal overflow type of the text box. |
 | [rotationAngle](#rotationAngle--)| number | Gets and sets the rotation of the shape. |
 | [textVerticalType](#textVerticalType--)| TextVerticalType | Gets and sets the text direction. |
-| [isLockedText](#isLockedText--)| boolean | Indicates whether the shape is locked when worksheet is protected. |
+| [isLockedText](#isLockedText--)| boolean | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [autoSize](#autoSize--)| boolean | Indicates if size of shape is adjusted automatically according to its content. |
 | [textShapeType](#textShapeType--)| AutoShapeType | Gets and set the transform type of text. |
 | [topMarginPt](#topMarginPt--)| number | Returns the top margin in unit of Points |
@@ -99,7 +99,7 @@ textVerticalType : TextVerticalType;
 
 ### isLockedText {#isLockedText--}
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```javascript
 isLockedText : boolean;

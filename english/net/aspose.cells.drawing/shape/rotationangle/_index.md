@@ -10,8 +10,14 @@ url: /net/aspose.cells.drawing/shape/rotationangle/
 Gets and sets the rotation of the shape.
 
 ```csharp
+[Obsolete("Use Shape.Rotation property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public double RotationAngle { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use Shape.Rotation property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

@@ -2,39 +2,92 @@
 title: "Bullet Class"
 linktitle: "Bullet"
 articleTitle: "Bullet"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the bullet points should be applied to a paragraph."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Bullet class. Represents the bullet points should be applied to a paragraph."
 type: docs
-weight: 430
-url: /python-java/asposecells.api/bullet/
+weight: 490
+url: "/python-java/asposecells.api/bullet/"
+keywords: "Bullet, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Bullet class
 
 Represents the bullet points should be applied to a paragraph.
 
-## Properties
+```python
+class Bullet
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [BulletValue](#bulletvalue) | BulletValue | Gets the value of bullet. |
-| [Type](#type) | int | Gets and sets the type of bullet. The value of the property is BulletType integer constant. |
-| [FontName](#fontname) | String | Get and sets the name of the font. |
+## Methods
 
-### Bullet.BulletValue property {#bulletvalue}
+| Name | Description |
+| --- | --- |
+| [getBulletValue](#getbulletvalue)() | Gets the value of bullet. |
+| [getFontName](#getfontname)() | Gets the name of the font. |
+| [getType](#gettype)() | Gets the type of bullet. See BulletType |
+| [setFontName](#setfontname)(str) | Sets the name of the font. |
+| [setType](#settype)(int) | Sets the type of bullet. See BulletType |
+
+### getBulletValue() {#getbulletvalue}
 
 Gets the value of bullet.
 
-**Type:** BulletValue
+```python
+def getBulletValue(self) -> BulletValue
+```
 
-### Bullet.Type property {#type}
+**Returns:** [BulletValue](../../../asposecells.api/bulletvalue/)
 
-Gets and sets the type of bullet. The value of the property is BulletType integer constant.
+### getFontName() {#getfontname}
 
-**Type:** int
+Gets the name of the font.
 
-### Bullet.FontName property {#fontname}
+```python
+def getFontName(self) -> str
+```
 
-Get and sets the name of the font.
+**Returns:** str
 
-**Type:** String
+### getType() {#gettype}
+
+Gets the type of bullet. See BulletType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### setFontName(str) {#setfontname}
+
+Sets the name of the font.
+
+```python
+def setFontName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setType(int) {#settype}
+
+Sets the type of bullet. See BulletType
+
+```python
+def setType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

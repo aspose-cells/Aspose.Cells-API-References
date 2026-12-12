@@ -10,7 +10,7 @@ url: /go-cpp/pivottable/getpivotformats/
 
 ## GetPivotFormats function
 
-Gets all formats applied to PivotTable.
+Gets all cell formats applied to this pivot table.
 
 ```go
 

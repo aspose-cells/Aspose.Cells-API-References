@@ -2,197 +2,469 @@
 title: "TextParagraph Class"
 linktitle: "TextParagraph"
 articleTitle: "TextParagraph"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the text paragraph setting."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextParagraph class. Represents the text paragraph setting."
 type: docs
-weight: 6750
-url: /python-java/asposecells.api/textparagraph/
+weight: 7400
+url: "/python-java/asposecells.api/textparagraph/"
+keywords: "TextParagraph, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TextParagraph class
 
 Represents the text paragraph setting.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Bullet](#bullet) | Bullet | Gets the bullet. |
-| [Type](#type) | int | Gets the type of text node. The value of the property is TextNodeType integer constant. |
-| [LineSpaceSizeType](#linespacesizetype) | int | Gets and sets the amount of vertical white space that will be used within a paragraph. The value of the property is Line |
-| [LineSpace](#linespace) | float | Gets and sets the amount of vertical white space that will be used within a paragraph. |
-| [SpaceAfterSizeType](#spaceaftersizetype) | int | Gets and sets the amount of vertical white space that will be present after a paragraph. The value of the property is Li |
-| [SpaceAfter](#spaceafter) | float | Gets and sets the amount of vertical white space that will be present after a paragraph. |
-| [SpaceBeforeSizeType](#spacebeforesizetype) | int | Gets and sets the amount of vertical white space that will be present before a paragraph. The value of the property is L |
-| [SpaceBefore](#spacebefore) | float | Gets and sets the amount of vertical white space that will be present before a paragraph. |
-| [Stops](#stops) | TextTabStopCollection | Gets tab stop list. |
-| [IsLatinLineBreak](#islatinlinebreak) | boolean | Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added. |
-| [IsEastAsianLineBreak](#iseastasianlinebreak) | boolean | Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added. |
-| [IsHangingPunctuation](#ishangingpunctuation) | boolean | Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text. |
-| [RightMargin](#rightmargin) | float | Specifies the right margin of the paragraph. |
-| [LeftMargin](#leftmargin) | float | Specifies the left margin of the paragraph. |
-| [FirstLineIndent](#firstlineindent) | float | Specifies the indent size that will be applied to the first line of text in the paragraph. |
-| [FontAlignType](#fontaligntype) | int | Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the |
-| [AlignmentType](#alignmenttype) | int | Gets and sets the text horizontal alignment type of the paragraph. The value of the property is TextAlignmentType intege |
-| [DefaultTabSize](#defaulttabsize) | float | Gets and sets the default size for a tab character within this paragraph. |
-| [Children](#children) | FontSetting[] | Gets all text runs in this paragraph. If this paragraph is empty, return paragraph itself. |
-| [StartIndex](#startindex) | int | Gets the start index of the characters. |
-| [Length](#length) | int | Gets the length of the characters. |
-| [Font](#font) | Font | Returns the font of this object. |
-| [TextOptions](#textoptions) | TextOptions | Returns the text options. |
+```python
+class TextParagraph : FontSetting
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setWordArtStyle](#setwordartstyle) | Sets the preset WordArt style.
+| [getAlignmentType](#getalignmenttype)() | Gets the text horizontal alignment type of the paragraph. See TextAlignmentType |
+| [getBullet](#getbullet)() | Gets the bullet. |
+| [getChildren](#getchildren)() | Gets all text runs in this paragraph. If this paragraph is empty, return paragraph itself. |
+| [getDefaultTabSize](#getdefaulttabsize)() | Gets the default size for a tab character within this paragraph. |
+| [getFirstLineIndent](#getfirstlineindent)() | Specifies the indent size that will be applied to the first line of text in the paragraph. |
+| [getFont](../../asposecells.api/fontsetting/#getfont)() | Returns the font of this object. |
+| [getFontAlignType](#getfontaligntype)() | Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the characters with respect to the baselines. See TextFontAlignType |
+| [getLeftMargin](#getleftmargin)() | Specifies the left margin of the paragraph. |
+| [getLength](../../asposecells.api/fontsetting/#getlength)() | Gets the length of the characters. |
+| [getLineSpace](#getlinespace)() | Gets the amount of vertical white space that will be used within a paragraph. |
+| [getLineSpaceSizeType](#getlinespacesizetype)() | Gets the amount of vertical white space that will be used within a paragraph. See LineSpaceSizeType |
+| [getRightMargin](#getrightmargin)() | Specifies the right margin of the paragraph. |
+| [getSpaceAfter](#getspaceafter)() | Gets the amount of vertical white space that will be present after a paragraph. |
+| [getSpaceAfterSizeType](#getspaceaftersizetype)() | Gets the amount of vertical white space that will be present after a paragraph. See LineSpaceSizeType |
+| [getSpaceBefore](#getspacebefore)() | Gets the amount of vertical white space that will be present before a paragraph. |
+| [getSpaceBeforeSizeType](#getspacebeforesizetype)() | Gets the amount of vertical white space that will be present before a paragraph. See LineSpaceSizeType |
+| [getStartIndex](../../asposecells.api/fontsetting/#getstartindex)() | Gets the start index of the characters. |
+| [getStops](#getstops)() | Gets tab stop list. |
+| [getTextOptions](../../asposecells.api/fontsetting/#gettextoptions)() | Returns the text options. |
+| [getType](#gettype)() | Gets the type of text node. See TextNodeType |
+| [isEastAsianLineBreak](#iseastasianlinebreak)() | Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added. |
+| [isHangingPunctuation](#ishangingpunctuation)() | Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text. |
+| [isLatinLineBreak](#islatinlinebreak)() | Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added. |
+| [setAlignmentType](#setalignmenttype)(int) | Sets the text horizontal alignment type of the paragraph. See TextAlignmentType |
+| [setDefaultTabSize](#setdefaulttabsize)(float) | Sets the default size for a tab character within this paragraph. |
+| [setEastAsianLineBreak](#seteastasianlinebreak)(bool) | Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added. |
+| [setFirstLineIndent](#setfirstlineindent)(float) | Specifies the indent size that will be applied to the first line of text in the paragraph. |
+| [setFontAlignType](#setfontaligntype)(int) | Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the characters with respect to the baselines. See TextFontAlignType |
+| [setHangingPunctuation](#sethangingpunctuation)(bool) | Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text. |
+| [setLatinLineBreak](#setlatinlinebreak)(bool) | Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added. |
+| [setLeftMargin](#setleftmargin)(float) | Specifies the left margin of the paragraph. |
+| [setLineSpace](#setlinespace)(float) | Sets the amount of vertical white space that will be used within a paragraph. |
+| [setLineSpaceSizeType](#setlinespacesizetype)(int) | Sets the amount of vertical white space that will be used within a paragraph. See LineSpaceSizeType |
+| [setRightMargin](#setrightmargin)(float) | Specifies the right margin of the paragraph. |
+| [setSpaceAfter](#setspaceafter)(float) | Sets the amount of vertical white space that will be present after a paragraph. |
+| [setSpaceAfterSizeType](#setspaceaftersizetype)(int) | Sets the amount of vertical white space that will be present after a paragraph. See LineSpaceSizeType |
+| [setSpaceBefore](#setspacebefore)(float) | Sets the amount of vertical white space that will be present before a paragraph. |
+| [setSpaceBeforeSizeType](#setspacebeforesizetype)(int) | Sets the amount of vertical white space that will be present before a paragraph. See LineSpaceSizeType |
+| [setWordArtStyle](../../asposecells.api/fontsetting/#setwordartstyle)(int) | Sets the preset WordArt style. |
 
-Only for the text of shape/chart. |
+### getAlignmentType() {#getalignmenttype}
 
-### TextParagraph.Bullet property {#bullet}
+Gets the text horizontal alignment type of the paragraph. See TextAlignmentType
+
+```python
+def getAlignmentType(self) -> int
+```
+
+**Returns:** int
+
+### getBullet() {#getbullet}
 
 Gets the bullet.
 
-**Type:** Bullet
+```python
+def getBullet(self) -> Bullet
+```
 
-### TextParagraph.Type property {#type}
+**Returns:** [Bullet](../../../asposecells.api/bullet/)
 
-Gets the type of text node. The value of the property is TextNodeType integer constant.
-
-**Type:** int
-
-### TextParagraph.LineSpaceSizeType property {#linespacesizetype}
-
-Gets and sets the amount of vertical white space that will be used within a paragraph. The value of the property is LineSpaceSizeType integer constant.
-
-**Type:** int
-
-### TextParagraph.LineSpace property {#linespace}
-
-Gets and sets the amount of vertical white space that will be used within a paragraph.
-
-**Type:** float
-
-### TextParagraph.SpaceAfterSizeType property {#spaceaftersizetype}
-
-Gets and sets the amount of vertical white space that will be present after a paragraph. The value of the property is LineSpaceSizeType integer constant.
-
-**Type:** int
-
-### TextParagraph.SpaceAfter property {#spaceafter}
-
-Gets and sets the amount of vertical white space that will be present after a paragraph.
-
-**Type:** float
-
-### TextParagraph.SpaceBeforeSizeType property {#spacebeforesizetype}
-
-Gets and sets the amount of vertical white space that will be present before a paragraph. The value of the property is LineSpaceSizeType integer constant.
-
-**Type:** int
-
-### TextParagraph.SpaceBefore property {#spacebefore}
-
-Gets and sets the amount of vertical white space that will be present before a paragraph.
-
-**Type:** float
-
-### TextParagraph.Stops property {#stops}
-
-Gets tab stop list.
-
-**Type:** TextTabStopCollection
-
-### TextParagraph.IsLatinLineBreak property {#islatinlinebreak}
-
-Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added.
-
-**Type:** boolean
-
-### TextParagraph.IsEastAsianLineBreak property {#iseastasianlinebreak}
-
-Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added.
-
-**Type:** boolean
-
-### TextParagraph.IsHangingPunctuation property {#ishangingpunctuation}
-
-Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text.
-
-**Type:** boolean
-
-### TextParagraph.RightMargin property {#rightmargin}
-
-Specifies the right margin of the paragraph.
-
-**Type:** float
-
-### TextParagraph.LeftMargin property {#leftmargin}
-
-Specifies the left margin of the paragraph.
-
-**Type:** float
-
-### TextParagraph.FirstLineIndent property {#firstlineindent}
-
-Specifies the indent size that will be applied to the first line of text in the paragraph.
-
-**Type:** float
-
-### TextParagraph.FontAlignType property {#fontaligntype}
-
-Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the characters with respect to the baselines. The value of the property is TextFontAlignType integer constant.
-
-**Type:** int
-
-### TextParagraph.AlignmentType property {#alignmenttype}
-
-Gets and sets the text horizontal alignment type of the paragraph. The value of the property is TextAlignmentType integer constant.
-
-**Type:** int
-
-### TextParagraph.DefaultTabSize property {#defaulttabsize}
-
-Gets and sets the default size for a tab character within this paragraph.
-
-**Type:** float
-
-### TextParagraph.Children property {#children}
+### getChildren() {#getchildren}
 
 Gets all text runs in this paragraph. If this paragraph is empty, return paragraph itself.
 
-**Type:** FontSetting[]
+```python
+def getChildren(self) -> list[FontSetting]
+```
 
-### TextParagraph.StartIndex property {#startindex}
+**Returns:** list[FontSetting]
 
-Gets the start index of the characters.
+### getDefaultTabSize() {#getdefaulttabsize}
 
-**Type:** int
+Gets the default size for a tab character within this paragraph.
 
-### TextParagraph.Length property {#length}
+```python
+def getDefaultTabSize(self) -> float
+```
 
-Gets the length of the characters.
+**Returns:** float
 
-**Type:** int
+### getFirstLineIndent() {#getfirstlineindent}
 
-### TextParagraph.Font property {#font}
+Specifies the indent size that will be applied to the first line of text in the paragraph.
 
-Returns the font of this object.
+```python
+def getFirstLineIndent(self) -> float
+```
 
-**Type:** Font
+**Returns:** float
 
-### TextParagraph.TextOptions property {#textoptions}
+### getFontAlignType() {#getfontaligntype}
 
-Returns the text options.
+Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the characters with respect to the baselines. See TextFontAlignType
 
-**Type:** TextOptions
+```python
+def getFontAlignType(self) -> int
+```
 
-### setWordArtStyle(style) {#setwordartstyle}
+**Returns:** int
 
-Sets the preset WordArt style.
+### getLeftMargin() {#getleftmargin}
 
-Only for the text of shape/chart.
+Specifies the left margin of the paragraph.
+
+```python
+def getLeftMargin(self) -> float
+```
+
+**Returns:** float
+
+### getLineSpace() {#getlinespace}
+
+Gets the amount of vertical white space that will be used within a paragraph.
+
+```python
+def getLineSpace(self) -> float
+```
+
+**Returns:** float
+
+### getLineSpaceSizeType() {#getlinespacesizetype}
+
+Gets the amount of vertical white space that will be used within a paragraph. See LineSpaceSizeType
+
+```python
+def getLineSpaceSizeType(self) -> int
+```
+
+**Returns:** int
+
+### getRightMargin() {#getrightmargin}
+
+Specifies the right margin of the paragraph.
+
+```python
+def getRightMargin(self) -> float
+```
+
+**Returns:** float
+
+### getSpaceAfter() {#getspaceafter}
+
+Gets the amount of vertical white space that will be present after a paragraph.
+
+```python
+def getSpaceAfter(self) -> float
+```
+
+**Returns:** float
+
+### getSpaceAfterSizeType() {#getspaceaftersizetype}
+
+Gets the amount of vertical white space that will be present after a paragraph. See LineSpaceSizeType
+
+```python
+def getSpaceAfterSizeType(self) -> int
+```
+
+**Returns:** int
+
+### getSpaceBefore() {#getspacebefore}
+
+Gets the amount of vertical white space that will be present before a paragraph.
+
+```python
+def getSpaceBefore(self) -> float
+```
+
+**Returns:** float
+
+### getSpaceBeforeSizeType() {#getspacebeforesizetype}
+
+Gets the amount of vertical white space that will be present before a paragraph. See LineSpaceSizeType
+
+```python
+def getSpaceBeforeSizeType(self) -> int
+```
+
+**Returns:** int
+
+### getStops() {#getstops}
+
+Gets tab stop list.
+
+```python
+def getStops(self) -> TextTabStopCollection
+```
+
+**Returns:** [TextTabStopCollection](../../../asposecells.api/texttabstopcollection/)
+
+### getType() {#gettype}
+
+Gets the type of text node. See TextNodeType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isEastAsianLineBreak() {#iseastasianlinebreak}
+
+Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added.
+
+```python
+def isEastAsianLineBreak(self) -> bool
+```
+
+**Returns:** bool
+
+### isHangingPunctuation() {#ishangingpunctuation}
+
+Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text.
+
+```python
+def isHangingPunctuation(self) -> bool
+```
+
+**Returns:** bool
+
+### isLatinLineBreak() {#islatinlinebreak}
+
+Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added.
+
+```python
+def isLatinLineBreak(self) -> bool
+```
+
+**Returns:** bool
+
+### setAlignmentType(int) {#setalignmenttype}
+
+Sets the text horizontal alignment type of the paragraph. See TextAlignmentType
+
+```python
+def setAlignmentType(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| style | int | A PresetWordArtStyle value. The preset WordArt style. |
+| value | int |  |
+
+**Returns:** None
+
+### setDefaultTabSize(float) {#setdefaulttabsize}
+
+Sets the default size for a tab character within this paragraph.
+
+```python
+def setDefaultTabSize(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setEastAsianLineBreak(bool) {#seteastasianlinebreak}
+
+Specifies whether an East Asian word can be broken in half and wrapped onto the next line without a hyphen being added.
+
+```python
+def setEastAsianLineBreak(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setFirstLineIndent(float) {#setfirstlineindent}
+
+Specifies the indent size that will be applied to the first line of text in the paragraph.
+
+```python
+def setFirstLineIndent(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setFontAlignType(int) {#setfontaligntype}
+
+Determines where vertically on a line of text the actual words are positioned. This deals with vertical placement of the characters with respect to the baselines. See TextFontAlignType
+
+```python
+def setFontAlignType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setHangingPunctuation(bool) {#sethangingpunctuation}
+
+Specifies whether punctuation is to be forcefully laid out on a line of text or put on a different line of text.
+
+```python
+def setHangingPunctuation(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLatinLineBreak(bool) {#setlatinlinebreak}
+
+Specifies whether a Latin word can be broken in half and wrapped onto the next line without a hyphen being added.
+
+```python
+def setLatinLineBreak(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setLeftMargin(float) {#setleftmargin}
+
+Specifies the left margin of the paragraph.
+
+```python
+def setLeftMargin(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setLineSpace(float) {#setlinespace}
+
+Sets the amount of vertical white space that will be used within a paragraph.
+
+```python
+def setLineSpace(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setLineSpaceSizeType(int) {#setlinespacesizetype}
+
+Sets the amount of vertical white space that will be used within a paragraph. See LineSpaceSizeType
+
+```python
+def setLineSpaceSizeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setRightMargin(float) {#setrightmargin}
+
+Specifies the right margin of the paragraph.
+
+```python
+def setRightMargin(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSpaceAfter(float) {#setspaceafter}
+
+Sets the amount of vertical white space that will be present after a paragraph.
+
+```python
+def setSpaceAfter(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSpaceAfterSizeType(int) {#setspaceaftersizetype}
+
+Sets the amount of vertical white space that will be present after a paragraph. See LineSpaceSizeType
+
+```python
+def setSpaceAfterSizeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setSpaceBefore(float) {#setspacebefore}
+
+Sets the amount of vertical white space that will be present before a paragraph.
+
+```python
+def setSpaceBefore(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setSpaceBeforeSizeType(int) {#setspacebeforesizetype}
+
+Sets the amount of vertical white space that will be present before a paragraph. See LineSpaceSizeType
+
+```python
+def setSpaceBeforeSizeType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [FontSetting](../fontsetting/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

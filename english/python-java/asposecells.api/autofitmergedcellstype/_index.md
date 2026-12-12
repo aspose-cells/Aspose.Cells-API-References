@@ -2,22 +2,32 @@
 title: "AutoFitMergedCellsType Enum"
 linktitle: "AutoFitMergedCellsType"
 articleTitle: "AutoFitMergedCellsType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AutoFitMergedCellsType enum. Represents the type of auto fitting merged cells."
 type: docs
-weight: 180
-url: /python-java/asposecells.api/autofitmergedcellstype/
+weight: 240
+url: "/python-java/asposecells.api/autofitmergedcellstype/"
+product_version: "26.11"
 ---
-
 ## AutoFitMergedCellsType enumeration
 
-Utility class containing constants. Represents the type of auto fitting merged cells.
+Represents the type of auto fitting merged cells.
 
-## Values
+```python
+enum AutoFitMergedCellsType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | Ignore merged cells. Default. |
-| FIRST_LINE | Only expands the height of the first row. |
-| LAST_LINE | Only expands the height of the last row. |
-| EACH_LINE | Only expands the height of each row. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | Ignore merged cells. |
+| FIRST_LINE |  | Only expands the height of the first row. |
+| LAST_LINE |  | Only expands the height of the last row. |
+| EACH_LINE |  | Expands the height of each row. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

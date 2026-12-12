@@ -4,7 +4,7 @@ linktitle: GetKerning
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextOptions::GetKerning method. Specifies the minimum font size at which character kerning will occur for this text run in C++.'
 type: docs
-weight: 1900
+weight: 2000
 url: /cpp/aspose.cells.drawing.texts/textoptions/getkerning/
 ---
 ## TextOptions::GetKerning method

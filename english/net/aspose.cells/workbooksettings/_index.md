@@ -32,7 +32,7 @@ public class WorkbookSettings : IDisposable
 | [DefaultImageResolution](../../aspose.cells/workbooksettings/defaultimageresolution/) { get; set; } | Gets and sets default resolution of image. |
 | [DefaultStyleSettings](../../aspose.cells/workbooksettings/defaultstylesettings/) { get; } | Gets the settings for default values of style-related properties for this workbook. |
 | [DiscardImageEditData](../../aspose.cells/workbooksettings/discardimageeditdata/) { get; set; } | Indicates whether discarding editting image data. |
-| [DisplayDrawingObjects](../../aspose.cells/workbooksettings/displaydrawingobjects/) { get; set; } | Indicates whether and how to show objects in the workbook. |
+| [DisplayDrawingObjects](../../aspose.cells/workbooksettings/displaydrawingobjects/) { get; set; } | (**Obsolete.**) Indicates whether and how to show objects in the workbook. |
 | [EnableMacros](../../aspose.cells/workbooksettings/enablemacros/) { get; set; } | Enable macros; |
 | [FirstVisibleTab](../../aspose.cells/workbooksettings/firstvisibletab/) { get; set; } | Gets or sets the first visible worksheet tab. |
 | [FormulaSettings](../../aspose.cells/workbooksettings/formulasettings/) { get; } | Gets the settings for formula-related features. |
@@ -59,7 +59,7 @@ public class WorkbookSettings : IDisposable
 | [ProtectionType](../../aspose.cells/workbooksettings/protectiontype/) { get; } | Gets the protection type of the workbook. |
 | [QuotePrefixToStyle](../../aspose.cells/workbooksettings/quoteprefixtostyle/) { get; set; } | Indicates whether setting [`QuotePrefix`](../style/quoteprefix/) property when entering the string value(which starts with single quote mark ) to the cell |
 | [Region](../../aspose.cells/workbooksettings/region/) { get; set; } | Gets or sets the regional settings for workbook. |
-| [RemovePersonalInformation](../../aspose.cells/workbooksettings/removepersonalinformation/) { get; set; } | True if personal information can be removed from the specified workbook. |
+| [RemovePersonalInformation](../../aspose.cells/workbooksettings/removepersonalinformation/) { get; set; } | True if personal information can be removed from the specified workbook when the workbook is saved. |
 | [RepairLoad](../../aspose.cells/workbooksettings/repairload/) { get; set; } | Indicates whether the application last opened the workbook in safe or repair mode. |
 | [ResourceProvider](../../aspose.cells/workbooksettings/resourceprovider/) { get; set; } | Gets and sets the stream provider for external resource, such as loading image data for picture of type "LinkToFile". |
 | [ShapeDisplayType](../../aspose.cells/workbooksettings/shapedisplaytype/) { get; set; } | Gets and sets how the application displays shapes in this workbook |

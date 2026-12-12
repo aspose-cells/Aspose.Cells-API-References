@@ -2,64 +2,52 @@
 title: "SlicerCacheItemCollection Class"
 linktitle: "SlicerCacheItemCollection"
 articleTitle: "SlicerCacheItemCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represent the collection of SlicerCacheItem"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.SlicerCacheItemCollection class. Represent the collection of SlicerCacheItem"
 type: docs
-weight: 6110
-url: /python-java/asposecells.api/slicercacheitemcollection/
+weight: 6700
+url: "/python-java/asposecells.api/slicercacheitemcollection/"
+keywords: "SlicerCacheItemCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## SlicerCacheItemCollection class
 
-Represent the collection of SlicerCacheItem
+Represent the collection of [SlicerCacheItem](../slicercacheitem/)
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | SlicerCacheItem | Gets the SlicerCacheItem object by index. |
+```python
+class SlicerCacheItemCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [add](#add) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the SlicerCacheItem object by index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### SlicerCacheItemCollection.Count property {#count}
-
-**Type:** int
-
-### SlicerCacheItemCollection.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the SlicerCacheItem object by index.
 
-**Type:** SlicerCacheItem
+```python
+def get(self, index : int) -> SlicerCacheItem
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-### removeAt(index) {#removeat}
+**Returns:** [SlicerCacheItem](../../../asposecells.api/slicercacheitem/)
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### add(value) {#add}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

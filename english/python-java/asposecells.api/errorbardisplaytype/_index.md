@@ -2,22 +2,32 @@
 title: "ErrorBarDisplayType Enum"
 linktitle: "ErrorBarDisplayType"
 articleTitle: "ErrorBarDisplayType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ErrorBarDisplayType enum. Represents error bar display type."
 type: docs
-weight: 2090
-url: /python-java/asposecells.api/errorbardisplaytype/
+weight: 2290
+url: "/python-java/asposecells.api/errorbardisplaytype/"
+product_version: "26.11"
 ---
-
 ## ErrorBarDisplayType enumeration
 
-Utility class containing constants. Represents error bar display type.
+Represents error bar display type.
 
-## Values
+```python
+enum ErrorBarDisplayType
+```
 
-| Name | Description |
-| --- | --- |
-| BOTH | Both |
-| MINUS | Minus |
-| NONE | None |
-| PLUS | Plus |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| BOTH |  | Both |
+| MINUS |  | Minus |
+| NONE |  | None |
+| PLUS |  | Plus |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,174 +2,221 @@
 title: "CommentCollection Class"
 linktitle: "CommentCollection"
 articleTitle: "CommentCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of Comment objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CommentCollection class. Encapsulates a collection of Comment objects."
 type: docs
-weight: 1060
-url: /python-java/asposecells.api/commentcollection/
+weight: 1120
+url: "/python-java/asposecells.api/commentcollection/"
+keywords: "CommentCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CommentCollection class
 
-Encapsulates a collection of Comment objects.
+Encapsulates a collection of [Comment](../comment/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Comment | Gets the Comment element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | Comment | Gets the Comment element at the specified cell. |
-| [Item (int, int)](#itemintint) | Comment | Gets the Comment element at the specified row index and column index. |
+```python
+class CommentCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [addThreadedComment](#addthreadedcomment) | Adds a threaded comment. |
-| [getThreadedComments](#getthreadedcomments) | Gets the threaded comments by row and column index. |
-| [add](#add) | Adds a comment to the collection. |
-| [removeAt](#removeat) | Removes the comment of the specific cell. |
-| [clear](#clear) | Removes all comments; |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int) | Adds a comment to the collection. |
+| [add](#add_1)(str) | Adds a comment to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addThreadedComment](#addthreadedcomment)(int, int, str, ThreadedCommentAuthor) | Adds a threaded comment. |
+| [addThreadedComment](#addthreadedcomment_1)(str, str, ThreadedCommentAuthor) | Adds a threaded comment. |
+| [clear](#clear)() | Removes all comments; |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the Comment element at the specified index. |
+| [get](#get_1)(str) | Gets the Comment element at the specified cell. |
+| [get](#get_2)(int, int) | Gets the Comment element at the specified row index and column index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [getThreadedComments](#getthreadedcomments)(int, int) | Gets the threaded comments by row and column index. |
+| [getThreadedComments](#getthreadedcomments_1)(str) | Gets the threaded comments by cell name. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(str) | Removes the comment of the specific cell. |
+| [removeAt](#removeat_1)(int, int) | Removes the comment of the specific cell. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### CommentCollection.Count property {#count}
+### add(int, int) {#add}
 
-**Type:** int
+Adds a comment to the collection.
 
-### CommentCollection.Item (int) property {#itemint}
-
-Gets the Comment element at the specified index.
-
-**Type:** Comment
-
-### CommentCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the Comment element at the specified cell.
-
-**Type:** Comment
-
-### CommentCollection.Item (int, int) property {#itemintint}
-
-Gets the Comment element at the specified row index and column index.
-
-**Type:** Comment
-
-### addThreadedComment(row, column, text, author) (1 of 2) {#addthreadedcomment}
-
-Adds a threaded comment.
+```python
+def add(self, row : int, column : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | Cell row index. |
 | column | int | Cell column index. |
-| text | String | The text of the comment |
-| author | ThreadedCommentAuthor | The user of this threaded comment. |
 
-**Returns:** ThreadedComment object index.
+**Returns:** Comment object index.
 
----
+### add(str) {#add_1}
 
-### addThreadedComment(cellName, text, author) (2 of 2) {#addthreadedcomment-1}
+Adds a comment to the collection.
 
-Adds a threaded comment.
+```python
+def add(self, cellName : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | The name of the cell. |
-| text | String | The text of the comment |
+| cellName | str | Cell name. |
+
+**Returns:** Comment object index.
+
+### addThreadedComment(int, int, str, ThreadedCommentAuthor) {#addthreadedcomment}
+
+Adds a threaded comment.
+
+```python
+def addThreadedComment(self, row : int, column : int, text : str, author : ThreadedCommentAuthor) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | Cell row index. |
+| column | int | Cell column index. |
+| text | str | The text of the comment |
 | author | ThreadedCommentAuthor | The user of this threaded comment. |
 
 **Returns:** ThreadedComment object index.
 
-### getThreadedComments(row, column) (1 of 2) {#getthreadedcomments}
+### addThreadedComment(str, str, ThreadedCommentAuthor) {#addthreadedcomment_1}
+
+Adds a threaded comment.
+
+```python
+def addThreadedComment(self, cellName : str, text : str, author : ThreadedCommentAuthor) -> int
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellName | str | The name of the cell. |
+| text | str | The text of the comment |
+| author | ThreadedCommentAuthor | The user of this threaded comment. |
+
+**Returns:** ThreadedComment object index.
+
+### clear() {#clear}
+
+Removes all comments;
+
+```python
+def clear(self) -> None
+```
+
+**Returns:** None
+
+### get(int) {#get}
+
+Gets the Comment element at the specified index.
+
+```python
+def get(self, index : int) -> Comment
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
+
+Gets the Comment element at the specified cell.
+
+```python
+def get(self, cellName : str) -> Comment
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| cellName | str | Cell name. |
+
+**Returns:** The element at the specified cell.
+
+### get(int, int) {#get_2}
+
+Gets the Comment element at the specified row index and column index.
+
+```python
+def get(self, row : int, column : int) -> Comment
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | int | Row index. |
+| column | int | Column index. |
+
+**Returns:** The element at the specified cell.
+
+### getThreadedComments(int, int) {#getthreadedcomments}
 
 Gets the threaded comments by row and column index.
+
+```python
+def getThreadedComments(self, row : int, column : int) -> ThreadedCommentCollection
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The row index. |
 | column | int | The column index. |
 
----
+**Returns:** [ThreadedCommentCollection](../../../asposecells.api/threadedcommentcollection/)
 
-### getThreadedComments(cellName) (2 of 2) {#getthreadedcomments-1}
+### getThreadedComments(str) {#getthreadedcomments_1}
 
 Gets the threaded comments by cell name.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cellName | String | The name of the cell. |
-
-### add(row, column) (1 of 3) {#add}
-
-Adds a comment to the collection.
+```python
+def getThreadedComments(self, cellName : str) -> ThreadedCommentCollection
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| row | int | Cell row index. |
-| column | int | Cell column index. |
+| cellName | str | The name of the cell. |
 
-**Returns:** Comment object index.
+**Returns:** [ThreadedCommentCollection](../../../asposecells.api/threadedcommentcollection/)
 
----
-
-### add(cellName) (2 of 3) {#add-1}
-
-Adds a comment to the collection.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| cellName | String | Cell name. |
-
-**Returns:** Comment object index.
-
----
-
-### add(value) (3 of 3) {#add-2}
-
-Reserved for internal use.
-
-### removeAt(cellName) (1 of 3) {#removeat}
+### removeAt(str) {#removeat}
 
 Removes the comment of the specific cell.
 
+```python
+def removeAt(self, cellName : str) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| cellName | String | The name of cell which contains a comment. |
+| cellName | str | The name of cell which contains a comment. |
 
----
+**Returns:** None
 
-### removeAt(row, column) (2 of 3) {#removeat-1}
+### removeAt(int, int) {#removeat_1}
 
 Removes the comment of the specific cell.
+
+```python
+def removeAt(self, row : int, column : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | row | int | The row index. |
 | column | int | the column index. |
 
----
+**Returns:** None
 
-### removeAt(index) (3 of 3) {#removeat-2}
+### See Also
 
-### clear() {#clear}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Removes all comments;
-
-### iterator() {#iterator}
-
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

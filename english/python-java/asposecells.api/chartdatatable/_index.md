@@ -2,95 +2,285 @@
 title: "ChartDataTable Class"
 linktitle: "ChartDataTable"
 articleTitle: "ChartDataTable"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a chart data table."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ChartDataTable class. Represents a chart data table."
 type: docs
-weight: 760
-url: /python-java/asposecells.api/chartdatatable/
+weight: 820
+url: "/python-java/asposecells.api/chartdatatable/"
+keywords: "ChartDataTable, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ChartDataTable class
 
 Represents a chart data table.
 
-## Properties
+```python
+class ChartDataTable
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Font](#font) | Font | Gets a Font object which represents the font setting of the specified chart data table. |
-| [AutoScaleFont](#autoscalefont) | boolean | True if the text in the object changes font size when the object size changes. The default value is True. |
-| [BackgroundMode](#backgroundmode) | int | Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant. |
-| [HasBorderHorizontal](#hasborderhorizontal) | boolean | True if the chart data table has horizontal cell borders NOTE: This property is now obsolete. Instead, please use ChartD |
-| [HasHorizontalBorder](#hashorizontalborder) | boolean | True if the chart data table has horizontal cell borders |
-| [HasBorderVertical](#hasbordervertical) | boolean | True if the chart data table has vertical cell borders NOTE: This property is now obsolete. Instead, please use ChartDat |
-| [HasVerticalBorder](#hasverticalborder) | boolean | True if the chart data table has vertical cell borders |
-| [HasBorderOutline](#hasborderoutline) | boolean | True if the chart data table has outline borders NOTE: This property is now obsolete. Instead, please use ChartDataTable |
-| [HasOutlineBorder](#hasoutlineborder) | boolean | True if the chart data table has outline borders |
-| [ShowLegendKey](#showlegendkey) | boolean | True if the data label legend key is visible. |
-| [Border](#border) | Line | Returns a Border object that represents the border of the object |
+## Methods
 
-### ChartDataTable.Font property {#font}
+| Name | Description |
+| --- | --- |
+| [getAutoScaleFont](#getautoscalefont)() | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [getBackgroundMode](#getbackgroundmode)() | Gets the display mode of the background See BackgroundMode |
+| [getBorder](#getborder)() | Returns a Border object that represents the border of the object |
+| [getFont](#getfont)() | Gets a ChartDataTable.getFont() object which represents the font setting of the specified chart data table. |
+| [getShowLegendKey](#getshowlegendkey)() | True if the data label legend key is visible. |
+| [hasBorderHorizontal](#hasborderhorizontal)() | :deprecated: Use ChartDataTable.HasHorizontalBorder property, instead. |
+| [hasBorderOutline](#hasborderoutline)() | :deprecated: Use ChartDataTable.HasOutlineBorder property, instead. |
+| [hasBorderVertical](#hasbordervertical)() | :deprecated: Use ChartDataTable.HasVerticalBorder property, instead. |
+| [hasHorizontalBorder](#hashorizontalborder)() | True if the chart data table has horizontal cell borders |
+| [hasOutlineBorder](#hasoutlineborder)() | True if the chart data table has outline borders |
+| [hasVerticalBorder](#hasverticalborder)() | True if the chart data table has vertical cell borders |
+| [setAutoScaleFont](#setautoscalefont)(bool) | True if the text in the object changes font size when the object size changes. The default value is True. |
+| [setBackgroundMode](#setbackgroundmode)(int) | Sets the display mode of the background See BackgroundMode |
+| [setHasBorderHorizontal](#sethasborderhorizontal)(bool) | :deprecated: Use ChartDataTable.HasHorizontalBorder property, instead. |
+| [setHasBorderOutline](#sethasborderoutline)(bool) | :deprecated: Use ChartDataTable.HasOutlineBorder property, instead. |
+| [setHasBorderVertical](#sethasbordervertical)(bool) | :deprecated: Use ChartDataTable.HasVerticalBorder property, instead. |
+| [setHasHorizontalBorder](#sethashorizontalborder)(bool) | True if the chart data table has horizontal cell borders |
+| [setHasOutlineBorder](#sethasoutlineborder)(bool) | True if the chart data table has outline borders |
+| [setHasVerticalBorder](#sethasverticalborder)(bool) | True if the chart data table has vertical cell borders |
+| [setShowLegendKey](#setshowlegendkey)(bool) | True if the data label legend key is visible. |
 
-Gets a Font object which represents the font setting of the specified chart data table.
-
-**Type:** Font
-
-### ChartDataTable.AutoScaleFont property {#autoscalefont}
+### getAutoScaleFont() {#getautoscalefont}
 
 True if the text in the object changes font size when the object size changes. The default value is True.
 
-**Type:** boolean
+```python
+def getAutoScaleFont(self) -> bool
+```
 
-### ChartDataTable.BackgroundMode property {#backgroundmode}
+**Returns:** bool
 
-Gets and sets the display mode of the background The value of the property is BackgroundMode integer constant.
+### getBackgroundMode() {#getbackgroundmode}
 
-**Type:** int
+Gets the display mode of the background See BackgroundMode
 
-### ChartDataTable.HasBorderHorizontal property {#hasborderhorizontal}
+```python
+def getBackgroundMode(self) -> int
+```
 
-True if the chart data table has horizontal cell borders NOTE: This property is now obsolete. Instead, please use ChartDataTable.HasHorizontalBorder property. This property will be removed 12 months later since June 2024. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** int
 
-**Type:** boolean
-
-### ChartDataTable.HasHorizontalBorder property {#hashorizontalborder}
-
-True if the chart data table has horizontal cell borders
-
-**Type:** boolean
-
-### ChartDataTable.HasBorderVertical property {#hasbordervertical}
-
-True if the chart data table has vertical cell borders NOTE: This property is now obsolete. Instead, please use ChartDataTable.HasVerticalBorder property. This property will be removed 12 months later since June 2024. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### ChartDataTable.HasVerticalBorder property {#hasverticalborder}
-
-True if the chart data table has vertical cell borders
-
-**Type:** boolean
-
-### ChartDataTable.HasBorderOutline property {#hasborderoutline}
-
-True if the chart data table has outline borders NOTE: This property is now obsolete. Instead, please use ChartDataTable.HasOutlineBorder property. This property will be removed 12 months later since June 2024. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** boolean
-
-### ChartDataTable.HasOutlineBorder property {#hasoutlineborder}
-
-True if the chart data table has outline borders
-
-**Type:** boolean
-
-### ChartDataTable.ShowLegendKey property {#showlegendkey}
-
-True if the data label legend key is visible.
-
-**Type:** boolean
-
-### ChartDataTable.Border property {#border}
+### getBorder() {#getborder}
 
 Returns a Border object that represents the border of the object
 
-**Type:** Line
+```python
+def getBorder(self) -> Line
+```
+
+**Returns:** [Line](../../../asposecells.api/line/)
+
+### getFont() {#getfont}
+
+Gets a ChartDataTable.getFont() object which represents the font setting of the specified chart data table.
+
+```python
+def getFont(self) -> Font
+```
+
+**Returns:** [Font](../../../asposecells.api/font/)
+
+### getShowLegendKey() {#getshowlegendkey}
+
+True if the data label legend key is visible.
+
+```python
+def getShowLegendKey(self) -> bool
+```
+
+**Returns:** bool
+
+### hasBorderHorizontal() {#hasborderhorizontal}
+
+:deprecated: Use ChartDataTable.HasHorizontalBorder property, instead.
+
+```python
+def hasBorderHorizontal(self) -> bool
+```
+
+**Returns:** bool
+
+### hasBorderOutline() {#hasborderoutline}
+
+:deprecated: Use ChartDataTable.HasOutlineBorder property, instead.
+
+```python
+def hasBorderOutline(self) -> bool
+```
+
+**Returns:** bool
+
+### hasBorderVertical() {#hasbordervertical}
+
+:deprecated: Use ChartDataTable.HasVerticalBorder property, instead.
+
+```python
+def hasBorderVertical(self) -> bool
+```
+
+**Returns:** bool
+
+### hasHorizontalBorder() {#hashorizontalborder}
+
+True if the chart data table has horizontal cell borders
+
+```python
+def hasHorizontalBorder(self) -> bool
+```
+
+**Returns:** bool
+
+### hasOutlineBorder() {#hasoutlineborder}
+
+True if the chart data table has outline borders
+
+```python
+def hasOutlineBorder(self) -> bool
+```
+
+**Returns:** bool
+
+### hasVerticalBorder() {#hasverticalborder}
+
+True if the chart data table has vertical cell borders
+
+```python
+def hasVerticalBorder(self) -> bool
+```
+
+**Returns:** bool
+
+### setAutoScaleFont(bool) {#setautoscalefont}
+
+True if the text in the object changes font size when the object size changes. The default value is True.
+
+```python
+def setAutoScaleFont(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setBackgroundMode(int) {#setbackgroundmode}
+
+Sets the display mode of the background See BackgroundMode
+
+```python
+def setBackgroundMode(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setHasBorderHorizontal(bool) {#sethasborderhorizontal}
+
+:deprecated: Use ChartDataTable.HasHorizontalBorder property, instead.
+
+```python
+def setHasBorderHorizontal(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasBorderOutline(bool) {#sethasborderoutline}
+
+:deprecated: Use ChartDataTable.HasOutlineBorder property, instead.
+
+```python
+def setHasBorderOutline(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasBorderVertical(bool) {#sethasbordervertical}
+
+:deprecated: Use ChartDataTable.HasVerticalBorder property, instead.
+
+```python
+def setHasBorderVertical(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasHorizontalBorder(bool) {#sethashorizontalborder}
+
+True if the chart data table has horizontal cell borders
+
+```python
+def setHasHorizontalBorder(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasOutlineBorder(bool) {#sethasoutlineborder}
+
+True if the chart data table has outline borders
+
+```python
+def setHasOutlineBorder(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasVerticalBorder(bool) {#sethasverticalborder}
+
+True if the chart data table has vertical cell borders
+
+```python
+def setHasVerticalBorder(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setShowLegendKey(bool) {#setshowlegendkey}
+
+True if the data label legend key is visible.
+
+```python
+def setShowLegendKey(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

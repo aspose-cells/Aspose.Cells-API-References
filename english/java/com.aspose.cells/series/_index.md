@@ -86,6 +86,7 @@ Encapsulates the object that represents a single data series in a chart.
 | [getCachedValues()](#getCachedValues--) | Gets the cached values for the series |
 | [getCategoryValues()](#getCategoryValues--) | Gets the actual category values that are used to plot every point of this series in the chart. |
 | [getClass()](#getClass--) |  |
+| [getColorScale()](#getColorScale--) | Represents the Series Color for the Map Chart. |
 | [getCountOfDataValues()](#getCountOfDataValues--) | Gets the number of the data values. |
 | [getDataLabels()](#getDataLabels--) | Represents the DataLabels object for the specified ASeries. |
 | [getDisplayName()](#getDisplayName--) | Gets the series's name that displays on the chart graph. |
@@ -330,6 +331,16 @@ public final native Class<?> getClass()
 
 **Returns:**
 java.lang.Class<?>
+### getColorScale() {#getColorScale--}
+```
+public MapChartColorScale getColorScale()
+```
+
+
+Represents the Series Color for the Map Chart.
+
+**Returns:**
+[MapChartColorScale](../../com.aspose.cells/mapchartcolorscale)
 ### getCountOfDataValues() {#getCountOfDataValues--}
 ```
 public int getCountOfDataValues()

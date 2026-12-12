@@ -2,22 +2,32 @@
 title: "CommentTitleType Enum"
 linktitle: "CommentTitleType"
 articleTitle: "CommentTitleType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CommentTitleType enum. Represents comment title type while rendering when comment is set to display at end of sheet."
 type: docs
-weight: 1080
-url: /python-java/asposecells.api/commenttitletype/
+weight: 1140
+url: "/python-java/asposecells.api/commenttitletype/"
+product_version: "26.11"
 ---
-
 ## CommentTitleType enumeration
 
-Utility class containing constants. Represents comment title type while rendering when comment is set to display at end of sheet.
+Represents comment title type while rendering when comment is set to display at end of sheet.
 
-## Values
+```python
+enum CommentTitleType
+```
 
-| Name | Description |
-| --- | --- |
-| CELL | Represents comment title cell. |
-| COMMENT | Represents comment title comment. |
-| NOTE | Represents comment title note. |
-| REPLY | Represents comment title reply. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| CELL |  | Represents comment title cell. |
+| COMMENT |  | Represents comment title comment. |
+| NOTE |  | Represents comment title note. |
+| REPLY |  | Represents comment title reply. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

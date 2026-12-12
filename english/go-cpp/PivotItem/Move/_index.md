@@ -10,11 +10,11 @@ url: /go-cpp/pivotitem/move/
 
 ## Move function
 
-Moves the item up or down
+Moves the item up or down in the pivot field
 
 ```go
 
-func (instance *PivotItem) Move(count int32, issameparent bool)  error
+func (instance *PivotItem) Move(offset int32)  error
 
 ```
 

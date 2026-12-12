@@ -2,84 +2,77 @@
 title: "ShapeSegmentPathCollection Class"
 linktitle: "ShapeSegmentPathCollection"
 articleTitle: "ShapeSegmentPathCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a creation path consisting of a series of moves, lines and curves that when combined will form a geometric shape."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapeSegmentPathCollection class. Represents a creation path consisting of a series of moves, lines and curves that when combined will form a..."
 type: docs
-weight: 5950
-url: /python-java/asposecells.api/shapesegmentpathcollection/
+weight: 6540
+url: "/python-java/asposecells.api/shapesegmentpathcollection/"
+keywords: "ShapeSegmentPathCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ShapeSegmentPathCollection class
 
 Represents a creation path consisting of a series of moves, lines and curves that when combined will form a geometric shape.
+
+```python
+class ShapeSegmentPathCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ShapeSegmentPathCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ShapeSegmentPath | Gets ShapeSegmentPath object. |
+| [ShapeSegmentPathCollection](#constructor)() | Initializes a new instance of the ShapeSegmentPathCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Add a segment path in creation path. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int) | Add a segment path in creation path. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets ShapeSegmentPath object. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### ShapeSegmentPathCollection() {#constructor}
 
-### ShapeSegmentPathCollection.Count property {#count}
+Initializes a new instance of the ShapeSegmentPathCollection class.
 
-**Type:** int
-
-### ShapeSegmentPathCollection.Item (int) property {#itemint}
-
-Gets ShapeSegmentPath object.
-
-**Type:** ShapeSegmentPath
-
-### add(type) (1 of 2) {#add}
+### add(int) {#add}
 
 Add a segment path in creation path.
 
+```python
+def add(self, type : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A ShapePathType value. The path type. |
+| type | int | ShapePathType. The path type. |
 
 **Returns:** Returns the position of ShapeSegmentPath object in the list.
 
----
+### get(int) {#get}
 
-### add(value) (2 of 2) {#add-1}
+Gets ShapeSegmentPath object.
 
-Reserved for internal use.
+```python
+def get(self, index : int) -> ShapeSegmentPath
+```
 
-### clear() {#clear}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### removeAt(index) {#removeat}
+**Returns:** Returns a ShapeSegmentPath object.
 
-### iterator() {#iterator}
+### See Also
 
-### get(index) {#get}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

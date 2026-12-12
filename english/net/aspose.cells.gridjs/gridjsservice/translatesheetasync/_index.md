@@ -21,6 +21,10 @@ public Task<string> TranslateSheetAsync(string uid, string sheetName, ITextTrans
 | translator | ITextTranslator | The translator which implement translate function |
 | targetLanguage  | String | The target language |
 
+### Return Value
+
+The translated sheet content.
+
 ### Exceptions
 
 | exception | condition |

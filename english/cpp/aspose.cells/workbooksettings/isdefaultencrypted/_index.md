@@ -19,7 +19,7 @@ bool Aspose::Cells::WorkbookSettings::IsDefaultEncrypted()
 ## Remarks
 
 
-The default value is false now. It's same as MS Excel 2013. 
+The default value is false now. If Structure and Windows of the workbook are locked, Excel versions prior to 2013 apply file-level encryption by default; Excel 2013 and later do NOT encrypt the file. 
 ## See Also
 
 * Class [Vector](../../vector/)

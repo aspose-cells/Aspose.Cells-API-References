@@ -10,7 +10,7 @@ url: /go-cpp/pivotconditionalformat/applyto/
 
 ## ApplyTo function
 
-Applies the conditional format to range.Only for the data region.
+Applies the conditional format to range which must in data region.
 
 ```go
 

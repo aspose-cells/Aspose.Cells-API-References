@@ -2,142 +2,174 @@
 title: "NameCollection Class"
 linktitle: "NameCollection"
 articleTitle: "NameCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a collection of all the Name objects in the spreadsheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NameCollection class. Represents a collection of all the Name objects in the spreadsheet."
 type: docs
-weight: 3850
-url: /python-java/asposecells.api/namecollection/
+weight: 4330
+url: "/python-java/asposecells.api/namecollection/"
+keywords: "NameCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## NameCollection class
 
-Represents a collection of all the Name objects in the spreadsheet.
+Represents a collection of all the [Name](../name/) objects in the spreadsheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | Name | Gets the Name element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | Name | Gets the Name element with the specified name. |
+```python
+class NameCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Defines a new name.
+| [add](#add)(str) | Defines a new name. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](#clear)() | Remove all defined names which are not referenced by the formulas and data source. If the defined name is referred, we only set Name.ReferTo as null and hide them. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [filter](#filter)(int, int) | Gets all defined name by scope. |
+| [get](#get)(int) | Gets the Name element at the specified index. |
+| [get](#get_1)(str) | Gets the Name element with the specified name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [remove](#remove)(list[str]) | Remove an array of name |
+| [remove](#remove_1)(str) | Remove the name. |
+| [removeAt](#removeat)(int) | Remove the name at the specific index. |
+| [removeDuplicateNames](#removeduplicatenames)() | Remove the duplicate defined names |
+| [sort](#sort)() | Sorts defined names. |
 
-Name cannot include spaces and cannot look like cell references. |
-| [filter](#filter) | Gets all defined name by scope. |
-| [remove](#remove) | Remove an array of name |
-| [removeAt](#removeat) | Remove the name at the specific index.
-
-Please make sure that the name is not referred by the other formulas before call |
-| [clear](#clear) | Remove all defined names which are not referenced by the formulas and data source. If the defined name is referred, we o |
-| [removeDuplicateNames](#removeduplicatenames) | Remove the duplicate defined names |
-| [sort](#sort) | Sorts defined names.
-
-If you create a large amount of named ranges in the Excel file, please call this method after all  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
-
-### NameCollection.Count property {#count}
-
-**Type:** int
-
-### NameCollection.Item (int) property {#itemint}
-
-Gets the Name element at the specified index.
-
-**Type:** Name
-
-### NameCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the Name element with the specified name.
-
-**Type:** Name
-
-### add(text) (1 of 2) {#add}
+### add(str) {#add}
 
 Defines a new name.
 
-Name cannot include spaces and cannot look like cell references.
+```python
+def add(self, text : str) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | String | The text to use as the name. |
+| text | str | The text to use as the name. |
 
 **Returns:** Name object index.
-
----
-
-### add(value) (2 of 2) {#add-1}
-
-Reserved for internal use.
-
-### filter(type, sheetIndex) {#filter}
-
-Gets all defined name by scope.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| type | int | A NameScopeType value. The scope type. |
-| sheetIndex | int | The sheet index. Only effects when scope type is NameScopeType.WORKSHEET |
-
-### remove(names) (1 of 2) {#remove}
-
-Remove an array of name
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| names | String[] | The names' text. |
-
----
-
-### remove(text) (2 of 2) {#remove-1}
-
-Remove the name.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| text | String | The name text. |
-
-### removeAt(index) {#removeat}
-
-Remove the name at the specific index.
-
-Please make sure that the name is not referred by the other formulas before calling the method. And if the name is referred, setting Name.RefersTo as null is better.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | index of the Name to be removed. |
 
 ### clear() {#clear}
 
 Remove all defined names which are not referenced by the formulas and data source. If the defined name is referred, we only set Name.ReferTo as null and hide them.
 
+```python
+def clear(self) -> None
+```
+
+**Returns:** None
+
+### filter(int, int) {#filter}
+
+Gets all defined name by scope.
+
+```python
+def filter(self, type : int, sheetIndex : int) -> list[Name]
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| type | int | NameScopeType. The scope type. |
+| sheetIndex | int |  |
+
+**Returns:** list[Name]
+
+### get(int) {#get}
+
+Gets the Name element at the specified index.
+
+```python
+def get(self, index : int) -> Name
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
+
+Gets the Name element with the specified name.
+
+```python
+def get(self, text : str) -> Name
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| text | str | Name text. |
+
+**Returns:** The element with the specified name.
+
+### remove(list[str]) {#remove}
+
+Remove an array of name
+
+```python
+def remove(self, names : list[str]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| names | list[str] | The names' text. |
+
+**Returns:** None
+
+### remove(str) {#remove_1}
+
+Remove the name.
+
+```python
+def remove(self, text : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| text | str | The name text. |
+
+**Returns:** None
+
+### removeAt(int) {#removeat}
+
+Remove the name at the specific index.
+
+```python
+def removeAt(self, index : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | index of the Name to be removed. |
+
+**Returns:** None
+
 ### removeDuplicateNames() {#removeduplicatenames}
 
 Remove the duplicate defined names
+
+```python
+def removeDuplicateNames(self) -> None
+```
+
+**Returns:** None
 
 ### sort() {#sort}
 
 Sorts defined names.
 
-If you create a large amount of named ranges in the Excel file, please call this method after all named ranges are created and before saving
+```python
+def sort(self) -> None
+```
 
-### iterator() {#iterator}
+**Returns:** None
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

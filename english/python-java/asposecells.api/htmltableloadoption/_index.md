@@ -2,68 +2,195 @@
 title: "HtmlTableLoadOption Class"
 linktitle: "HtmlTableLoadOption"
 articleTitle: "HtmlTableLoadOption"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the option when import table from html."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HtmlTableLoadOption class. Represents the option when importing a table from HTML."
 type: docs
-weight: 2980
-url: /python-java/asposecells.api/htmltableloadoption/
+weight: 3220
+url: "/python-java/asposecells.api/htmltableloadoption/"
+keywords: "HtmlTableLoadOption, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HtmlTableLoadOption class
 
-Represents the option when import table from html.
+Represents the option when importing a table from HTML.
+
+```python
+class HtmlTableLoadOption
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [HtmlTableLoadOption](#constructor) |  |
+| [HtmlTableLoadOption](#constructor)() | Initializes a new instance of the HtmlTableLoadOption class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [TableIndex](#tableindex) | int | Get or set the index of table to import from html. |
-| [Id](#id) | String | Get or set the id of table to import from html |
-| [Name](#name) | String | Get or set the name of table to import from html |
-| [OriginalSheetIndex](#originalsheetindex) | int | Get or set the original index of worksheet in the html. |
-| [TargetSheetIndex](#targetsheetindex) | int | Get or set the target index of worksheet where the table is to be located. |
-| [TableToListObject](#tabletolistobject) | boolean | Indicates whether generate list objects from imported table. The default value is false. |
+| Name | Description |
+| --- | --- |
+| [getId](#getid)() | Gets the id of table to import from html |
+| [getName](#getname)() | :deprecated: Please use HtmlTableLoadOption.Id instead |
+| [getOriginalSheetIndex](#getoriginalsheetindex)() | Gets the original index of worksheet in the html. |
+| [getTableIndex](#gettableindex)() | Gets the index of table to import from html. |
+| [getTableToListObject](#gettabletolistobject)() | Indicates whether generate list objects from imported table. The default value is false. |
+| [getTargetSheetIndex](#gettargetsheetindex)() | Gets the target index of worksheet where the table is to be located. |
+| [setId](#setid)(str) | Sets the id of table to import from html |
+| [setName](#setname)(str) | :deprecated: Please use HtmlTableLoadOption.Id instead |
+| [setOriginalSheetIndex](#setoriginalsheetindex)(int) | Sets the original index of worksheet in the html. |
+| [setTableIndex](#settableindex)(int) | Sets the index of table to import from html. |
+| [setTableToListObject](#settabletolistobject)(bool) | Indicates whether generate list objects from imported table. The default value is false. |
+| [setTargetSheetIndex](#settargetsheetindex)(int) | Sets the target index of worksheet where the table is to be located. |
 
 ### HtmlTableLoadOption() {#constructor}
 
-### HtmlTableLoadOption.TableIndex property {#tableindex}
+Initializes a new instance of the HtmlTableLoadOption class.
 
-Get or set the index of table to import from html.
+### getId() {#getid}
 
-**Type:** int
+Gets the id of table to import from html
 
-### HtmlTableLoadOption.Id property {#id}
+```python
+def getId(self) -> str
+```
 
-Get or set the id of table to import from html
+**Returns:** str
 
-**Type:** String
+### getName() {#getname}
 
-### HtmlTableLoadOption.Name property {#name}
+:deprecated: Please use HtmlTableLoadOption.Id instead
 
-Get or set the name of table to import from html
+```python
+def getName(self) -> str
+```
 
-**Type:** String
+**Returns:** str
 
-### HtmlTableLoadOption.OriginalSheetIndex property {#originalsheetindex}
+### getOriginalSheetIndex() {#getoriginalsheetindex}
 
-Get or set the original index of worksheet in the html.
+Gets the original index of worksheet in the html.
 
-**Type:** int
+```python
+def getOriginalSheetIndex(self) -> int
+```
 
-### HtmlTableLoadOption.TargetSheetIndex property {#targetsheetindex}
+**Returns:** int
 
-Get or set the target index of worksheet where the table is to be located.
+### getTableIndex() {#gettableindex}
 
-**Type:** int
+Gets the index of table to import from html.
 
-### HtmlTableLoadOption.TableToListObject property {#tabletolistobject}
+```python
+def getTableIndex(self) -> int
+```
+
+**Returns:** int
+
+### getTableToListObject() {#gettabletolistobject}
 
 Indicates whether generate list objects from imported table. The default value is false.
 
-**Type:** boolean
+```python
+def getTableToListObject(self) -> bool
+```
+
+**Returns:** bool
+
+### getTargetSheetIndex() {#gettargetsheetindex}
+
+Gets the target index of worksheet where the table is to be located.
+
+```python
+def getTargetSheetIndex(self) -> int
+```
+
+**Returns:** int
+
+### setId(str) {#setid}
+
+Sets the id of table to import from html
+
+```python
+def setId(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setName(str) {#setname}
+
+:deprecated: Please use HtmlTableLoadOption.Id instead
+
+```python
+def setName(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setOriginalSheetIndex(int) {#setoriginalsheetindex}
+
+Sets the original index of worksheet in the html.
+
+```python
+def setOriginalSheetIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTableIndex(int) {#settableindex}
+
+Sets the index of table to import from html.
+
+```python
+def setTableIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setTableToListObject(bool) {#settabletolistobject}
+
+Indicates whether generate list objects from imported table. The default value is false.
+
+```python
+def setTableToListObject(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTargetSheetIndex(int) {#settargetsheetindex}
+
+Sets the target index of worksheet where the table is to be located.
+
+```python
+def setTargetSheetIndex(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

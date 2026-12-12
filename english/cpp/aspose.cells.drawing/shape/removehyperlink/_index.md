@@ -4,7 +4,7 @@ linktitle: RemoveHyperlink
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Shape::RemoveHyperlink method. Removes the hyperlink of the shape in C++.'
 type: docs
-weight: 3900
+weight: 4100
 url: /cpp/aspose.cells.drawing/shape/removehyperlink/
 ---
 ## Shape::RemoveHyperlink method

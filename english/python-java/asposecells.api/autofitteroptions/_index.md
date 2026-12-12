@@ -2,89 +2,273 @@
 title: "AutoFitterOptions Class"
 linktitle: "AutoFitterOptions"
 articleTitle: "AutoFitterOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents all auto fitter options."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AutoFitterOptions class. Represents all auto fitter options."
 type: docs
-weight: 200
-url: /python-java/asposecells.api/autofitteroptions/
+weight: 250
+url: "/python-java/asposecells.api/autofitteroptions/"
+keywords: "AutoFitterOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AutoFitterOptions class
 
 Represents all auto fitter options.
+
+```python
+class AutoFitterOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [AutoFitterOptions](#constructor) |  |
+| [AutoFitterOptions](#constructor)() | Initializes a new instance of the AutoFitterOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [DefaultEditLanguage](#defaulteditlanguage) | int | Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/re |
-| [AutoFitMergedCells](#autofitmergedcells) | boolean | Indicates whether auto fit row height when the cells is merged in a row. The default value is false. NOTE: This member i |
-| [AutoFitMergedCellsType](#autofitmergedcellstype) | int | Gets and set the type of auto fitting row height of merged cells. The value of the property is AutoFitMergedCellsType in |
-| [OnlyAuto](#onlyauto) | boolean | Indicates whether only fit the rows which height are not customed. |
-| [IgnoreHidden](#ignorehidden) | boolean | Ignores the hidden rows/columns. |
-| [MaxRowHeight](#maxrowheight) | float | Gets and sets the max row height(in unit of Point) when autofitting rows. |
-| [AutoFitWrappedTextType](#autofitwrappedtexttype) | int | Gets and sets the type of auto fitting wrapped text. The value of the property is AutoFitWrappedTextType integer constan |
-| [FormatStrategy](#formatstrategy) | int | Gets and sets the formatted strategy. The value of the property is CellValueFormatStrategy integer constant. The default |
-| [ForRendering](#forrendering) | boolean | Indicates whether fit for rendering purpose. |
+| Name | Description |
+| --- | --- |
+| [getAutoFitMergedCells](#getautofitmergedcells)() | :deprecated: Use AutoFitterOptions.AutoFitMergedCellsType property, instead. |
+| [getAutoFitMergedCellsType](#getautofitmergedcellstype)() | Gets the type of auto fitting row height of merged cells. See AutoFitMergedCellsType |
+| [getAutoFitWrappedTextType](#getautofitwrappedtexttype)() | Gets the type of auto fitting wrapped text. See AutoFitWrappedTextType |
+| [getDefaultEditLanguage](#getdefaulteditlanguage)() | Gets default edit language. See DefaultEditLanguage |
+| [getForRendering](#getforrendering)() | Indicates whether fit for rendering purpose. |
+| [getFormatStrategy](#getformatstrategy)() | Gets the formatted strategy. See CellValueFormatStrategy |
+| [getIgnoreHidden](#getignorehidden)() | Ignores the hidden rows/columns. |
+| [getMaxRowHeight](#getmaxrowheight)() | Gets the max row height(in unit of Point) when autofitting rows. |
+| [getOnlyAuto](#getonlyauto)() | Indicates whether only fit the rows which height are not customed. |
+| [setAutoFitMergedCells](#setautofitmergedcells)(bool) | :deprecated: Use AutoFitterOptions.AutoFitMergedCellsType property, instead. |
+| [setAutoFitMergedCellsType](#setautofitmergedcellstype)(int) | Sets the type of auto fitting row height of merged cells. See AutoFitMergedCellsType |
+| [setAutoFitWrappedTextType](#setautofitwrappedtexttype)(int) | Sets the type of auto fitting wrapped text. See AutoFitWrappedTextType |
+| [setDefaultEditLanguage](#setdefaulteditlanguage)(int) | Sets default edit language. See DefaultEditLanguage |
+| [setForRendering](#setforrendering)(bool) | Indicates whether fit for rendering purpose. |
+| [setFormatStrategy](#setformatstrategy)(int) | Sets the formatted strategy. See CellValueFormatStrategy |
+| [setIgnoreHidden](#setignorehidden)(bool) | Ignores the hidden rows/columns. |
+| [setMaxRowHeight](#setmaxrowheight)(float) | Sets the max row height(in unit of Point) when autofitting rows. |
+| [setOnlyAuto](#setonlyauto)(bool) | Indicates whether only fit the rows which height are not customed. |
 
 ### AutoFitterOptions() {#constructor}
 
-### AutoFitterOptions.DefaultEditLanguage property {#defaulteditlanguage}
+Initializes a new instance of the AutoFitterOptions class.
 
-Gets or sets default edit language. The value of the property is DefaultEditLanguage integer constant. It may display/render different layouts for text paragraph when different edit languages is set. Default is DefaultEditLanguage.AUTO .
+### getAutoFitMergedCells() {#getautofitmergedcells}
 
-**Type:** int
+:deprecated: Use AutoFitterOptions.AutoFitMergedCellsType property, instead.
 
-### AutoFitterOptions.AutoFitMergedCells property {#autofitmergedcells}
+```python
+def getAutoFitMergedCells(self) -> bool
+```
 
-Indicates whether auto fit row height when the cells is merged in a row. The default value is false. NOTE: This member is now obsolete. Instead, please use AutoFitterOptions.AutoFitMergedCellsType property, instead. This property will be removed 12 months later since December 2018. Aspose apologizes for any inconvenience you may have experienced.
+**Returns:** bool
 
-**Type:** boolean
+### getAutoFitMergedCellsType() {#getautofitmergedcellstype}
 
-### AutoFitterOptions.AutoFitMergedCellsType property {#autofitmergedcellstype}
+Gets the type of auto fitting row height of merged cells. See AutoFitMergedCellsType
 
-Gets and set the type of auto fitting row height of merged cells. The value of the property is AutoFitMergedCellsType integer constant. Excel defaults to ignore merged cells when fitting the row height, so Aspose.Cells works as MS Excel default. Please set this type to change the way of auto fitting row height of merged cells.
+```python
+def getAutoFitMergedCellsType(self) -> int
+```
 
-**Type:** int
+**Returns:** int
 
-### AutoFitterOptions.OnlyAuto property {#onlyauto}
+### getAutoFitWrappedTextType() {#getautofitwrappedtexttype}
 
-Indicates whether only fit the rows which height are not customed.
+Gets the type of auto fitting wrapped text. See AutoFitWrappedTextType
 
-**Type:** boolean
+```python
+def getAutoFitWrappedTextType(self) -> int
+```
 
-### AutoFitterOptions.IgnoreHidden property {#ignorehidden}
+**Returns:** int
 
-Ignores the hidden rows/columns.
+### getDefaultEditLanguage() {#getdefaulteditlanguage}
 
-**Type:** boolean
+Gets default edit language. See DefaultEditLanguage
 
-### AutoFitterOptions.MaxRowHeight property {#maxrowheight}
+```python
+def getDefaultEditLanguage(self) -> int
+```
 
-Gets and sets the max row height(in unit of Point) when autofitting rows.
+**Returns:** int
 
-**Type:** float
-
-### AutoFitterOptions.AutoFitWrappedTextType property {#autofitwrappedtexttype}
-
-Gets and sets the type of auto fitting wrapped text. The value of the property is AutoFitWrappedTextType integer constant.
-
-**Type:** int
-
-### AutoFitterOptions.FormatStrategy property {#formatstrategy}
-
-Gets and sets the formatted strategy. The value of the property is CellValueFormatStrategy integer constant. The default value is CellStyle for performance.
-
-**Type:** int
-
-### AutoFitterOptions.ForRendering property {#forrendering}
+### getForRendering() {#getforrendering}
 
 Indicates whether fit for rendering purpose.
 
-**Type:** boolean
+```python
+def getForRendering(self) -> bool
+```
+
+**Returns:** bool
+
+### getFormatStrategy() {#getformatstrategy}
+
+Gets the formatted strategy. See CellValueFormatStrategy
+
+```python
+def getFormatStrategy(self) -> int
+```
+
+**Returns:** int
+
+### getIgnoreHidden() {#getignorehidden}
+
+Ignores the hidden rows/columns.
+
+```python
+def getIgnoreHidden(self) -> bool
+```
+
+**Returns:** bool
+
+### getMaxRowHeight() {#getmaxrowheight}
+
+Gets the max row height(in unit of Point) when autofitting rows.
+
+```python
+def getMaxRowHeight(self) -> float
+```
+
+**Returns:** float
+
+### getOnlyAuto() {#getonlyauto}
+
+Indicates whether only fit the rows which height are not customed.
+
+```python
+def getOnlyAuto(self) -> bool
+```
+
+**Returns:** bool
+
+### setAutoFitMergedCells(bool) {#setautofitmergedcells}
+
+:deprecated: Use AutoFitterOptions.AutoFitMergedCellsType property, instead.
+
+```python
+def setAutoFitMergedCells(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setAutoFitMergedCellsType(int) {#setautofitmergedcellstype}
+
+Sets the type of auto fitting row height of merged cells. See AutoFitMergedCellsType
+
+```python
+def setAutoFitMergedCellsType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setAutoFitWrappedTextType(int) {#setautofitwrappedtexttype}
+
+Sets the type of auto fitting wrapped text. See AutoFitWrappedTextType
+
+```python
+def setAutoFitWrappedTextType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setDefaultEditLanguage(int) {#setdefaulteditlanguage}
+
+Sets default edit language. See DefaultEditLanguage
+
+```python
+def setDefaultEditLanguage(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setForRendering(bool) {#setforrendering}
+
+Indicates whether fit for rendering purpose.
+
+```python
+def setForRendering(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setFormatStrategy(int) {#setformatstrategy}
+
+Sets the formatted strategy. See CellValueFormatStrategy
+
+```python
+def setFormatStrategy(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setIgnoreHidden(bool) {#setignorehidden}
+
+Ignores the hidden rows/columns.
+
+```python
+def setIgnoreHidden(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMaxRowHeight(float) {#setmaxrowheight}
+
+Sets the max row height(in unit of Point) when autofitting rows.
+
+```python
+def setMaxRowHeight(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setOnlyAuto(bool) {#setonlyauto}
+
+Indicates whether only fit the rows which height are not customed.
+
+```python
+def setOnlyAuto(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -39,6 +39,7 @@ type Object struct  {
 |[NewObject_Color](./newobject_color/) | Constructs from a Color value. | 
 |[NewObject_String](./newobject_string/) | Constructs from U16String value. | 
 |[NewObject_Range](./newobject_range/) | Constructs from a Range value. | 
+|[NewObject_ReferredArea](./newobject_referredarea/) | Constructs from a ReferredArea value. | 
 |[NewObject_ObjectArray](./newobject_objectarray/) | Constructs from a one-dimensional array. | 
 |[NewObject_Object2Array](./newobject_object2array/) | Constructs from a two-dimensional array. | 
 

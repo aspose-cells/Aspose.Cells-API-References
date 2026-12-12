@@ -2,94 +2,109 @@
 title: "TextBoxCollection Class"
 linktitle: "TextBoxCollection"
 articleTitle: "TextBoxCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of TextBox objects."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextBoxCollection class. Encapsulates a collection of TextBox objects."
 type: docs
-weight: 6640
-url: /python-java/asposecells.api/textboxcollection/
+weight: 7280
+url: "/python-java/asposecells.api/textboxcollection/"
+keywords: "TextBoxCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TextBoxCollection class
 
-Encapsulates a collection of TextBox objects.
+Encapsulates a collection of [TextBox](../textbox/) objects.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | TextBox | Gets the TextBox element at the specified index. |
-| [Item (java.lang.String)](#itemjavalangstring) | TextBox | Gets the TextBox element by the name. |
+```python
+class TextBoxCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a textbox to the collection. |
-| [removeAt](#removeat) | Remove a text box from the file. |
-| [clear](#clear) | Clear all text boxes. |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int, int, int) | Adds a textbox to the collection. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](#clear)() | Clear all text boxes. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the TextBox element at the specified index. |
+| [get](#get_1)(str) | Gets the TextBox element by the name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](#removeat)(int) | Remove a text box from the file. |
 
-### TextBoxCollection.Count property {#count}
-
-**Type:** int
-
-### TextBoxCollection.Item (int) property {#itemint}
-
-Gets the TextBox element at the specified index.
-
-**Type:** TextBox
-
-### TextBoxCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the TextBox element by the name.
-
-**Type:** TextBox
-
-### add(topRow, leftColumn, height, width) (1 of 2) {#add}
+### add(int, int, int, int) {#add}
 
 Adds a textbox to the collection.
 
+```python
+def add(self, topRow : int, leftColumn : int, height : int, width : int) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| upperLeftRow |  | Upper left row index. |
-| upperLeftColumn |  | Upper left column index. |
+| topRow | int | Upper left row index. |
+| leftColumn | int | Upper left column index. |
 | height | int | Height of textbox, in unit of pixel. |
 | width | int | Width of textbox, in unit of pixel. |
 
 **Returns:** TextBox object index.
 
----
+### clear() {#clear}
 
-### add(value) (2 of 2) {#add-1}
+Clear all text boxes.
 
-Reserved for internal use.
+```python
+def clear(self) -> None
+```
 
-### removeAt(index) {#removeat}
+**Returns:** None
+
+### get(int) {#get}
+
+Gets the TextBox element at the specified index.
+
+```python
+def get(self, index : int) -> TextBox
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The zero based index of the element. |
+
+**Returns:** The element at the specified index.
+
+### get(str) {#get_1}
+
+Gets the TextBox element by the name.
+
+```python
+def get(self, name : str) -> TextBox
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The name of the text box. |
+
+**Returns:** [TextBox](../../../asposecells.api/textbox/)
+
+### removeAt(int) {#removeat}
 
 Remove a text box from the file.
+
+```python
+def removeAt(self, index : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | index | int | The text box index. |
 
-### clear() {#clear}
+**Returns:** None
 
-Clear all text boxes.
+### See Also
 
-### iterator() {#iterator}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

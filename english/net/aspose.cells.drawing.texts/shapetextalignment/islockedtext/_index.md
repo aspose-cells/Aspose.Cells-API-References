@@ -1,13 +1,13 @@
 ---
 title: ShapeTextAlignment.IsLockedText
 second_title: Aspose.Cells for .NET API Reference
-description: ShapeTextAlignment property. Indicates whether the shape is locked when worksheet is protected
+description: ShapeTextAlignment property. Indicates whether to allow text editing within this drawing object when the worksheet is protected
 type: docs
 url: /net/aspose.cells.drawing.texts/shapetextalignment/islockedtext/
 ---
 ## ShapeTextAlignment.IsLockedText property
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```csharp
 public bool IsLockedText { get; set; }

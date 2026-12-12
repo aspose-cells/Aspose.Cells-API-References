@@ -42,6 +42,8 @@ type DocxSaveOptions struct  {
 |[SetSaveElementType](./setsaveelementtype/) | Indicates which elements should be saved. | 
 |[GetAsNormalView](./getasnormalview/) | Exporting Excel file to docx fiel as normal view.If this property is true , one Area will be output, and no scale will take effect.The default value is false. | 
 |[SetAsNormalView](./setasnormalview/) | Exporting Excel file to docx fiel as normal view.If this property is true , one Area will be output, and no scale will take effect.The default value is false. | 
+|[GetExportHiddenRows](./getexporthiddenrows/) | Indicates whether hidden rows are exported. | 
+|[SetExportHiddenRows](./setexporthiddenrows/) | Indicates whether hidden rows are exported. | 
 |[GetDefaultFont](./getdefaultfont/) | When characters in the Excel are Unicode and not be set with correct font in cell style,They may appear as block in pdf,image.Set the DefaultFont such as MingLiu or MS Gothic to show these characters.If this property is not set, Aspose.Cells will use system default font to show these unicode characters. | 
 |[SetDefaultFont](./setdefaultfont/) | When characters in the Excel are Unicode and not be set with correct font in cell style,They may appear as block in pdf,image.Set the DefaultFont such as MingLiu or MS Gothic to show these characters.If this property is not set, Aspose.Cells will use system default font to show these unicode characters. | 
 |[GetCheckWorkbookDefaultFont](./getcheckworkbookdefaultfont/) | When characters in the Excel are Unicode and not be set with correct font in cell style,They may appear as block in pdf,image.Set this to true to try to use workbook's default font to show these characters first. | 

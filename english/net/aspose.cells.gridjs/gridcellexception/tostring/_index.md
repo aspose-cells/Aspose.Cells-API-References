@@ -13,6 +13,10 @@ Creates and returns a string representation of the current exception.
 public string ToString()
 ```
 
+### Return Value
+
+A string representation of the current exception.
+
 ### See Also
 
 * class [GridCellException](../)

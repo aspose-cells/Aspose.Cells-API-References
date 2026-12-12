@@ -17,6 +17,8 @@ public SaveElementType SaveElementType { get; set; }
 
 ```csharp
 using Aspose.Cells;
+using Aspose.Cells.Charts;
+using Aspose.Cells.Saving;
 using System;
 
 namespace AsposeCellsExamples
@@ -25,36 +27,22 @@ namespace AsposeCellsExamples
     {
         public static void Run()
         {
-            // Create a new workbook and add some sample data
-            Workbook workbook = new Workbook();
+            using Workbook workbook = new Workbook();
             Worksheet sheet = workbook.Worksheets[0];
-            sheet.Cells["A1"].PutValue("Demo Data");
+            sheet.Cells["A1"].PutValue(10);
+            sheet.Cells["A2"].PutValue(20);
 
-            try
+            int chartIndex = sheet.Charts.Add(ChartType.Column, 2, 0, 15, 8);
+            sheet.Charts[chartIndex].NSeries.Add("A1:A2", true);
+
+            DocxSaveOptions saveOptions = new DocxSaveOptions
             {
-                // Initialize DocxSaveOptions
-                DocxSaveOptions saveOptions = new DocxSaveOptions();
+                SaveElementType = SaveElementType.Chart,
+                SaveAsEditableShapes = true
+            };
 
-                // NOTE: The SaveElementType property is not present in the DocxSaveOptions class
-                // based on the provided API reflection. If it existed, you would read it like this:
-                // var elementType = saveOptions.SaveElementType;
-                // Console.WriteLine("SaveElementType: " + elementType);
-
-                // Demonstrate reading an existing property: SaveAsEditableShaps
-                Console.WriteLine("SaveAsEditableShaps (default): " + saveOptions.SaveAsEditableShaps);
-
-                // Set the property to true and display the new value
-                saveOptions.SaveAsEditableShaps = true;
-                Console.WriteLine("SaveAsEditableShaps (after set): " + saveOptions.SaveAsEditableShaps);
-
-                // Save the workbook as DOCX using the configured options
-                workbook.Save("SaveElementTypeDemo.docx", saveOptions);
-                Console.WriteLine("Workbook saved successfully.");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine("Error: " + ex.Message);
-            }
+            workbook.Save("SaveElementTypeDemo.docx", saveOptions);
+            Console.WriteLine("SaveElementType: " + saveOptions.SaveElementType);
         }
     }
 }

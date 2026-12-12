@@ -2,68 +2,144 @@
 title: "RenderingFont Class"
 linktitle: "RenderingFont"
 articleTitle: "RenderingFont"
-second_title: "Aspose.Cells for Python via Java"
-description: "Font for rendering."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RenderingFont class. Font for rendering."
 type: docs
-weight: 5370
-url: /python-java/asposecells.api/renderingfont/
+weight: 5920
+url: "/python-java/asposecells.api/renderingfont/"
+keywords: "RenderingFont, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RenderingFont class
 
-Font for rendering.
+[Font](../font/) for rendering.
+
+```python
+class RenderingFont
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [RenderingFont](#constructor) | Initializes a new instance of the RenderingFont |
+| [RenderingFont](#constructor)(str, float) | Initializes a new instance of the RenderingFont class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Name](#name) | String | Gets name of the font. |
-| [Size](#size) | float | Gets size of the font in points. |
-| [Bold](#bold) | boolean | Gets or sets bold for the font. |
-| [Italic](#italic) | boolean | Gets or sets italic for the font. |
-| [Color](#color) | Color | Gets or sets color for the font. |
+| Name | Description |
+| --- | --- |
+| [getBold](#getbold)() | Gets bold for the font. |
+| [getColor](#getcolor)() | Gets color for the font. |
+| [getItalic](#getitalic)() | Gets italic for the font. |
+| [getName](#getname)() | Gets name of the font. |
+| [getSize](#getsize)() | Gets size of the font in points. |
+| [setBold](#setbold)(bool) | Sets bold for the font. |
+| [setColor](#setcolor)(Color) | Sets color for the font. |
+| [setItalic](#setitalic)(bool) | Sets italic for the font. |
 
-### RenderingFont(fontName, fontSize) {#constructor}
+### RenderingFont(str, float) {#constructor}
 
-Initializes a new instance of the RenderingFont
+Initializes a new instance of the RenderingFont class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontName | String | font name |
-| fontSize | float | font size in points |
+| value | str |  |
+| value2 | float |  |
 
-### RenderingFont.Name property {#name}
+### getBold() {#getbold}
+
+Gets bold for the font.
+
+```python
+def getBold(self) -> bool
+```
+
+**Returns:** bool
+
+### getColor() {#getcolor}
+
+Gets color for the font.
+
+```python
+def getColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### getItalic() {#getitalic}
+
+Gets italic for the font.
+
+```python
+def getItalic(self) -> bool
+```
+
+**Returns:** bool
+
+### getName() {#getname}
 
 Gets name of the font.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### RenderingFont.Size property {#size}
+**Returns:** str
+
+### getSize() {#getsize}
 
 Gets size of the font in points.
 
-**Type:** float
+```python
+def getSize(self) -> float
+```
 
-### RenderingFont.Bold property {#bold}
+**Returns:** float
 
-Gets or sets bold for the font.
+### setBold(bool) {#setbold}
 
-**Type:** boolean
+Sets bold for the font.
 
-### RenderingFont.Italic property {#italic}
+```python
+def setBold(self, value : bool) -> None
+```
 
-Gets or sets italic for the font.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
 
-**Type:** boolean
+**Returns:** None
 
-### RenderingFont.Color property {#color}
+### setColor(Color) {#setcolor}
 
-Gets or sets color for the font.
+Sets color for the font.
 
-**Type:** Color
+```python
+def setColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setItalic(bool) {#setitalic}
+
+Sets italic for the font.
+
+```python
+def setItalic(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

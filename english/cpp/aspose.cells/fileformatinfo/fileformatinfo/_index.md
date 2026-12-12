@@ -2,25 +2,11 @@
 title: Aspose::Cells::FileFormatInfo::FileFormatInfo constructor
 linktitle: FileFormatInfo
 second_title: Aspose.Cells for C++ API Reference
-description: 'Aspose::Cells::FileFormatInfo::FileFormatInfo constructor. Default constructor in C++.'
+description: 'Aspose::Cells::FileFormatInfo::FileFormatInfo constructor. Constructs from an implementation object in C++.'
 type: docs
 weight: 100
 url: /cpp/aspose.cells/fileformatinfo/fileformatinfo/
 ---
-## FileFormatInfo::FileFormatInfo() constructor
-
-
-Default constructor.
-
-```cpp
-Aspose::Cells::FileFormatInfo::FileFormatInfo()
-```
-
-## See Also
-
-* Class [FileFormatInfo](../)
-* Namespace [Aspose::Cells](../../)
-* Library [Aspose.Cells for C++](../../../)
 ## FileFormatInfo::FileFormatInfo(FileFormatInfo_Impl*) constructor
 
 

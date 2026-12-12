@@ -4,7 +4,7 @@ linktitle: AddOleObjectWithLinkedImage
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddOleObjectWithLinkedImage method. Add a linked picture in C++.'
 type: docs
-weight: 4000
+weight: 4100
 url: /cpp/aspose.cells.drawing/shapecollection/addoleobjectwithlinkedimage/
 ---
 ## ShapeCollection::AddOleObjectWithLinkedImage(int32_t, int32_t, int32_t, int32_t, const U16String\&) method

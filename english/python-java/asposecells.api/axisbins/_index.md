@@ -2,83 +2,207 @@
 title: "AxisBins Class"
 linktitle: "AxisBins"
 articleTitle: "AxisBins"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents axis bins"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.AxisBins class. Represents axis bins"
 type: docs
-weight: 250
-url: /python-java/asposecells.api/axisbins/
+weight: 310
+url: "/python-java/asposecells.api/axisbins/"
+keywords: "AxisBins, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## AxisBins class
 
 Represents axis bins
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsByCategory](#isbycategory) | boolean | Indicates whether grouping data by category |
-| [IsAutomatic](#isautomatic) | boolean | Indicates whether the axis bins are automatic. |
-| [Width](#width) | float | Gets or sets the width of axis bin |
-| [Count](#count) | int | Gets or set the count of axis bins |
-| [Overflow](#overflow) | float | Gets or set the overflow of axis bins |
-| [Underflow](#underflow) | float | Gets or set the underflow of axis bins |
+```python
+class AxisBins
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [resetOverflow](#resetoverflow) | Reset the overflow
+| [getCount](#getcount)() | Gets the count of axis bins |
+| [getOverflow](#getoverflow)() | Gets the overflow of axis bins |
+| [getUnderflow](#getunderflow)() | Gets the underflow of axis bins |
+| [getWidth](#getwidth)() | Gets the width of the axis bin. |
+| [isAutomatic](#isautomatic)() | Indicates whether the axis bins are automatic. |
+| [isByCategory](#isbycategory)() | Indicates whether grouping data by category is enabled. |
+| [resetOverflow](#resetoverflow)() | :deprecated: This is an internal method. |
+| [resetUnderflow](#resetunderflow)() | :deprecated: This is an internal method. |
+| [setAutomatic](#setautomatic)(bool) | Indicates whether the axis bins are automatic. |
+| [setByCategory](#setbycategory)(bool) | Indicates whether grouping data by category is enabled. |
+| [setCount](#setcount)(int) | Sets the count of axis bins |
+| [setOverflow](#setoverflow)(float) | Sets the overflow of axis bins |
+| [setUnderflow](#setunderflow)(float) | Sets the underflow of axis bins |
+| [setWidth](#setwidth)(float) | Sets the width of the axis bin. |
 
-NOTE: This method is now obsolete. This is an internal method that does not need to be called extern |
-| [resetUnderflow](#resetunderflow) | Reset the underflow
+### getCount() {#getcount}
 
-NOTE: This method is now obsolete. This is an internal method that does not need to be called exter |
+Gets the count of axis bins
 
-### AxisBins.IsByCategory property {#isbycategory}
+```python
+def getCount(self) -> int
+```
 
-Indicates whether grouping data by category
+**Returns:** int
 
-**Type:** boolean
+### getOverflow() {#getoverflow}
 
-### AxisBins.IsAutomatic property {#isautomatic}
+Gets the overflow of axis bins
+
+```python
+def getOverflow(self) -> float
+```
+
+**Returns:** float
+
+### getUnderflow() {#getunderflow}
+
+Gets the underflow of axis bins
+
+```python
+def getUnderflow(self) -> float
+```
+
+**Returns:** float
+
+### getWidth() {#getwidth}
+
+Gets the width of the axis bin.
+
+```python
+def getWidth(self) -> float
+```
+
+**Returns:** float
+
+### isAutomatic() {#isautomatic}
 
 Indicates whether the axis bins are automatic.
 
-**Type:** boolean
+```python
+def isAutomatic(self) -> bool
+```
 
-### AxisBins.Width property {#width}
+**Returns:** bool
 
-Gets or sets the width of axis bin
+### isByCategory() {#isbycategory}
 
-**Type:** float
+Indicates whether grouping data by category is enabled.
 
-### AxisBins.Count property {#count}
+```python
+def isByCategory(self) -> bool
+```
 
-Gets or set the count of axis bins
-
-**Type:** int
-
-### AxisBins.Overflow property {#overflow}
-
-Gets or set the overflow of axis bins
-
-**Type:** float
-
-### AxisBins.Underflow property {#underflow}
-
-Gets or set the underflow of axis bins
-
-**Type:** float
+**Returns:** bool
 
 ### resetOverflow() {#resetoverflow}
 
-Reset the overflow
+:deprecated: This is an internal method.
 
-NOTE: This method is now obsolete. This is an internal method that does not need to be called externally to avoid causing problems. This property will be removed 12 months later since July 2024. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def resetOverflow(self) -> None
+```
+
+**Returns:** None
 
 ### resetUnderflow() {#resetunderflow}
 
-Reset the underflow
+:deprecated: This is an internal method.
 
-NOTE: This method is now obsolete. This is an internal method that does not need to be called externally to avoid causing problems. This property will be removed 12 months later since July 2024. Aspose apologizes for any inconvenience you may have experienced.
+```python
+def resetUnderflow(self) -> None
+```
+
+**Returns:** None
+
+### setAutomatic(bool) {#setautomatic}
+
+Indicates whether the axis bins are automatic.
+
+```python
+def setAutomatic(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setByCategory(bool) {#setbycategory}
+
+Indicates whether grouping data by category is enabled.
+
+```python
+def setByCategory(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setCount(int) {#setcount}
+
+Sets the count of axis bins
+
+```python
+def setCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setOverflow(float) {#setoverflow}
+
+Sets the overflow of axis bins
+
+```python
+def setOverflow(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setUnderflow(float) {#setunderflow}
+
+Sets the underflow of axis bins
+
+```python
+def setUnderflow(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setWidth(float) {#setwidth}
+
+Sets the width of the axis bin.
+
+```python
+def setWidth(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

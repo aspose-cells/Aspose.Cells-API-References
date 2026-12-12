@@ -4,7 +4,7 @@ linktitle: begin
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::begin method. Returns an iterator to the beginning of the ShapeCollection in C++.'
 type: docs
-weight: 5600
+weight: 5700
 url: /cpp/aspose.cells.drawing/shapecollection/begin/
 ---
 ## ShapeCollection::begin method

@@ -2,32 +2,51 @@
 title: "DataMashup Class"
 linktitle: "DataMashup"
 articleTitle: "DataMashup"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents mashup data."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DataMashup class. Represents mashup data."
 type: docs
-weight: 1590
-url: /python-java/asposecells.api/datamashup/
+weight: 1690
+url: "/python-java/asposecells.api/datamashup/"
+keywords: "DataMashup, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DataMashup class
 
 Represents mashup data.
 
-## Properties
+```python
+class DataMashup
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [PowerQueryFormulas](#powerqueryformulas) | PowerQueryFormulaCollection | Gets all power query formulas. |
-| [PowerQueryFormulaParameters](#powerqueryformulaparameters) | PowerQueryFormulaParameterCollection | Gets all parameters of power query formulas. |
+## Methods
 
-### DataMashup.PowerQueryFormulas property {#powerqueryformulas}
+| Name | Description |
+| --- | --- |
+| [getPowerQueryFormulaParameters](#getpowerqueryformulaparameters)() | :deprecated: Use DataMashup.PowerQueryFormulas property, instead. |
+| [getPowerQueryFormulas](#getpowerqueryformulas)() | Gets all power query formulas. |
+
+### getPowerQueryFormulaParameters() {#getpowerqueryformulaparameters}
+
+:deprecated: Use DataMashup.PowerQueryFormulas property, instead.
+
+```python
+def getPowerQueryFormulaParameters(self) -> PowerQueryFormulaParameterCollection
+```
+
+**Returns:** [PowerQueryFormulaParameterCollection](../../../asposecells.api/powerqueryformulaparametercollection/)
+
+### getPowerQueryFormulas() {#getpowerqueryformulas}
 
 Gets all power query formulas.
 
-**Type:** PowerQueryFormulaCollection
+```python
+def getPowerQueryFormulas(self) -> PowerQueryFormulaCollection
+```
 
-### DataMashup.PowerQueryFormulaParameters property {#powerqueryformulaparameters}
+**Returns:** [PowerQueryFormulaCollection](../../../asposecells.api/powerqueryformulacollection/)
 
-Gets all parameters of power query formulas.
+### See Also
 
-**Type:** PowerQueryFormulaParameterCollection
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

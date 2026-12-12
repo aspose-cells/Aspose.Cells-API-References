@@ -2,67 +2,166 @@
 title: "ColorScale Class"
 linktitle: "ColorScale"
 articleTitle: "ColorScale"
-second_title: "Aspose.Cells for Python via Java"
-description: "Describe the ColorScale conditional formatting rule."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ColorScale class. Describe the ColorScale conditional formatting rule. This conditional formatting rule creates a gradated color scale on the..."
 type: docs
-weight: 980
-url: /python-java/asposecells.api/colorscale/
+weight: 1040
+url: "/python-java/asposecells.api/colorscale/"
+keywords: "ColorScale, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ColorScale class
 
 Describe the ColorScale conditional formatting rule. This conditional formatting rule creates a gradated color scale on the cells.
 
-## Properties
+```python
+class ColorScale
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Is3ColorScale](#is3colorscale) | boolean | Indicates whether conditional formatting is 3 color scale. |
-| [MinCfvo](#mincfvo) | ConditionalFormattingValue | Get or set this ColorScale's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max t |
-| [MidCfvo](#midcfvo) | ConditionalFormattingValue | Get or set this ColorScale's mid value object. Cannot set CFValueObject with type FormatConditionValueType.Max or Format |
-| [MaxCfvo](#maxcfvo) | ConditionalFormattingValue | Get or set this ColorScale's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min t |
-| [MinColor](#mincolor) | Color | Get or set the gradient color for the minimum value in the range. |
-| [MidColor](#midcolor) | Color | Get or set the gradient color for the middle value in the range. |
-| [MaxColor](#maxcolor) | Color | Get or set the gradient color for the maximum value in the range. |
+## Methods
 
-### ColorScale.Is3ColorScale property {#is3colorscale}
+| Name | Description |
+| --- | --- |
+| [getIs3ColorScale](#getis3colorscale)() | Indicates whether conditional formatting is 3 color scale. |
+| [getMaxCfvo](#getmaxcfvo)() | Gets this ColorScale's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it. |
+| [getMaxColor](#getmaxcolor)() | Gets the gradient color for the maximum value in the range. |
+| [getMidCfvo](#getmidcfvo)() | Gets this ColorScale's mid value object. Cannot set CFValueObject with type FormatConditionValueType.Max or FormatConditionValueType.Min to it. |
+| [getMidColor](#getmidcolor)() | Gets the gradient color for the middle value in the range. |
+| [getMinCfvo](#getmincfvo)() | Gets this ColorScale's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it. |
+| [getMinColor](#getmincolor)() | Gets the gradient color for the minimum value in the range. |
+| [setIs3ColorScale](#setis3colorscale)(bool) | Indicates whether conditional formatting is 3 color scale. |
+| [setMaxColor](#setmaxcolor)(Color) | Sets the gradient color for the maximum value in the range. |
+| [setMidColor](#setmidcolor)(Color) | Sets the gradient color for the middle value in the range. |
+| [setMinColor](#setmincolor)(Color) | Sets the gradient color for the minimum value in the range. |
+
+### getIs3ColorScale() {#getis3colorscale}
 
 Indicates whether conditional formatting is 3 color scale.
 
-**Type:** boolean
+```python
+def getIs3ColorScale(self) -> bool
+```
 
-### ColorScale.MinCfvo property {#mincfvo}
+**Returns:** bool
 
-Get or set this ColorScale's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it.
+### getMaxCfvo() {#getmaxcfvo}
 
-**Type:** ConditionalFormattingValue
+Gets this ColorScale's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it.
 
-### ColorScale.MidCfvo property {#midcfvo}
+```python
+def getMaxCfvo(self) -> ConditionalFormattingValue
+```
 
-Get or set this ColorScale's mid value object. Cannot set CFValueObject with type FormatConditionValueType.Max or FormatConditionValueType.Min to it.
+**Returns:** [ConditionalFormattingValue](../../../asposecells.api/conditionalformattingvalue/)
 
-**Type:** ConditionalFormattingValue
+### getMaxColor() {#getmaxcolor}
 
-### ColorScale.MaxCfvo property {#maxcfvo}
+Gets the gradient color for the maximum value in the range.
 
-Get or set this ColorScale's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it.
+```python
+def getMaxColor(self) -> Color
+```
 
-**Type:** ConditionalFormattingValue
+**Returns:** [Color](../../../asposecells.api/color/)
 
-### ColorScale.MinColor property {#mincolor}
+### getMidCfvo() {#getmidcfvo}
 
-Get or set the gradient color for the minimum value in the range.
+Gets this ColorScale's mid value object. Cannot set CFValueObject with type FormatConditionValueType.Max or FormatConditionValueType.Min to it.
 
-**Type:** Color
+```python
+def getMidCfvo(self) -> ConditionalFormattingValue
+```
 
-### ColorScale.MidColor property {#midcolor}
+**Returns:** [ConditionalFormattingValue](../../../asposecells.api/conditionalformattingvalue/)
 
-Get or set the gradient color for the middle value in the range.
+### getMidColor() {#getmidcolor}
 
-**Type:** Color
+Gets the gradient color for the middle value in the range.
 
-### ColorScale.MaxColor property {#maxcolor}
+```python
+def getMidColor(self) -> Color
+```
 
-Get or set the gradient color for the maximum value in the range.
+**Returns:** [Color](../../../asposecells.api/color/)
 
-**Type:** Color
+### getMinCfvo() {#getmincfvo}
+
+Gets this ColorScale's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it.
+
+```python
+def getMinCfvo(self) -> ConditionalFormattingValue
+```
+
+**Returns:** [ConditionalFormattingValue](../../../asposecells.api/conditionalformattingvalue/)
+
+### getMinColor() {#getmincolor}
+
+Gets the gradient color for the minimum value in the range.
+
+```python
+def getMinColor(self) -> Color
+```
+
+**Returns:** [Color](../../../asposecells.api/color/)
+
+### setIs3ColorScale(bool) {#setis3colorscale}
+
+Indicates whether conditional formatting is 3 color scale.
+
+```python
+def setIs3ColorScale(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setMaxColor(Color) {#setmaxcolor}
+
+Sets the gradient color for the maximum value in the range.
+
+```python
+def setMaxColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setMidColor(Color) {#setmidcolor}
+
+Sets the gradient color for the middle value in the range.
+
+```python
+def setMidColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setMinColor(Color) {#setmincolor}
+
+Sets the gradient color for the minimum value in the range.
+
+```python
+def setMinColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -4,7 +4,7 @@ linktitle: SetWrapTextInShape
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::SetWrapTextInShape method. Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body in C++.'
 type: docs
-weight: 2300
+weight: 2700
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/setwraptextinshape/
 ---
 ## TextBoxOptions::SetWrapTextInShape method

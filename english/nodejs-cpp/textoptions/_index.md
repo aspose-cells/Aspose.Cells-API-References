@@ -29,6 +29,7 @@ class TextOptions extends Font;
 | [latinName](#latinName--)| string | Gets and sets the latin name. |
 | [farEastName](#farEastName--)| string | Gets and sets the FarEast name. |
 | [fill](#fill--)| FillFormat | Readonly. Represents the fill format of the text. |
+| [line](#line--)| LineFormat | Readonly. Represents the outline format of the text. |
 | [outline](#outline--)| LineFormat | Readonly. Represents the outline format of the text. |
 | [shadow](#shadow--)| ShadowEffect | Readonly. Represents a [ShadowEffect](../shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [underlineColor](#underlineColor--)| CellsColor | Gets or sets the color of underline. |
@@ -36,6 +37,7 @@ class TextOptions extends Font;
 | [spacing](#spacing--)| number | Specifies the spacing between characters within a text run. |
 | [isNormalizeHeights](#isNormalizeHeights--)| boolean | Indicates whether the normalization of height that is to be applied to the text run. |
 | [capsType](#capsType--)| TextCapsType | Gets and sets the caps type for texts of the shape. |
+| [textbox](#textbox--)| TextBoxOptions | Readonly. Gets the text information in the shape |
 | [charset](#charset--)| number | Represent the character set. |
 | [isItalic](#isItalic--)| boolean | Gets or sets a value indicating whether the font is italic. |
 | [isBold](#isBold--)| boolean | Gets or sets a value indicating whether the font is bold. |
@@ -63,6 +65,7 @@ class TextOptions extends Font;
 | [getFarEastName()](#getFarEastName--)| <b>@deprecated.</b> Please use the 'farEastName' property instead. Gets and sets the FarEast name. |
 | [setFarEastName(string)](#setFarEastName-string-)| <b>@deprecated.</b> Please use the 'farEastName' property instead. Gets and sets the FarEast name. |
 | [getFill()](#getFill--)| <b>@deprecated.</b> Please use the 'fill' property instead. Represents the fill format of the text. |
+| [getLine()](#getLine--)| <b>@deprecated.</b> Please use the 'line' property instead. Represents the outline format of the text. |
 | [getOutline()](#getOutline--)| <b>@deprecated.</b> Please use the 'outline' property instead. Represents the outline format of the text. |
 | [getShadow()](#getShadow--)| <b>@deprecated.</b> Please use the 'shadow' property instead. Represents a [ShadowEffect](../shadoweffect/) object that specifies shadow effect for the chart element or shape. |
 | [getUnderlineColor()](#getUnderlineColor--)| <b>@deprecated.</b> Please use the 'underlineColor' property instead. Gets or sets the color of underline. |
@@ -75,6 +78,7 @@ class TextOptions extends Font;
 | [setIsNormalizeHeights(boolean)](#setIsNormalizeHeights-boolean-)| <b>@deprecated.</b> Please use the 'isNormalizeHeights' property instead. Indicates whether the normalization of height that is to be applied to the text run. |
 | [getCapsType()](#getCapsType--)| <b>@deprecated.</b> Please use the 'capsType' property instead. Gets and sets the caps type for texts of the shape. |
 | [setCapsType(TextCapsType)](#setCapsType-textcapstype-)| <b>@deprecated.</b> Please use the 'capsType' property instead. Gets and sets the caps type for texts of the shape. |
+| [getTextbox()](#getTextbox--)| <b>@deprecated.</b> Please use the 'textbox' property instead. Gets the text information in the shape |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
 | [getCharset()](#getCharset--)| <b>@deprecated.</b> Please use the 'charset' property instead. Represent the character set. |
 | [setCharset(number)](#setCharset-number-)| <b>@deprecated.</b> Please use the 'charset' property instead. Represent the character set. |
@@ -161,6 +165,23 @@ fill : FillFormat;
 ```
 
 
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&amp;Outline -> Text Fill
+
+### line {#line--}
+
+Readonly. Represents the outline format of the text.
+
+```javascript
+line : LineFormat;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&amp;Outline -> Text Outline
+
 ### outline {#outline--}
 
 Readonly. Represents the outline format of the text.
@@ -169,6 +190,10 @@ Readonly. Represents the outline format of the text.
 outline : LineFormat;
 ```
 
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextOptions.Line property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### shadow {#shadow--}
 
@@ -227,6 +252,19 @@ Gets and sets the caps type for texts of the shape.
 capsType : TextCapsType;
 ```
 
+
+### textbox {#textbox--}
+
+Readonly. Gets the text information in the shape
+
+```javascript
+textbox : TextBoxOptions;
+```
+
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Text Box Or Format Shape -> Text Options -> Textbox Note: This generally only takes effect when the parent object is a graphic.
 
 ### charset {#charset--}
 
@@ -454,6 +492,27 @@ getFill() : FillFormat;
 
 [FillFormat](../fillformat/)
 
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&amp;Outline -> Text Fill
+
+### getLine() {#getLine--}
+
+<b>@deprecated.</b> Please use the 'line' property instead. Represents the outline format of the text.
+
+```javascript
+getLine() : LineFormat;
+```
+
+
+**Returns**
+
+[LineFormat](../lineformat/)
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Text Options -> Text Fill&amp;Outline -> Text Outline
+
 ### getOutline() {#getOutline--}
 
 <b>@deprecated.</b> Please use the 'outline' property instead. Represents the outline format of the text.
@@ -466,6 +525,10 @@ getOutline() : LineFormat;
 **Returns**
 
 [LineFormat](../lineformat/)
+
+**Remarks**
+
+NOTE: This member is now obsolete. Instead, please use TextOptions.Line property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### getShadow() {#getShadow--}
 
@@ -605,6 +668,23 @@ setCapsType(value: TextCapsType) : void;
 | Parameter | Type | Description |
 | --- | --- | --- |
 | value | [TextCapsType](../textcapstype/) | The value to set. |
+
+### getTextbox() {#getTextbox--}
+
+<b>@deprecated.</b> Please use the 'textbox' property instead. Gets the text information in the shape
+
+```javascript
+getTextbox() : TextBoxOptions;
+```
+
+
+**Returns**
+
+[TextBoxOptions](../textboxoptions/)
+
+**Remarks**
+
+Corresponds to Excel UI: Format Shape -> Shape Options -> Size&amp;Properties -> Text Box Or Format Shape -> Text Options -> Textbox Note: This generally only takes effect when the parent object is a graphic.
 
 ### isNull() {#isNull--}
 

@@ -4,7 +4,7 @@ linktitle: GetWrapTextInShape
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextBoxOptions::GetWrapTextInShape method. Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body in C++.'
 type: docs
-weight: 2200
+weight: 2600
 url: /cpp/aspose.cells.drawing.texts/textboxoptions/getwraptextinshape/
 ---
 ## TextBoxOptions::GetWrapTextInShape method

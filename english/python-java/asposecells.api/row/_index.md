@@ -2,137 +2,134 @@
 title: "Row Class"
 linktitle: "Row"
 articleTitle: "Row"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a single row in a worksheet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.Row class. Represents a single row in a worksheet."
 type: docs
-weight: 5610
-url: /python-java/asposecells.api/row/
+weight: 6160
+url: "/python-java/asposecells.api/row/"
+keywords: "Row, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## Row class
 
 Represents a single row in a worksheet.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [IsBlank](#isblank) | boolean | Indicates whether the row contains any data |
-| [IsCollapsed](#iscollapsed) | boolean | whether the row is collapsed |
-| [Height](#height) | float | Gets and sets the row height in unit of Points. |
-| [IsHidden](#ishidden) | boolean | Indicates whether the row is hidden. |
-| [Index](#index) | int | Gets the index of this row. |
-| [GroupLevel](#grouplevel) | byte | Gets the group level of the row. |
-| [IsHeightMatched](#isheightmatched) | boolean | Indicates whether the row height matches current default font setting of the workbook. True of this property also denote |
-| [HasCustomStyle](#hascustomstyle) | boolean | Indicates whether this row has custom style settings(different from the default one inherited from workbook). |
-| [FirstCell](#firstcell) | Cell | Gets the first cell object in the row. |
-| [FirstDataCell](#firstdatacell) | Cell | Gets the first non-blank cell in the row. |
-| [LastCell](#lastcell) | Cell | Gets the last cell object in the row. |
-| [LastDataCell](#lastdatacell) | Cell | Gets the last non-blank cell in the row. |
-| [Item (int)](#itemint) | Cell | Gets the cell. |
+```python
+class Row
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getCellByIndex](#getcellbyindex) | Get the cell by specific index in the cells collection of this row.
+| [applyStyle](#applystyle)(Style, StyleFlag) | Applies formats for a whole row. |
+| [copySettings](#copysettings)(Row, bool) | Copy settings of row, such as style, height, visibility, ...etc. |
+| [equals](#equals)(Any) | Checks whether this object refers to the same row with another. |
+| [equals](#equals_1)(Row) | Checks whether this object refers to the same row with another row object. |
+| [get](#get)(int) | Gets the cell. |
+| [getCellByIndex](#getcellbyindex)(int) | Get the cell by specific index in the cells collection of this row. |
+| [getCellOrNull](#getcellornull)(int) | Gets the cell or null in the specific index. |
+| [getFirstCell](#getfirstcell)() | Gets the first cell object in the row. |
+| [getFirstDataCell](#getfirstdatacell)() | Gets the first non-blank cell in the row. |
+| [getGroupLevel](#getgrouplevel)() | Gets the group level of the row. |
+| [getHeight](#getheight)() | Gets the row height in unit of Points. |
+| [getIndex](#getindex)() | Gets the index of this row. |
+| [getLastCell](#getlastcell)() | Gets the last cell object in the row. |
+| [getLastDataCell](#getlastdatacell)() | Gets the last non-blank cell in the row. |
+| [getStyle](#getstyle)() | Gets the style of this row. |
+| [hasCustomStyle](#hascustomstyle)() | Indicates whether this row has custom style settings(different from the default one inherited from workbook). |
+| [isBlank](#isblank)() | Indicates whether the row contains any data |
+| [isCollapsed](#iscollapsed)() | whether the row is collapsed |
+| [isHeightMatched](#isheightmatched)() | Indicates whether the row height matches current default font setting of the workbook. True of this property also denotes the row height is "automatic" without custom height value set by user. |
+| [isHidden](#ishidden)() | Indicates whether the row is hidden. |
+| [iterator](#iterator)() | Gets the cells enumerator |
+| [iterator](#iterator_1)(bool, bool) | Gets an enumerator that iterates cells through this row. |
+| [setCollapsed](#setcollapsed)(bool) | whether the row is collapsed |
+| [setGroupLevel](#setgrouplevel)(int) | Gets the group level of the row. |
+| [setHeight](#setheight)(float) | Sets the row height in unit of Points. |
+| [setHeightMatched](#setheightmatched)(bool) | Indicates whether the row height matches current default font setting of the workbook. True of this property also denotes the row height is "automatic" without custom height value set by user. |
+| [setHidden](#sethidden)(bool) | Indicates whether the row is hidden. |
+| [setStyle](#setstyle)(Style) | Sets the style of this row. |
 
-To traverse all cells in sequence without modificat |
-| [iterator](#iterator) | Gets the cells enumerator |
-| [getCellOrNull](#getcellornull) | Gets the cell or null in the specific index. |
-| [getStyle](#getstyle) | Gets the style of this row.
+### applyStyle(Style, StyleFlag) {#applystyle}
 
-Modifying the returned style object directly takes no effect for this row or any cells in t |
-| [setStyle](#setstyle) | Sets the style of this row.
+Applies formats for a whole row.
 
-This method only sets the given style as the default style for this row, without changing t |
-| [copySettings](#copysettings) | Copy settings of row, such as style, height, visibility, ...etc. |
-| [applyStyle](#applystyle) | Applies formats for a whole row. |
-| [equals](#equals) | Checks whether this object refers to the same row with another. |
+```python
+def applyStyle(self, style : Style, flag : StyleFlag) -> None
+```
 
-### Row.IsBlank property {#isblank}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| style | Style | The style object which will be applied. |
+| flag | StyleFlag | Flags which indicates applied formatting properties. |
 
-Indicates whether the row contains any data
+**Returns:** None
 
-**Type:** boolean
+### copySettings(Row, bool) {#copysettings}
 
-### Row.IsCollapsed property {#iscollapsed}
+Copy settings of row, such as style, height, visibility, ...etc.
 
-whether the row is collapsed
+```python
+def copySettings(self, source : Row, checkStyle : bool) -> None
+```
 
-**Type:** boolean
+| Parameter | Type | Description |
+| --- | --- | --- |
+| source | Row | the source row whose settings will be copied to this one |
+| checkStyle | bool | whether check and gather style. |
 
-### Row.Height property {#height}
+**Returns:** None
 
-Gets and sets the row height in unit of Points.
+### equals(Any) {#equals}
 
-**Type:** float
+Checks whether this object refers to the same row with another.
 
-### Row.IsHidden property {#ishidden}
+```python
+def equals(self, obj : Any) -> bool
+```
 
-Indicates whether the row is hidden.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| obj | Any | another object |
 
-**Type:** boolean
+**Returns:** true if two objects refers to the same row.
 
-### Row.Index property {#index}
+### equals(Row) {#equals_1}
 
-Gets the index of this row.
+Checks whether this object refers to the same row with another row object.
 
-**Type:** int
+```python
+def equals(self, row : Row) -> bool
+```
 
-### Row.GroupLevel property {#grouplevel}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| row | Row | another row object |
 
-Gets the group level of the row.
+**Returns:** true if two row objects refers to the same row.
 
-**Type:** byte
-
-### Row.IsHeightMatched property {#isheightmatched}
-
-Indicates whether the row height matches current default font setting of the workbook. True of this property also denotes the row height is "automatic" without custom height value set by user. When this property is true, if the content in this row changes, generally the row height needs to be re-calculated(such as by Worksheet.autoFitRows() ) to get the same result with what is shown in ms excel when you opening the workbook in it.
-
-**Type:** boolean
-
-### Row.HasCustomStyle property {#hascustomstyle}
-
-Indicates whether this row has custom style settings(different from the default one inherited from workbook).
-
-**Type:** boolean
-
-### Row.FirstCell property {#firstcell}
-
-Gets the first cell object in the row.
-
-**Type:** Cell
-
-### Row.FirstDataCell property {#firstdatacell}
-
-Gets the first non-blank cell in the row.
-
-**Type:** Cell
-
-### Row.LastCell property {#lastcell}
-
-Gets the last cell object in the row.
-
-**Type:** Cell
-
-### Row.LastDataCell property {#lastdatacell}
-
-Gets the last non-blank cell in the row.
-
-**Type:** Cell
-
-### Row.Item (int) property {#itemint}
+### get(int) {#get}
 
 Gets the cell.
 
-**Type:** Cell
+```python
+def get(self, column : int) -> Cell
+```
 
-### getCellByIndex(index) {#getcellbyindex}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| column | int | The column index |
+
+**Returns:** [Cell](../../../asposecells.api/cell/)
+
+### getCellByIndex(int) {#getcellbyindex}
 
 Get the cell by specific index in the cells collection of this row.
 
-To traverse all cells in sequence without modification, using iterator() will give better performance than using this method to get cell one by one.
+```python
+def getCellByIndex(self, index : int) -> Cell
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -140,15 +137,13 @@ To traverse all cells in sequence without modification, using iterator() will gi
 
 **Returns:** The Cell object at given position.
 
-### iterator() {#iterator}
-
-Gets the cells enumerator
-
-**Returns:** The cells enumerator
-
-### getCellOrNull(column) {#getcellornull}
+### getCellOrNull(int) {#getcellornull}
 
 Gets the cell or null in the specific index.
+
+```python
+def getCellOrNull(self, column : int) -> Cell
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
@@ -156,58 +151,247 @@ Gets the cell or null in the specific index.
 
 **Returns:** Returns the cell object if the cell exists. Or returns null if the cell object does not exist.
 
+### getFirstCell() {#getfirstcell}
+
+Gets the first cell object in the row.
+
+```python
+def getFirstCell(self) -> Cell
+```
+
+**Returns:** [Cell](../../../asposecells.api/cell/)
+
+### getFirstDataCell() {#getfirstdatacell}
+
+Gets the first non-blank cell in the row.
+
+```python
+def getFirstDataCell(self) -> Cell
+```
+
+**Returns:** [Cell](../../../asposecells.api/cell/)
+
+### getGroupLevel() {#getgrouplevel}
+
+Gets the group level of the row.
+
+```python
+def getGroupLevel(self) -> int
+```
+
+**Returns:** int
+
+### getHeight() {#getheight}
+
+Gets the row height in unit of Points.
+
+```python
+def getHeight(self) -> float
+```
+
+**Returns:** float
+
+### getIndex() {#getindex}
+
+Gets the index of this row.
+
+```python
+def getIndex(self) -> int
+```
+
+**Returns:** int
+
+### getLastCell() {#getlastcell}
+
+Gets the last cell object in the row.
+
+```python
+def getLastCell(self) -> Cell
+```
+
+**Returns:** [Cell](../../../asposecells.api/cell/)
+
+### getLastDataCell() {#getlastdatacell}
+
+Gets the last non-blank cell in the row.
+
+```python
+def getLastDataCell(self) -> Cell
+```
+
+**Returns:** [Cell](../../../asposecells.api/cell/)
+
 ### getStyle() {#getstyle}
 
 Gets the style of this row.
 
-Modifying the returned style object directly takes no effect for this row or any cells in this row. You have to call applyStyle(com.aspose.cells.Style, com.aspose.cells.StyleFlag) or setStyle(com.aspose.cells.Style) method to apply the change to this row. Row's style is the style which will be inherited by cells in this row(those cells that have no custom style settings, such as existing cells that have not been set style explicitly, or those that have not been instantiated)
+```python
+def getStyle(self) -> Style
+```
 
-### setStyle(style) {#setstyle}
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### hasCustomStyle() {#hascustomstyle}
+
+Indicates whether this row has custom style settings(different from the default one inherited from workbook).
+
+```python
+def hasCustomStyle(self) -> bool
+```
+
+**Returns:** bool
+
+### isBlank() {#isblank}
+
+Indicates whether the row contains any data
+
+```python
+def isBlank(self) -> bool
+```
+
+**Returns:** bool
+
+### isCollapsed() {#iscollapsed}
+
+whether the row is collapsed
+
+```python
+def isCollapsed(self) -> bool
+```
+
+**Returns:** bool
+
+### isHeightMatched() {#isheightmatched}
+
+Indicates whether the row height matches current default font setting of the workbook. True of this property also denotes the row height is "automatic" without custom height value set by user.
+
+```python
+def isHeightMatched(self) -> bool
+```
+
+**Returns:** bool
+
+### isHidden() {#ishidden}
+
+Indicates whether the row is hidden.
+
+```python
+def isHidden(self) -> bool
+```
+
+**Returns:** bool
+
+### iterator() {#iterator}
+
+Gets the cells enumerator
+
+```python
+def iterator(self) -> Iterator
+```
+
+**Returns:** [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html)
+
+### iterator(bool, bool) {#iterator_1}
+
+Gets an enumerator that iterates cells through this row.
+
+```python
+def iterator(self, reversed : bool, sync : bool) -> Iterator
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| reversed | bool | whether enumerate cells in reversed order |
+| sync | bool | whether the returned enumerator should check the modification of cells in this row |
+
+**Returns:** The cells enumerator which will traverse all existing cells in this row.
+
+### setCollapsed(bool) {#setcollapsed}
+
+whether the row is collapsed
+
+```python
+def setCollapsed(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setGroupLevel(int) {#setgrouplevel}
+
+Gets the group level of the row.
+
+```python
+def setGroupLevel(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setHeight(float) {#setheight}
+
+Sets the row height in unit of Points.
+
+```python
+def setHeight(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setHeightMatched(bool) {#setheightmatched}
+
+Indicates whether the row height matches current default font setting of the workbook. True of this property also denotes the row height is "automatic" without custom height value set by user.
+
+```python
+def setHeightMatched(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHidden(bool) {#sethidden}
+
+Indicates whether the row is hidden.
+
+```python
+def setHidden(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setStyle(Style) {#setstyle}
 
 Sets the style of this row.
 
-This method only sets the given style as the default style for this row, without changing the style settings for existing cells in this row. To update style settings of existing cells to the specified style at the same time, please use applyStyle(com.aspose.cells.Style, com.aspose.cells.StyleFlag)
+```python
+def setStyle(self, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | style | Style | the style to be used as the default style for cells in this row. |
 
-### copySettings(source, checkStyle) {#copysettings}
+**Returns:** None
 
-Copy settings of row, such as style, height, visibility, ...etc.
+### See Also
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| source | Row | the source row whose settings will be copied to this one |
-| checkStyle | boolean | whether check and gather style. Only takes effect and be needed when two row objects belong to different workbook and the styles of two workbooks are different. |
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### applyStyle(style, flag) {#applystyle}
-
-Applies formats for a whole row.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| style | Style | The style object which will be applied. |
-| flag | StyleFlag | Flags which indicates applied formatting properties. |
-
-### equals(obj) (1 of 2) {#equals}
-
-Checks whether this object refers to the same row with another.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | another object |
-
-**Returns:** true if two objects refers to the same row.
-
----
-
-### equals(row) (2 of 2) {#equals-1}
-
-Checks whether this object refers to the same row with another row object.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| row | Row | another row object |
-
-**Returns:** true if two row objects refers to the same row.

@@ -12,9 +12,19 @@ url: /cpp/aspose.cells/workbooksettings/getdisplaydrawingobjects/
 
 Indicates whether and how to show objects in the workbook.
 
+
+>Deprecated
+>
+>Use WorkbookSettings.ShapeDisplayType property instead. 
 ```cpp
 DisplayDrawingObjects Aspose::Cells::WorkbookSettings::GetDisplayDrawingObjects()
 ```
+
+## Remarks
+
+
+NOTE: This property is now obsolete. Instead, please use WorkbookSettings.ShapeDisplayType v instead. This method will be removed 12 months later since November 2026. **Aspose** apologizes for any inconvenience you may have experienced. 
+
 
 ## See Also
 

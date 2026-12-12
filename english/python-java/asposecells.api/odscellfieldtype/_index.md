@@ -2,21 +2,31 @@
 title: "OdsCellFieldType Enum"
 linktitle: "OdsCellFieldType"
 articleTitle: "OdsCellFieldType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.OdsCellFieldType enum. Represents the cell field type of ods."
 type: docs
-weight: 3960
-url: /python-java/asposecells.api/odscellfieldtype/
+weight: 4430
+url: "/python-java/asposecells.api/odscellfieldtype/"
+product_version: "26.11"
 ---
-
 ## OdsCellFieldType enumeration
 
-Utility class containing constants. Represents the cell field type of ods.
+Represents the cell field type of ods.
 
-## Values
+```python
+enum OdsCellFieldType
+```
 
-| Name | Description |
-| --- | --- |
-| DATE | Current date. |
-| SHEET_NAME | The name of the sheet. |
-| TITLE | The name of the file. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DATE |  | Current date. |
+| SHEET_NAME |  | The name of the sheet. |
+| TITLE |  | The name of the file. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

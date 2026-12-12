@@ -2,117 +2,297 @@
 title: "DataBar Class"
 linktitle: "DataBar"
 articleTitle: "DataBar"
-second_title: "Aspose.Cells for Python via Java"
-description: "Describe the DataBar conditional formatting rule."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DataBar class. Describe the DataBar conditional formatting rule. This conditional formatting rule displays a gradated data bar in the range o..."
 type: docs
-weight: 1490
-url: /python-java/asposecells.api/databar/
+weight: 1590
+url: "/python-java/asposecells.api/databar/"
+keywords: "DataBar, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DataBar class
 
 Describe the DataBar conditional formatting rule. This conditional formatting rule displays a gradated data bar in the range of cells.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [AxisColor](#axiscolor) | Color | Gets the color of the axis for cells with conditional formatting as data bars. |
-| [AxisPosition](#axisposition) | int | Gets or sets the position of the axis of the data bars specified by a conditional formatting rule. The value of the prop |
-| [BarFillType](#barfilltype) | int | Gets or sets how a data bar is filled with color. The value of the property is DataBarFillType integer constant. |
-| [Direction](#direction) | int | Gets or sets the direction the databar is displayed. The value of the property is TextDirectionType integer constant. |
-| [BarBorder](#barborder) | DataBarBorder | Gets an object that specifies the border of a data bar. |
-| [NegativeBarFormat](#negativebarformat) | NegativeBarFormat | Gets the NegativeBarFormat object associated with a data bar conditional formatting rule. |
-| [MinCfvo](#mincfvo) | ConditionalFormattingValue | Get or set this DataBar's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to i |
-| [MaxCfvo](#maxcfvo) | ConditionalFormattingValue | Get or set this DataBar's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to i |
-| [Color](#color) | Color | Get or set this DataBar's Color. |
-| [MinLength](#minlength) | int | Represents the min length of data bar . |
-| [MaxLength](#maxlength) | int | Represents the max length of data bar . |
-| [ShowValue](#showvalue) | boolean | Get or set the flag indicating whether to show the values of the cells on which this data bar is applied. Default value  |
+```python
+class DataBar
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [toImage](#toimage) | Render data bar in cell to image byte array. |
+| [getAxisColor](#getaxiscolor)() | Gets the color of the axis for cells with conditional formatting as data bars. |
+| [getAxisPosition](#getaxisposition)() | Gets the position of the axis of the data bars specified by a conditional formatting rule. See DataBarAxisPosition |
+| [getBarBorder](#getbarborder)() | Gets an object that specifies the border of a data bar. |
+| [getBarFillType](#getbarfilltype)() | Gets how a data bar is filled with color. See DataBarFillType |
+| [getColor](#getcolor)() | Gets this DataBar's Color. |
+| [getDirection](#getdirection)() | Gets the direction the databar is displayed. See TextDirectionType |
+| [getMaxCfvo](#getmaxcfvo)() | Gets this DataBar's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it. |
+| [getMaxLength](#getmaxlength)() | Represents the max length of data bar . |
+| [getMinCfvo](#getmincfvo)() | Gets this DataBar's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it. |
+| [getMinLength](#getminlength)() | Represents the min length of data bar . |
+| [getNegativeBarFormat](#getnegativebarformat)() | Gets the NegativeBarFormat object associated with a data bar conditional formatting rule. |
+| [getShowValue](#getshowvalue)() | Gets the flag indicating whether to show the values of the cells on which this data bar is applied. Default value is true. |
+| [setAxisColor](#setaxiscolor)(Color) | Gets the color of the axis for cells with conditional formatting as data bars. |
+| [setAxisPosition](#setaxisposition)(int) | Sets the position of the axis of the data bars specified by a conditional formatting rule. See DataBarAxisPosition |
+| [setBarFillType](#setbarfilltype)(int) | Sets how a data bar is filled with color. See DataBarFillType |
+| [setColor](#setcolor)(Color) | Sets this DataBar's Color. |
+| [setDirection](#setdirection)(int) | Sets the direction the databar is displayed. See TextDirectionType |
+| [setMaxLength](#setmaxlength)(int) | Represents the max length of data bar . |
+| [setMinLength](#setminlength)(int) | Represents the min length of data bar . |
+| [setShowValue](#setshowvalue)(bool) | Sets the flag indicating whether to show the values of the cells on which this data bar is applied. Default value is true. |
+| [toImage](#toimage)(Cell, ImageOrPrintOptions) | Render data bar in cell to image byte array. |
 
-### DataBar.AxisColor property {#axiscolor}
+### getAxisColor() {#getaxiscolor}
 
 Gets the color of the axis for cells with conditional formatting as data bars.
 
-**Type:** Color
+```python
+def getAxisColor(self) -> Color
+```
 
-### DataBar.AxisPosition property {#axisposition}
+**Returns:** [Color](../../../asposecells.api/color/)
 
-Gets or sets the position of the axis of the data bars specified by a conditional formatting rule. The value of the property is DataBarAxisPosition integer constant.
+### getAxisPosition() {#getaxisposition}
 
-**Type:** int
+Gets the position of the axis of the data bars specified by a conditional formatting rule. See DataBarAxisPosition
 
-### DataBar.BarFillType property {#barfilltype}
+```python
+def getAxisPosition(self) -> int
+```
 
-Gets or sets how a data bar is filled with color. The value of the property is DataBarFillType integer constant.
+**Returns:** int
 
-**Type:** int
-
-### DataBar.Direction property {#direction}
-
-Gets or sets the direction the databar is displayed. The value of the property is TextDirectionType integer constant.
-
-**Type:** int
-
-### DataBar.BarBorder property {#barborder}
+### getBarBorder() {#getbarborder}
 
 Gets an object that specifies the border of a data bar.
 
-**Type:** DataBarBorder
+```python
+def getBarBorder(self) -> DataBarBorder
+```
 
-### DataBar.NegativeBarFormat property {#negativebarformat}
+**Returns:** [DataBarBorder](../../../asposecells.api/databarborder/)
 
-Gets the NegativeBarFormat object associated with a data bar conditional formatting rule.
+### getBarFillType() {#getbarfilltype}
 
-**Type:** NegativeBarFormat
+Gets how a data bar is filled with color. See DataBarFillType
 
-### DataBar.MinCfvo property {#mincfvo}
+```python
+def getBarFillType(self) -> int
+```
 
-Get or set this DataBar's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it.
+**Returns:** int
 
-**Type:** ConditionalFormattingValue
+### getColor() {#getcolor}
 
-### DataBar.MaxCfvo property {#maxcfvo}
+Gets this DataBar's Color.
 
-Get or set this DataBar's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it.
+```python
+def getColor(self) -> Color
+```
 
-**Type:** ConditionalFormattingValue
+**Returns:** [Color](../../../asposecells.api/color/)
 
-### DataBar.Color property {#color}
+### getDirection() {#getdirection}
 
-Get or set this DataBar's Color.
+Gets the direction the databar is displayed. See TextDirectionType
 
-**Type:** Color
+```python
+def getDirection(self) -> int
+```
 
-### DataBar.MinLength property {#minlength}
+**Returns:** int
 
-Represents the min length of data bar .
+### getMaxCfvo() {#getmaxcfvo}
 
-**Type:** int
+Gets this DataBar's max value object. Cannot set null or CFValueObject with type FormatConditionValueType.Min to it.
 
-### DataBar.MaxLength property {#maxlength}
+```python
+def getMaxCfvo(self) -> ConditionalFormattingValue
+```
+
+**Returns:** [ConditionalFormattingValue](../../../asposecells.api/conditionalformattingvalue/)
+
+### getMaxLength() {#getmaxlength}
 
 Represents the max length of data bar .
 
-**Type:** int
+```python
+def getMaxLength(self) -> int
+```
 
-### DataBar.ShowValue property {#showvalue}
+**Returns:** int
 
-Get or set the flag indicating whether to show the values of the cells on which this data bar is applied. Default value is true.
+### getMinCfvo() {#getmincfvo}
 
-**Type:** boolean
+Gets this DataBar's min value object. Cannot set null or CFValueObject with type FormatConditionValueType.Max to it.
 
-### toImage(cell, imgOpts) {#toimage}
+```python
+def getMinCfvo(self) -> ConditionalFormattingValue
+```
+
+**Returns:** [ConditionalFormattingValue](../../../asposecells.api/conditionalformattingvalue/)
+
+### getMinLength() {#getminlength}
+
+Represents the min length of data bar .
+
+```python
+def getMinLength(self) -> int
+```
+
+**Returns:** int
+
+### getNegativeBarFormat() {#getnegativebarformat}
+
+Gets the NegativeBarFormat object associated with a data bar conditional formatting rule.
+
+```python
+def getNegativeBarFormat(self) -> NegativeBarFormat
+```
+
+**Returns:** [NegativeBarFormat](../../../asposecells.api/negativebarformat/)
+
+### getShowValue() {#getshowvalue}
+
+Gets the flag indicating whether to show the values of the cells on which this data bar is applied. Default value is true.
+
+```python
+def getShowValue(self) -> bool
+```
+
+**Returns:** bool
+
+### setAxisColor(Color) {#setaxiscolor}
+
+Gets the color of the axis for cells with conditional formatting as data bars.
+
+```python
+def setAxisColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setAxisPosition(int) {#setaxisposition}
+
+Sets the position of the axis of the data bars specified by a conditional formatting rule. See DataBarAxisPosition
+
+```python
+def setAxisPosition(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setBarFillType(int) {#setbarfilltype}
+
+Sets how a data bar is filled with color. See DataBarFillType
+
+```python
+def setBarFillType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setColor(Color) {#setcolor}
+
+Sets this DataBar's Color.
+
+```python
+def setColor(self, value : Color) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Color |  |
+
+**Returns:** None
+
+### setDirection(int) {#setdirection}
+
+Sets the direction the databar is displayed. See TextDirectionType
+
+```python
+def setDirection(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMaxLength(int) {#setmaxlength}
+
+Represents the max length of data bar .
+
+```python
+def setMaxLength(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMinLength(int) {#setminlength}
+
+Represents the min length of data bar .
+
+```python
+def setMinLength(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setShowValue(bool) {#setshowvalue}
+
+Sets the flag indicating whether to show the values of the cells on which this data bar is applied. Default value is true.
+
+```python
+def setShowValue(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### toImage(Cell, ImageOrPrintOptions) {#toimage}
 
 Render data bar in cell to image byte array.
+
+```python
+def toImage(self, cell : Cell, imgOpts : ImageOrPrintOptions) -> list[int]
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | cell | Cell | Indicate the data bar in which cell to be rendered |
 | imgOpts | ImageOrPrintOptions | ImageOrPrintOptions contains some property of output image |
+
+**Returns:** list[int]
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -2,83 +2,78 @@
 title: "ShapeGuideCollection Class"
 linktitle: "ShapeGuideCollection"
 articleTitle: "ShapeGuideCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates a collection of shape guide"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapeGuideCollection class. Encapsulates a collection of shape guide"
 type: docs
-weight: 5850
-url: /python-java/asposecells.api/shapeguidecollection/
+weight: 6440
+url: "/python-java/asposecells.api/shapeguidecollection/"
+keywords: "ShapeGuideCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ShapeGuideCollection class
 
 Encapsulates a collection of shape guide
+
+```python
+class ShapeGuideCollection : CollectionBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [ShapeGuideCollection](#constructor) |  |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | ShapeGuide | Gets a shape guide by index |
+| [ShapeGuideCollection](#constructor)() | Initializes a new instance of the ShapeGuideCollection class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a shape guide.(Important: This feature is currently only available for Excel07 and above) |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, float) | Adds a shape guide.(Important: This feature is currently only available for Excel07 and above) |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets a shape guide by index |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
 ### ShapeGuideCollection() {#constructor}
 
-### ShapeGuideCollection.Count property {#count}
+Initializes a new instance of the ShapeGuideCollection class.
 
-**Type:** int
-
-### ShapeGuideCollection.Item (int) property {#itemint}
-
-Gets a shape guide by index
-
-**Type:** ShapeGuide
-
-### add(name, val) (1 of 2) {#add}
+### add(str, float) {#add}
 
 Adds a shape guide.(Important: This feature is currently only available for Excel07 and above)
 
+```python
+def add(self, name : str, val : float) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | the name of adjust. It's as "adj(Used when there is only one adjustment value)", "adj1", "adj2", "adj3" and so on. |
+| name | str | the name of adjust. It's as "adj(Used when there is only one adjustment value)", "adj1", "adj2", "adj3" and so on. |
 | val | float | the value of adjust |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets a shape guide by index
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> ShapeGuide
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-### iterator() {#iterator}
+**Returns:** [ShapeGuide](../../../asposecells.api/shapeguide/)
 
-### get(index) {#get}
+### See Also
 
-Reserved for internal use.
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

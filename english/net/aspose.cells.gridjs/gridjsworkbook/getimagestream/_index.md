@@ -13,10 +13,11 @@ Get Stream of image.
 public static Stream GetImageStream(string uid, string picid, string cachedir)
 ```
 
-| Parameter | Description |
-| --- | --- |
-| uid | The unique id for the file cache. |
-| picid | The image id. |
+| Parameter | Type | Description |
+| --- | --- | --- |
+| uid | String | The unique id for the file cache. |
+| picid | String | The image id. |
+| cachedir | String | The cache directory. |
 
 ### Return Value
 

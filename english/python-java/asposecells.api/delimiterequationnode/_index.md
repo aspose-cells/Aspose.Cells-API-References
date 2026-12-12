@@ -2,230 +2,197 @@
 title: "DelimiterEquationNode Class"
 linktitle: "DelimiterEquationNode"
 articleTitle: "DelimiterEquationNode"
-second_title: "Aspose.Cells for Python via Java"
-description: "This class specifies the delimiter equation, consisting of opening and closing delimiters (such as parentheses, braces, brackets, and vertical bars), and a comp"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DelimiterEquationNode class. This class specifies the delimiter equation, consisting of opening and closing delimiters (such as parentheses, ..."
 type: docs
-weight: 1730
-url: /python-java/asposecells.api/delimiterequationnode/
+weight: 1890
+url: "/python-java/asposecells.api/delimiterequationnode/"
+keywords: "DelimiterEquationNode, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DelimiterEquationNode class
 
 This class specifies the delimiter equation, consisting of opening and closing delimiters (such as parentheses, braces, brackets, and vertical bars), and a component contained inside. The delimiter may have more than one component, with a designated separator character between each component.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [BeginChar](#beginchar) | String | Delimiter beginning character. It should be noted that this property only accepts one character, and if multiple charact |
-| [EndChar](#endchar) | String | Delimiter ending character. It should be noted that this property only accepts one character, and if multiple characters |
-| [NaryGrow](#narygrow) | boolean | This property specifies the growth property of the delimiter at the document level. When off, the delimiter will not gro |
-| [SeparatorChar](#separatorchar) | String | Delimiter separator character. It should be noted that this property only accepts one character, and if multiple charact |
-| [DelimiterShape](#delimitershape) | int | Specifies the shape of delimiters in the delimiter object. The value of the property is EquationDelimiterShapeType integ |
-| [ParentNode](#parentnode) | EquationNode | Specifies the parent node of the current node |
-| [Type](#type) | int | Represents the type of the node. The value of the property is TextNodeType integer constant. |
-| [EquationType](#equationtype) | int | Get the equation type of the current node The value of the property is EquationNodeType integer constant. |
-| [StartIndex](#startindex) | int | Gets the start index of the characters. |
-| [Length](#length) | int | Gets the length of the characters. |
-| [Font](#font) | Font | Returns the font of this object. |
-| [TextOptions](#textoptions) | TextOptions | Returns the text options. |
+```python
+class DelimiterEquationNode : EquationNode
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | Determine whether the current equation node is equal to the specified node |
-| [toLaTeX](#tolatex) |  |
-| [toMathML](#tomathml) |  |
-| [addChild](#addchild) | Insert a node of the specified type at the end of the child node list of the current node. |
-| [insertChild](#insertchild) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
-| [insertAfter](#insertafter) | Inserts the specified node after the current node. |
-| [insertBefore](#insertbefore) | Inserts the specified node before the current node. |
-| [getChild](#getchild) | Returns the node at the specified index among the children of the current node. |
-| [remove](#remove) | Removes itself from the parent. |
-| [removeChild](#removechild) | Removes the specified node from the current node's children. |
-| [removeAllChildren](#removeallchildren) | Removes all the child nodes of the current node. |
-| [setWordArtStyle](#setwordartstyle) | Sets the preset WordArt style.
+| [addChild](../../asposecells.api/equationnode/#addchild)(int) | Insert a node of the specified type at the end of the child node list of the current node. |
+| [addChild](../../asposecells.api/equationnode/#addchild)(EquationNode) | Inserts the specified node at the end of the current node's list of child nodes. |
+| [createNode](../../asposecells.api/equationnode/#createnode)(int, Workbook, EquationNode) | Create a node of the specified type. |
+| [equals](#equals)(Any) | Determine whether the current equation node is equal to the specified node |
+| [getBeginChar](#getbeginchar)() | Delimiter beginning character. |
+| [getChild](../../asposecells.api/equationnode/#getchild)(int) | Returns the node at the specified index among the children of the current node. |
+| [getDelimiterShape](#getdelimitershape)() | Specifies the shape of delimiters in the delimiter object. See EquationDelimiterShapeType |
+| [getEndChar](#getendchar)() | Delimiter ending character. |
+| [getEquationType](../../asposecells.api/equationnode/#getequationtype)() | Get the equation type of the current node See EquationNodeType |
+| [getFont](../../asposecells.api/fontsetting/#getfont)() | Returns the font of this object. |
+| [getLength](../../asposecells.api/fontsetting/#getlength)() | Gets the length of the characters. |
+| [getNaryGrow](#getnarygrow)() | Specifies whether the delimiter should automatically expand and contract with the height of the formula. |
+| [getParentNode](../../asposecells.api/equationnode/#getparentnode)() | Specifies the parent node of the current node |
+| [getSeparatorChar](#getseparatorchar)() | Delimiter separator character. |
+| [getStartIndex](../../asposecells.api/fontsetting/#getstartindex)() | Gets the start index of the characters. |
+| [getTextOptions](../../asposecells.api/fontsetting/#gettextoptions)() | Returns the text options. |
+| [getType](../../asposecells.api/equationnode/#gettype)() | Represents the type of the node. See TextNodeType |
+| [insertAfter](../../asposecells.api/equationnode/#insertafter)(int) | Inserts the specified node after the current node. |
+| [insertBefore](../../asposecells.api/equationnode/#insertbefore)(int) | Inserts the specified node before the current node. |
+| [insertChild](../../asposecells.api/equationnode/#insertchild)(int, int) | Inserts a node of the specified type at the specified index position in the current node's child node list. |
+| [remove](../../asposecells.api/equationnode/#remove)() | Removes itself from the parent. |
+| [removeAllChildren](../../asposecells.api/equationnode/#removeallchildren)() | Removes all the child nodes of the current node. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(EquationNode) | Removes the specified node from the current node's children. |
+| [removeChild](../../asposecells.api/equationnode/#removechild)(int) | Removes the node at the specified index from the current node's children. |
+| [setBeginChar](#setbeginchar)(str) | Delimiter beginning character. |
+| [setDelimiterShape](#setdelimitershape)(int) | Specifies the shape of delimiters in the delimiter object. See EquationDelimiterShapeType |
+| [setEndChar](#setendchar)(str) | Delimiter ending character. |
+| [setNaryGrow](#setnarygrow)(bool) | Specifies whether the delimiter should automatically expand and contract with the height of the formula. |
+| [setParentNode](../../asposecells.api/equationnode/#setparentnode)(EquationNode) | Specifies the parent node of the current node |
+| [setSeparatorChar](#setseparatorchar)(str) | Delimiter separator character. |
+| [setWordArtStyle](../../asposecells.api/fontsetting/#setwordartstyle)(int) | Sets the preset WordArt style. |
+| [toLaTeX](../../asposecells.api/equationnode/#tolatex)() | Convert this equtation to LaTeX expression. |
+| [toMathML](../../asposecells.api/equationnode/#tomathml)() | Convert this equtation to MathML expression. |
 
-Only for the text of shape/chart. |
-
-### DelimiterEquationNode.BeginChar property {#beginchar}
-
-Delimiter beginning character. It should be noted that this property only accepts one character, and if multiple characters are passed in, only the first character is accepted.
-
-**Type:** String
-
-### DelimiterEquationNode.EndChar property {#endchar}
-
-Delimiter ending character. It should be noted that this property only accepts one character, and if multiple characters are passed in, only the first character is accepted.
-
-**Type:** String
-
-### DelimiterEquationNode.NaryGrow property {#narygrow}
-
-This property specifies the growth property of the delimiter at the document level. When off, the delimiter will not grow to match the size of its component height. When enabled, the delimiter grows vertically to match its component height.
-
-**Type:** boolean
-
-### DelimiterEquationNode.SeparatorChar property {#separatorchar}
-
-Delimiter separator character. It should be noted that this property only accepts one character, and if multiple characters are passed in, only the first character is accepted.
-
-**Type:** String
-
-### DelimiterEquationNode.DelimiterShape property {#delimitershape}
-
-Specifies the shape of delimiters in the delimiter object. The value of the property is EquationDelimiterShapeType integer constant.
-
-**Type:** int
-
-### DelimiterEquationNode.ParentNode property {#parentnode}
-
-Specifies the parent node of the current node
-
-**Type:** EquationNode
-
-### DelimiterEquationNode.Type property {#type}
-
-Represents the type of the node. The value of the property is TextNodeType integer constant.
-
-**Type:** int
-
-### DelimiterEquationNode.EquationType property {#equationtype}
-
-Get the equation type of the current node The value of the property is EquationNodeType integer constant.
-
-**Type:** int
-
-### DelimiterEquationNode.StartIndex property {#startindex}
-
-Gets the start index of the characters.
-
-**Type:** int
-
-### DelimiterEquationNode.Length property {#length}
-
-Gets the length of the characters.
-
-**Type:** int
-
-### DelimiterEquationNode.Font property {#font}
-
-Returns the font of this object.
-
-**Type:** Font
-
-### DelimiterEquationNode.TextOptions property {#textoptions}
-
-Returns the text options.
-
-**Type:** TextOptions
-
-### equals(obj) {#equals}
+### equals(Any) {#equals}
 
 Determine whether the current equation node is equal to the specified node
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| obj | Object | The specified node |
-
-### toLaTeX() {#tolatex}
-
-### toMathML() {#tomathml}
-
-### addChild(equationType) (1 of 2) {#addchild}
-
-Insert a node of the specified type at the end of the child node list of the current node.
+```python
+def equals(self, obj : Any) -> bool
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+| obj | Any | The specified node |
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
----
+### getBeginChar() {#getbeginchar}
 
-### addChild(node) (2 of 2) {#addchild-1}
+Delimiter beginning character.
 
-Inserts the specified node at the end of the current node's list of child nodes.
+```python
+def getBeginChar(self) -> str
+```
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| node | EquationNode | The specified node |
+**Returns:** str
 
-### insertChild(index, equationType) {#insertchild}
+### getDelimiterShape() {#getdelimitershape}
 
-Inserts a node of the specified type at the specified index position in the current node's child node list.
+Specifies the shape of delimiters in the delimiter object. See EquationDelimiterShapeType
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | index value |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getDelimiterShape(self) -> int
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** int
 
-### insertAfter(equationType) {#insertafter}
+### getEndChar() {#getendchar}
 
-Inserts the specified node after the current node.
+Delimiter ending character.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getEndChar(self) -> str
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** str
 
-### insertBefore(equationType) {#insertbefore}
+### getNaryGrow() {#getnarygrow}
 
-Inserts the specified node before the current node.
+Specifies whether the delimiter should automatically expand and contract with the height of the formula.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| equationType | int | A EquationNodeType value. Types of Equation Nodes |
+```python
+def getNaryGrow(self) -> bool
+```
 
-**Returns:** If the specified type exists, the corresponding node is returned, and if the type does not exist, a node of unknown type is returned.
+**Returns:** bool
 
-### getChild(index) {#getchild}
+### getSeparatorChar() {#getseparatorchar}
 
-Returns the node at the specified index among the children of the current node.
+Delimiter separator character.
 
-| Parameter | Type | Description |
-| --- | --- | --- |
-| index | int | Index of the node |
+```python
+def getSeparatorChar(self) -> str
+```
 
-**Returns:** Returns the corresponding node if the specified node exists, otherwise returns null.
+**Returns:** str
 
-### remove() {#remove}
+### setBeginChar(str) {#setbeginchar}
 
-Removes itself from the parent.
+Delimiter beginning character.
 
-### removeChild(node) (1 of 2) {#removechild}
-
-Removes the specified node from the current node's children.
-
-| Parameter | Type | Description |
-| --- | --- | --- |
-| node | EquationNode | Node to be deleted. |
-
----
-
-### removeChild(index) (2 of 2) {#removechild-1}
-
-Removes the node at the specified index from the current node's children.
+```python
+def setBeginChar(self, value : str) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| index | int | Index of the node |
+| value | str |  |
 
-### removeAllChildren() {#removeallchildren}
+**Returns:** None
 
-Removes all the child nodes of the current node.
+### setDelimiterShape(int) {#setdelimitershape}
 
-### setWordArtStyle(style) {#setwordartstyle}
+Specifies the shape of delimiters in the delimiter object. See EquationDelimiterShapeType
 
-Sets the preset WordArt style.
-
-Only for the text of shape/chart.
+```python
+def setDelimiterShape(self, value : int) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| style | int | A PresetWordArtStyle value. The preset WordArt style. |
+| value | int |  |
+
+**Returns:** None
+
+### setEndChar(str) {#setendchar}
+
+Delimiter ending character.
+
+```python
+def setEndChar(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setNaryGrow(bool) {#setnarygrow}
+
+Specifies whether the delimiter should automatically expand and contract with the height of the formula.
+
+```python
+def setNaryGrow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setSeparatorChar(str) {#setseparatorchar}
+
+Delimiter separator character.
+
+```python
+def setSeparatorChar(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### See Also
+
+* class [EquationNode](../equationnode/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

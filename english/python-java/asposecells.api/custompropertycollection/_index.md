@@ -2,82 +2,83 @@
 title: "CustomPropertyCollection Class"
 linktitle: "CustomPropertyCollection"
 articleTitle: "CustomPropertyCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "A collection of CustomProperty objects that represent additional information."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CustomPropertyCollection class. A collection of CustomProperty objects that represent additional information."
 type: docs
-weight: 1450
-url: /python-java/asposecells.api/custompropertycollection/
+weight: 1540
+url: "/python-java/asposecells.api/custompropertycollection/"
+keywords: "CustomPropertyCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## CustomPropertyCollection class
 
-A collection of CustomProperty objects that represent additional information.
+A collection of [CustomProperty](../customproperty/) objects that represent additional information.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | CustomProperty | Gets the custom property by the specific index. |
-| [Item (java.lang.String)](#itemjavalangstring) | CustomProperty | Gets the custom property by the property name. |
+```python
+class CustomPropertyCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds custom property information. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(str, str) | Adds custom property information. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the custom property by the specific index. |
+| [get](#get_1)(str) | Gets the custom property by the property name. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### CustomPropertyCollection.Count property {#count}
-
-**Type:** int
-
-### CustomPropertyCollection.Item (int) property {#itemint}
-
-Gets the custom property by the specific index.
-
-**Type:** CustomProperty
-
-### CustomPropertyCollection.Item (java.lang.String) property {#itemjavalangstring}
-
-Gets the custom property by the property name.
-
-**Type:** CustomProperty
-
-### add(name, value) (1 of 2) {#add}
+### add(str, str) {#add}
 
 Adds custom property information.
 
+```python
+def add(self, name : str, value : str) -> int
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | String | The name of the custom property. |
-| value | String | The value of the custom property. |
+| name | str | The name of the custom property. |
+| value | str | The value of the custom property. |
 
----
+**Returns:** int
 
-### add(value) (2 of 2) {#add-1}
+### get(int) {#get}
 
-Reserved for internal use.
+Gets the custom property by the specific index.
 
-### clear() {#clear}
+```python
+def get(self, index : int) -> CustomProperty
+```
 
-### removeAt(index) {#removeat}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
 
-### iterator() {#iterator}
+**Returns:** The custom property
 
-### get(index) {#get}
+### get(str) {#get_1}
 
-Reserved for internal use.
+Gets the custom property by the property name.
 
-### contains(value) {#contains}
+```python
+def get(self, name : str) -> CustomProperty
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| name | str | The property name. |
 
-### indexOf(value) {#indexof}
+**Returns:** The custom property
 
-Reserved for internal use.
+### See Also
+
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

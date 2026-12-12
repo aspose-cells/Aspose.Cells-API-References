@@ -25,9 +25,11 @@ class TextBoxOptions
 | [GetLeftMarginPt()](./getleftmarginpt/) | Gets and sets the left margin in unit of Points. |
 | [GetResizeToFitText()](./getresizetofittext/) | Indicates whether to resize the shape to fit the text. |
 | [GetRightMarginPt()](./getrightmarginpt/) | Gets and sets the right margin in unit of Points. |
-| [GetShapeTextDirection()](./getshapetextdirection/) | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
-| [GetShapeTextVerticalAlignment()](./getshapetextverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [GetShapeTextDirection()](./getshapetextdirection/) |  **(Deprecated)** Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
+| [GetShapeTextVerticalAlignment()](./getshapetextverticalalignment/) |  **(Deprecated)** It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [GetTextDirection()](./gettextdirection/) | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
 | [GetTopMarginPt()](./gettopmarginpt/) | Gets and sets the top margin in unit of Points. |
+| [GetVerticalAlignment()](./getverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [GetWrapTextInShape()](./getwraptextinshape/) | Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body. |
 | [IsNull()](./isnull/) const | Checks whether the implementation object is nullptr. |
 | explicit [operator bool()](./operator_bool/) const | operator bool() |
@@ -37,9 +39,11 @@ class TextBoxOptions
 | [SetLeftMarginPt(double value)](./setleftmarginpt/) | Gets and sets the left margin in unit of Points. |
 | [SetResizeToFitText(bool value)](./setresizetofittext/) | Indicates whether to resize the shape to fit the text. |
 | [SetRightMarginPt(double value)](./setrightmarginpt/) | Gets and sets the right margin in unit of Points. |
-| [SetShapeTextDirection(TextVerticalType value)](./setshapetextdirection/) | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
-| [SetShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType value)](./setshapetextverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [SetShapeTextDirection(TextVerticalType value)](./setshapetextdirection/) |  **(Deprecated)** Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
+| [SetShapeTextVerticalAlignment(ShapeTextVerticalAlignmentType value)](./setshapetextverticalalignment/) |  **(Deprecated)** It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
+| [SetTextDirection(TextVerticalType value)](./settextdirection/) | Gets or sets the text display direction within a given text body. It corresponds to "Format Shape - Text Options - Text Box - Text direction" in Excel. |
 | [SetTopMarginPt(double value)](./settopmarginpt/) | Gets and sets the top margin in unit of Points. |
+| [SetVerticalAlignment(ShapeTextVerticalAlignmentType value)](./setverticalalignment/) | It corresponds to "Format Shape - Text Options - Text Box - Vertical Alignment" in Excel. |
 | [SetWrapTextInShape(bool value)](./setwraptextinshape/) | Specifies text wrapping within a shape. False - No wrapping will occur on text body. True - Wrapping will occur on text body. |
 | [TextBoxOptions(TextBoxOptions_Impl* impl)](./textboxoptions/) | Constructs from an implementation object. |
 | [TextBoxOptions(const TextBoxOptions\& src)](./textboxoptions/) | Copy constructor. |

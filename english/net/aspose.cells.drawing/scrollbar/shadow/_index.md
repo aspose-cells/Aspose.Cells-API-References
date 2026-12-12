@@ -1,17 +1,23 @@
 ---
 title: ScrollBar.Shadow
 second_title: Aspose.Cells for .NET API Reference
-description: ScrollBar property. Indicates whether the shape has 3D shading
+description: ScrollBar property. Indicates whether the ScrollBar has 3D shading
 type: docs
 url: /net/aspose.cells.drawing/scrollbar/shadow/
 ---
 ## ScrollBar.Shadow property
 
-Indicates whether the shape has 3-D shading.
+Indicates whether the ScrollBar has 3-D shading.
 
 ```csharp
+[Obsolete("Use ScrollBar.HasShadow property instead.")]
+[EditorBrowsable(EditorBrowsableState.Never)]
 public bool Shadow { get; set; }
 ```
+
+### Remarks
+
+NOTE: This member is now obsolete. Instead, please use ScrollBar.HasShadow property. This property will be removed 12 months later since November 2026. Aspose apologizes for any inconvenience you may have experienced.
 
 ### Examples
 

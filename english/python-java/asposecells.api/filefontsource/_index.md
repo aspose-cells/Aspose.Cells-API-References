@@ -2,46 +2,66 @@
 title: "FileFontSource Class"
 linktitle: "FileFontSource"
 articleTitle: "FileFontSource"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the single TrueType font file stored in the file system."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.FileFontSource class. Represents the single TrueType font file stored in the file system."
 type: docs
-weight: 2230
-url: /python-java/asposecells.api/filefontsource/
+weight: 2460
+url: "/python-java/asposecells.api/filefontsource/"
+keywords: "FileFontSource, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## FileFontSource class
 
 Represents the single TrueType font file stored in the file system.
+
+```python
+class FileFontSource : FontSourceBase
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [FileFontSource](#constructor) | Ctor. |
+| [FileFontSource](#constructor)(str) | Initializes a new instance of the FileFontSource class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [FilePath](#filepath) | String | Path to font file. |
-| [Type](#type) | int | Returns the type of the font source. The value of the property is FontSourceType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getFilePath](#getfilepath)() | Path to font file. |
+| [getType](#gettype)() | Returns the type of the font source. See FontSourceType |
 
-### FileFontSource(filePath) {#constructor}
+### FileFontSource(str) {#constructor}
 
-Ctor.
+Initializes a new instance of the FileFontSource class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | String | path to font file |
+| value | str |  |
 
-### FileFontSource.FilePath property {#filepath}
+### getFilePath() {#getfilepath}
 
 Path to font file.
 
-**Type:** String
+```python
+def getFilePath(self) -> str
+```
 
-### FileFontSource.Type property {#type}
+**Returns:** str
 
-Returns the type of the font source. The value of the property is FontSourceType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Returns the type of the font source. See FontSourceType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [FontSourceBase](../fontsourcebase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

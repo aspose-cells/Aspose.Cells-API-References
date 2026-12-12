@@ -2,74 +2,73 @@
 title: "ShapePathCollection Class"
 linktitle: "ShapePathCollection"
 articleTitle: "ShapePathCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents path collection information in NotPrimitive autoshape"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.ShapePathCollection class. Represents path collection information in NotPrimitive autoshape"
 type: docs
-weight: 5880
-url: /python-java/asposecells.api/shapepathcollection/
+weight: 6470
+url: "/python-java/asposecells.api/shapepathcollection/"
+keywords: "ShapePathCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## ShapePathCollection class
 
 Represents path collection information in NotPrimitive autoshape
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int | Gets the count of paths |
-| [Item (int)](#itemint) | ShapePath | Gets a creation path. |
+```python
+class ShapePathCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Add a creation path. |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)() | Add a creation path. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets a creation path. |
+| [getCount](#getcount)() | Gets the count of paths |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### ShapePathCollection.Count property {#count}
-
-Gets the count of paths
-
-**Type:** int
-
-### ShapePathCollection.Item (int) property {#itemint}
-
-Gets a creation path.
-
-**Type:** ShapePath
-
-### add() (1 of 2) {#add}
+### add() {#add}
 
 Add a creation path.
 
+```python
+def add(self) -> int
+```
+
+**Returns:** int
+
+### get(int) {#get}
+
+Gets a creation path.
+
+```python
+def get(self, index : int) -> ShapePath
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int | The index. |
+
 **Returns:** Returns ShapePath object.
 
----
+### getCount() {#getcount}
 
-### add(value) (2 of 2) {#add-1}
+Gets the count of paths
 
-Reserved for internal use.
+```python
+def getCount(self) -> int
+```
 
-### clear() {#clear}
+**Returns:** int
 
-### removeAt(index) {#removeat}
+### See Also
 
-### iterator() {#iterator}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-### get(index) {#get}
-
-Reserved for internal use.
-
-### contains(value) {#contains}
-
-Reserved for internal use.
-
-### indexOf(value) {#indexof}
-
-Reserved for internal use.

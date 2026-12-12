@@ -2,25 +2,35 @@
 title: "LookInType Enum"
 linktitle: "LookInType"
 articleTitle: "LookInType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.LookInType enum. Represents look in type."
 type: docs
-weight: 3520
-url: /python-java/asposecells.api/lookintype/
+weight: 3900
+url: "/python-java/asposecells.api/lookintype/"
+product_version: "26.11"
 ---
-
 ## LookInType enumeration
 
-Utility class containing constants. Represents look in type.
+Represents look in type.
 
-## Values
+```python
+enum LookInType
+```
 
-| Name | Description |
-| --- | --- |
-| FORMULAS | If the cell contains a formula, find object from formula, else find it from the value. |
-| VALUES | Only find object from the formatted values. |
-| VALUES_EXCLUDE_FORMULA_CELL | Only find object from the values of cells which do not contains formula. |
-| COMMENTS | Only find object from the comments. |
-| ONLY_FORMULAS | Only find object from formulas. |
-| ORIGINAL_VALUES | Only find object from the original values. |
-| FORMATTED_VALUES |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| FORMULAS |  | Finds the searched object from formula(Cell.getFormula()) if the cell is formula, otherwise finds from cell's original value(same with LookInType.ORIGINAL_VALUES). |
+| VALUES |  | Finds object from cell's original value(Cell.getValue()) and formatted value(Cell.getStringValue()). |
+| VALUES_EXCLUDE_FORMULA_CELL |  | Ignores cells that are formula. For those cells that are not formula, it is same with LookInType.VALUES. |
+| COMMENTS |  | Finds object from cell's comment only. Ignores those cells that have no comment. |
+| ONLY_FORMULAS |  | Ignores cells that are not formula. For those cells that are formula, finds the searched object from formula(Cell.getFormula()). |
+| ORIGINAL_VALUES |  | Find object from cell's original value only. |
+| FORMATTED_VALUES |  | Find object from cell's formatted value(Cell.getStringValue()) only. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

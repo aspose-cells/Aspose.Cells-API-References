@@ -122,6 +122,8 @@ class Slicer;
 | [selectItems(string[], boolean)](#selectItems-stringarray-boolean-)|  |
 | [unselectItems(string[])](#unselectItems-stringarray-)| Remove selected filter labels. |
 | [clearFilter()](#clearFilter--)| Remove filters |
+| [getAllItemLabels()](#getAllItemLabels--)| Gets all labels of slicer items |
+| [getItemLabel(number)](#getItemLabel-number-)| Gets all labels of slicer items |
 | [isNull()](#isNull--)| Checks whether the implementation object is null. |
 
 
@@ -1359,6 +1361,32 @@ Remove filters
 clearFilter() : void;
 ```
 
+
+### getAllItemLabels() {#getAllItemLabels--}
+
+Gets all labels of slicer items
+
+```javascript
+getAllItemLabels() : string[];
+```
+
+
+**Returns**
+
+string[]
+
+### getItemLabel(number) {#getItemLabel-number-}
+
+Gets all labels of slicer items
+
+```javascript
+getItemLabel(index: number) : string;
+```
+
+**Parameters:**
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | number |  |
 
 ### isNull() {#isNull--}
 

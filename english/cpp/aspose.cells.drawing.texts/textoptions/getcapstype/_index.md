@@ -4,7 +4,7 @@ linktitle: GetCapsType
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::Texts::TextOptions::GetCapsType method. Gets and sets the caps type for texts of the shape in C++.'
 type: docs
-weight: 2500
+weight: 2600
 url: /cpp/aspose.cells.drawing.texts/textoptions/getcapstype/
 ---
 ## TextOptions::GetCapsType method

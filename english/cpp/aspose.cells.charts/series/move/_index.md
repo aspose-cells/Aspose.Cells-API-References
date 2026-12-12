@@ -4,7 +4,7 @@ linktitle: Move
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Charts::Series::Move method. Moves the series up or down in C++.'
 type: docs
-weight: 900
+weight: 1000
 url: /cpp/aspose.cells.charts/series/move/
 ---
 ## Series::Move method

@@ -2,22 +2,32 @@
 title: "GradientFillType Enum"
 linktitle: "GradientFillType"
 articleTitle: "GradientFillType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.GradientFillType enum. Represents all Gradient fill type."
 type: docs
-weight: 2700
-url: /python-java/asposecells.api/gradientfilltype/
+weight: 2930
+url: "/python-java/asposecells.api/gradientfilltype/"
+product_version: "26.11"
 ---
-
 ## GradientFillType enumeration
 
-Utility class containing constants. Represents all Gradient fill type.
+Represents all Gradient fill type.
 
-## Values
+```python
+enum GradientFillType
+```
 
-| Name | Description |
-| --- | --- |
-| LINEAR | Linear |
-| RADIAL | Radial |
-| RECTANGLE | Rectangle |
-| PATH | Path |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| LINEAR |  | Linear |
+| RADIAL |  | Radial |
+| RECTANGLE |  | Rectangle |
+| PATH |  | Path |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

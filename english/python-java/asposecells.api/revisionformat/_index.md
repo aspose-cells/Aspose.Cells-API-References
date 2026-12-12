@@ -2,53 +2,65 @@
 title: "RevisionFormat Class"
 linktitle: "RevisionFormat"
 articleTitle: "RevisionFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of information about a formatting change."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionFormat class. Represents a revision record of information about a formatting change."
 type: docs
-weight: 5510
-url: /python-java/asposecells.api/revisionformat/
+weight: 6060
+url: "/python-java/asposecells.api/revisionformat/"
+keywords: "RevisionFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionFormat class
 
 Represents a revision record of information about a formatting change.
 
-## Properties
+```python
+class RevisionFormat : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of revision. The value of the property is RevisionType integer constant. |
-| [Areas](#areas) | CellArea[] | The range to which this formatting was applied. |
-| [Style](#style) | Style | Gets the applied style. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionFormat.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getAreas](#getareas)() | The range to which this formatting was applied. |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getStyle](#getstyle)() | Gets the applied style. |
+| [getType](#gettype)() | Gets the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Gets the type of revision. The value of the property is RevisionType integer constant.
-
-**Type:** int
-
-### RevisionFormat.Areas property {#areas}
+### getAreas() {#getareas}
 
 The range to which this formatting was applied.
 
-**Type:** CellArea[]
+```python
+def getAreas(self) -> list[CellArea]
+```
 
-### RevisionFormat.Style property {#style}
+**Returns:** list[CellArea]
+
+### getStyle() {#getstyle}
 
 Gets the applied style.
 
-**Type:** Style
+```python
+def getStyle(self) -> Style
+```
 
-### RevisionFormat.Worksheet property {#worksheet}
+**Returns:** [Style](../../../asposecells.api/style/)
 
-Gets the worksheet.
+### getType() {#gettype}
 
-**Type:** Worksheet
+Gets the type of revision. See RevisionType
 
-### RevisionFormat.Id property {#id}
+```python
+def getType(self) -> int
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** int
 
-**Type:** int
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

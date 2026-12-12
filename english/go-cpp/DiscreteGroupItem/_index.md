@@ -23,7 +23,8 @@ type DiscreteGroupItem struct  {
 
 | Method | Description |
 | --- | --- |
-|[NewDiscreteGroupItem](./newdiscretegroupitem/) | The constructor of custom group item of pivot field. | 
+|[NewDiscreteGroupItem_String_int32Array](./newdiscretegroupitem_string_int32array/) | The constructor of custom group item of pivot field. | 
+|[NewDiscreteGroupItem_String_stringArray](./newdiscretegroupitem_string_stringarray/) | The constructor of custom group item of pivot field. | 
 
 ## Methods
 

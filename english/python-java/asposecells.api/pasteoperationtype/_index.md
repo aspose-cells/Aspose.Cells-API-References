@@ -2,23 +2,33 @@
 title: "PasteOperationType Enum"
 linktitle: "PasteOperationType"
 articleTitle: "PasteOperationType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PasteOperationType enum. Represents the operation type when pasting a range."
 type: docs
-weight: 4250
-url: /python-java/asposecells.api/pasteoperationtype/
+weight: 4730
+url: "/python-java/asposecells.api/pasteoperationtype/"
+product_version: "26.11"
 ---
-
 ## PasteOperationType enumeration
 
-Utility class containing constants. Represents operation type when pasting range.
+Represents the operation type when pasting a range.
 
-## Values
+```python
+enum PasteOperationType
+```
 
-| Name | Description |
-| --- | --- |
-| NONE | No operation. |
-| ADD | Add |
-| SUBTRACT | Subtract |
-| MULTIPLY | Multiply |
-| DIVIDE | Divide |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| NONE |  | No operation. |
+| ADD |  | Add |
+| SUBTRACT |  | Subtract |
+| MULTIPLY |  | Multiply |
+| DIVIDE |  | Divide |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

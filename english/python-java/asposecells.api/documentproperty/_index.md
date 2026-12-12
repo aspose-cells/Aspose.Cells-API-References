@@ -2,110 +2,165 @@
 title: "DocumentProperty Class"
 linktitle: "DocumentProperty"
 articleTitle: "DocumentProperty"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a custom or built-in document property."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.DocumentProperty class. Represents a custom or built-in document property."
 type: docs
-weight: 1830
-url: /python-java/asposecells.api/documentproperty/
+weight: 2000
+url: "/python-java/asposecells.api/documentproperty/"
+keywords: "DocumentProperty, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## DocumentProperty class
 
 Represents a custom or built-in document property.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Name](#name) | String | Returns the name of the property. |
-| [Value](#value) | Object | Gets or sets the value of the property. |
-| [IsLinkedToContent](#islinkedtocontent) | boolean | Indicates whether this property is linked to content |
-| [Source](#source) | String | The linked content source. |
-| [Type](#type) | int | Gets the data type of the property. The value of the property is PropertyType integer constant. |
-| [IsGeneratedName](#isgeneratedname) | boolean | Returns true if this property does not have a name in the OLE2 storage and a unique name was generated only for the publ |
+```python
+class DocumentProperty
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [toString](#tostring) | Returns the property value as a string.
+| [getName](#getname)() | Returns the name of the property. |
+| [getSource](#getsource)() | The linked content source. |
+| [getType](#gettype)() | Gets the data type of the property. See PropertyType |
+| [getValue](#getvalue)() | Gets the value of the property. |
+| [isGeneratedName](#isgeneratedname)() | Returns true if this property does not have a name in the OLE2 storage and a unique name was generated only for the public API. |
+| [isLinkedToContent](#islinkedtocontent)() | Indicates whether this property is linked to content |
+| [setValue](#setvalue)(Any) | Sets the value of the property. |
+| [toBool](#tobool)() | Returns the property value as bool. |
+| [toDateTime](#todatetime)() | Returns the property value as DateTime in local timezone. |
+| [toDouble](#todouble)() | Returns the property value as double. |
+| [toInt](#toint)() | Returns the property value as integer. |
+| [toString](#tostring)() | Returns the property value as a string. |
 
-Converts a number property using Object.ToString(). Converts a boolean property |
-| [toInt](#toint) | Returns the property value as integer.
-
-Throws an exception if the property type is not PropertyType.Number. |
-| [toDouble](#todouble) | Returns the property value as double.
-
-Throws an exception if the property type is not PropertyType.Float. |
-| [toDateTime](#todatetime) | Returns the property value as DateTime in local timezone.
-
-Throws an exception if the property type is not PropertyType. |
-| [toBool](#tobool) | Returns the property value as bool.
-
-Throws an exception if the property type is not PropertyType.Boolean. |
-
-### DocumentProperty.Name property {#name}
+### getName() {#getname}
 
 Returns the name of the property.
 
-**Type:** String
+```python
+def getName(self) -> str
+```
 
-### DocumentProperty.Value property {#value}
+**Returns:** str
 
-Gets or sets the value of the property.
-
-**Type:** Object
-
-### DocumentProperty.IsLinkedToContent property {#islinkedtocontent}
-
-Indicates whether this property is linked to content
-
-**Type:** boolean
-
-### DocumentProperty.Source property {#source}
+### getSource() {#getsource}
 
 The linked content source.
 
-**Type:** String
+```python
+def getSource(self) -> str
+```
 
-### DocumentProperty.Type property {#type}
+**Returns:** str
 
-Gets the data type of the property. The value of the property is PropertyType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the data type of the property. See PropertyType
 
-### DocumentProperty.IsGeneratedName property {#isgeneratedname}
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### getValue() {#getvalue}
+
+Gets the value of the property.
+
+```python
+def getValue(self) -> Any
+```
+
+**Returns:** Any
+
+### isGeneratedName() {#isgeneratedname}
 
 Returns true if this property does not have a name in the OLE2 storage and a unique name was generated only for the public API.
 
-**Type:** boolean
+```python
+def isGeneratedName(self) -> bool
+```
 
-### toString() {#tostring}
+**Returns:** bool
 
-Returns the property value as a string.
+### isLinkedToContent() {#islinkedtocontent}
 
-Converts a number property using Object.ToString(). Converts a boolean property into "Y" or "N". Converts a date property into a short date string.
+Indicates whether this property is linked to content
 
-### toInt() {#toint}
+```python
+def isLinkedToContent(self) -> bool
+```
 
-Returns the property value as integer.
+**Returns:** bool
 
-Throws an exception if the property type is not PropertyType.Number.
+### setValue(Any) {#setvalue}
 
-### toDouble() {#todouble}
+Sets the value of the property.
 
-Returns the property value as double.
+```python
+def setValue(self, value : Any) -> None
+```
 
-Throws an exception if the property type is not PropertyType.Float.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | Any |  |
 
-### toDateTime() {#todatetime}
-
-Returns the property value as DateTime in local timezone.
-
-Throws an exception if the property type is not PropertyType.Date.
+**Returns:** None
 
 ### toBool() {#tobool}
 
 Returns the property value as bool.
 
-Throws an exception if the property type is not PropertyType.Boolean.
+```python
+def toBool(self) -> bool
+```
+
+**Returns:** bool
+
+### toDateTime() {#todatetime}
+
+Returns the property value as DateTime in local timezone.
+
+```python
+def toDateTime(self) -> DateTime
+```
+
+**Returns:** [DateTime](../../../asposecells.api/datetime/)
+
+### toDouble() {#todouble}
+
+Returns the property value as double.
+
+```python
+def toDouble(self) -> float
+```
+
+**Returns:** float
+
+### toInt() {#toint}
+
+Returns the property value as integer.
+
+```python
+def toInt(self) -> int
+```
+
+**Returns:** int
+
+### toString() {#tostring}
+
+Returns the property value as a string.
+
+```python
+def toString(self) -> str
+```
+
+**Returns:** str
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

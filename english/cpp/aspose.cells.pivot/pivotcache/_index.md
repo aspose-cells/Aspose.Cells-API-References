@@ -21,6 +21,8 @@ class PivotCache
 | Method | Description |
 | --- | --- |
 | virtual [Dispose()](./dispose/) | Release all resource. |
+| [GetAutoRefresh()](./getautorefresh/) | Gets or sets a value indicating whether the [PivotTable](../pivottable/) refreshes automatically. |
+| [GetDataSourceClean()](./getdatasourceclean/) | Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [GetMissingItemsLimit()](./getmissingitemslimit/) | Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/);. |
 | [GetPivotTables()](./getpivottables/) | Gets all pivot tables with this pivot cache. |
 | virtual [GetSourceType()](./getsourcetype/) | Gets the [PivotTableSourceType](../pivottablesourcetype/). |
@@ -31,6 +33,8 @@ class PivotCache
 | [PivotCache(const PivotCache\& src)](./pivotcache/) | Copy constructor. |
 | [Refresh(const PivotTableRefreshOption\& option)](./refresh/) | Refreshes data from the data source and calculates data for the view of all pivottables which data source is this pivot cache. |
 | [Refresh()](./refresh/) | Refreshes data from the data source and calculates data for the view of all pivottables which data source is this pivot cache. |
+| [SetAutoRefresh(bool value)](./setautorefresh/) | Gets or sets a value indicating whether the [PivotTable](../pivottable/) refreshes automatically. |
+| [SetDataSourceClean(bool value)](./setdatasourceclean/) | Gets or sets a value indicating whether to clear all existing records from the pivot cache before refresh. |
 | [SetMissingItemsLimit(int32_t value)](./setmissingitemslimit/) | Gets and sets the number of unused items to allow before discarding unused items. This value MUST be greater than -2 and less than 1048577. [PivotCacheMissingItemsLimitConst](../pivotcachemissingitemslimitconst/);. |
 | [~PivotCache()](./~pivotcache/) | Destructor. |
 ## Fields

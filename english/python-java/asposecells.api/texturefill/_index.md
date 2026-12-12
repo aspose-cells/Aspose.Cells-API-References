@@ -2,93 +2,240 @@
 title: "TextureFill Class"
 linktitle: "TextureFill"
 articleTitle: "TextureFill"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents texture fill format"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TextureFill class. Encapsulates the object that represents texture fill format"
 type: docs
-weight: 6830
-url: /python-java/asposecells.api/texturefill/
+weight: 7470
+url: "/python-java/asposecells.api/texturefill/"
+keywords: "TextureFill, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TextureFill class
 
 Encapsulates the object that represents texture fill format
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets and sets the texture type The value of the property is TextureType integer constant. |
-| [ImageData](#imagedata) | byte[] | Gets and sets the image data of the fill. |
-| [IsTiling](#istiling) | boolean | Indicates whether tile picture as texture. |
-| [PicFormatOption](#picformatoption) | PicFormatOption | Gets or sets picture format option. |
-| [TilePicOption](#tilepicoption) | TilePicOption | Gets or sets tile picture option. |
-| [PictureFormatType](#pictureformattype) | int | Gets and sets the picture format type. The value of the property is FillPictureType integer constant. |
-| [Scale](#scale) | float | Gets and sets the picture format scale. |
-| [Transparency](#transparency) | float | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+```python
+class TextureFill : Fill
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [equals](#equals) | / |
-| [hashCode](#hashcode) | Gets the hash code. |
+| [equals](../../asposecells.api/fill/#equals)(Any) | / |
+| [getImageData](#getimagedata)() | Gets the image data of the fill. |
+| [getPicFormatOption](#getpicformatoption)() | Gets picture format option. |
+| [getPictureFormatType](#getpictureformattype)() | Gets the picture format type. See FillPictureType |
+| [getScale](#getscale)() | Gets the picture format scale. |
+| [getTilePicOption](#gettilepicoption)() | Gets tile picture option. |
+| [getTransparency](#gettransparency)() | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [getType](#gettype)() | Gets the texture type See TextureType |
+| [hashCode](../../asposecells.api/fill/#hashcode)() | Gets the hash code. |
+| [isTiling](#istiling)() | Indicates whether tile picture as texture. |
+| [setImageData](#setimagedata)(list[int]) | Sets the image data of the fill. |
+| [setPicFormatOption](#setpicformatoption)(PicFormatOption) | Sets picture format option. |
+| [setPictureFormatType](#setpictureformattype)(int) | Sets the picture format type. See FillPictureType |
+| [setScale](#setscale)(float) | Sets the picture format scale. |
+| [setTilePicOption](#settilepicoption)(TilePicOption) | Sets tile picture option. |
+| [setTiling](#settiling)(bool) | Indicates whether tile picture as texture. |
+| [setTransparency](#settransparency)(float) | Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear). |
+| [setType](#settype)(int) | Sets the texture type See TextureType |
 
-### TextureFill.Type property {#type}
+### getImageData() {#getimagedata}
 
-Gets and sets the texture type The value of the property is TextureType integer constant.
+Gets the image data of the fill.
 
-**Type:** int
+```python
+def getImageData(self) -> list[int]
+```
 
-### TextureFill.ImageData property {#imagedata}
+**Returns:** list[int]
 
-Gets and sets the image data of the fill.
+### getPicFormatOption() {#getpicformatoption}
 
-**Type:** byte[]
+Gets picture format option.
 
-### TextureFill.IsTiling property {#istiling}
+```python
+def getPicFormatOption(self) -> PicFormatOption
+```
 
-Indicates whether tile picture as texture.
+**Returns:** [PicFormatOption](../../../asposecells.api/picformatoption/)
 
-**Type:** boolean
+### getPictureFormatType() {#getpictureformattype}
 
-### TextureFill.PicFormatOption property {#picformatoption}
+Gets the picture format type. See FillPictureType
 
-Gets or sets picture format option.
+```python
+def getPictureFormatType(self) -> int
+```
 
-**Type:** PicFormatOption
+**Returns:** int
 
-### TextureFill.TilePicOption property {#tilepicoption}
+### getScale() {#getscale}
 
-Gets or sets tile picture option.
+Gets the picture format scale.
 
-**Type:** TilePicOption
+```python
+def getScale(self) -> float
+```
 
-### TextureFill.PictureFormatType property {#pictureformattype}
+**Returns:** float
 
-Gets and sets the picture format type. The value of the property is FillPictureType integer constant.
+### getTilePicOption() {#gettilepicoption}
 
-**Type:** int
+Gets tile picture option.
 
-### TextureFill.Scale property {#scale}
+```python
+def getTilePicOption(self) -> TilePicOption
+```
 
-Gets and sets the picture format scale.
+**Returns:** [TilePicOption](../../../asposecells.api/tilepicoption/)
 
-**Type:** float
-
-### TextureFill.Transparency property {#transparency}
+### getTransparency() {#gettransparency}
 
 Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
 
-**Type:** float
+```python
+def getTransparency(self) -> float
+```
 
-### equals(obj) {#equals}
+**Returns:** float
 
-/
+### getType() {#gettype}
+
+Gets the texture type See TextureType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### isTiling() {#istiling}
+
+Indicates whether tile picture as texture.
+
+```python
+def isTiling(self) -> bool
+```
+
+**Returns:** bool
+
+### setImageData(list[int]) {#setimagedata}
+
+Sets the image data of the fill.
+
+```python
+def setImageData(self, value : list[int]) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| obj | Object |  |
+| value | list[int] |  |
 
-### hashCode() {#hashcode}
+**Returns:** None
 
-Gets the hash code.
+### setPicFormatOption(PicFormatOption) {#setpicformatoption}
+
+Sets picture format option.
+
+```python
+def setPicFormatOption(self, value : PicFormatOption) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | PicFormatOption |  |
+
+**Returns:** None
+
+### setPictureFormatType(int) {#setpictureformattype}
+
+Sets the picture format type. See FillPictureType
+
+```python
+def setPictureFormatType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setScale(float) {#setscale}
+
+Sets the picture format scale.
+
+```python
+def setScale(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setTilePicOption(TilePicOption) {#settilepicoption}
+
+Sets tile picture option.
+
+```python
+def setTilePicOption(self, value : TilePicOption) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | TilePicOption |  |
+
+**Returns:** None
+
+### setTiling(bool) {#settiling}
+
+Indicates whether tile picture as texture.
+
+```python
+def setTiling(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTransparency(float) {#settransparency}
+
+Returns or sets the degree of transparency of the area as a value from 0.0 (opaque) through 1.0 (clear).
+
+```python
+def setTransparency(self, value : float) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | float |  |
+
+**Returns:** None
+
+### setType(int) {#settype}
+
+Sets the texture type See TextureType
+
+```python
+def setType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### See Also
+
+* class [Fill](../fill/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

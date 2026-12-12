@@ -2,98 +2,157 @@
 title: "PivotFilterCollection Class"
 linktitle: "PivotFilterCollection"
 articleTitle: "PivotFilterCollection"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a collection of all the PivotFilter objects"
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotFilterCollection class. Represents a collection of all the PivotFilters."
 type: docs
-weight: 4650
-url: /python-java/asposecells.api/pivotfiltercollection/
+weight: 5170
+url: "/python-java/asposecells.api/pivotfiltercollection/"
+keywords: "PivotFilterCollection, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotFilterCollection class
 
-Represents a collection of all the PivotFilter objects
+Represents a collection of all the PivotFilters.
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Count](#count) | int |  |
-| [Item (int)](#itemint) | PivotFilter | Gets the pivotfilter object at the specific index. |
+```python
+class PivotFilterCollection : CollectionBase
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [add](#add) | Adds a PivotFilter Object to the specific type |
-| [addTop10Filter](#addtop10filter) |  |
-| [addValueFilter](#addvaluefilter) |  |
-| [addLabelFilter](#addlabelfilter) |  |
-| [addDateFilter](#adddatefilter) |  |
-| [clearFilter](#clearfilter) | Clear PivotFilter from the specific PivotField |
-| [clear](#clear) |  |
-| [removeAt](#removeat) |  |
-| [iterator](#iterator) |  |
-| [get](#get) | Reserved for internal use. |
-| [contains](#contains) | Reserved for internal use. |
-| [indexOf](#indexof) | Reserved for internal use. |
+| [add](#add)(int, int) | :deprecated: Use PivotFilterCollection.AddValueFilter(),AddTop10Filter(),AddLabelFilter() and AddDateFilter() methods,instead. |
+| [add](../../asposecells.api/collectionbase/#add)(Any) | Adds an item to the CollectionBase instance. |
+| [addDateFilter](#adddatefilter)(int, int, DateTime, DateTime) | Filters by date setting of row or column pivot field. |
+| [addLabelFilter](#addlabelfilter)(int, int, str, str) | Filters by captions of row or column pivot field. |
+| [addTop10Filter](#addtop10filter)(int, int, int, bool, int) | Filters by values of data pivot field. |
+| [addValueFilter](#addvaluefilter)(int, int, int, float, float) | Filters by values of data pivot field. |
+| [clear](../../asposecells.api/collectionbase/#clear)() | Removes all objects from the CollectionBase instance. |
+| [clearFilter](#clearfilter)(int) | Clear PivotFilter from the specific PivotField |
+| [contains](../../asposecells.api/collectionbase/#contains)(Any) | Return whether instance contains this object |
+| [get](#get)(int) | Gets the pivotfilter object at the specific index. |
+| [getCount](../../asposecells.api/collectionbase/#getcount)() | Gets the number of elements contained in the CollectionBase instance. |
+| [indexOf](../../asposecells.api/collectionbase/#indexof)(Any) | Determines the index of a specific item in the CollectionBase instance. |
+| [iterator](../../asposecells.api/collectionbase/#iterator)() | Returns an enumerator that iterates through the CollectionBase instance. |
+| [removeAt](../../asposecells.api/collectionbase/#removeat)(int) | Removes the item at the specified index. |
 
-### PivotFilterCollection.Count property {#count}
+### add(int, int) {#add}
 
-**Type:** int
+:deprecated: Use PivotFilterCollection.AddValueFilter(),AddTop10Filter(),AddLabelFilter() and AddDateFilter() methods,instead.
 
-### PivotFilterCollection.Item (int) property {#itemint}
-
-Gets the pivotfilter object at the specific index.
-
-**Type:** PivotFilter
-
-### add(fieldIndex, type) (1 of 2) {#add}
-
-Adds a PivotFilter Object to the specific type
+```python
+def add(self, fieldIndex : int, type : int) -> int
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fieldIndex | int | the PivotField index |
-| type | int | A PivotFilterType value. the PivotFilter type |
+| fieldIndex | int |  |
+| type | int |  |
 
-**Returns:** the index of the PivotFilter Object in this PivotFilterCollection.
+**Returns:** int
 
----
+### addDateFilter(int, int, DateTime, DateTime) {#adddatefilter}
 
-### add(value) (2 of 2) {#add-1}
+Filters by date setting of row or column pivot field.
 
-Reserved for internal use.
+```python
+def addDateFilter(self, baseFieldIndex : int, type : int, dateTime1 : DateTime, dateTime2 : DateTime) -> PivotFilter
+```
 
-### addTop10Filter(baseFieldIndex, valueFieldIndex, type, isTop, itemCount) {#addtop10filter}
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldIndex | int | The index of field in the source. |
+| type | int | PivotFilterType. The type of filtering data. |
+| dateTime1 | DateTime | The date label of filter condition |
+| dateTime2 | DateTime | The upper-bound date label of between filter condition |
 
-### addValueFilter(baseFieldIndex, valueFieldIndex, type, value1, value2) {#addvaluefilter}
+**Returns:** [PivotFilter](../../../asposecells.api/pivotfilter/)
 
-### addLabelFilter(baseFieldIndex, type, label1, label2) {#addlabelfilter}
+### addLabelFilter(int, int, str, str) {#addlabelfilter}
 
-### addDateFilter(baseFieldIndex, type, dateTime1, dateTime2) {#adddatefilter}
+Filters by captions of row or column pivot field.
 
-### clearFilter(fieldIndex) {#clearfilter}
+```python
+def addLabelFilter(self, baseFieldIndex : int, type : int, label1 : str, label2 : str) -> PivotFilter
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldIndex | int | The index of field in the source. |
+| type | int | PivotFilterType. The type of filtering data. |
+| label1 | str | The label of filter condition |
+| label2 | str | The upper-bound label of between filter condition |
+
+**Returns:** [PivotFilter](../../../asposecells.api/pivotfilter/)
+
+### addTop10Filter(int, int, int, bool, int) {#addtop10filter}
+
+Filters by values of data pivot field.
+
+```python
+def addTop10Filter(self, baseFieldIndex : int, valueFieldIndex : int, type : int, isTop : bool, itemCount : int) -> PivotFilter
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldIndex | int | The index of field in the source. |
+| valueFieldIndex | int | The index of data field in the data region. |
+| type | int | PivotFilterType. The type of filtering data. Only can be Count,Sum and Percent. |
+| isTop | bool | Indicates whether filter from top or bottom |
+| itemCount | int | The item count |
+
+**Returns:** [PivotFilter](../../../asposecells.api/pivotfilter/)
+
+### addValueFilter(int, int, int, float, float) {#addvaluefilter}
+
+Filters by values of data pivot field.
+
+```python
+def addValueFilter(self, baseFieldIndex : int, valueFieldIndex : int, type : int, value1 : float, value2 : float) -> PivotFilter
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| baseFieldIndex | int | The index of field in the source. |
+| valueFieldIndex | int | The index of value field in the value region. |
+| type | int | PivotFilterType. The type of filtering data. |
+| value1 | float | The value of filter condition |
+| value2 | float | The upper-bound value of between filter condition |
+
+**Returns:** [PivotFilter](../../../asposecells.api/pivotfilter/)
+
+### clearFilter(int) {#clearfilter}
 
 Clear PivotFilter from the specific PivotField
 
+```python
+def clearFilter(self, fieldIndex : int) -> None
+```
+
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fieldIndex | int | the PivotField index |
 
-### clear() {#clear}
+**Returns:** None
 
-### removeAt(index) {#removeat}
+### get(int) {#get}
 
-### iterator() {#iterator}
+Gets the pivotfilter object at the specific index.
 
-### get(index) {#get}
+```python
+def get(self, index : int) -> PivotFilter
+```
 
-Reserved for internal use.
+| Parameter | Type | Description |
+| --- | --- | --- |
+| index | int |  |
 
-### contains(value) {#contains}
+**Returns:** [PivotFilter](../../../asposecells.api/pivotfilter/)
 
-Reserved for internal use.
+### See Also
 
-### indexOf(value) {#indexof}
+* class [CollectionBase](../collectionbase/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
 
-Reserved for internal use.

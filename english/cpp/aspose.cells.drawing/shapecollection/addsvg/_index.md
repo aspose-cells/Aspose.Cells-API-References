@@ -4,7 +4,7 @@ linktitle: AddSvg
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddSvg method. Adds svg image in C++.'
 type: docs
-weight: 3700
+weight: 3800
 url: /cpp/aspose.cells.drawing/shapecollection/addsvg/
 ---
 ## ShapeCollection::AddSvg method

@@ -4,7 +4,7 @@ linktitle: AddOval
 second_title: Aspose.Cells for C++ API Reference
 description: 'Aspose::Cells::Drawing::ShapeCollection::AddOval method. Adds a Oval to the worksheet in C++.'
 type: docs
-weight: 2600
+weight: 2700
 url: /cpp/aspose.cells.drawing/shapecollection/addoval/
 ---
 ## ShapeCollection::AddOval method

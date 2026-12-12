@@ -2,39 +2,62 @@
 title: "HorizontalPageBreak Class"
 linktitle: "HorizontalPageBreak"
 articleTitle: "HorizontalPageBreak"
-second_title: "Aspose.Cells for Python via Java"
-description: "Encapsulates the object that represents a horizontal page break."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.HorizontalPageBreak class. Encapsulates the object that represents a horizontal page break."
 type: docs
-weight: 2830
-url: /python-java/asposecells.api/horizontalpagebreak/
+weight: 3060
+url: "/python-java/asposecells.api/horizontalpagebreak/"
+keywords: "HorizontalPageBreak, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## HorizontalPageBreak class
 
 Encapsulates the object that represents a horizontal page break.
 
-## Properties
+```python
+class HorizontalPageBreak
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [StartColumn](#startcolumn) | int | Gets the start column index of this horizontal page break. |
-| [EndColumn](#endcolumn) | int | Gets the end column index of this horizontal page break. |
-| [Row](#row) | int | Gets the zero based row index. |
+## Methods
 
-### HorizontalPageBreak.StartColumn property {#startcolumn}
+| Name | Description |
+| --- | --- |
+| [getEndColumn](#getendcolumn)() | Gets the end column index of this horizontal page break. |
+| [getRow](#getrow)() | Gets the zero based row index. |
+| [getStartColumn](#getstartcolumn)() | Gets the start column index of this horizontal page break. |
 
-Gets the start column index of this horizontal page break.
-
-**Type:** int
-
-### HorizontalPageBreak.EndColumn property {#endcolumn}
+### getEndColumn() {#getendcolumn}
 
 Gets the end column index of this horizontal page break.
 
-**Type:** int
+```python
+def getEndColumn(self) -> int
+```
 
-### HorizontalPageBreak.Row property {#row}
+**Returns:** int
+
+### getRow() {#getrow}
 
 Gets the zero based row index.
 
-**Type:** int
+```python
+def getRow(self) -> int
+```
+
+**Returns:** int
+
+### getStartColumn() {#getstartcolumn}
+
+Gets the start column index of this horizontal page break.
+
+```python
+def getStartColumn(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

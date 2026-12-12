@@ -2,202 +2,403 @@
 title: "JsonSaveOptions Class"
 linktitle: "JsonSaveOptions"
 articleTitle: "JsonSaveOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options of saving the workbook as a json file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.JsonSaveOptions class. Represents the options of saving the workbook as a JSON file."
 type: docs
-weight: 3200
-url: /python-java/asposecells.api/jsonsaveoptions/
+weight: 3560
+url: "/python-java/asposecells.api/jsonsaveoptions/"
+keywords: "JsonSaveOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## JsonSaveOptions class
 
-Represents the options of saving the workbook as a json file.
+Represents the options of saving the workbook as a JSON file.
+
+```python
+class JsonSaveOptions : SaveOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [JsonSaveOptions](#constructor) | Creates options for saving json file. |
+| [JsonSaveOptions](#constructor)() | Initializes a new instance of the JsonSaveOptions class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [ExportStylePool](#exportstylepool) | boolean |  |
-| [ExportHyperlinkType](#exporthyperlinktype) | int | Represents the type of exporting hyperlink to json. The value of the property is JsonExportHyperlinkType integer constan |
-| [SkipEmptyRows](#skipemptyrows) | boolean | Indicates whether skipping emtpy rows. |
-| [SheetIndexes](#sheetindexes) | int[] | Represents the indexes of exported sheets. |
-| [Schemas](#schemas) | String[] |  |
-| [ExportArea](#exportarea) | CellArea | Gets or sets the exporting range. |
-| [HasHeaderRow](#hasheaderrow) | boolean | Indicates whether the range contains header row. |
-| [ExportAsString](#exportasstring) | boolean | Exports the string value of the cells to json. |
-| [Indent](#indent) | String | Indicates the indent. If the indent is null or empty, the exported json is not formatted. |
-| [ExportNestedStructure](#exportnestedstructure) | boolean | Exported as parent-child hierarchy Json structure. |
-| [ExportEmptyCells](#exportemptycells) | boolean | Indicates whether exporting empty cells as null. |
-| [AlwaysExportAsJsonObject](#alwaysexportasjsonobject) | boolean | Indicates whether always exporting excel to json as object, even there is only a worksheet in the file. |
-| [ToExcelStruct](#toexcelstruct) | boolean | Indicates whether converting to json struct of the Excel file. Only for converting range to JSON. |
-| [SaveFormat](#saveformat) | int | Gets the save file format. The value of the property is SaveFormat integer constant. |
-| [ClearData](#cleardata) | boolean | Make the workbook empty after saving the file. |
-| [CachedFileFolder](#cachedfilefolder) | String | The cached file folder is used to store some large data. |
-| [ValidateMergedAreas](#validatemergedareas) | boolean | Indicates whether validate merged cells before saving the file. The default value is false. |
-| [MergeAreas](#mergeareas) | boolean | Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is  |
-| [CreateDirectory](#createdirectory) | boolean | If true and the directory does not exist, the directory will be automatically created before saving the file. The defaul |
-| [SortNames](#sortnames) | boolean | Indicates whether sorting defined names before saving file. |
-| [SortExternalNames](#sortexternalnames) | boolean | Indicates whether sorting external defined names before saving file. |
-| [RefreshChartCache](#refreshchartcache) | boolean | Indicates whether refreshing chart cache data |
-| [WarningCallback](#warningcallback) | IWarningCallback | Gets or sets warning callback. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean |  |
-| [UpdateSmartArt](#updatesmartart) | boolean | Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSm |
-| [EncryptDocumentProperties](#encryptdocumentproperties) | boolean |  |
+| Name | Description |
+| --- | --- |
+| [getAlwaysExportAsJsonObject](#getalwaysexportasjsonobject)() | Indicates whether always exporting excel to json as object, even there is only a worksheet in the file. |
+| [getCachedFileFolder](../../asposecells.api/saveoptions/#getcachedfilefolder)() | The folder for temporary files that may be used as data cache. |
+| [getCheckExcelRestriction](../../asposecells.api/saveoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [getClearData](../../asposecells.api/saveoptions/#getcleardata)() | Make the workbook empty after saving the file. |
+| [getCreateDirectory](../../asposecells.api/saveoptions/#getcreatedirectory)() | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [getEncryptDocumentProperties](../../asposecells.api/saveoptions/#getencryptdocumentproperties)() | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [getExportArea](#getexportarea)() | Gets the exporting range. |
+| [getExportAsString](#getexportasstring)() | Exports the string value of the cells to json. |
+| [getExportEmptyCells](#getexportemptycells)() | Indicates whether exporting empty cells as null. |
+| [getExportHyperlinkType](#getexporthyperlinktype)() | Represents the type of exporting hyperlink to json. See JsonExportHyperlinkType |
+| [getExportNestedStructure](#getexportnestedstructure)() | Exported as parent-child hierarchy Json structure. |
+| [getExportStylePool](#getexportstylepool)() | Indicates whether to export styles collectively or individually to each cell. |
+| [getIndent](#getindent)() | Indicates the indent. |
+| [getMergeAreas](../../asposecells.api/saveoptions/#getmergeareas)() | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [getRefreshChartCache](../../asposecells.api/saveoptions/#getrefreshchartcache)() | Indicates whether to cache the latest data of the chart. |
+| [getSaveFormat](../../asposecells.api/saveoptions/#getsaveformat)() | Gets the save file format. See SaveFormat |
+| [getSchemas](#getschemas)() | The original json schema of each worksheet. |
+| [getSheetIndexes](#getsheetindexes)() | Represents the indexes of exported sheets. |
+| [getSkipEmptyRows](#getskipemptyrows)() | Indicates whether skipping emtpy rows. |
+| [getSortExternalNames](../../asposecells.api/saveoptions/#getsortexternalnames)() | Indicates whether sorting external defined names before saving file. |
+| [getSortNames](../../asposecells.api/saveoptions/#getsortnames)() | Indicates whether sorting defined names before saving file. |
+| [getToExcelStruct](#gettoexcelstruct)() | Indicates whether converting to json struct of the Excel file. |
+| [getUpdateSmartArt](../../asposecells.api/saveoptions/#getupdatesmartart)() | Indicates whether updating smart art setting. The default value is false. |
+| [getValidateMergedAreas](../../asposecells.api/saveoptions/#getvalidatemergedareas)() | Indicates whether validate merged cells before saving the file. |
+| [getWarningCallback](../../asposecells.api/saveoptions/#getwarningcallback)() | Gets warning callback. |
+| [hasHeaderRow](#hasheaderrow)() | Indicates whether the range contains header row. |
+| [setAlwaysExportAsJsonObject](#setalwaysexportasjsonobject)(bool) | Indicates whether always exporting excel to json as object, even there is only a worksheet in the file. |
+| [setCachedFileFolder](../../asposecells.api/saveoptions/#setcachedfilefolder)(str) | The folder for temporary files that may be used as data cache. |
+| [setCheckExcelRestriction](../../asposecells.api/saveoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K, it will be truncated. |
+| [setClearData](../../asposecells.api/saveoptions/#setcleardata)(bool) | Make the workbook empty after saving the file. |
+| [setCreateDirectory](../../asposecells.api/saveoptions/#setcreatedirectory)(bool) | If true and the directory does not exist, the directory will be automatically created before saving the file. |
+| [setEncryptDocumentProperties](../../asposecells.api/saveoptions/#setencryptdocumentproperties)(bool) | Indicates whether encrypt document properties when saving as .xls file. The default value is true. |
+| [setExportArea](#setexportarea)(CellArea) | Sets the exporting range. |
+| [setExportAsString](#setexportasstring)(bool) | Exports the string value of the cells to json. |
+| [setExportEmptyCells](#setexportemptycells)(bool) | Indicates whether exporting empty cells as null. |
+| [setExportHyperlinkType](#setexporthyperlinktype)(int) | Represents the type of exporting hyperlink to json. See JsonExportHyperlinkType |
+| [setExportNestedStructure](#setexportnestedstructure)(bool) | Exported as parent-child hierarchy Json structure. |
+| [setExportStylePool](#setexportstylepool)(bool) | Indicates whether to export styles collectively or individually to each cell. |
+| [setHasHeaderRow](#sethasheaderrow)(bool) | Indicates whether the range contains header row. |
+| [setIndent](#setindent)(str) | Indicates the indent. |
+| [setMergeAreas](../../asposecells.api/saveoptions/#setmergeareas)(bool) | Indicates whether merge the areas of conditional formatting and validation before saving the file. |
+| [setRefreshChartCache](../../asposecells.api/saveoptions/#setrefreshchartcache)(bool) | Indicates whether to cache the latest data of the chart. |
+| [setSchemas](#setschemas)(list[str]) | The original json schema of each worksheet. |
+| [setSheetIndexes](#setsheetindexes)(list[int]) | Represents the indexes of exported sheets. |
+| [setSkipEmptyRows](#setskipemptyrows)(bool) | Indicates whether skipping emtpy rows. |
+| [setSortExternalNames](../../asposecells.api/saveoptions/#setsortexternalnames)(bool) | Indicates whether sorting external defined names before saving file. |
+| [setSortNames](../../asposecells.api/saveoptions/#setsortnames)(bool) | Indicates whether sorting defined names before saving file. |
+| [setToExcelStruct](#settoexcelstruct)(bool) | Indicates whether converting to json struct of the Excel file. |
+| [setUpdateSmartArt](../../asposecells.api/saveoptions/#setupdatesmartart)(bool) | Indicates whether updating smart art setting. The default value is false. |
+| [setValidateMergedAreas](../../asposecells.api/saveoptions/#setvalidatemergedareas)(bool) | Indicates whether validate merged cells before saving the file. |
+| [setWarningCallback](../../asposecells.api/saveoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
 ### JsonSaveOptions() {#constructor}
 
-Creates options for saving json file.
+Initializes a new instance of the JsonSaveOptions class.
 
-### JsonSaveOptions.ExportStylePool property {#exportstylepool}
-
-**Type:** boolean
-
-### JsonSaveOptions.ExportHyperlinkType property {#exporthyperlinktype}
-
-Represents the type of exporting hyperlink to json. The value of the property is JsonExportHyperlinkType integer constant. The default value is JsonExportHyperlinkType.DISPLAY_STRING ;
-
-**Type:** int
-
-### JsonSaveOptions.SkipEmptyRows property {#skipemptyrows}
-
-Indicates whether skipping emtpy rows.
-
-**Type:** boolean
-
-### JsonSaveOptions.SheetIndexes property {#sheetindexes}
-
-Represents the indexes of exported sheets.
-
-**Type:** int[]
-
-### JsonSaveOptions.Schemas property {#schemas}
-
-**Type:** String[]
-
-### JsonSaveOptions.ExportArea property {#exportarea}
-
-Gets or sets the exporting range.
-
-**Type:** CellArea
-
-### JsonSaveOptions.HasHeaderRow property {#hasheaderrow}
-
-Indicates whether the range contains header row.
-
-**Type:** boolean
-
-### JsonSaveOptions.ExportAsString property {#exportasstring}
-
-Exports the string value of the cells to json.
-
-**Type:** boolean
-
-### JsonSaveOptions.Indent property {#indent}
-
-Indicates the indent. If the indent is null or empty, the exported json is not formatted.
-
-**Type:** String
-
-### JsonSaveOptions.ExportNestedStructure property {#exportnestedstructure}
-
-Exported as parent-child hierarchy Json structure.
-
-**Type:** boolean
-
-### JsonSaveOptions.ExportEmptyCells property {#exportemptycells}
-
-Indicates whether exporting empty cells as null.
-
-**Type:** boolean
-
-### JsonSaveOptions.AlwaysExportAsJsonObject property {#alwaysexportasjsonobject}
+### getAlwaysExportAsJsonObject() {#getalwaysexportasjsonobject}
 
 Indicates whether always exporting excel to json as object, even there is only a worksheet in the file.
 
-**Type:** boolean
+```python
+def getAlwaysExportAsJsonObject(self) -> bool
+```
 
-### JsonSaveOptions.ToExcelStruct property {#toexcelstruct}
+**Returns:** bool
 
-Indicates whether converting to json struct of the Excel file. Only for converting range to JSON.
+### getExportArea() {#getexportarea}
 
-**Type:** boolean
+Gets the exporting range.
 
-### JsonSaveOptions.SaveFormat property {#saveformat}
+```python
+def getExportArea(self) -> CellArea
+```
 
-Gets the save file format. The value of the property is SaveFormat integer constant.
+**Returns:** [CellArea](../../../asposecells.api/cellarea/)
 
-**Type:** int
+### getExportAsString() {#getexportasstring}
 
-### JsonSaveOptions.ClearData property {#cleardata}
+Exports the string value of the cells to json.
 
-Make the workbook empty after saving the file.
+```python
+def getExportAsString(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### JsonSaveOptions.CachedFileFolder property {#cachedfilefolder}
+### getExportEmptyCells() {#getexportemptycells}
 
-The cached file folder is used to store some large data.
+Indicates whether exporting empty cells as null.
 
-**Type:** String
+```python
+def getExportEmptyCells(self) -> bool
+```
 
-### JsonSaveOptions.ValidateMergedAreas property {#validatemergedareas}
+**Returns:** bool
 
-Indicates whether validate merged cells before saving the file. The default value is false.
+### getExportHyperlinkType() {#getexporthyperlinktype}
 
-**Type:** boolean
+Represents the type of exporting hyperlink to json. See JsonExportHyperlinkType
 
-### JsonSaveOptions.MergeAreas property {#mergeareas}
+```python
+def getExportHyperlinkType(self) -> int
+```
 
-Indicates whether merge the areas of conditional formatting and validation before saving the file. The default value is false.
+**Returns:** int
 
-**Type:** boolean
+### getExportNestedStructure() {#getexportnestedstructure}
 
-### JsonSaveOptions.CreateDirectory property {#createdirectory}
+Exported as parent-child hierarchy Json structure.
 
-If true and the directory does not exist, the directory will be automatically created before saving the file. The default value is false.
+```python
+def getExportNestedStructure(self) -> bool
+```
 
-**Type:** boolean
+**Returns:** bool
 
-### JsonSaveOptions.SortNames property {#sortnames}
+### getExportStylePool() {#getexportstylepool}
 
-Indicates whether sorting defined names before saving file.
+Indicates whether to export styles collectively or individually to each cell.
 
-**Type:** boolean
+```python
+def getExportStylePool(self) -> bool
+```
 
-### JsonSaveOptions.SortExternalNames property {#sortexternalnames}
+**Returns:** bool
 
-Indicates whether sorting external defined names before saving file.
+### getIndent() {#getindent}
 
-**Type:** boolean
+Indicates the indent.
 
-### JsonSaveOptions.RefreshChartCache property {#refreshchartcache}
+```python
+def getIndent(self) -> str
+```
 
-Indicates whether refreshing chart cache data
+**Returns:** str
 
-**Type:** boolean
+### getSchemas() {#getschemas}
 
-### JsonSaveOptions.WarningCallback property {#warningcallback}
+The original json schema of each worksheet.
 
-Gets or sets warning callback.
+```python
+def getSchemas(self) -> list[str]
+```
 
-**Type:** IWarningCallback
+**Returns:** list[str]
 
-### JsonSaveOptions.CheckExcelRestriction property {#checkexcelrestriction}
+### getSheetIndexes() {#getsheetindexes}
 
-**Type:** boolean
+Represents the indexes of exported sheets.
 
-### JsonSaveOptions.UpdateSmartArt property {#updatesmartart}
+```python
+def getSheetIndexes(self) -> list[int]
+```
 
-Indicates whether updating smart art setting. The default value is false. Only effects after calling Shape.GetResultOfSmartArt() method and the cached shapes exist in the template file.
+**Returns:** list[int]
 
-**Type:** boolean
+### getSkipEmptyRows() {#getskipemptyrows}
 
-### JsonSaveOptions.EncryptDocumentProperties property {#encryptdocumentproperties}
+Indicates whether skipping emtpy rows.
 
-**Type:** boolean
+```python
+def getSkipEmptyRows(self) -> bool
+```
+
+**Returns:** bool
+
+### getToExcelStruct() {#gettoexcelstruct}
+
+Indicates whether converting to json struct of the Excel file.
+
+```python
+def getToExcelStruct(self) -> bool
+```
+
+**Returns:** bool
+
+### hasHeaderRow() {#hasheaderrow}
+
+Indicates whether the range contains header row.
+
+```python
+def hasHeaderRow(self) -> bool
+```
+
+**Returns:** bool
+
+### setAlwaysExportAsJsonObject(bool) {#setalwaysexportasjsonobject}
+
+Indicates whether always exporting excel to json as object, even there is only a worksheet in the file.
+
+```python
+def setAlwaysExportAsJsonObject(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setExportArea(CellArea) {#setexportarea}
+
+Sets the exporting range.
+
+```python
+def setExportArea(self, value : CellArea) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | CellArea |  |
+
+**Returns:** None
+
+### setExportAsString(bool) {#setexportasstring}
+
+Exports the string value of the cells to json.
+
+```python
+def setExportAsString(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setExportEmptyCells(bool) {#setexportemptycells}
+
+Indicates whether exporting empty cells as null.
+
+```python
+def setExportEmptyCells(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setExportHyperlinkType(int) {#setexporthyperlinktype}
+
+Represents the type of exporting hyperlink to json. See JsonExportHyperlinkType
+
+```python
+def setExportHyperlinkType(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setExportNestedStructure(bool) {#setexportnestedstructure}
+
+Exported as parent-child hierarchy Json structure.
+
+```python
+def setExportNestedStructure(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setExportStylePool(bool) {#setexportstylepool}
+
+Indicates whether to export styles collectively or individually to each cell.
+
+```python
+def setExportStylePool(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasHeaderRow(bool) {#sethasheaderrow}
+
+Indicates whether the range contains header row.
+
+```python
+def setHasHeaderRow(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setIndent(str) {#setindent}
+
+Indicates the indent.
+
+```python
+def setIndent(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSchemas(list[str]) {#setschemas}
+
+The original json schema of each worksheet.
+
+```python
+def setSchemas(self, value : list[str]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[str] |  |
+
+**Returns:** None
+
+### setSheetIndexes(list[int]) {#setsheetindexes}
+
+Represents the indexes of exported sheets.
+
+```python
+def setSheetIndexes(self, value : list[int]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[int] |  |
+
+**Returns:** None
+
+### setSkipEmptyRows(bool) {#setskipemptyrows}
+
+Indicates whether skipping emtpy rows.
+
+```python
+def setSkipEmptyRows(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setToExcelStruct(bool) {#settoexcelstruct}
+
+Indicates whether converting to json struct of the Excel file.
+
+```python
+def setToExcelStruct(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [SaveOptions](../saveoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

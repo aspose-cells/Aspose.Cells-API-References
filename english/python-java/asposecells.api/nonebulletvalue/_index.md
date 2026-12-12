@@ -2,33 +2,51 @@
 title: "NoneBulletValue Class"
 linktitle: "NoneBulletValue"
 articleTitle: "NoneBulletValue"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents no bullet."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.NoneBulletValue class. Represents no bullet."
 type: docs
-weight: 3890
-url: /python-java/asposecells.api/nonebulletvalue/
+weight: 4370
+url: "/python-java/asposecells.api/nonebulletvalue/"
+keywords: "NoneBulletValue, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## NoneBulletValue class
 
 Represents no bullet.
+
+```python
+class NoneBulletValue : BulletValue
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [NoneBulletValue](#constructor) |  |
+| [NoneBulletValue](#constructor)() | Initializes a new instance of the NoneBulletValue class. |
 
-## Properties
+## Methods
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Gets the type of the bullet's value. The value of the property is BulletType integer constant. |
+| Name | Description |
+| --- | --- |
+| [getType](#gettype)() | Gets the type of the bullet's value. See BulletType |
 
 ### NoneBulletValue() {#constructor}
 
-### NoneBulletValue.Type property {#type}
+Initializes a new instance of the NoneBulletValue class.
 
-Gets the type of the bullet's value. The value of the property is BulletType integer constant.
+### getType() {#gettype}
 
-**Type:** int
+Gets the type of the bullet's value. See BulletType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [BulletValue](../bulletvalue/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

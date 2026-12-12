@@ -2,351 +2,470 @@
 title: "TxtLoadOptions Class"
 linktitle: "TxtLoadOptions"
 articleTitle: "TxtLoadOptions"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the options for loading text file."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.TxtLoadOptions class. Represents the options for loading text file."
 type: docs
-weight: 7150
-url: /python-java/asposecells.api/txtloadoptions/
+weight: 7800
+url: "/python-java/asposecells.api/txtloadoptions/"
+keywords: "TxtLoadOptions, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## TxtLoadOptions class
 
 Represents the options for loading text file.
+
+```python
+class TxtLoadOptions : AbstractTextLoadOptions
+```
 
 ## Constructors
 
 | Name | Description |
 | --- | --- |
-| [TxtLoadOptions](#constructor) | Creates the options for loading text file. The default load file type is CSV . |
-| [TxtLoadOptions](#constructor) | Creates the options for loading text file. |
-
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [Separator](#separator) | char | Gets and sets character separator of text file. |
-| [SeparatorString](#separatorstring) | String | Gets and sets a string value as separator. |
-| [IsMultiEncoded](#ismultiencoded) | boolean | True means that the file contains several encoding. |
-| [PreferredParsers](#preferredparsers) | ICustomParser[] | Gets and sets preferred value parsers for loading text file. parsers[0] is the parser will be used for the first column  |
-| [HasFormula](#hasformula) | boolean | Indicates whether the text is formula if it starts with "=". |
-| [HasTextQualifier](#hastextqualifier) | boolean | Whether there is text qualifier for cell value. Default is true. |
-| [TextQualifier](#textqualifier) | char | Specifies the text qualifier for cell values. Default qualifier is '"'. When setting this property, HasTextQualifier wil |
-| [TreatConsecutiveDelimitersAsOne](#treatconsecutivedelimitersasone) | boolean | Whether consecutive delimiters should be treated as one. |
-| [TreatQuotePrefixAsValue](#treatquoteprefixasvalue) | boolean | Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it |
-| [ExtendToNextSheet](#extendtonextsheet) | boolean | Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false. If this property is  |
-| [HeaderRowsCount](#headerrowscount) | int | The count of header rows to be repeated for extended sheets. The header rows specified by this property will be duplicat |
-| [HeaderColumnsCount](#headercolumnscount) | int | The count of header columns to be repeated for extended sheets. The header columns specified by this property will be du |
-| [MaxRowCount](#maxrowcount) | int | The maximum count of rows to be imported for one sheet. Those rows exceeding this limit will be ignored or extended to n |
-| [MaxColumnCount](#maxcolumncount) | int | The maximum count of columns to be imported for one sheet. Those columns exceeding this limit will be ignored or extende |
-| [Encoding](#encoding) | Encoding | Gets and sets the default encoding. Only applies for csv file. |
-| [LoadStyleStrategy](#loadstylestrategy) | int | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. The value of |
-| [ConvertNumericData](#convertnumericdata) | boolean | Gets or sets a value that indicates whether the string in text file is converted to numeric data. |
-| [ConvertDateTimeData](#convertdatetimedata) | boolean | Gets or sets a value that indicates whether the string in text file is converted to date data. |
-| [KeepPrecision](#keepprecision) | boolean | Indicates whether not parsing a string value if the length is 15. |
-| [LoadFormat](#loadformat) | int | Gets the load format. The value of the property is LoadFormat integer constant. |
-| [Password](#password) | String | Gets and set the password of the workbook. |
-| [ParsingFormulaOnOpen](#parsingformulaonopen) | boolean | Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file becau |
-| [ParsingPivotCachedRecords](#parsingpivotcachedrecords) | boolean | Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel |
-| [LanguageCode](#languagecode) | int | Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value |
-| [Region](#region) | int | Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the propert |
-| [Locale](#locale) | Locale | Gets and sets the Locale used for workbook at the time the file was loaded. |
-| [DefaultStyleSettings](#defaultstylesettings) | DefaultStyleSettings | Gets the default style settings for initializing styles of the workbook |
-| [StandardFont](#standardfont) | String | Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This pr |
-| [StandardFontSize](#standardfontsize) | float | Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This p |
-| [InterruptMonitor](#interruptmonitor) | AbstractInterruptMonitor | Gets and sets the interrupt monitor. |
-| [IgnoreNotPrinted](#ignorenotprinted) | boolean | Ignore the data which are not printed if directly printing the file Only for xlsx file. |
-| [CheckDataValid](#checkdatavalid) | boolean | Check whether data is valid in the template file. |
-| [CheckExcelRestriction](#checkexcelrestriction) | boolean | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputt |
-| [KeepUnparsedData](#keepunparseddata) | boolean | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For sce |
-| [LoadFilter](#loadfilter) | LoadFilter | The filter to denote how to load data. |
-| [LightCellsDataHandler](#lightcellsdatahandler) | LightCellsDataHandler | The data handler for processing cells data when reading template file. |
-| [MemorySetting](#memorysetting) | int | Gets or sets the memory usage options. The value of the property is MemorySetting integer constant. |
-| [AutoFitterOptions](#autofitteroptions) | AutoFitterOptions | Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now. |
-| [AutoFilter](#autofilter) | boolean | Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the correspondin |
-| [FontConfigs](#fontconfigs) | IndividualFontConfigs | Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
-| [IgnoreUselessShapes](#ignoreuselessshapes) | boolean | Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identica |
-| [PreservePaddingSpacesInFormula](#preservepaddingspacesinformula) | boolean | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting |
+| [TxtLoadOptions](#constructor)() | Initializes a new instance of the TxtLoadOptions class. |
+| [TxtLoadOptions](#constructor_1)(int) | Initializes a new instance of the TxtLoadOptions class. |
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [setPaperSize](#setpapersize) | Sets the default print paper size from default printer's setting.
+| [getAutoFilter](../../asposecells.api/loadoptions/#getautofilter)() | Indicates whether auto filtering the data when loading the files. |
+| [getAutoFitterOptions](../../asposecells.api/loadoptions/#getautofitteroptions)() | Gets the auto fitter options |
+| [getCheckDataValid](../../asposecells.api/loadoptions/#getcheckdatavalid)() | Check whether data is valid in the template file. |
+| [getCheckExcelRestriction](../../asposecells.api/loadoptions/#getcheckexcelrestriction)() | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [getConvertDateTimeData](../../asposecells.api/abstracttextloadoptions/#getconvertdatetimedata)() | Gets a value that indicates whether the string in text file is converted to date data. Default value is true. |
+| [getConvertNumericData](../../asposecells.api/abstracttextloadoptions/#getconvertnumericdata)() | Gets a value that indicates whether the string in text file is converted to numeric data. Default value is true. |
+| [getDefaultStyleSettings](../../asposecells.api/loadoptions/#getdefaultstylesettings)() | Gets the default style settings for initializing styles of the workbook |
+| [getEncoding](../../asposecells.api/abstracttextloadoptions/#getencoding)() | Gets the default encoding. Only applies for csv file. |
+| [getExtendToNextSheet](#getextendtonextsheet)() | Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false. |
+| [getFontConfigs](../../asposecells.api/loadoptions/#getfontconfigs)() | Gets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [getHeaderColumnsCount](#getheadercolumnscount)() | The count of header columns to be repeated for extended sheets. |
+| [getHeaderRowsCount](#getheaderrowscount)() | The count of header rows to be repeated for extended sheets. |
+| [getIgnoreNotPrinted](../../asposecells.api/loadoptions/#getignorenotprinted)() | Ignore the data which are not printed if directly printing the file |
+| [getIgnoreUselessShapes](../../asposecells.api/loadoptions/#getignoreuselessshapes)() | Indicates whether ignoring useless shapes. |
+| [getInterruptMonitor](../../asposecells.api/loadoptions/#getinterruptmonitor)() | Gets the interrupt monitor. |
+| [getKeepPrecision](../../asposecells.api/abstracttextloadoptions/#getkeepprecision)() | Indicates whether not parsing a string value if the length is 15. |
+| [getKeepUnparsedData](../../asposecells.api/loadoptions/#getkeepunparseddata)() | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [getLanguageCode](../../asposecells.api/loadoptions/#getlanguagecode)() | Gets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [getLightCellsDataHandler](../../asposecells.api/loadoptions/#getlightcellsdatahandler)() | The data handler for processing cells data when reading template file. |
+| [getLoadFilter](../../asposecells.api/loadoptions/#getloadfilter)() | The filter to denote how to load data. |
+| [getLoadFormat](../../asposecells.api/loadoptions/#getloadformat)() | Gets the load format. See LoadFormat |
+| [getLoadStyleStrategy](../../asposecells.api/abstracttextloadoptions/#getloadstylestrategy)() | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy |
+| [getLocale](../../asposecells.api/loadoptions/#getlocale)() | Gets the regional settings used for the Workbook that will be loaded. |
+| [getMaxColumnCount](#getmaxcolumncount)() | The maximum count of columns to be imported for one sheet. |
+| [getMaxRowCount](#getmaxrowcount)() | The maximum count of rows to be imported for one sheet. |
+| [getMemorySetting](../../asposecells.api/loadoptions/#getmemorysetting)() | Gets the memory mode for loaded workbook. See MemorySetting |
+| [getParsingFormulaOnOpen](../../asposecells.api/loadoptions/#getparsingformulaonopen)() | Indicates whether parsing the formula when reading the file. |
+| [getParsingPivotCachedRecords](../../asposecells.api/loadoptions/#getparsingpivotcachedrecords)() | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [getPassword](../../asposecells.api/loadoptions/#getpassword)() | Gets the password of the workbook. |
+| [getPreferredParsers](#getpreferredparsers)() | Gets preferred value parsers for loading text file. |
+| [getPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#getpreservepaddingspacesinformula)() | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [getRegion](../../asposecells.api/loadoptions/#getregion)() | Gets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [getSeparator](#getseparator)() | Gets character separator of text file. |
+| [getSeparatorString](#getseparatorstring)() | Gets a string value as separator. |
+| [getStandardFont](../../asposecells.api/loadoptions/#getstandardfont)() | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [getStandardFontSize](../../asposecells.api/loadoptions/#getstandardfontsize)() | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [getTextQualifier](#gettextqualifier)() | Specifies the text qualifier for cell values. Default qualifier is '"'. |
+| [getTreatConsecutiveDelimitersAsOne](#gettreatconsecutivedelimitersasone)() | Whether consecutive delimiters should be treated as one. |
+| [getTreatQuotePrefixAsValue](#gettreatquoteprefixasvalue)() | Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it is false, the leading single quote will be removed from corresponding cell's value and Style.getQuotePrefix() will be set as true for the cell. |
+| [getWarningCallback](../../asposecells.api/loadoptions/#getwarningcallback)() | Gets warning callback. |
+| [hasFormula](#hasformula)() | Indicates whether the text is formula if it starts with "=". |
+| [hasTextQualifier](#hastextqualifier)() | Whether there is text qualifier for cell value. Default is true. |
+| [isMultiEncoded](#ismultiencoded)() | True means that the file contains several encoding. |
+| [setAutoFilter](../../asposecells.api/loadoptions/#setautofilter)(bool) | Indicates whether auto filtering the data when loading the files. |
+| [setAutoFitterOptions](../../asposecells.api/loadoptions/#setautofitteroptions)(AutoFitterOptions) | Sets the auto fitter options |
+| [setCheckDataValid](../../asposecells.api/loadoptions/#setcheckdatavalid)(bool) | Check whether data is valid in the template file. |
+| [setCheckExcelRestriction](../../asposecells.api/loadoptions/#setcheckexcelrestriction)(bool) | Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file. |
+| [setConvertDateTimeData](../../asposecells.api/abstracttextloadoptions/#setconvertdatetimedata)(bool) | Sets a value that indicates whether the string in text file is converted to date data. Default value is true. |
+| [setConvertNumericData](../../asposecells.api/abstracttextloadoptions/#setconvertnumericdata)(bool) | Sets a value that indicates whether the string in text file is converted to numeric data. Default value is true. |
+| [setEncoding](../../asposecells.api/abstracttextloadoptions/#setencoding)(Encoding) | Sets the default encoding. Only applies for csv file. |
+| [setExtendToNextSheet](#setextendtonextsheet)(bool) | Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false. |
+| [setFontConfigs](../../asposecells.api/loadoptions/#setfontconfigs)(IndividualFontConfigs) | Sets individual font configs. Only works for the Workbook which uses this LoadOptions to load. |
+| [setHasFormula](#sethasformula)(bool) | Indicates whether the text is formula if it starts with "=". |
+| [setHasTextQualifier](#sethastextqualifier)(bool) | Whether there is text qualifier for cell value. Default is true. |
+| [setHeaderColumnsCount](#setheadercolumnscount)(int) | The count of header columns to be repeated for extended sheets. |
+| [setHeaderRowsCount](#setheaderrowscount)(int) | The count of header rows to be repeated for extended sheets. |
+| [setIgnoreNotPrinted](../../asposecells.api/loadoptions/#setignorenotprinted)(bool) | Ignore the data which are not printed if directly printing the file |
+| [setIgnoreUselessShapes](../../asposecells.api/loadoptions/#setignoreuselessshapes)(bool) | Indicates whether ignoring useless shapes. |
+| [setInterruptMonitor](../../asposecells.api/loadoptions/#setinterruptmonitor)(AbstractInterruptMonitor) | Sets the interrupt monitor. |
+| [setKeepPrecision](../../asposecells.api/abstracttextloadoptions/#setkeepprecision)(bool) | Indicates whether not parsing a string value if the length is 15. |
+| [setKeepUnparsedData](../../asposecells.api/loadoptions/#setkeepunparseddata)(bool) | Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. |
+| [setLanguageCode](../../asposecells.api/loadoptions/#setlanguagecode)(int) | Sets the user interface language of the Workbook version based on CountryCode that has saved the file. See CountryCode |
+| [setLightCellsDataHandler](../../asposecells.api/loadoptions/#setlightcellsdatahandler)(LightCellsDataHandler) | The data handler for processing cells data when reading template file. |
+| [setLoadFilter](../../asposecells.api/loadoptions/#setloadfilter)(LoadFilter) | The filter to denote how to load data. |
+| [setLoadStyleStrategy](../../asposecells.api/abstracttextloadoptions/#setloadstylestrategy)(int) | Indicates the strategy to apply style for parsed values when converting string value to number or datetime. See TxtLoadStyleStrategy |
+| [setLocale](../../asposecells.api/loadoptions/#setlocale)(Locale) | Sets the regional settings used for the Workbook that will be loaded. |
+| [setMaxColumnCount](#setmaxcolumncount)(int) | The maximum count of columns to be imported for one sheet. |
+| [setMaxRowCount](#setmaxrowcount)(int) | The maximum count of rows to be imported for one sheet. |
+| [setMemorySetting](../../asposecells.api/loadoptions/#setmemorysetting)(int) | Sets the memory mode for loaded workbook. See MemorySetting |
+| [setMultiEncoded](#setmultiencoded)(bool) | True means that the file contains several encoding. |
+| [setPaperSize](../../asposecells.api/loadoptions/#setpapersize)(int) | Sets the default print paper size from default printer's setting. |
+| [setParsingFormulaOnOpen](../../asposecells.api/loadoptions/#setparsingformulaonopen)(bool) | Indicates whether parsing the formula when reading the file. |
+| [setParsingPivotCachedRecords](../../asposecells.api/loadoptions/#setparsingpivotcachedrecords)(bool) | Indicates whether parsing pivot cached records when loading the file. The default value is false. |
+| [setPassword](../../asposecells.api/loadoptions/#setpassword)(str) | Sets the password of the workbook. |
+| [setPreferredParsers](#setpreferredparsers)(list[ICustomParser]) | Sets preferred value parsers for loading text file. |
+| [setPreservePaddingSpacesInFormula](../../asposecells.api/loadoptions/#setpreservepaddingspacesinformula)(bool) | Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. |
+| [setRegion](../../asposecells.api/loadoptions/#setregion)(int) | Sets the regional settings used for the Workbook that will be loaded. See CountryCode |
+| [setSeparator](#setseparator)(str) | Sets character separator of text file. |
+| [setSeparatorString](#setseparatorstring)(str) | Sets a string value as separator. |
+| [setStandardFont](../../asposecells.api/loadoptions/#setstandardfont)(str) | :deprecated: Use DefaultStyleSettings.FontName property instead. |
+| [setStandardFontSize](../../asposecells.api/loadoptions/#setstandardfontsize)(float) | :deprecated: Use DefaultStyleSettings.FontSize property instead. |
+| [setTextQualifier](#settextqualifier)(str) | Specifies the text qualifier for cell values. Default qualifier is '"'. |
+| [setTreatConsecutiveDelimitersAsOne](#settreatconsecutivedelimitersasone)(bool) | Whether consecutive delimiters should be treated as one. |
+| [setTreatQuotePrefixAsValue](#settreatquoteprefixasvalue)(bool) | Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it is false, the leading single quote will be removed from corresponding cell's value and Style.getQuotePrefix() will be set as true for the cell. |
+| [setWarningCallback](../../asposecells.api/loadoptions/#setwarningcallback)(IWarningCallback) | Sets warning callback. |
 
-If there is no setting about paper size,MS Excel will |
+### TxtLoadOptions() {#constructor}
 
-### TxtLoadOptions() (1 of 2) {#constructor}
+Initializes a new instance of the TxtLoadOptions class.
 
-Creates the options for loading text file. The default load file type is CSV .
+### TxtLoadOptions(int) {#constructor_1}
 
----
-
-### TxtLoadOptions(loadFormat) (2 of 2) {#constructor-1}
-
-Creates the options for loading text file.
+Initializes a new instance of the TxtLoadOptions class.
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| loadFormat | int | A LoadFormat value. The loading format |
+| value | int |  |
 
-### TxtLoadOptions.Separator property {#separator}
+### getExtendToNextSheet() {#getextendtonextsheet}
 
-Gets and sets character separator of text file.
+Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false.
 
-**Type:** char
+```python
+def getExtendToNextSheet(self) -> bool
+```
 
-### TxtLoadOptions.SeparatorString property {#separatorstring}
+**Returns:** bool
 
-Gets and sets a string value as separator.
+### getHeaderColumnsCount() {#getheadercolumnscount}
 
-**Type:** String
+The count of header columns to be repeated for extended sheets.
 
-### TxtLoadOptions.IsMultiEncoded property {#ismultiencoded}
+```python
+def getHeaderColumnsCount(self) -> int
+```
 
-True means that the file contains several encoding.
+**Returns:** int
 
-**Type:** boolean
+### getHeaderRowsCount() {#getheaderrowscount}
 
-### TxtLoadOptions.PreferredParsers property {#preferredparsers}
+The count of header rows to be repeated for extended sheets.
 
-Gets and sets preferred value parsers for loading text file. parsers[0] is the parser will be used for the first column in text template file, parsers[1] is the parser will be used for the second column, ...etc. The last one(parsers[parsers.length-1]) will be used for all other columns start from parsers.length-1. If one item is null, the corresponding column will be parsed by the default parser of Aspose.Cells.
+```python
+def getHeaderRowsCount(self) -> int
+```
 
-**Type:** ICustomParser[]
+**Returns:** int
 
-### TxtLoadOptions.HasFormula property {#hasformula}
+### getMaxColumnCount() {#getmaxcolumncount}
 
-Indicates whether the text is formula if it starts with "=".
+The maximum count of columns to be imported for one sheet.
 
-**Type:** boolean
+```python
+def getMaxColumnCount(self) -> int
+```
 
-### TxtLoadOptions.HasTextQualifier property {#hastextqualifier}
+**Returns:** int
 
-Whether there is text qualifier for cell value. Default is true.
+### getMaxRowCount() {#getmaxrowcount}
 
-**Type:** boolean
+The maximum count of rows to be imported for one sheet.
 
-### TxtLoadOptions.TextQualifier property {#textqualifier}
+```python
+def getMaxRowCount(self) -> int
+```
 
-Specifies the text qualifier for cell values. Default qualifier is '"'. When setting this property, HasTextQualifier will become true automatically.
+**Returns:** int
 
-**Type:** char
+### getPreferredParsers() {#getpreferredparsers}
 
-### TxtLoadOptions.TreatConsecutiveDelimitersAsOne property {#treatconsecutivedelimitersasone}
+Gets preferred value parsers for loading text file.
+
+```python
+def getPreferredParsers(self) -> list[ICustomParser]
+```
+
+**Returns:** list[ICustomParser]
+
+### getSeparator() {#getseparator}
+
+Gets character separator of text file.
+
+```python
+def getSeparator(self) -> str
+```
+
+**Returns:** str
+
+### getSeparatorString() {#getseparatorstring}
+
+Gets a string value as separator.
+
+```python
+def getSeparatorString(self) -> str
+```
+
+**Returns:** str
+
+### getTextQualifier() {#gettextqualifier}
+
+Specifies the text qualifier for cell values. Default qualifier is '"'.
+
+```python
+def getTextQualifier(self) -> str
+```
+
+**Returns:** str
+
+### getTreatConsecutiveDelimitersAsOne() {#gettreatconsecutivedelimitersasone}
 
 Whether consecutive delimiters should be treated as one.
 
-**Type:** boolean
+```python
+def getTreatConsecutiveDelimitersAsOne(self) -> bool
+```
 
-### TxtLoadOptions.TreatQuotePrefixAsValue property {#treatquoteprefixasvalue}
+**Returns:** bool
 
-Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it is false, the leading single quote will be removed from corresponding cell's value and Style.QuotePrefix will be set as true for the cell.
+### getTreatQuotePrefixAsValue() {#gettreatquoteprefixasvalue}
 
-**Type:** boolean
+Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it is false, the leading single quote will be removed from corresponding cell's value and Style.getQuotePrefix() will be set as true for the cell.
 
-### TxtLoadOptions.ExtendToNextSheet property {#extendtonextsheet}
+```python
+def getTreatQuotePrefixAsValue(self) -> bool
+```
 
-Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false. If this property is true, extra data will be put into next sheet behind current one (if current sheet is the last one, new sheet will be appended to current workbook). If this property is false, the data exceeding limit will be ignored.
+**Returns:** bool
 
-**Type:** boolean
+### hasFormula() {#hasformula}
 
-### TxtLoadOptions.HeaderRowsCount property {#headerrowscount}
+Indicates whether the text is formula if it starts with "=".
 
-The count of header rows to be repeated for extended sheets. The header rows specified by this property will be duplicated for those extended sheets. This property only takes effect when ExtendToNextSheet is true.
+```python
+def hasFormula(self) -> bool
+```
 
-**Type:** int
+**Returns:** bool
 
-### TxtLoadOptions.HeaderColumnsCount property {#headercolumnscount}
+### hasTextQualifier() {#hastextqualifier}
 
-The count of header columns to be repeated for extended sheets. The header columns specified by this property will be duplicated for those extended sheets. This property only takes effect when ExtendToNextSheet is true.
+Whether there is text qualifier for cell value. Default is true.
 
-**Type:** int
+```python
+def hasTextQualifier(self) -> bool
+```
 
-### TxtLoadOptions.MaxRowCount property {#maxrowcount}
+**Returns:** bool
 
-The maximum count of rows to be imported for one sheet. Those rows exceeding this limit will be ignored or extended to next sheet according to ExtendToNextSheet . This count includes the header rows( HeaderRowsCount ). The maximum allowed value of it is the row limit of corresponding file format, such as for xlsx file it 1048576. If this property has not been specified or the specified value is not positive, then the maximum limit will be used too.
+### isMultiEncoded() {#ismultiencoded}
 
-**Type:** int
+True means that the file contains several encoding.
 
-### TxtLoadOptions.MaxColumnCount property {#maxcolumncount}
+```python
+def isMultiEncoded(self) -> bool
+```
 
-The maximum count of columns to be imported for one sheet. Those columns exceeding this limit will be ignored or extended to next sheet according to ExtendToNextSheet . This count includes the header columns( HeaderColumnsCount ). The maximum value of it is the column limit of corresponding file format, such as for xlsx file it 16384. If this property has not been specified or the specified value is not positive, then the maximum limit will be used too.
+**Returns:** bool
 
-**Type:** int
+### setExtendToNextSheet(bool) {#setextendtonextsheet}
 
-### TxtLoadOptions.Encoding property {#encoding}
+Whether extends data to next sheet when the rows or columns of data exceed limit. Default is false.
 
-Gets and sets the default encoding. Only applies for csv file.
-
-**Type:** Encoding
-
-### TxtLoadOptions.LoadStyleStrategy property {#loadstylestrategy}
-
-Indicates the strategy to apply style for parsed values when converting string value to number or datetime. The value of the property is TxtLoadStyleStrategy integer constant.
-
-**Type:** int
-
-### TxtLoadOptions.ConvertNumericData property {#convertnumericdata}
-
-Gets or sets a value that indicates whether the string in text file is converted to numeric data.
-
-**Type:** boolean
-
-### TxtLoadOptions.ConvertDateTimeData property {#convertdatetimedata}
-
-Gets or sets a value that indicates whether the string in text file is converted to date data.
-
-**Type:** boolean
-
-### TxtLoadOptions.KeepPrecision property {#keepprecision}
-
-Indicates whether not parsing a string value if the length is 15.
-
-**Type:** boolean
-
-### TxtLoadOptions.LoadFormat property {#loadformat}
-
-Gets the load format. The value of the property is LoadFormat integer constant.
-
-**Type:** int
-
-### TxtLoadOptions.Password property {#password}
-
-Gets and set the password of the workbook.
-
-**Type:** String
-
-### TxtLoadOptions.ParsingFormulaOnOpen property {#parsingformulaonopen}
-
-Indicates whether parsing the formula when reading the file. Only applies for Excel Xlsx, Xltx, Xltm and Xlsm file because the formulas in the files are stored with a string formula.
-
-**Type:** boolean
-
-### TxtLoadOptions.ParsingPivotCachedRecords property {#parsingpivotcachedrecords}
-
-Indicates whether parsing pivot cached records when loading the file. The default value is false. Only applies for Excel Xlsx, Xltx, Xltm , Xlsm and xlsb file
-
-**Type:** boolean
-
-### TxtLoadOptions.LanguageCode property {#languagecode}
-
-Gets or sets the user interface language of the Workbook version based on CountryCode that has saved the file. The value of the property is CountryCode integer constant.
-
-**Type:** int
-
-### TxtLoadOptions.Region property {#region}
-
-Gets or sets the system regional settings based on CountryCode at the time the file was loaded. The value of the property is CountryCode integer constant. If you do not want to use the region saved in the file, please reset it after reading the file.
-
-**Type:** int
-
-### TxtLoadOptions.Locale property {#locale}
-
-Gets and sets the Locale used for workbook at the time the file was loaded.
-
-**Type:** Locale
-
-### TxtLoadOptions.DefaultStyleSettings property {#defaultstylesettings}
-
-Gets the default style settings for initializing styles of the workbook
-
-**Type:** DefaultStyleSettings
-
-### TxtLoadOptions.StandardFont property {#standardfont}
-
-Sets the default standard font name NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** String
-
-### TxtLoadOptions.StandardFontSize property {#standardfontsize}
-
-Sets the default standard font size. NOTE: This member is now obsolete. Instead, please use DefaultStyleSettings. This property will be removed 12 months later since March 2022. Aspose apologizes for any inconvenience you may have experienced.
-
-**Type:** float
-
-### TxtLoadOptions.InterruptMonitor property {#interruptmonitor}
-
-Gets and sets the interrupt monitor.
-
-**Type:** AbstractInterruptMonitor
-
-### TxtLoadOptions.IgnoreNotPrinted property {#ignorenotprinted}
-
-Ignore the data which are not printed if directly printing the file Only for xlsx file.
-
-**Type:** boolean
-
-### TxtLoadOptions.CheckDataValid property {#checkdatavalid}
-
-Check whether data is valid in the template file.
-
-**Type:** boolean
-
-### TxtLoadOptions.CheckExcelRestriction property {#checkexcelrestriction}
-
-Whether check restriction of excel file when user modify cells related objects. For example, excel does not allow inputting string value longer than 32K. When you input a value longer than 32K such as by Cell.PutValue(string), if this property is true, you will get an Exception. If this property is false, we will accept your input string value as the cell's value so that later you can output the complete string value for other file formats such as CSV. However, if you have set such kind of value that is invalid for excel file format, you should not save the workbook as excel file format later. Otherwise there may be unexpected error for the generated excel file.
-
-**Type:** boolean
-
-### TxtLoadOptions.KeepUnparsedData property {#keepunparseddata}
-
-Whether keep the unparsed data in memory for the Workbook when it is loaded from template file. Default is true. For scenarios that user only needs to read some contents from template file and does not need to save the workbook back, set this property as false may improve performance, especially when using it together with some kind of LoadFilter,
-
-**Type:** boolean
-
-### TxtLoadOptions.LoadFilter property {#loadfilter}
-
-The filter to denote how to load data.
-
-**Type:** LoadFilter
-
-### TxtLoadOptions.LightCellsDataHandler property {#lightcellsdatahandler}
-
-The data handler for processing cells data when reading template file.
-
-**Type:** LightCellsDataHandler
-
-### TxtLoadOptions.MemorySetting property {#memorysetting}
-
-Gets or sets the memory usage options. The value of the property is MemorySetting integer constant.
-
-**Type:** int
-
-### TxtLoadOptions.AutoFitterOptions property {#autofitteroptions}
-
-Gets and sets the auto fitter options Only for xlsx ,spreadsheetML file now.
-
-**Type:** AutoFitterOptions
-
-### TxtLoadOptions.AutoFilter property {#autofilter}
-
-Indicates whether auto filtering the data when loading the files. Sometimes although autofilter is set, the corresponding rows is not hidden in the file. Now only works for SpreadSheetML file.
-
-**Type:** boolean
-
-### TxtLoadOptions.FontConfigs property {#fontconfigs}
-
-Gets and sets individual font configs. Only works for the Workbook which uses this LoadOptions to load.
-
-**Type:** IndividualFontConfigs
-
-### TxtLoadOptions.IgnoreUselessShapes property {#ignoreuselessshapes}
-
-Indicates whether ignoring useless shapes. Only works for xlsx,xlsb, and xlsm files. There are many overlapping identical shapes which are useless in some files, we can ingore them when loading files.
-
-**Type:** boolean
-
-### TxtLoadOptions.PreservePaddingSpacesInFormula property {#preservepaddingspacesinformula}
-
-Indicates whether preserve those spaces and line breaks that are padded between formula tokens while getting and setting formulas. Default value is false. After loading workbook from template file with this option, FormulaSettings.PreservePaddingSpaces will be set to the same value with this property.
-
-**Type:** boolean
-
-### setPaperSize(type) {#setpapersize}
-
-Sets the default print paper size from default printer's setting.
-
-If there is no setting about paper size,MS Excel will use default printer's setting.
+```python
+def setExtendToNextSheet(self, value : bool) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| type | int | A PaperSizeType value. The default paper size. |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasFormula(bool) {#sethasformula}
+
+Indicates whether the text is formula if it starts with "=".
+
+```python
+def setHasFormula(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHasTextQualifier(bool) {#sethastextqualifier}
+
+Whether there is text qualifier for cell value. Default is true.
+
+```python
+def setHasTextQualifier(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setHeaderColumnsCount(int) {#setheadercolumnscount}
+
+The count of header columns to be repeated for extended sheets.
+
+```python
+def setHeaderColumnsCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setHeaderRowsCount(int) {#setheaderrowscount}
+
+The count of header rows to be repeated for extended sheets.
+
+```python
+def setHeaderRowsCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMaxColumnCount(int) {#setmaxcolumncount}
+
+The maximum count of columns to be imported for one sheet.
+
+```python
+def setMaxColumnCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMaxRowCount(int) {#setmaxrowcount}
+
+The maximum count of rows to be imported for one sheet.
+
+```python
+def setMaxRowCount(self, value : int) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | int |  |
+
+**Returns:** None
+
+### setMultiEncoded(bool) {#setmultiencoded}
+
+True means that the file contains several encoding.
+
+```python
+def setMultiEncoded(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setPreferredParsers(list[ICustomParser]) {#setpreferredparsers}
+
+Sets preferred value parsers for loading text file.
+
+```python
+def setPreferredParsers(self, value : list[ICustomParser]) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | list[ICustomParser] |  |
+
+**Returns:** None
+
+### setSeparator(str) {#setseparator}
+
+Sets character separator of text file.
+
+```python
+def setSeparator(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setSeparatorString(str) {#setseparatorstring}
+
+Sets a string value as separator.
+
+```python
+def setSeparatorString(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTextQualifier(str) {#settextqualifier}
+
+Specifies the text qualifier for cell values. Default qualifier is '"'.
+
+```python
+def setTextQualifier(self, value : str) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | str |  |
+
+**Returns:** None
+
+### setTreatConsecutiveDelimitersAsOne(bool) {#settreatconsecutivedelimitersasone}
+
+Whether consecutive delimiters should be treated as one.
+
+```python
+def setTreatConsecutiveDelimitersAsOne(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### setTreatQuotePrefixAsValue(bool) {#settreatquoteprefixasvalue}
+
+Indicates whether the leading single quote sign should be taken as part of the value of one cell. Default is true. If it is false, the leading single quote will be removed from corresponding cell's value and Style.getQuotePrefix() will be set as true for the cell.
+
+```python
+def setTreatQuotePrefixAsValue(self, value : bool) -> None
+```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| value | bool |  |
+
+**Returns:** None
+
+### See Also
+
+* class [AbstractTextLoadOptions](../abstracttextloadoptions/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

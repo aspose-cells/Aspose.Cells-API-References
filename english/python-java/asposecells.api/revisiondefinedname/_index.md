@@ -2,60 +2,76 @@
 title: "RevisionDefinedName Class"
 linktitle: "RevisionDefinedName"
 articleTitle: "RevisionDefinedName"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents a revision record of a defined name change."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.RevisionDefinedName class. Represents a revision record of a defined name change."
 type: docs
-weight: 5500
-url: /python-java/asposecells.api/revisiondefinedname/
+weight: 6050
+url: "/python-java/asposecells.api/revisiondefinedname/"
+keywords: "RevisionDefinedName, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## RevisionDefinedName class
 
 Represents a revision record of a defined name change.
 
-## Properties
+```python
+class RevisionDefinedName : Revision
+```
 
-| Name | Type | Description |
-| --- | --- | --- |
-| [Type](#type) | int | Represents the type of revision. The value of the property is RevisionType integer constant. |
-| [Text](#text) | String | Gets the text of the defined name. |
-| [OldFormula](#oldformula) | String | Gets the old formula. |
-| [NewFormula](#newformula) | String | Gets the formula. |
-| [Worksheet](#worksheet) | Worksheet | Gets the worksheet. |
-| [Id](#id) | int | Gets the number of this revision. Zero means this revision does not contains id. |
+## Methods
 
-### RevisionDefinedName.Type property {#type}
+| Name | Description |
+| --- | --- |
+| [getId](../../asposecells.api/revision/#getid)() | Gets the number of this revision. |
+| [getNewFormula](#getnewformula)() | Gets the formula. |
+| [getOldFormula](#getoldformula)() | Gets the old formula. |
+| [getText](#gettext)() | Gets the text of the defined name. |
+| [getType](#gettype)() | Represents the type of revision. See RevisionType |
+| [getWorksheet](../../asposecells.api/revision/#getworksheet)() | Gets the worksheet. |
 
-Represents the type of revision. The value of the property is RevisionType integer constant.
-
-**Type:** int
-
-### RevisionDefinedName.Text property {#text}
-
-Gets the text of the defined name.
-
-**Type:** String
-
-### RevisionDefinedName.OldFormula property {#oldformula}
-
-Gets the old formula.
-
-**Type:** String
-
-### RevisionDefinedName.NewFormula property {#newformula}
+### getNewFormula() {#getnewformula}
 
 Gets the formula.
 
-**Type:** String
+```python
+def getNewFormula(self) -> str
+```
 
-### RevisionDefinedName.Worksheet property {#worksheet}
+**Returns:** str
 
-Gets the worksheet.
+### getOldFormula() {#getoldformula}
 
-**Type:** Worksheet
+Gets the old formula.
 
-### RevisionDefinedName.Id property {#id}
+```python
+def getOldFormula(self) -> str
+```
 
-Gets the number of this revision. Zero means this revision does not contains id.
+**Returns:** str
 
-**Type:** int
+### getText() {#gettext}
+
+Gets the text of the defined name.
+
+```python
+def getText(self) -> str
+```
+
+**Returns:** str
+
+### getType() {#gettype}
+
+Represents the type of revision. See RevisionType
+
+```python
+def getType(self) -> int
+```
+
+**Returns:** int
+
+### See Also
+
+* class [Revision](../revision/)
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

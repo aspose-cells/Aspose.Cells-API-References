@@ -2,44 +2,66 @@
 title: "PivotTableFormat Class"
 linktitle: "PivotTableFormat"
 articleTitle: "PivotTableFormat"
-second_title: "Aspose.Cells for Python via Java"
-description: "Represents the format defined in the PivotTable."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.PivotTableFormat class. Represents the format defined in the PivotTable."
 type: docs
-weight: 4860
-url: /python-java/asposecells.api/pivottableformat/
+weight: 5400
+url: "/python-java/asposecells.api/pivottableformat/"
+keywords: "PivotTableFormat, asposecells.api, Aspose.Cells for Python via Java, Aspose.Cells API Reference"
+product_version: "26.11"
 ---
-
 ## PivotTableFormat class
 
-Represents the format defined in the PivotTable.
+Represents the format defined in the [PivotTable](../pivottable/).
 
-## Properties
-
-| Name | Type | Description |
-| --- | --- | --- |
-| [PivotArea](#pivotarea) | PivotArea | Gets the pivot area. |
+```python
+class PivotTableFormat
+```
 
 ## Methods
 
 | Name | Description |
 | --- | --- |
-| [getStyle](#getstyle) | Gets the formatted style. |
-| [setStyle](#setstyle) | Sets the style of the pivot area. |
+| [getPivotArea](#getpivotarea)() | Gets the pivot area. |
+| [getStyle](#getstyle)() | Gets the formatted style. |
+| [setStyle](#setstyle)(Style) | Sets the style of the pivot area. |
 
-### PivotTableFormat.PivotArea property {#pivotarea}
+### getPivotArea() {#getpivotarea}
 
 Gets the pivot area.
 
-**Type:** PivotArea
+```python
+def getPivotArea(self) -> PivotArea
+```
+
+**Returns:** [PivotArea](../../../asposecells.api/pivotarea/)
 
 ### getStyle() {#getstyle}
 
 Gets the formatted style.
 
-### setStyle(style) {#setstyle}
+```python
+def getStyle(self) -> Style
+```
+
+**Returns:** [Style](../../../asposecells.api/style/)
+
+### setStyle(Style) {#setstyle}
 
 Sets the style of the pivot area.
+
+```python
+def setStyle(self, style : Style) -> None
+```
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | style | Style |  |
+
+**Returns:** None
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

@@ -1,17 +1,21 @@
 ---
 title: DefaultGridJsJsonCache.DefaultGridJsJsonCache
 second_title: Aspose.Cells for .NET API Reference
-description: DefaultGridJsJsonCache constructor. 使用 GridJsOptions 配置创建缓存实例
+description: DefaultGridJsJsonCache constructor. Creates a cache instance configured from the given GridJsOptions
 type: docs
 url: /net/aspose.cells.gridjs/defaultgridjsjsoncache/defaultgridjsjsoncache/
 ---
 ## DefaultGridJsJsonCache(GridJsOptions) {#constructor_1}
 
-使用 GridJsOptions 配置创建缓存实例
+Creates a cache instance configured from the given GridJsOptions.
 
 ```csharp
 public DefaultGridJsJsonCache(GridJsOptions options)
 ```
+
+| Parameter | Type | Description |
+| --- | --- | --- |
+| options | GridJsOptions | Options whose JsonCache settings control L1 and L2 behavior. |
 
 ### See Also
 
@@ -24,7 +28,7 @@ public DefaultGridJsJsonCache(GridJsOptions options)
 
 ## DefaultGridJsJsonCache() {#constructor}
 
-使用全局 Config 配置创建缓存实例（无参构造函数）
+Creates a cache instance configured from the global Config.JsonCache settings.
 
 ```csharp
 public DefaultGridJsJsonCache()

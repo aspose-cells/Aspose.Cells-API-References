@@ -2,21 +2,31 @@
 title: "CalcModeType Enum"
 linktitle: "CalcModeType"
 articleTitle: "CalcModeType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.CalcModeType enum. Represents the mode type of calculating formulas."
 type: docs
-weight: 470
-url: /python-java/asposecells.api/calcmodetype/
+weight: 530
+url: "/python-java/asposecells.api/calcmodetype/"
+product_version: "26.11"
 ---
-
 ## CalcModeType enumeration
 
-Utility class containing constants. Represents the mode type of calculating formulas.
+Represents the mode type of calculating formulas.
 
-## Values
+```python
+enum CalcModeType
+```
 
-| Name | Description |
-| --- | --- |
-| AUTOMATIC |  |
-| AUTOMATIC_EXCEPT_TABLE |  |
-| MANUAL |  |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| AUTOMATIC |  |  |
+| AUTOMATIC_EXCEPT_TABLE |  |  |
+| MANUAL |  |  |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

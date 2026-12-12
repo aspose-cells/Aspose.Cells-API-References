@@ -2,20 +2,30 @@
 title: "EmfRenderSetting Enum"
 linktitle: "EmfRenderSetting"
 articleTitle: "EmfRenderSetting"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.EmfRenderSetting enum. Setting for rendering Emf metafile."
 type: docs
-weight: 1930
-url: /python-java/asposecells.api/emfrendersetting/
+weight: 2130
+url: "/python-java/asposecells.api/emfrendersetting/"
+product_version: "26.11"
 ---
-
 ## EmfRenderSetting enumeration
 
-Utility class containing constants. Setting for rendering Emf metafile.
+Setting for rendering Emf metafile.
 
-## Values
+```python
+enum EmfRenderSetting
+```
 
-| Name | Description |
-| --- | --- |
-| EMF_ONLY | Only rendering Emf records. |
-| EMF_PLUS_PREFER | Prefer rendering EmfPlus records. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| EMF_ONLY |  | Only rendering Emf records. |
+| EMF_PLUS_PREFER |  | Prefer rendering EmfPlus records. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+

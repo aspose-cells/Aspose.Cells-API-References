@@ -25,7 +25,7 @@ class ShapeTextAlignment;
 | [textHorizontalOverflow](#textHorizontalOverflow--)| TextOverflowType | Gets and sets the text horizontal overflow type of the text box. |
 | [rotationAngle](#rotationAngle--)| number | Gets and sets the rotation of the shape. |
 | [textVerticalType](#textVerticalType--)| TextVerticalType | Gets and sets the text direction. |
-| [isLockedText](#isLockedText--)| boolean | Indicates whether the shape is locked when worksheet is protected. |
+| [isLockedText](#isLockedText--)| boolean | Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [autoSize](#autoSize--)| boolean | Indicates if size of shape is adjusted automatically according to its content. |
 | [textShapeType](#textShapeType--)| AutoShapeType | Gets and set the transform type of text. |
 | [topMarginPt](#topMarginPt--)| number | Returns the top margin in unit of Points |
@@ -51,8 +51,8 @@ class ShapeTextAlignment;
 | [setRotationAngle(number)](#setRotationAngle-number-)| <b>@deprecated.</b> Please use the 'rotationAngle' property instead. Gets and sets the rotation of the shape. |
 | [getTextVerticalType()](#getTextVerticalType--)| <b>@deprecated.</b> Please use the 'textVerticalType' property instead. Gets and sets the text direction. |
 | [setTextVerticalType(TextVerticalType)](#setTextVerticalType-textverticaltype-)| <b>@deprecated.</b> Please use the 'textVerticalType' property instead. Gets and sets the text direction. |
-| [isLockedText()](#isLockedText--)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether the shape is locked when worksheet is protected. |
-| [setIsLockedText(boolean)](#setIsLockedText-boolean-)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether the shape is locked when worksheet is protected. |
+| [isLockedText()](#isLockedText--)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
+| [setIsLockedText(boolean)](#setIsLockedText-boolean-)| <b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected. |
 | [getAutoSize()](#getAutoSize--)| <b>@deprecated.</b> Please use the 'autoSize' property instead. Indicates if size of shape is adjusted automatically according to its content. |
 | [setAutoSize(boolean)](#setAutoSize-boolean-)| <b>@deprecated.</b> Please use the 'autoSize' property instead. Indicates if size of shape is adjusted automatically according to its content. |
 | [getTextShapeType()](#getTextShapeType--)| <b>@deprecated.</b> Please use the 'textShapeType' property instead. Gets and set the transform type of text. |
@@ -130,7 +130,7 @@ textVerticalType : TextVerticalType;
 
 ### isLockedText {#isLockedText--}
 
-Indicates whether the shape is locked when worksheet is protected.
+Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```javascript
 isLockedText : boolean;
@@ -359,7 +359,7 @@ setTextVerticalType(value: TextVerticalType) : void;
 
 ### isLockedText() {#isLockedText--}
 
-<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether the shape is locked when worksheet is protected.
+<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```javascript
 isLockedText() : boolean;
@@ -372,7 +372,7 @@ Only works when worksheet is protected.
 
 ### setIsLockedText(boolean) {#setIsLockedText-boolean-}
 
-<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether the shape is locked when worksheet is protected.
+<b>@deprecated.</b> Please use the 'isLockedText' property instead. Indicates whether to allow text editing within this drawing object when the worksheet is protected.
 
 ```javascript
 setIsLockedText(value: boolean) : void;

@@ -2,20 +2,30 @@
 title: "GridlineType Enum"
 linktitle: "GridlineType"
 articleTitle: "GridlineType"
-second_title: "Aspose.Cells for Python via Java"
-description: "Utility class containing constants."
+second_title: "Aspose.Cells for Python via Java API Reference"
+description: "asposecells.api.GridlineType enum. Enumerates grid line Type."
 type: docs
-weight: 2750
-url: /python-java/asposecells.api/gridlinetype/
+weight: 2980
+url: "/python-java/asposecells.api/gridlinetype/"
+product_version: "26.11"
 ---
-
 ## GridlineType enumeration
 
-Utility class containing constants. Enumerates grid line Type.
+Enumerates grid line Type.
 
-## Values
+```python
+enum GridlineType
+```
 
-| Name | Description |
-| --- | --- |
-| DOTTED | Represents dotted line. |
-| HAIR | Represents hair line. |
+### Values
+
+| Name | Value | Description |
+| --- | --- | --- |
+| DOTTED |  | Represents dotted line. |
+| HAIR |  | Represents hair line. |
+
+### See Also
+
+* namespace [asposecells.api](../../asposecells.api/)
+* assembly [Aspose.Cells](../../)
+
